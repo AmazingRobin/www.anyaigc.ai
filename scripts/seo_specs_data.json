@@ -1981,15 +1981,32 @@
   "compare_en": "the release notes describe V4-Pro as the larger 1.6T-total, 49B-active model that leads open models in agentic coding."
  },
  {
+  "slug": "glm-5.4",
+  "source": "https://docs.z.ai/guides/llm/glm-5.4",
+  "facts_zh": [
+   "智谱官方文档称 GLM-5.4 是其最新旗舰模型，也是首个采用 Loop Transformer 架构的模型，官方称智能水平对标 2T–3T 参数级模型，并新增视觉理解能力。",
+   "官方输入模态为视频、图像、文本和文件，输出为文本；上下文窗口 1M Token，最大输出 128K Token；支持函数调用、结构化输出和上下文缓存。",
+   "思考始终开启，thinking.type 只支持 enabled，关闭会报错；reasoning_effort 可选 low、high、max，默认 max；官方建议 temperature 1、top_p 0.95、thinking.clear_thinking 设为 false。"
+  ],
+  "facts_en": [
+   "Z.ai's docs call GLM-5.4 its latest flagship model and the first built on the Loop Transformer architecture, with intelligence the vendor compares to 2T–3T parameter models, plus new vision understanding.",
+   "Official input modalities are video, image, text and file, with text output; the context window is 1M tokens and maximum output is 128K tokens; function calling, structured output and context caching are supported.",
+   "Reasoning is always on: thinking.type only accepts enabled and disabling it returns an error; reasoning_effort takes low, high or max (default max); the docs recommend temperature 1, top_p 0.95 and thinking.clear_thinking set to false."
+  ],
+  "compare_slug": "glm-5.3",
+  "compare_zh": "官方称 GLM-5.4 在内部 200 个真实编程场景的评测中对 GLM-5.3 的胜/平/负为 51.1 / 25.7 / 23.1，评测集和评判方式未公开；官方价与 GLM-5.3 相同，换模型时 thinking.clear_thinking 的默认值从 true 变为 false。",
+  "compare_en": "Z.ai's internal evaluation on 200 real coding scenarios reports GLM-5.4 against GLM-5.3 at 51.1 / 25.7 / 23.1 win / tie / lose, with the evaluation set and judging method unpublished; the official price matches GLM-5.3, and the thinking.clear_thinking default changes from true to false when you switch models."
+ },
+ {
   "slug": "glm-5.3",
   "source": "https://docs.z.ai/guides/llm/glm-5.3",
   "facts_zh": [
-   "智谱官方文档把 GLM-5.3 称为最新旗舰模型，与 GLM-5.2 使用同一个基座模型，所有改进都来自后训练。",
+   "智谱官方文档称 GLM-5.3 是其旗舰模型（GLM-5.4 发布前的最新一代），与 GLM-5.2 使用同一个基座模型，所有改进来自后训练。",
    "官方称它在 Z.ai Code Bench 上比 GLM-5.2 提升 50%，并在 Terminal Bench 3.0 等公开基准上达到开源模型中的最好水平。",
    "目前只支持文本输入，上下文窗口 1M Token，最大输出 128K Token；推理始终开启，推理强度可选 low、high、max（默认 max），不再支持关闭推理。"
   ],
   "facts_en": [
-   "Z.ai's docs call GLM-5.3 its latest flagship model; it uses the same base model as GLM-5.2, with all improvements coming from post-training.",
+   "Z.ai's docs describe GLM-5.3 as a flagship model, released before GLM-5.4; it uses the same base model as GLM-5.2, with all improvements coming from post-training.",
    "The vendor says it improves 50% over GLM-5.2 on Z.ai Code Bench and reaches state-of-the-art performance among open-source models on public benchmarks including Terminal Bench 3.0.",
    "It currently takes text-only input, with a 1M-token context window and a 128K-token maximum output; reasoning is always on, with effort levels low, high and max (default max), and disabling reasoning is no longer supported."
   ],

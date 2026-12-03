@@ -1,5 +1,5 @@
 /*
- * GLM 系列专题页共用样式（glm 总览、glm-5.3、glm-5.3-flash、glm-5.2），页面由 scripts/glm_pages.py 生成。
+ * GLM 系列专题页共用样式（glm 总览、glm-5.4、glm-5.3、glm-5.3-flash、glm-5.2），页面由 scripts/glm_pages.py 生成。
  * 视觉参考 bigmodel.cn：浅灰底 #F7F8FA、正文 #131212、白色半透明卡片 + 1px 白边（不用阴影）、
  * 12px 卡片圆角、8px 黑色主按钮、智谱蓝 #134CFF 胶囊按钮、蓝→紫渐变 #0746FF→#9747FF 强调、标题字重 500。
  * 首屏用 CSS 画淡蓝 / 粉紫光晕代替素材；页脚为深色带 #0D0D0D。
@@ -177,7 +177,7 @@ main{display:block}
 .g-caps p{margin-top:10px;font-size:15px;line-height:1.7;color:var(--g-fg-3)}
 
 /* 总览页：型号卡 */
-.g-models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;list-style:none}
+.g-models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px;list-style:none}
 .g-model a{position:relative;display:flex;flex-direction:column;height:100%;padding:26px 24px 24px;color:var(--g-fg);text-decoration:none;background:var(--g-grad-card);transition:transform .3s var(--g-ease),border-color .3s}
 .g-model a:hover{transform:translateY(-4px);border-color:var(--g-blue-line)}
 .g-model-id{font-family:var(--g-mono);font-size:13px;color:var(--g-fg-4)}

@@ -17,14 +17,16 @@ LOGO = logo(cls='', size=26)
 # slug -> (中文名, 中文简介, 中文标签, 英文名, 英文简介, 英文标签)
 CARDS = {
     'glm': ('GLM API（全系总览）', '', [], 'GLM API (overview)', '', []),
-    'glm-5.3': ('GLM-5.3 API', '智谱最新旗舰，与 GLM-5.2 同基座，复杂编程和 Agent 能力全面进阶，1M 上下文。', ['最新', '1M 上下文', '约官方 7 折'],
-                'GLM-5.3 API', "Zhipu's latest flagship for complex coding and agents, with 1M context.", ['Latest', '1M context', 'About 30% off']),
+    'glm-5.4': ('GLM-5.4 API', '智谱最新旗舰，首个 Loop Transformer 架构模型，新增视觉理解，1M 上下文，思考始终开启。', ['最新', '1M 上下文', '约官方 4 折'],
+                'GLM-5.4 API', "Zhipu's latest flagship, its first Loop Transformer model, with vision input and 1M context.", ['Latest', '1M context', 'About 60% off']),
+    'glm-5.3': ('GLM-5.3 API', '智谱上一代旗舰，与 GLM-5.2 同基座，复杂编程和 Agent 能力全面进阶，1M 上下文。', ['上一代旗舰', '1M 上下文', '约官方 4 折'],
+                'GLM-5.3 API', "Zhipu's previous flagship for complex coding and agents, with 1M context.", ['Previous flagship', '1M context', 'About 60% off']),
     'glm-5.3-flash': ('GLM-5.3-Flash API', 'GLM-5 系列首个原生多模态模型，320B 总参 18B 激活，官方称整体超过 GLM-5.2。', ['多模态', '低价', '约官方 4 折'],
                       'GLM-5.3-Flash API', 'The first natively multimodal GLM-5 model, 320B total and 18B active parameters.', ['Multimodal', 'Low cost', 'About 60% off']),
     'glm-5.2': ('GLM-5.2 API', '面向长程任务的旗舰，真正可用的 1M 上下文，思考可开可关，MIT 开源。', ['长程任务', '思考可关', '1M'],
                 'GLM-5.2 API', 'A long-horizon flagship with usable 1M context, optional thinking and an MIT license.', ['Long-horizon', 'Optional thinking', '1M']),
 }
-ORDER = ['glm-5.3', 'glm-5.3-flash', 'glm-5.2']
+ORDER = ['glm-5.4', 'glm-5.3', 'glm-5.3-flash', 'glm-5.2']
 CAT = {'zh': ('GLM 系列', '全系总览与价格对比', '查看专题 →', '/ 1M 输入'),
        'en': ('GLM models', 'overview and price comparison', 'View guide →', '/ 1M input')}
 

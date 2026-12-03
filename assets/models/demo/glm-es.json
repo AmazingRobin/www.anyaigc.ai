@@ -73,6 +73,21 @@
         "- Añadí un breakpoint de una sola columna por debajo de 768px, texto alt en las imágenes y botones que se pueden usar con el teclado",
         "- La captura no incluye URLs de imágenes, así que src es un marcador de posición que debes reemplazar con datos reales"
       ]
+    },
+    "glm-5.4": {
+      "name": "GLM-5.4",
+      "steps": [
+        "Leer la captura de referencia e identificar layout, colores y componentes",
+        "Dividirlo en los componentes Header, Hero, PricingTable y Footer",
+        "Reconstruir el layout con Flex y variables CSS y ajustar los espacios comparando con la captura",
+        "Añadir un breakpoint para móvil y revisar la página"
+      ],
+      "answer": [
+        "Página replicada (resultado de ejemplo): se generaron cuatro componentes a partir de la captura de referencia, con el layout y los colores igual que en la captura, y se añadió un breakpoint para móvil.",
+        "- Componentes: Header, Hero, PricingTable y Footer, con los datos pasados por props",
+        "- Estilos: los colores y los espacios están en variables CSS, así que cambiar de tema es una sola edición",
+        "- Comprobaciones: una sola columna por debajo de 768px, y los botones y las imágenes llevan atributos de accesibilidad"
+      ]
     }
   }
 }

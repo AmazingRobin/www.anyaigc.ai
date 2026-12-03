@@ -73,6 +73,21 @@
         "- Einen einspaltigen Breakpoint unter 768px, Alt-Texte für Bilder und per Tastatur bedienbare Buttons ergänzt",
         "- Der Screenshot enthält keine Bild-URLs, daher ist src ein Platzhalter, der durch echte Daten ersetzt werden muss"
       ]
+    },
+    "glm-5.4": {
+      "name": "GLM-5.4",
+      "steps": [
+        "Den Referenz-Screenshot lesen und Layout, Farben und Komponenten erkennen",
+        "In die Komponenten Header, Hero, PricingTable und Footer aufteilen",
+        "Layout mit Flex und CSS-Variablen nachbauen und die Abstände am Screenshot abgleichen",
+        "Einen Breakpoint für Mobilgeräte ergänzen und die Seite prüfen"
+      ],
+      "answer": [
+        "Seite nachgebaut (Beispielausgabe): Aus dem Referenz-Screenshot wurden vier Komponenten erzeugt, Layout und Farben entsprechen dem Screenshot, und ein Breakpoint für Mobilgeräte ist ergänzt.",
+        "- Komponenten: Header, Hero, PricingTable und Footer, die Daten kommen über Props",
+        "- Styles: Farben und Abstände liegen in CSS-Variablen, ein Theme-Wechsel ist also eine einzige Änderung",
+        "- Prüfung: unter 768px eine einzige Spalte, und Buttons und Bilder haben Barrierefreiheits-Attribute"
+      ]
     }
   }
 }

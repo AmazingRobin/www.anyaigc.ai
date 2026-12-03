@@ -73,6 +73,21 @@
         "- Added a single-column breakpoint below 768px, alt text on images and keyboard-operable buttons",
         "- The screenshot has no image URLs, so src is a placeholder to replace with real data"
       ]
+    },
+    "glm-5.4": {
+      "name": "GLM-5.4",
+      "steps": [
+        "Read the reference screenshot and identify layout, colors and components",
+        "Split it into Header, Hero, PricingTable and Footer components",
+        "Rebuild the layout with Flex and CSS variables, then tune spacing against the screenshot",
+        "Add a mobile breakpoint and run a page check"
+      ],
+      "answer": [
+        "Page replicated (sample output): four components generated from the reference screenshot, with layout and colors matching it and a mobile breakpoint added.",
+        "- Components: Header, Hero, PricingTable and Footer, with data passed in as props",
+        "- Styles: colors and spacing live in CSS variables so a theme change is one edit",
+        "- Checks: single column below 768px, and buttons and images carry accessibility attributes"
+      ]
     }
   }
 }

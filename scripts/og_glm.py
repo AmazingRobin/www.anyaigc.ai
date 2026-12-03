@@ -34,11 +34,15 @@ PRICE_FROM = {'ja': '{p} / 1M 入力から', 'ko': '{p} / 1M 입력부터', 'es'
 # 每个页面：标题前半、渐变关键词、一句卖点、价格标签、其余标签
 PAGES = {
     'glm': ('GLM', 'API',
-            {'zh': 'GLM-5.3、GLM-5.3-Flash、GLM-5.2 一个 Key 调用', 'en': 'GLM-5.3, GLM-5.3-Flash, GLM-5.2 with one key'},
+            {'zh': 'GLM-5.4、GLM-5.3、GLM-5.3-Flash、GLM-5.2 一个 Key 调用', 'en': 'GLM-5.4, 5.3, 5.3-Flash and 5.2 with one key'},
             {'zh': f'${PRICE["glm-5.3-flash"][0]} / 1M 输入起', 'en': f'From ${PRICE["glm-5.3-flash"][0]} / 1M input'},
             {'zh': ['Claude Code', '并发不限'], 'en': ['Claude Code', 'Unlimited RPM']}),
+    'glm-5.4': ('GLM-', '5.4',
+                {'zh': '智谱最新旗舰，约官方价 4 折', 'en': "Zhipu's latest flagship, ~60% off"},
+                {'zh': f'${PRICE["glm-5.4"][0]} / 1M 输入', 'en': f'${PRICE["glm-5.4"][0]} / 1M input'},
+                {'zh': ['1M 上下文', '并发不限'], 'en': ['1M context', 'Unlimited RPM']}),
     'glm-5.3': ('GLM-', '5.3',
-                {'zh': '智谱最新旗舰，约官方价 7 折', 'en': "Zhipu's latest flagship, ~30% off"},
+                {'zh': '智谱上一代旗舰，约官方价 4 折', 'en': "Zhipu's previous flagship, ~60% off"},
                 {'zh': f'${PRICE["glm-5.3"][0]} / 1M 输入', 'en': f'${PRICE["glm-5.3"][0]} / 1M input'},
                 {'zh': ['1M 上下文', '并发不限'], 'en': ['1M context', 'Unlimited RPM']}),
     'glm-5.3-flash': ('GLM-5.3-', 'Flash',
@@ -46,20 +50,22 @@ PAGES = {
                       {'zh': f'${PRICE["glm-5.3-flash"][0]} / 1M 输入', 'en': f'${PRICE["glm-5.3-flash"][0]} / 1M input'},
                       {'zh': ['图片输入', '并发不限'], 'en': ['Image input', 'Unlimited RPM']}),
     'glm-5.2': ('GLM-', '5.2',
-                {'zh': '面向长程任务的旗舰，约官方价 7 折', 'en': 'A long-horizon flagship, ~30% off'},
+                {'zh': '面向长程任务的旗舰，约官方价 4 折', 'en': 'A long-horizon flagship, ~60% off'},
                 {'zh': f'${PRICE["glm-5.2"][0]} / 1M 输入', 'en': f'${PRICE["glm-5.2"][0]} / 1M input'},
                 {'zh': ['1M 上下文', '并发不限'], 'en': ['1M context', 'Unlimited RPM']}),
 }
 
 SUB_I18N = {
-    'glm': {'ja': 'GLM-5.3、GLM-5.3-Flash、GLM-5.2 を1つのキーで', 'ko': 'GLM-5.3, GLM-5.3-Flash, GLM-5.2를 키 하나로',
-            'es': 'GLM-5.3, GLM-5.3-Flash y GLM-5.2 con una sola clave', 'de': 'GLM-5.3, GLM-5.3-Flash und GLM-5.2 mit einem Key'},
-    'glm-5.3': {'ja': 'Zhipuの最新フラッグシップ、約30%オフ', 'ko': 'Zhipu의 최신 플래그십, 약 30% 할인',
-                'es': 'El buque insignia más reciente de Zhipu, ~30 % menos', 'de': 'Zhipus neuestes Flaggschiff, rund 30 % Rabatt'},
+    'glm': {'ja': 'GLM-5.4、5.3、5.3-Flash、5.2 を1つのキーで', 'ko': 'GLM-5.4, 5.3, 5.3-Flash, 5.2를 키 하나로',
+            'es': 'GLM-5.4, 5.3, 5.3-Flash y 5.2 con una sola clave', 'de': 'GLM-5.4, 5.3, 5.3-Flash und 5.2 mit einem Key'},
+    'glm-5.4': {'ja': 'Zhipuの最新フラッグシップ、約60%オフ', 'ko': 'Zhipu의 최신 플래그십, 약 60% 할인',
+                'es': 'El buque insignia más reciente de Zhipu, ~60 % menos', 'de': 'Zhipus neuestes Flaggschiff, rund 60 % Rabatt'},
+    'glm-5.3': {'ja': 'Zhipuの一世代前のフラッグシップ、約60%オフ', 'ko': 'Zhipu의 이전 세대 플래그십, 약 60% 할인',
+                'es': 'El buque insignia anterior de Zhipu, ~60 % menos', 'de': 'Zhipus bisheriges Flaggschiff, rund 60 % Rabatt'},
     'glm-5.3-flash': {'ja': 'ネイティブマルチモーダルで低コスト、約60%オフ', 'ko': '네이티브 멀티모달, 저렴한 가격, 약 60% 할인',
                       'es': 'Multimodal nativo y de bajo coste, ~60 % menos', 'de': 'Nativ multimodal und günstig, rund 60 % Rabatt'},
-    'glm-5.2': {'ja': '長期タスク向けフラッグシップ、約30%オフ', 'ko': '장기 작업용 플래그십, 약 30% 할인',
-                'es': 'Buque insignia para tareas largas, ~30 % menos', 'de': 'Flaggschiff für lange Aufgaben, rund 30 % Rabatt'},
+    'glm-5.2': {'ja': '長期タスク向けフラッグシップ、約60%オフ', 'ko': '장기 작업용 플래그십, 약 60% 할인',
+                'es': 'Buque insignia para tareas largas, ~60 % menos', 'de': 'Flaggschiff für lange Aufgaben, rund 60 % Rabatt'},
 }
 
 
