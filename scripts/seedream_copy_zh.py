@@ -161,7 +161,7 @@ def codes(slug):
 
 def steps(mid):
     return [f'<a href="{G.REG}">注册 AnyAIGC</a>，新用户送 500 万 Token 试用额度，最低 $1 起充。',
-            '在<a href="https://anyaigc.ai/console">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
+            '在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
             f'向 <code>POST https://anyaigc.ai/v1/images/generations</code> 发请求（OpenAI 兼容格式），<code>model</code> 填 <code>{mid}</code>。']
 
 

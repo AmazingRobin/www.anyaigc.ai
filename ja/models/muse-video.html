@@ -263,7 +263,7 @@
     <nav aria-label="メインナビゲーション">
       <ul class="o-nav-left">
         <li><a class="o-pill" href="/ja/models/">モデルガイド</a></li>
-        <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
         <li><a class="o-pill" href="#pricing">料金</a></li>
         <li><a class="o-pill" href="#enterprise">法人向け</a></li>
         <li class="mi-hide-md"><a class="o-pill" href="https://docs.anyaigc.ai" target="_blank" rel="noopener">APIドキュメント</a></li>
@@ -271,7 +271,7 @@
     </nav>
     <ul class="o-nav-right">
       <li><details class="lang-menu"><summary aria-label="Language: 日本語">JA</summary><ul class="lang-menu-list"><li><a href="/zh/models/muse-video" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a href="/en/models/muse-video" hreflang="en" lang="en">English</a></li><li><a href="/ko/models/muse-video" hreflang="ko" lang="ko">한국어</a></li><li><a href="/es/models/muse-video" hreflang="es" lang="es">Español</a></li><li><a href="/de/models/muse-video" hreflang="de" lang="de">Deutsch</a></li></ul></details></li>
-      <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">ログイン</a></li>
+      <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">ログイン</a></li>
       <li><a class="o-btn o-btn-dark mi-nav-cta" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料登録</a></li>
     </ul>
   </div>
@@ -353,7 +353,7 @@
           </tbody>
         </table>
       </div>
-      <p class="o-note">料金はモデル一覧に掲載されている USD の金額です。Meta は Muse Video の API 料金をまだ公表していません。指定した秒数分の金額は送信時に確保され、無効なパラメータは400を返して課金されません。最新の料金は<a href="https://anyaigc.ai/pricing">モデル一覧</a>で確認できます。</p>
+      <p class="o-note">料金はモデル一覧に掲載されている USD の金額です。Meta は Muse Video の API 料金をまだ公表していません。指定した秒数分の金額は送信時に確保され、無効なパラメータは400を返して課金されません。最新の料金は<a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a>で確認できます。</p>
       <h3 class="mi-h3 o-reveal">長さの丸め方</h3>
       <p class="o-note">出力の長さは切り上げのみで、指定した長さを下回ることはありません。課金は指定した秒数で計算されます。10秒を超えるクリップはセグメントに分けて生成して結合するため、10秒と20秒の位置でカットが入ります。</p>
       <div class="o-table-wrap mv-round o-reveal">
@@ -387,7 +387,7 @@
       </ul>
       <div class="o-price-cta o-reveal">
         <a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">APIキーを取得</a>
-        <a class="o-btn o-btn-light" href="https://anyaigc.ai/pricing">モデル一覧で見る</a>
+        <a class="o-btn o-btn-light" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧で見る</a>
       </div>
     </div>
   </section>
@@ -421,7 +421,7 @@
   <section class="o-section mi-band" id="quickstart" aria-labelledby="quickstart-title">
     <div class="o-wrap">
       <h2 class="o-h2 o-reveal" id="quickstart-title">Muse Video API を始める</h2>
-      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>します。新規アカウントには500万トークンの無料枠があり、チャージは$1から可能です。</li><li><a href="https://anyaigc.ai/console">コンソール</a>でAPIキーを作成し、<code>ANYAIGC_API_KEY</code> として保存します。</li><li><code>POST https://anyaigc.ai/v1/videos</code> にタスクを送信し、<code>model</code> に <code>muse-video</code> を指定します。その後、<code>status</code> が <code>completed</code> になるまで <code>GET /v1/videos/{id}</code> をポーリングします。</li></ol>
+      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>します。新規アカウントには500万トークンの無料枠があり、チャージは$1から可能です。</li><li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a>でAPIキーを作成し、<code>ANYAIGC_API_KEY</code> として保存します。</li><li><code>POST https://anyaigc.ai/v1/videos</code> にタスクを送信し、<code>model</code> に <code>muse-video</code> を指定します。その後、<code>status</code> が <code>completed</code> になるまで <code>GET /v1/videos/{id}</code> をポーリングします。</li></ol>
       <ul class="o-tabs" role="tablist" aria-label="コード例">
         <li role="presentation"><button type="button" role="tab" id="tab-py" aria-controls="panel-py" aria-selected="true">Python</button></li>
         <li role="presentation"><button type="button" role="tab" id="tab-curl" aria-controls="panel-curl" aria-selected="false">cURL</button></li>
@@ -502,7 +502,7 @@ resp = requests.post(
       </ul>
       <div class="pay-row o-reveal" role="group" aria-label="お支払い方法"><span class="pay-label">お支払い方法</span><ul class="pay-list"><li>WeChat Pay</li><li>Alipay</li><li>USDT</li><li>クレジットカード</li></ul></div>
       <div class="o-price-cta o-reveal">
-        <a class="o-btn o-btn-dark" href="https://anyaigc.ai/customersupport">営業に問い合わせる</a>
+        <a class="o-btn o-btn-dark" href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">営業に問い合わせる</a>
         <a class="o-btn o-btn-light" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料アカウントで始める</a>
       </div>
     </div>
@@ -519,7 +519,7 @@ resp = requests.post(
         <li class="o-reveal"><h3>公式チャネル、本物のモデル</h3><p>リクエストは公式のモデルチャネルに送られ、安価な代替モデルやリバースエンジニアリングによるモデルは使いません。</p></li>
         <li class="o-reveal"><h3>保存なし、学習利用なし</h3><p>法令で求められる場合を除き、プロンプトと出力を永続的に保存せず、学習にも使用しません。<a href="/ja/privacy">プライバシーポリシー</a>をご覧ください。</p></li>
         <li class="o-reveal"><h3>明細が見える課金、利用上限</h3><p>コンソールでリクエストごとのトークン数と料金を確認でき、APIキーごとに上限（クォータ）を設定できます。</p></li>
-        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport">サポートに問い合わせる</a>ことができます。</p></li>
+        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">サポートに問い合わせる</a>ことができます。</p></li>
       </ul>
       <div class="o-price-cta o-reveal"><a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">登録して500万トークンを受け取る</a></div>
     </div>
@@ -564,7 +564,7 @@ resp = requests.post(
       <ul class="o-related" aria-label="その他">
         <li><a class="o-pill" href="/ja/models/">モデルガイド一覧</a></li>
         <li><a class="o-pill" href="/ja/models/muse-image">Muse Image API</a></li>
-        <li><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
       </ul>
     </div>
   </section>
@@ -581,8 +581,8 @@ resp = requests.post(
           <h2>プロダクト</h2>
           <ul>
             <li><a href="/ja/models/">モデルガイド</a></li>
-            <li><a href="https://anyaigc.ai/pricing">モデル一覧</a></li>
-            <li><a href="https://anyaigc.ai/console">コンソール</a></li>
+            <li><a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a></li>
           </ul>
         </div>
         <div class="o-foot-col">
@@ -590,7 +590,7 @@ resp = requests.post(
           <ul>
             <li><a href="https://docs.anyaigc.ai" target="_blank" rel="noopener">APIドキュメント ↗</a></li>
             <li><a href="https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/" target="_blank" rel="noopener">Meta ブログ ↗</a></li>
-            <li><a href="https://anyaigc.ai/customersupport">お問い合わせ</a></li>
+            <li><a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">お問い合わせ</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

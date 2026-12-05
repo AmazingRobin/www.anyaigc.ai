@@ -11,8 +11,8 @@ VERSION = '20261107'
 CNY_PER_USD = Decimal('6.7')
 SITE = 'https://www.anyaigc.ai'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
-MARKET = 'https://anyaigc.ai/pricing?provider=Qwen'
-SUPPORT = 'https://anyaigc.ai/customersupport'
+MARKET = 'https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=Qwen'
+SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 VIDEO_ENDPOINT = '/alibailian/api/v1/services/aigc/video-generation/video-synthesis'
 
 

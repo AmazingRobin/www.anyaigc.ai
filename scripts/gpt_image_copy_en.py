@@ -112,7 +112,7 @@ print(resp.json()["data"][0]["url"])'''
 
 def steps(model):
     return [f'<strong>Sign up</strong>: <a href="{G.REG}">create an AnyAIGC account</a>. New accounts get 5 million tokens of trial credit, and top-ups start at $1.',
-            '<strong>Create an API key</strong>: generate a key in the <a href="https://anyaigc.ai/console">console</a> and store it in the <code>ANYAIGC_API_KEY</code> environment variable.',
+            '<strong>Create an API key</strong>: generate a key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and store it in the <code>ANYAIGC_API_KEY</code> environment variable.',
             f'<strong>Send a request</strong>: call <code>https://anyaigc.ai/v1/images/generations</code> with <code>model</code> set to <code>{model}</code>. Use <code>/v1/images/edits</code> to edit images.']
 
 

@@ -12,7 +12,7 @@ from trust import FAQ as TRUST_FAQ, HEAD as TRUST_HEAD, ITEMS as TRUST_ITEMS
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://www.anyaigc.ai'
-SUPPORT = 'https://anyaigc.ai/customersupport'
+SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 
 
 def mark(size=48, color='#171717', cls='ll-mark'):
@@ -183,7 +183,7 @@ def page(lang, slug):
     questions = faq(lang, model)
     html = head(lang,slug,name,title,desc,models,questions)
     other = 'en' if zh else 'zh'
-    nav = [(f'/{lang}/models/',t('模型专题','Models')),(PRICING,t('模型广场','Marketplace')),('#pricing',t('价格','Pricing')),('#enterprise',t('企业接入','Enterprise')),(DOC,t('API 文档','API docs')),(f'/{other}/models/{slug}',t('English','中文')),('https://anyaigc.ai/console',t('登录','Log in'))]
+    nav = [(f'/{lang}/models/',t('模型专题','Models')),(PRICING,t('模型广场','Marketplace')),('#pricing',t('价格','Pricing')),('#enterprise',t('企业接入','Enterprise')),(DOC,t('API 文档','API docs')),(f'/{other}/models/{slug}',t('English','中文')),('https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9',t('登录','Log in'))]
     html += f'<body><a class="ll-skip" href="#main">{t("跳至内容","Skip to content")}</a><header class="ll-header"><nav class="ll-nav" aria-label="{t("主导航","Main navigation")}"><a class="ll-brand" href="/">AnyAIGC<span>× Llama</span></a><button class="ll-menu" type="button" aria-controls="ll-links" aria-expanded="false">{t("菜单","Menu")}</button><div class="ll-links" id="ll-links">'
     html += ''.join(f'<a href="{e(url)}"'+(f' hreflang="{"en" if zh else "zh-CN"}"' if url.startswith('/'+other+'/') else '')+f'>{label}</a>' for url,label in nav) + button(t('获取 API Key','Get API key')) + '</div></nav></header>\n<main id="main">'
     html += f'<div class="ll-wrap"><nav class="ll-breadcrumb" aria-label="{t("面包屑","Breadcrumb")}"><a href="/">{t("首页","Home")}</a><span>/</span><a href="/{lang}/models/">{t("模型专题","Model guides")}</a><span>/</span>'
@@ -251,7 +251,7 @@ def page(lang, slug):
         html += section('specs',t('这个型号的规格与选型','Specs and how to choose it'),t('参数规模、上下文窗口，以及和相邻型号怎么选。','Parameter count, context window, and how it compares with the nearest alternative.'),body)
     html += section('faq',name+t(' API 常见问题',' API FAQ'),t('价格、版本、接入与企业采购。','Pricing, versions, integration and enterprise purchasing.'),'<div class="ll-faq">'+''.join(f'<details><summary><h3>{e(q)}</h3></summary><div class="ll-answer"><p>{e(a)}</p></div></details>' for q,a in questions)+'</div>')
     html += '<section class="ll-final"><div class="ll-wrap">'+mark(52,'#ffffff')+f'<h2>{t("让下一个想法，用上 Llama。","Put Llama behind your next idea.")}</h2><p>{t("从一个 API Key 开始，按实际用量付费。","Start with one API key. Pay for what you use.")}</p><div class="ll-actions">'+button(t('获取 API Key','Get API key'))+'</div><div class="ll-final-links">'+f'<a href="/{lang}/models/">{t("全部模型专题","All model guides")}</a><a href="{PRICING}">{t("模型广场","Marketplace")}</a><a href="{DOC}">API {t("文档","reference")}</a><a href="/{other}/models/{slug}" hreflang="{"en" if zh else "zh-CN"}">{t("English 版本","中文版")}</a></div></div></section></main>\n'
-    html += '<footer class="ll-footer"><div class="ll-wrap"><div class="ll-footer-top"><a class="ll-brand" href="/">AnyAIGC<span>× Llama</span></a><nav aria-label="'+t('页脚','Footer')+'">'+f'<a href="/{lang}/models/">{t("模型专题","Model guides")}</a><a href="https://anyaigc.ai/console">{t("控制台","Console")}</a><a href="/privacy">{t("隐私政策","Privacy")}</a><a href="/terms">{t("服务条款","Terms")}</a></nav></div><p>'+t('Llama 是 Meta 的商标，Ollama 是其各自权利人的商标。AnyAIGC 是独立 API 服务商，与 Meta 或 Ollama 无隶属关系。模型与输出的商用授权以 Meta 官方条款为准。','Llama is a trademark of Meta. Ollama is a trademark of its respective owner. AnyAIGC is an independent API provider and is not affiliated with Meta or Ollama. Commercial use of the models and outputs is subject to Meta’s official terms.')+'</p></div></footer>\n'+f'<script src="/assets/models/llama.js?v={VERSION}" defer></script>\n</body>\n</html>\n'
+    html += '<footer class="ll-footer"><div class="ll-wrap"><div class="ll-footer-top"><a class="ll-brand" href="/">AnyAIGC<span>× Llama</span></a><nav aria-label="'+t('页脚','Footer')+'">'+f'<a href="/{lang}/models/">{t("模型专题","Model guides")}</a><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{t("控制台","Console")}</a><a href="/privacy">{t("隐私政策","Privacy")}</a><a href="/terms">{t("服务条款","Terms")}</a></nav></div><p>'+t('Llama 是 Meta 的商标，Ollama 是其各自权利人的商标。AnyAIGC 是独立 API 服务商，与 Meta 或 Ollama 无隶属关系。模型与输出的商用授权以 Meta 官方条款为准。','Llama is a trademark of Meta. Ollama is a trademark of its respective owner. AnyAIGC is an independent API provider and is not affiliated with Meta or Ollama. Commercial use of the models and outputs is subject to Meta’s official terms.')+'</p></div></footer>\n'+f'<script src="/assets/models/llama.js?v={VERSION}" defer></script>\n</body>\n</html>\n'
     return html
 
 

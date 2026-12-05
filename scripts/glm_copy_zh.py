@@ -219,7 +219,7 @@ LABELS = [('输入', '每 100 万 Token'), ('输出', '每 100 万 Token，含�
 
 
 def pricing_note(slug):
-    q = f'?keyword={slug}' if slug else '?keyword=glm'
+    q = f'&keyword={slug}' if slug else '&keyword=glm'
     return (f'价格单位为美元，按实际消耗的 Token 计费，输出包含思考 Token，重复的请求前缀自动按缓存命中价计费。'
             f'官方价来自 <a href="{OFFICIAL_PRICING}" target="_blank" rel="noopener">智谱 Z.ai 价格页</a>（美元价），'
             f'表中为模型广场最低价，实时价格以 <a href="{PRICING}{q}">AnyAIGC 模型广场</a> 为准。')

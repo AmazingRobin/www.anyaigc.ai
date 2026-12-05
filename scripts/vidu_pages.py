@@ -18,7 +18,7 @@ import trust
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
 REG = "https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9"
-SUPPORT = "https://anyaigc.ai/customersupport"
+SUPPORT = "https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9"
 VER = "20261111"
 ICON = (ROOT / "assets/icons/vidu-color.svg").read_text(encoding="utf-8")
 SAMPLE_IMAGE = SITE + "/assets/models/vidu/skycity.webp"
@@ -264,7 +264,7 @@ def nav(lang, slug, m):
             + "".join(f'<li><a href="{h(u)}">{h(t)}</a></li>' for u, t in links)
             + '</ul></nav><ul class="vd-nav-actions">'
             f'<li><a href="/{other}/models/{slug}" hreflang="{pick(other, "zh-CN", "en")}">{pick(lang, "EN", "中文")}</a></li>'
-            f'<li><a href="https://anyaigc.ai/console">{pick(lang, "登录", "Log in")}</a></li>'
+            f'<li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{pick(lang, "登录", "Log in")}</a></li>'
             f'<li><a class="vd-nav-cta" href="{h(REG)}">{pick(lang, "注册", "Sign up")}</a></li></ul>'
             f'<button class="vd-menu" type="button" aria-controls="vd-navigation" aria-expanded="false" aria-label="{pick(lang, "打开导航菜单", "Open navigation menu")}"><span></span></button>'
             '</div></header>\n')
@@ -633,7 +633,7 @@ def final(lang, slug, m):
             f'<ul class="vd-final-links">{ll}</ul></div></section></main>\n'
             f'<footer class="vd-footer"><div class="vd-wrap"><a class="vd-brand" href="/">AnyAIGC<span>{logo("foot", 18)}Vidu</span></a>'
             f'<nav aria-label="{pick(lang, "页脚", "Footer")}"><a href="/{lang}/models/">{pick(lang, "模型专题", "Model guides")}</a><a href="{PRICING_URL}">{pick(lang, "模型广场", "Model catalog")}</a>'
-            f'<a href="https://anyaigc.ai/console">{pick(lang, "控制台", "Console")}</a><a href="/privacy">{pick(lang, "隐私政策", "Privacy")}</a><a href="/terms">{pick(lang, "服务条款", "Terms")}</a></nav>'
+            f'<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{pick(lang, "控制台", "Console")}</a><a href="/privacy">{pick(lang, "隐私政策", "Privacy")}</a><a href="/terms">{pick(lang, "服务条款", "Terms")}</a></nav>'
             f'<p class="vd-legal">{h(pick(lang, "Vidu 是生数科技（ShengShu Technology）的商标，AnyAIGC 是独立 API 服务商，与其无隶属关系。示例视频来自 Vidu 官网公开素材。模型许可与商用条款以 Vidu 官方条款为准。", "Vidu is a trademark of ShengShu Technology. AnyAIGC is an independent API provider and is not affiliated with ShengShu. Sample clips are public material from vidu.cn. Model licenses and commercial terms follow Vidu official terms."))}</p></div></footer>\n')
 
 

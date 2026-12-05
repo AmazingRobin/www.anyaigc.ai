@@ -171,7 +171,7 @@ def codes(model, ratio='16:9', size='2K'):
 
 def steps(model):
     return [f'<strong>Sign up</strong>: <a href="{G.REG}">create an AnyAIGC account</a>. New accounts get 5 million tokens of trial credit, and top-ups start at $1.',
-            '<strong>Create an API key</strong>: generate a key in the <a href="https://anyaigc.ai/console">console</a> and store it in the <code>ANYAIGC_API_KEY</code> environment variable.',
+            '<strong>Create an API key</strong>: generate a key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and store it in the <code>ANYAIGC_API_KEY</code> environment variable.',
             f'<strong>Send a request</strong>: call <code>POST https://anyaigc.ai/v1beta/models/{model}:generateContent</code> (native Gemini format). Projects already on the OpenAI SDK can use <code>/v1/chat/completions</code> with <code>model</code> set to <code>{model}</code>.']
 
 

@@ -22,8 +22,8 @@ VER = '20261103'  # 示例图和脚本的版本
 CSS_VER = '20261127'  # muse-image.css 的版本
 SITE = 'https://www.anyaigc.ai'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
-PRICING = 'https://anyaigc.ai/pricing'
-SUPPORT = 'https://anyaigc.ai/customersupport'
+PRICING = 'https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9'
+SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 MODEL = 'muse-image'
 RATE = 6.689338
 USD = '0.00596'
@@ -238,7 +238,7 @@ def copy_zh():
              ('并发不限', '所有用户默认不限并发，批量出图不用排队申请。')],
         qs_h2='快速接入 Muse Image API',
         steps=[f'<a href="{REG}">注册 AnyAIGC</a>，新用户送 500 万 Token 试用额度，最低 $1 起充。',
-               '在<a href="https://anyaigc.ai/console">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
+               '在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
                f'向 <code>POST https://anyaigc.ai/v1/images/generations</code> 发请求（OpenAI 兼容格式），<code>model</code> 填 <code>{MODEL}</code>。'],
         tabs=[('py', 'Python', 'Python · muse-image 文生图', code_py('zh')), ('curl', 'cURL', 'cURL · 返回图片链接', code_curl('zh')),
               ('sdk', 'OpenAI SDK', 'Python · OpenAI SDK 一次 2 张', code_sdk('zh'))],
@@ -349,7 +349,7 @@ def copy_en():
              ('Unlimited concurrency', 'No concurrency cap by default, so batch jobs never wait for a quota request.')],
         qs_h2='Get started with the Muse Image API',
         steps=[f'<a href="{REG}">Sign up for AnyAIGC</a>. New accounts get 5M free tokens, and top-ups start at $1.',
-               'Create an API key in the <a href="https://anyaigc.ai/console">console</a> and save it as <code>ANYAIGC_API_KEY</code>.',
+               'Create an API key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as <code>ANYAIGC_API_KEY</code>.',
                f'Send <code>POST https://anyaigc.ai/v1/images/generations</code> (OpenAI-compatible) with <code>model</code> set to <code>{MODEL}</code>.'],
         tabs=[('py', 'Python', 'Python · muse-image text-to-image', code_py('en')), ('curl', 'cURL', 'cURL · return an image URL', code_curl('en')),
               ('sdk', 'OpenAI SDK', 'Python · OpenAI SDK, 2 images', code_sdk('en'))],
@@ -467,7 +467,7 @@ def nav(lang, c):
     </nav>
     <ul class="o-nav-right">
       <li><a class="o-pill" href="/{o}/models/{SLUG}" hreflang="{c['other_lang']}" lang="{c['other_lang']}">{c['other_name']}</a></li>
-      <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">{c['login']}</a></li>
+      <li class="mi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{c['login']}</a></li>
       <li><a class="o-btn o-btn-dark mi-nav-cta" href="{REG}">{c['signup']}</a></li>
     </ul>
   </div>
@@ -686,7 +686,7 @@ def footer(lang, c):
           <ul>
             <li><a href="/{lang}/models/">{f[0]}</a></li>
             <li><a href="{PRICING}">{f[1]}</a></li>
-            <li><a href="https://anyaigc.ai/console">{f[2]}</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{f[2]}</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

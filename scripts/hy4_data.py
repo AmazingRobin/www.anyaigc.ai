@@ -14,7 +14,7 @@ OpenRouter shows a separate 50% promo price; it is NOT used as the baseline.
 from decimal import Decimal
 
 CHECKED_DATE = "2026-11-13"
-PRICING_URL = "https://anyaigc.ai/pricing?keyword=hy4"
+PRICING_URL = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&keyword=hy4"
 OFFICIAL_URL = "https://hy.tencent.com/research/hy4"
 DOC_CHAT = "https://docs.anyaigc.ai/reference/v1/chat/completions"
 SLUG = "hy4"

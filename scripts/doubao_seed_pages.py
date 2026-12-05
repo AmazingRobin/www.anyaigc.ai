@@ -29,9 +29,9 @@ COPY = {slug: SNAPSHOT_COPY[snapshot] for slug, snapshot in LATEST.items()}
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://www.anyaigc.ai'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
-PRICING = 'https://anyaigc.ai/pricing?provider=Doubao'
+PRICING = 'https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=Doubao'
 DOCS = 'https://docs.anyaigc.ai/reference/v1/chat/completions'
-SUPPORT = 'https://anyaigc.ai/customersupport'
+SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 DATE = '2026-11-10'
 VER = '20261110'
 # User confirmed these 16 models have no concurrency limit on 2026-11-10.
@@ -197,7 +197,7 @@ def nav(lang, slug):
 <nav aria-label="{tr(lang, '主导航', 'Main navigation')}"><ul class="o-nav-left">{items}</ul></nav>
 <ul class="o-nav-right">
 <li><a class="o-pill" href="/{other}/models/{slug}" hreflang="{tr(lang, 'en', 'zh-CN')}" lang="{tr(lang, 'en', 'zh-CN')}">{tr(lang, 'English', '中文')}</a></li>
-<li class="sd-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">{tr(lang, '登录', 'Log in')}</a></li>
+<li class="sd-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{tr(lang, '登录', 'Log in')}</a></li>
 <li><a class="o-btn sd-btn-white sd-nav-cta" href="{REG}">{tr(lang, '免费注册', 'Sign up free')}</a></li>
 </ul></div></header>
 <main id="main">
@@ -352,7 +352,7 @@ print(reply.choices[0].message.content)'''
 
 def quickstart(lang, slug):
     steps = [tr(lang, f'<a href="{REG}">注册 AnyAIGC</a>，新用户可先使用 500 万 Token 试用额度。', f'<a href="{REG}">Create an AnyAIGC account</a> and start with 5M free trial tokens.'),
-             tr(lang, '在<a href="https://anyaigc.ai/console">控制台</a>创建 Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。', 'Create a key in the <a href="https://anyaigc.ai/console">console</a> and save it as <code>ANYAIGC_API_KEY</code>.'),
+             tr(lang, '在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。', 'Create a key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as <code>ANYAIGC_API_KEY</code>.'),
              tr(lang, '向 <code>POST /v1/chat/completions</code> 发送对话请求，读取 JSON 中的回复。', 'Send a chat request to <code>POST /v1/chat/completions</code> and read the reply from its JSON response.')]
     if not CODE_ID_LITERAL:
         steps[1] += tr(lang, ' 从模型广场复制本版本的完整模型 ID，设置为 <code>ANYAIGC_MODEL</code>。', ' Copy this edition’s full model ID from the catalog into <code>ANYAIGC_MODEL</code>.')
@@ -410,7 +410,7 @@ def footer(lang, slug):
 </main>
 <footer class="o-foot"><div class="o-wrap"><div class="o-foot-top">
 <div class="o-foot-brand"><a class="o-brand" href="/">AnyAIGC</a><p>{tr(lang, '一个 Base URL、一个 API Key，统一调用 300+ 模型。', 'One base URL and one API key for 300+ models.')}</p></div>
-<div class="o-foot-cols"><div class="o-foot-col"><h2>{tr(lang, '产品', 'Product')}</h2><ul><li><a href="/{lang}/models/">{tr(lang, '模型专题', 'Model guides')}</a></li><li><a href="https://anyaigc.ai/console">{tr(lang, '控制台', 'Console')}</a></li></ul></div><div class="o-foot-col"><h2>{tr(lang, '资源', 'Resources')}</h2><ul><li><a href="{DOCS}">{tr(lang, 'API 文档', 'API docs')}</a></li><li><a href="{SUPPORT}">{tr(lang, '联系客服', 'Contact support')}</a></li></ul></div><div class="o-foot-col"><h2>{tr(lang, '条款', 'Legal')}</h2><ul><li><a href="/privacy">{tr(lang, '隐私政策', 'Privacy policy')}</a></li><li><a href="/terms">{tr(lang, '服务条款', 'Terms of service')}</a></li></ul></div></div>
+<div class="o-foot-cols"><div class="o-foot-col"><h2>{tr(lang, '产品', 'Product')}</h2><ul><li><a href="/{lang}/models/">{tr(lang, '模型专题', 'Model guides')}</a></li><li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{tr(lang, '控制台', 'Console')}</a></li></ul></div><div class="o-foot-col"><h2>{tr(lang, '资源', 'Resources')}</h2><ul><li><a href="{DOCS}">{tr(lang, 'API 文档', 'API docs')}</a></li><li><a href="{SUPPORT}">{tr(lang, '联系客服', 'Contact support')}</a></li></ul></div><div class="o-foot-col"><h2>{tr(lang, '条款', 'Legal')}</h2><ul><li><a href="/privacy">{tr(lang, '隐私政策', 'Privacy policy')}</a></li><li><a href="/terms">{tr(lang, '服务条款', 'Terms of service')}</a></li></ul></div></div>
 </div><div class="o-foot-bottom"><p>{logo(16)}<span>© 2026 AnyAIGC. {legal}</span></p>{switch}</div></div></footer>
 <script src="/assets/models/doubao-seed.js?v={VER}" defer></script>
 </body>

@@ -210,7 +210,7 @@ COSTS_LEAD = 'Estimates for common workloads. The struck-through figure is the s
 
 
 def pricing_note(slug):
-    q = f'?keyword={slug}' if slug else '?keyword=kimi'
+    q = f'&keyword={slug}' if slug else '&keyword=kimi'
     return (f'Prices are in USD and billed on the tokens you actually use. Output includes thinking tokens, and repeated prompt prefixes are billed at the cache-hit rate automatically. '
             f'Official prices come from the <a href="{OFFICIAL_PRICING}" target="_blank" rel="noopener">Kimi platform pricing page</a> (USD). '
             f'The table shows the lowest price in the model catalog; see the <a href="{PRICING}{q}">AnyAIGC model catalog</a> for live pricing.')

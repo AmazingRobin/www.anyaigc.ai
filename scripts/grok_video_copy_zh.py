@@ -96,7 +96,7 @@ curl https://anyaigc.ai/v1/videos/edits \\
 
 STEPS = lambda model: [
     f'<a href="{REG}">注册 AnyAIGC</a>，新用户送 500 万 Token 试用额度，最低 $1 起充。',
-    '在<a href="https://anyaigc.ai/console">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
+    '在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
     f'向 <code>POST https://anyaigc.ai/v1/videos/generations</code> 提交任务，<code>model</code> 填 <code>{model}</code>，再用 <code>GET /v1/videos/{{request_id}}</code> 轮询结果。',
 ]
 QS_NOTE = (f'视频生成是异步任务：提交后返回任务 ID，轮询到完成状态再取视频链接，链接是临时的，请及时下载。字段说明见 AnyAIGC 文档：'

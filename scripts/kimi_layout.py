@@ -211,7 +211,7 @@ def nav(lang, slug):
     </nav>
     <ul class="o-nav-right">
       <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]['lang']}" lang="{L[o]['lang']}">{t['other_name']}</a></li>
-      <li><a class="o-pill k-nav-login" href="https://anyaigc.ai/console">{t['login']}</a></li>
+      <li><a class="o-pill k-nav-login" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{t['login']}</a></li>
       <li><a class="o-pill k-nav-cta" href="{REG}">{t['signup']}</a></li>
     </ul>
   </div>
@@ -351,7 +351,7 @@ def pricing(lang, slug, c):
           <p class="o-cost-total">{tot}</p>
           <p class="o-cost-off">{off}</p>
         </li>{NL}''' for h, calc, tot, off in p['costs'])
-    q = '' if slug == 'kimi' else f'?keyword={slug}'
+    q = '' if slug == 'kimi' else f'&keyword={slug}'
     return f'''  <!-- 价格 -->
   <section class="o-section k-band" id="pricing" aria-labelledby="pricing-title">
     <div class="o-wrap k-wide">
@@ -607,7 +607,7 @@ def footer(lang, slug):
           <ul>
             <li><a href="/{lang}/models/">{fl[0]}</a></li>
             <li><a href="{PRICING}">{fl[1]}</a></li>
-            <li><a href="https://anyaigc.ai/console">{fl[2]}</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{fl[2]}</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

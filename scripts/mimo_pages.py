@@ -18,8 +18,8 @@ import trust
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
 REG = "https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9"
-SUPPORT = "https://anyaigc.ai/customersupport"
-CONSOLE = "https://anyaigc.ai/console"
+SUPPORT = "https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9"
+CONSOLE = "https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9"
 VER = "20261109c"
 MEDIA = "/assets/models/mimo/"
 LOGO = (ROOT / "assets/icons/xiaomimimo.svg").read_text(encoding="utf-8")

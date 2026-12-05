@@ -209,7 +209,7 @@ LABELS = [('输入', '缓存未命中，每 100 万 Token'), ('输出', '每 100
 def pricing_note(q):
     return (f'价格单位为美元，按实际消耗的 Token 计费，输出包含思考 Token，重复的请求前缀按缓存命中价计费。'
             f'官方价来自 <a href="{OFFICIAL_PRICING}" target="_blank" rel="noopener">DeepSeek API 价格页</a>（美元价），高峰时段为{PEAK}，其余为闲时。'
-            f'表中为模型广场最低价，实时价格以 <a href="{PRICING}?keyword={q}">AnyAIGC 模型广场</a> 为准。')
+            f'表中为模型广场最低价，实时价格以 <a href="{PRICING}&keyword={q}">AnyAIGC 模型广场</a> 为准。')
 
 
 def cost_card(slug, title, calc, inp=0, out=0, cache=0, n=1):

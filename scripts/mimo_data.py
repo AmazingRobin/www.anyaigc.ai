@@ -12,7 +12,7 @@ routes them to mimo-v2.6-pro / mimo-v2.6-flash.
 from decimal import Decimal
 
 CHECKED_DATE = "2026-11-09"
-PRICING_URL = "https://anyaigc.ai/pricing?provider=XiaomiMiMo"
+PRICING_URL = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=XiaomiMiMo"
 OFFICIAL_PRICE_URL = "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go"
 DEPRECATE_URL = "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
 DOC_CHAT = "https://docs.anyaigc.ai/reference/v1/chat/completions"

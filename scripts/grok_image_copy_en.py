@@ -120,7 +120,7 @@ FAQ_DIFF = ('Image 2.0, Image or Quality: which one should I use?',
 
 STEPS = lambda model, edit: [
     f'<a href="{REG}">Sign up for AnyAIGC</a>. New accounts get 5M free tokens, and you can top up from $1.',
-    'Create an API key in the <a href="https://anyaigc.ai/console">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
+    'Create an API key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
     f'Send a request to <code>POST https://anyaigc.ai/v1/images/generations</code> with <code>model</code> set to <code>{model}</code>'
     + ('. For edits, use <code>POST /v1/images/edits</code>.' if edit else '.'),
 ]

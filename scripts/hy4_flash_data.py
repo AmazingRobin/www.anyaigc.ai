@@ -22,7 +22,7 @@ from decimal import Decimal
 
 CHECKED_DATE = "2026-11-17"
 RELEASE_DATE = "2026-11-16"
-PRICING_URL = "https://anyaigc.ai/pricing?keyword=hy4-flash"
+PRICING_URL = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&keyword=hy4-flash"
 OFFICIAL_URL = "https://hy.tencent.com/research/hy4-flash"
 DOC_CHAT = "https://docs.anyaigc.ai/reference/v1/chat/completions"
 SLUG = "hy4-flash"

@@ -97,7 +97,7 @@ curl https://anyaigc.ai/v1/videos/edits \\
 
 STEPS = lambda model: [
     f'<a href="{REG}">Sign up for AnyAIGC</a>. New accounts get 5M free tokens, and you can top up from $1.',
-    'Create an API key in the <a href="https://anyaigc.ai/console">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
+    'Create an API key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
     f'Submit a job to <code>POST https://anyaigc.ai/v1/videos/generations</code> with <code>model</code> set to <code>{model}</code>, then poll <code>GET /v1/videos/{{request_id}}</code> for the result.',
 ]
 QS_NOTE = (f'Video generation is asynchronous: you get a job ID back, poll until it completes, then fetch the video link. The link is temporary, so download it promptly. Field reference in the AnyAIGC docs: '

@@ -180,7 +180,7 @@ def codes(slug):
 
 def steps(mid):
     return [f'<a href="{G.REG}">Sign up for AnyAIGC</a>. New accounts get 5M free tokens, and you can top up from $1.',
-            'Create an API key in the <a href="https://anyaigc.ai/console">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
+            'Create an API key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as the <code>ANYAIGC_API_KEY</code> environment variable.',
             f'Send a request to <code>POST https://anyaigc.ai/v1/images/generations</code> (OpenAI-compatible) with <code>model</code> set to <code>{mid}</code>.']
 
 

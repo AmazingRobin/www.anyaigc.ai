@@ -273,7 +273,7 @@ def copy_zh():
              ('一个 Key，300+ 模型', '同一个 Key 和余额还能调用 GPT Image、Nano Banana、Seedream 等生图模型，方便对比。')],
         qs_h2='快速接入 Midjourney API',
         steps=[f'<a href="{REG}">注册 AnyAIGC</a>，新用户送 500 万 Token 试用额度，最低 $1 起充。',
-               '在<a href="https://anyaigc.ai/console">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
+               '在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。',
                f'<code>POST {BASE}/mj/submit/imagine</code> 提交提示词，用返回的任务 ID 轮询 <code>/mj/task/{{id}}/fetch</code>。'],
         tabs=[('py', 'Python', 'Python · 出图 → 轮询 → 放大', code_py('zh')), ('curl', 'cURL', 'cURL · 提交与查询', code_curl('zh')),
               ('blend', 'Blend / Describe', 'Python · 混图与图生文', code_blend('zh'))],
@@ -376,7 +376,7 @@ def copy_en():
              ('One key, 300+ models', 'The same key and balance also run GPT Image, Nano Banana, Seedream and other image models for side-by-side tests.')],
         qs_h2='Get started with the Midjourney API',
         steps=[f'<a href="{REG}">Sign up for AnyAIGC</a>. New accounts get 5M free tokens, and top-ups start at $1.',
-               'Create an API key in the <a href="https://anyaigc.ai/console">console</a> and save it as <code>ANYAIGC_API_KEY</code>.',
+               'Create an API key in the <a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">console</a> and save it as <code>ANYAIGC_API_KEY</code>.',
                f'<code>POST {BASE}/mj/submit/imagine</code> with your prompt, then poll <code>/mj/task/{{id}}/fetch</code> with the returned task ID.'],
         tabs=[('py', 'Python', 'Python · imagine, poll, upscale', code_py('en')), ('curl', 'cURL', 'cURL · submit and fetch', code_curl('en')),
               ('blend', 'Blend / Describe', 'Python · blend and describe', code_blend('en'))],
@@ -504,7 +504,7 @@ def nav(lang, c):
     </nav>
     <ul class="o-nav-right">
       <li><a class="o-pill" href="/{o}/models/{SLUG}" hreflang="{c['other_lang']}" lang="{c['other_lang']}">{c['other_name']}</a></li>
-      <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">{c['login']}</a></li>
+      <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{c['login']}</a></li>
       <li><a class="o-btn o-btn-go mj-nav-cta" href="{REG}">{c['signup']}</a></li>
     </ul>
   </div>
@@ -724,7 +724,7 @@ def footer(lang, c):
           <ul>
             <li><a href="/{lang}/models/">{f[0]}</a></li>
             <li><a href="{PRICING}">{f[1]}</a></li>
-            <li><a href="https://anyaigc.ai/console">{f[2]}</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{f[2]}</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

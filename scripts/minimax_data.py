@@ -8,7 +8,7 @@ or endpoint gaps explicitly rather than inventing a contract.
 """
 
 CHECKED_DATE = "2026-11-11"
-PRICING_URL = "https://anyaigc.ai/pricing?provider=Minimax"
+PRICING_URL = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=Minimax"
 OFFICIAL_URL = "https://www.minimax.cn/"
 DOC_CHAT = "https://docs.anyaigc.ai/reference/v1/chat/completions"
 DOC_SPEECH = "https://docs.anyaigc.ai/en/reference/minimax/v1/t2a_v2?leaf=415373651"

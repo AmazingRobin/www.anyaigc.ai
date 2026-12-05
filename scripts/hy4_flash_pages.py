@@ -20,8 +20,8 @@ import trust
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
 REG = "https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9"
-SUPPORT = "https://anyaigc.ai/customersupport"
-CONSOLE = "https://anyaigc.ai/console"
+SUPPORT = "https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9"
+CONSOLE = "https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9"
 DOC_MESSAGES = "https://docs.anyaigc.ai/reference/minimax/v1/messages?leaf=264600675"
 VER = "20261113"
 LOGO = (ROOT / "assets/icons/hunyuan-color.svg").read_text(encoding="utf-8")

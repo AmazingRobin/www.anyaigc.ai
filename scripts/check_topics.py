@@ -197,6 +197,16 @@ def page_url(lang, slug):
     return f'{SITE}/{lang}/models/' + ('' if slug == 'index' else slug)
 
 
+def check_aff(tag, html):
+    # 指向平台主站 https://anyaigc.ai 的 <a href> 链接必须带推广参数（<pre>/<code>/<script>/<style> 里的接口地址和 JSON-LD 不算）
+    # 漏了就运行 python scripts/aff_links.py；生成器里的链接常量已经带参数，新写的链接也要带
+    body = re.sub(r'<(pre|code|script|style)\b[^>]*>.*?</\1>', ' ', html, flags=re.S | re.I)
+    for h in sorted(set(re.findall(r'<a\b[^>]*?\shref="(https://anyaigc\.ai(?![\w.-])[^"]*)"', body))):
+        u = h.replace('&amp;', '&')
+        if 'aff=oOK7' not in u or 'channel=c_wpduopc9' not in u:
+            errors.append(f'{tag} 平台链接缺少推广参数 aff/channel（python scripts/aff_links.py）：{h}')
+
+
 def check_aggregate_offers(tag, data):
     """Catch omitted price bounds, including nested JSON-LD offers."""
     if isinstance(data, list):
@@ -319,6 +329,7 @@ def check(lang, slug):
     for r in re.findall(r'https://anyaigc\.ai/register[^"\s<]*', s):
         if r.replace('&amp;', '&') != REGISTER:
             errors.append(f'{tag} 注册链接应为 {REGISTER}，实际 {r}')
+    check_aff(tag, s)
     # 只看可见文字和 JSON-LD 文本，忽略标签属性（如 class="s-group"、scope="rowgroup"）
     body = re.sub(r'<script\b.*?</script>|<style\b.*?</style>', ' ', s, flags=re.S)
     visible = re.sub(r'<[^>]+>', ' ', body) + ' '.join(q['name'] + ' ' + q['acceptedAnswer']['text'] for q in faq_questions(s))

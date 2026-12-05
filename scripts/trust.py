@@ -10,7 +10,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NL = chr(10)
-SUPPORT = 'https://anyaigc.ai/customersupport'
+SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
 
 ITEMS = {

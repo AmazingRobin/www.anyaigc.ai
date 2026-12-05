@@ -25,8 +25,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
 REG = "https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9"
-SUPPORT = "https://anyaigc.ai/customersupport"
-PRICING = "https://anyaigc.ai/pricing"
+SUPPORT = "https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9"
+PRICING = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9"
 SLUG = "kling-image-3.0"
 MODEL = "aigc-image-kling"
 PRICE = "0.00169"
@@ -106,7 +106,7 @@ T = {
         links=[("Kling 全系总览", "/zh/models/kling"), ("全部模型专题", "/zh/models/"), ("模型广场", PRICING), ("English", f"/en/models/{SLUG}")],
         nav=["模型专题", "模型广场", "价格", "企业接入", "API 文档"], other="English",
         foot_brand="国内外大模型 API 中转平台。一个 Base URL、一个 API Key，统一调用 300+ 模型。",
-        foot=[("产品", [("模型专题", "/zh/models/"), ("模型广场", PRICING), ("控制台", "https://anyaigc.ai/console")]),
+        foot=[("产品", [("模型专题", "/zh/models/"), ("模型广场", PRICING), ("控制台", "https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9")]),
               ("资源", [("API 文档 ↗", DOC["zh"]), ("Kling 官方开发者平台 ↗", "https://kling.ai/dev"), ("联系我们", SUPPORT)]),
               ("条款", [("隐私政策", "/privacy"), ("服务条款", "/terms")])],
         legal="© 2026 AnyAIGC。Kling、可灵是快手的商标。AnyAIGC 是独立 API 服务商，与快手可灵无隶属关系。商用授权以快手可灵官方条款为准。",
@@ -183,7 +183,7 @@ T = {
         links=[("All Kling models", "/en/models/kling"), ("All model guides", "/en/models/"), ("Model catalog", PRICING), ("中文", f"/zh/models/{SLUG}")],
         nav=["Models", "Model catalog", "Pricing", "Enterprise", "API docs"], other="中文",
         foot_brand="API access to 300+ models through one Base URL and one API key.",
-        foot=[("Product", [("Model guides", "/en/models/"), ("Model catalog", PRICING), ("Console", "https://anyaigc.ai/console")]),
+        foot=[("Product", [("Model guides", "/en/models/"), ("Model catalog", PRICING), ("Console", "https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9")]),
               ("Resources", [("API docs ↗", DOC["en"]), ("Kling developer platform ↗", "https://kling.ai/dev"), ("Contact us", SUPPORT)]),
               ("Legal", [("Privacy", "/privacy"), ("Terms", "/terms")])],
         legal="© 2026 AnyAIGC. Kling is a trademark of Kuaishou. AnyAIGC is an independent API provider and is not affiliated with Kuaishou Kling. Commercial use follows Kling's official terms.",

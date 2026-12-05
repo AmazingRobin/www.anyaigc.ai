@@ -5,7 +5,7 @@ from spark_data import PRICE, MODELS, REG, PRICING, SUPPORT, DOCS_CHAT, OFFICIAL
 from spark_layout import cost, money
 
 UNIT = '百万 Token'
-MARKET = PRICING + '?provider=Spark'
+MARKET = PRICING + '&provider=Spark'
 
 
 def p(slug, i):

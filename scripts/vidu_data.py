@@ -18,7 +18,7 @@ Q2-pro 540p = 8, 10, then +5 credits per second; 5 s = 25 credits).
 from decimal import Decimal
 
 CHECKED_DATE = "2026-11-11"
-PRICING_URL = "https://anyaigc.ai/pricing?provider=Vidu"
+PRICING_URL = "https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=Vidu"
 DOC_BASE = "https://docs.anyaigc.ai/reference/vidu/"
 DOCS = {
     "text2video": DOC_BASE + "ent/v2/text2video?leaf=407353658",

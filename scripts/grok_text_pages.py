@@ -5,7 +5,7 @@ import re
 from decimal import Decimal
 from pathlib import Path
 
-from grok_text_data import DATE, VER, SITE, REG, MARKET, SUPPORT, CHAT, MESSAGES, OFFICIAL, HUB, MODELS, SLUGS
+from grok_text_data import DATE, VER, SITE, REG, MARKET, MARKET_LD, SUPPORT, CHAT, MESSAGES, OFFICIAL, HUB, MODELS, SLUGS
 import payments
 import trust
 
@@ -46,7 +46,7 @@ def rows(lang, selected):
                 if value is None:
                     continue
                 body += f'<tr><th scope="row">{label}</th><td><code>{slug}</code></td><td><strong>${value}</strong><small> / 1M tokens</small></td></tr>'
-                offers.append({'@type': 'Offer', 'name': f'{slug} · {tier_name} · {label} / 1M tokens', 'price': value, 'priceCurrency': 'USD', 'url': MARKET})
+                offers.append({'@type': 'Offer', 'name': f'{slug} · {tier_name} · {label} / 1M tokens', 'price': value, 'priceCurrency': 'USD', 'url': MARKET_LD})
             bodies.append(body + '</tbody>')
     return ''.join(bodies), offers
 
@@ -176,7 +176,7 @@ def page(lang, slug):
 <header class="gt-nav"><a class="gt-brand" href="/">AnyAIGC<span> / Grok</span></a>
 <nav aria-label="{tr(lang,'主导航','Main navigation')}">
 <a href="/{lang}/models/">{tr(lang,'模型专题','Model guides')}</a><a href="{MARKET}">{tr(lang,'模型广场','Catalog')}</a><a href="#pricing">{tr(lang,'价格','Pricing')}</a><a href="#enterprise">{tr(lang,'企业接入','Enterprise')}</a><a href="{CHAT}">{tr(lang,'API 文档','API docs')}</a>
-</nav><div class="gt-nav-actions"><a class="gt-language" href="/{other}/models/{slug}" hreflang="{'en' if other=='en' else 'zh-CN'}">{tr(lang,'English','中文')}</a><a class="gt-login" href="https://anyaigc.ai/console">{tr(lang,'登录','Log in')}</a><a class="gt-btn gt-btn-dark gt-signup" href="{REG}">{tr(lang,'注册','Sign up')} <span aria-hidden="true">↗</span></a></div></header>
+</nav><div class="gt-nav-actions"><a class="gt-language" href="/{other}/models/{slug}" hreflang="{'en' if other=='en' else 'zh-CN'}">{tr(lang,'English','中文')}</a><a class="gt-login" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{tr(lang,'登录','Log in')}</a><a class="gt-btn gt-btn-dark gt-signup" href="{REG}">{tr(lang,'注册','Sign up')} <span aria-hidden="true">↗</span></a></div></header>
 <main id="main">
 <div class="gt-wrap"><nav class="gt-crumbs" aria-label="{tr(lang,'面包屑','Breadcrumb')}">{breadcrumb}</nav></div>
 <section class="gt-hero gt-wrap" aria-labelledby="hero-title"><p class="gt-eyebrow">{logo()} xAI / {tr(lang,'文本与编程','TEXT & CODE')}</p>

@@ -214,7 +214,7 @@ def nav(lang, slug):
     </nav>
     <ul class="o-nav-right">
       <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]['lang']}" lang="{L[o]['lang']}">{t['other_name']}</a></li>
-      <li class="gi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">{t['login']}</a></li>
+      <li class="gi-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{t['login']}</a></li>
       <li><a class="o-pill gi-nav-cta" href="{REG}">{t['signup']}</a></li>
     </ul>
   </div>
@@ -629,7 +629,7 @@ def footer(lang, slug, docs_url):
           <ul>
             <li><a href="/{lang}/models/">{k[0]}</a></li>
             <li><a href="{PRICING}">{k[1]}</a></li>
-            <li><a href="https://anyaigc.ai/console">{k[2]}</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{k[2]}</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

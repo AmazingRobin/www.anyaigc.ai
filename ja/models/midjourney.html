@@ -320,7 +320,7 @@
     <nav aria-label="メインナビゲーション">
       <ul class="o-nav-left">
         <li><a class="o-pill" href="/ja/models/">モデルガイド</a></li>
-        <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
         <li><a class="o-pill" href="#pricing">料金</a></li>
         <li><a class="o-pill" href="#enterprise">法人向け</a></li>
         <li class="mj-hide-md"><a class="o-pill" href="https://docs.anyaigc.ai/reference/mj/submit/imagine?leaf=472893085" target="_blank" rel="noopener">APIドキュメント</a></li>
@@ -328,7 +328,7 @@
     </nav>
     <ul class="o-nav-right">
       <li><details class="lang-menu"><summary aria-label="Language: 日本語">JA</summary><ul class="lang-menu-list"><li><a href="/zh/models/midjourney" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a href="/en/models/midjourney" hreflang="en" lang="en">English</a></li><li><a href="/ko/models/midjourney" hreflang="ko" lang="ko">한국어</a></li><li><a href="/es/models/midjourney" hreflang="es" lang="es">Español</a></li><li><a href="/de/models/midjourney" hreflang="de" lang="de">Deutsch</a></li></ul></details></li>
-      <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">ログイン</a></li>
+      <li class="mj-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">ログイン</a></li>
       <li><a class="o-btn o-btn-go mj-nav-cta" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料登録</a></li>
     </ul>
   </div>
@@ -448,7 +448,7 @@
           </tbody>
         </table>
       </div>
-      <p class="o-note">料金はモデル一覧の記載どおりUSD建てで、送信に成功した1回ごとに課金されます。最新の料金は<a href="https://anyaigc.ai/pricing">モデル一覧</a>でご確認ください。</p>
+      <p class="o-note">料金はモデル一覧の記載どおりUSD建てで、送信に成功した1回ごとに課金されます。最新の料金は<a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a>でご確認ください。</p>
       <h3 class="mj-h3 o-reveal">コスト例</h3>
       <p class="o-note">上記の料金を単純に足したもので、ほかの費用は含みません。</p>
       <ul class="o-costs">
@@ -473,7 +473,7 @@
       </ul>
       <div class="o-price-cta o-reveal">
         <a class="o-btn o-btn-go" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">APIキーを取得</a>
-        <a class="o-btn o-btn-ghost" href="https://anyaigc.ai/pricing">モデル一覧で見る</a>
+        <a class="o-btn o-btn-ghost" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧で見る</a>
       </div>
     </div>
   </section>
@@ -507,7 +507,7 @@
   <section class="o-section" id="quickstart" aria-labelledby="quickstart-title">
     <div class="o-wrap">
       <h2 class="o-h2 o-reveal" id="quickstart-title"><span class="mj-hash" aria-hidden="true">#</span>Midjourney API を始める</h2>
-      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>します。新規アカウントには500万トークンの無料枠があり、チャージは$1から可能です。</li><li><a href="https://anyaigc.ai/console">コンソール</a>でAPIキーを作成し、<code>ANYAIGC_API_KEY</code> として保存します。</li><li>プロンプトを付けて <code>POST https://anyaigc.ai/mj/submit/imagine</code> を呼び出し、返されたタスクIDで <code>/mj/task/{id}/fetch</code> をポーリングします。</li></ol>
+      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>します。新規アカウントには500万トークンの無料枠があり、チャージは$1から可能です。</li><li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a>でAPIキーを作成し、<code>ANYAIGC_API_KEY</code> として保存します。</li><li>プロンプトを付けて <code>POST https://anyaigc.ai/mj/submit/imagine</code> を呼び出し、返されたタスクIDで <code>/mj/task/{id}/fetch</code> をポーリングします。</li></ol>
       <ul class="o-tabs" role="tablist" aria-label="コード例">
         <li role="presentation"><button type="button" role="tab" id="tab-py" aria-controls="panel-py" aria-selected="true">Python</button></li>
         <li role="presentation"><button type="button" role="tab" id="tab-curl" aria-controls="panel-curl" aria-selected="false">cURL</button></li>
@@ -634,7 +634,7 @@ desc = wait(submit(<span class="s">"/mj/submit/describe"</span>, {<span class="s
       </ul>
       <div class="pay-row o-reveal" role="group" aria-label="お支払い方法"><span class="pay-label">お支払い方法</span><ul class="pay-list"><li>WeChat Pay</li><li>Alipay</li><li>USDT</li><li>クレジットカード</li></ul></div>
       <div class="o-price-cta o-reveal">
-        <a class="o-btn o-btn-go" href="https://anyaigc.ai/customersupport">営業に問い合わせる</a>
+        <a class="o-btn o-btn-go" href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">営業に問い合わせる</a>
         <a class="o-btn o-btn-ghost" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料アカウントで始める</a>
       </div>
     </div>
@@ -651,7 +651,7 @@ desc = wait(submit(<span class="s">"/mj/submit/describe"</span>, {<span class="s
         <li class="o-reveal"><h3>公式チャネル、本物のモデル</h3><p>リクエストは公式のモデルチャネルに送られ、安価な代替モデルやリバースエンジニアリングによるモデルは使いません。</p></li>
         <li class="o-reveal"><h3>保存なし、学習利用なし</h3><p>法令で求められる場合を除き、プロンプトと出力を永続的に保存せず、学習にも使用しません。<a href="/ja/privacy">プライバシーポリシー</a>をご覧ください。</p></li>
         <li class="o-reveal"><h3>明細が見える課金、利用上限</h3><p>コンソールでリクエストごとのトークン数と料金を確認でき、APIキーごとに上限（クォータ）を設定できます。</p></li>
-        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport">サポートに問い合わせる</a>ことができます。</p></li>
+        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">サポートに問い合わせる</a>ことができます。</p></li>
       </ul>
       <div class="o-price-cta o-reveal"><a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">登録して500万トークンを受け取る</a></div>
     </div>
@@ -694,7 +694,7 @@ desc = wait(submit(<span class="s">"/mj/submit/describe"</span>, {<span class="s
       </div>
       <ul class="o-related" aria-label="その他">
         <li><a class="o-pill" href="/ja/models/">モデルガイド一覧</a></li>
-        <li><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
       </ul>
     </div>
   </section>
@@ -711,8 +711,8 @@ desc = wait(submit(<span class="s">"/mj/submit/describe"</span>, {<span class="s
           <h2>プロダクト</h2>
           <ul>
             <li><a href="/ja/models/">モデルガイド</a></li>
-            <li><a href="https://anyaigc.ai/pricing">モデル一覧</a></li>
-            <li><a href="https://anyaigc.ai/console">コンソール</a></li>
+            <li><a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a></li>
           </ul>
         </div>
         <div class="o-foot-col">
@@ -720,7 +720,7 @@ desc = wait(submit(<span class="s">"/mj/submit/describe"</span>, {<span class="s
           <ul>
             <li><a href="https://docs.anyaigc.ai/reference/mj/submit/imagine?leaf=472893085" target="_blank" rel="noopener">APIドキュメント ↗</a></li>
             <li><a href="https://www.midjourney.com" target="_blank" rel="noopener">Midjourney ↗</a></li>
-            <li><a href="https://anyaigc.ai/customersupport">お問い合わせ</a></li>
+            <li><a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">お問い合わせ</a></li>
           </ul>
         </div>
         <div class="o-foot-col">

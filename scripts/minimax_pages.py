@@ -14,7 +14,7 @@ import trust
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
 REG = "https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9"
-SUPPORT = "https://anyaigc.ai/customersupport"
+SUPPORT = "https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9"
 VER = "20261109e"
 ICON = (ROOT / "assets/icons/minimax-color.svg").read_text(encoding="utf-8")
 
@@ -245,7 +245,7 @@ def nav(lang, slug, model):
             + "".join(f'<li><a href="{h(href)}">{label}</a></li>' for href, label in links)
             + '</ul></nav><ul class="mm-nav-actions">'
             f'<li><a href="/{other}/models/{slug}" hreflang="{pick(other, "zh-CN", "en")}">{pick(lang, "EN", "中文")}</a></li>'
-            f'<li><a href="https://anyaigc.ai/console">{pick(lang, "登录", "Log in")}</a></li>'
+            f'<li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{pick(lang, "登录", "Log in")}</a></li>'
             f'<li>{button(pick(lang, "注册", "Sign up"), REG)}</li></ul>'
             f'<button class="mm-menu" type="button" aria-controls="mm-navigation" aria-expanded="false" aria-label="{pick(lang, "打开导航菜单", "Open navigation menu")}"></button>'
             '</div></header>\n')
@@ -485,7 +485,7 @@ def faq_section(lang, faqs):
 
 def final(lang, slug):
     other = "en" if lang == "zh" else "zh"
-    return f'''<section class="mm-final" aria-labelledby="final-title"><div class="mm-wrap">{logo("final")}<h2 id="final-title">{h(pick(lang, "把 MiniMax 接入你的下一次创作。", "Put MiniMax into your next build."))}</h2><p>{h(pick(lang, "注册 AnyAIGC，使用一个 API Key 调用 300+ 模型。", "Sign up for AnyAIGC and call 300+ models with one API key."))}</p><div class="mm-actions">{button(pick(lang, "获取 API Key", "Get an API key"), REG)} {button(pick(lang, "查看模型广场", "Open the model catalog"), PRICING_URL, True)}</div><ul class="mm-final-links"><li><a href="/{lang}/models/">{h(pick(lang, "全部模型专题", "All model guides"))}</a></li><li><a href="/{other}/models/{slug}" hreflang="{pick(other, "zh-CN", "en")}">{h(pick(lang, "English 版本", "中文版"))}</a></li><li><a href="{SUPPORT}">{h(pick(lang, "联系客服", "Contact support"))}</a></li></ul></div></section></main>\n<footer class="mm-footer"><div class="mm-wrap"><a class="mm-brand" href="/">AnyAIGC<span>× MiniMax</span></a><nav aria-label="{h(pick(lang, "页脚", "Footer"))}"><a href="/{lang}/models/">{h(pick(lang, "模型专题", "Model guides"))}</a><a href="{PRICING_URL}">{h(pick(lang, "模型广场", "Model catalog"))}</a><a href="https://anyaigc.ai/console">{h(pick(lang, "控制台", "Console"))}</a><a href="/privacy">{h(pick(lang, "隐私政策", "Privacy"))}</a><a href="/terms">{h(pick(lang, "服务条款", "Terms"))}</a></nav><p class="mm-legal">{h(pick(lang, "MiniMax 是 MiniMax 的商标。AnyAIGC 是独立 API 服务商，与 MiniMax 无隶属关系。模型许可与商用条款以 MiniMax 官方条款为准。", "MiniMax is a trademark of MiniMax. AnyAIGC is an independent API provider and is not affiliated with MiniMax. Model licenses and commercial terms are governed by MiniMax's official terms."))}</p></div></footer>\n'''
+    return f'''<section class="mm-final" aria-labelledby="final-title"><div class="mm-wrap">{logo("final")}<h2 id="final-title">{h(pick(lang, "把 MiniMax 接入你的下一次创作。", "Put MiniMax into your next build."))}</h2><p>{h(pick(lang, "注册 AnyAIGC，使用一个 API Key 调用 300+ 模型。", "Sign up for AnyAIGC and call 300+ models with one API key."))}</p><div class="mm-actions">{button(pick(lang, "获取 API Key", "Get an API key"), REG)} {button(pick(lang, "查看模型广场", "Open the model catalog"), PRICING_URL, True)}</div><ul class="mm-final-links"><li><a href="/{lang}/models/">{h(pick(lang, "全部模型专题", "All model guides"))}</a></li><li><a href="/{other}/models/{slug}" hreflang="{pick(other, "zh-CN", "en")}">{h(pick(lang, "English 版本", "中文版"))}</a></li><li><a href="{SUPPORT}">{h(pick(lang, "联系客服", "Contact support"))}</a></li></ul></div></section></main>\n<footer class="mm-footer"><div class="mm-wrap"><a class="mm-brand" href="/">AnyAIGC<span>× MiniMax</span></a><nav aria-label="{h(pick(lang, "页脚", "Footer"))}"><a href="/{lang}/models/">{h(pick(lang, "模型专题", "Model guides"))}</a><a href="{PRICING_URL}">{h(pick(lang, "模型广场", "Model catalog"))}</a><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{h(pick(lang, "控制台", "Console"))}</a><a href="/privacy">{h(pick(lang, "隐私政策", "Privacy"))}</a><a href="/terms">{h(pick(lang, "服务条款", "Terms"))}</a></nav><p class="mm-legal">{h(pick(lang, "MiniMax 是 MiniMax 的商标。AnyAIGC 是独立 API 服务商，与 MiniMax 无隶属关系。模型许可与商用条款以 MiniMax 官方条款为准。", "MiniMax is a trademark of MiniMax. AnyAIGC is an independent API provider and is not affiliated with MiniMax. Model licenses and commercial terms are governed by MiniMax's official terms."))}</p></div></footer>\n'''
 
 
 def render(lang, slug):

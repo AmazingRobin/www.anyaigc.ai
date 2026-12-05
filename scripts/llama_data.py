@@ -6,7 +6,7 @@ Llama is developed by Meta; Ollama is the marketplace provider category.
 """
 DATE = '2026-11-11'
 VERSION = '20261111'
-PRICING = 'https://anyaigc.ai/pricing?provider=Ollama'
+PRICING = 'https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9&provider=Ollama'
 DOC = 'https://docs.anyaigc.ai/reference/v1/chat/completions'
 REGISTER = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
 MODELS = [

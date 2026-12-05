@@ -22,6 +22,8 @@ import subprocess
 from datetime import date as _date
 from pathlib import Path
 
+import aff_links as AFF  # 平台链接上的 aff/channel 参数不算内容变化
+
 TODAY = _date.today().isoformat()
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.anyaigc.ai"
@@ -29,6 +31,7 @@ SITEMAP = ROOT / "sitemap.xml"
 
 
 def content_of(text):
+    text = AFF.strip(text)
     text = re.sub(r"<head\b.*?</head>", " ", text, flags=re.S)
     text = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", text, flags=re.S)
     return re.sub(r"\s+", " ", text).strip()

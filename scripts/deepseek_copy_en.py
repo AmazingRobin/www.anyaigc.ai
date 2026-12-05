@@ -211,7 +211,7 @@ LABELS = [('Input', 'Cache miss, per 1M tokens'), ('Output', 'Per 1M tokens, inc
 def pricing_note(q):
     return (f'Prices are in USD and billed on the tokens you actually use. Output includes thinking tokens, and repeated prompt prefixes are billed at the cache-hit rate. '
             f'Official prices come from the <a href="{OFFICIAL_PRICING}" target="_blank" rel="noopener">DeepSeek API pricing page</a> (USD). Peak time is {PEAK}; all other hours are off-peak. '
-            f'The table shows the lowest price in the model catalog. Live prices are shown in the <a href="{PRICING}?keyword={q}">AnyAIGC model catalog</a>.')
+            f'The table shows the lowest price in the model catalog. Live prices are shown in the <a href="{PRICING}&keyword={q}">AnyAIGC model catalog</a>.')
 
 
 def cost_card(slug, title, calc, inp=0, out=0, cache=0, n=1):

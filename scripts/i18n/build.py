@@ -21,6 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import htmlseg as H
 import langs as L
 import overseas as O
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import aff_links as AFF  # 平台链接的推广参数：翻译源去掉、渲染后补回
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NL = '\n'
@@ -228,7 +230,9 @@ def source(slug):
     # 这样各系列已存的 union.json 和译文还能对上，渲染时 localize() 再把它们转成各语言自己的页面。
     src = re.sub(r'(<a\s[^>]*?href=")/en/(privacy|terms)(")', lambda m: m.group(1) + '/' + m.group(2) + m.group(3), src)
     src = re.sub(r'(<a\s[^>]*?href=")/en/(")', lambda m: m.group(1) + '/' + m.group(2), src)
-    return O.strip_china_access(src)
+    # 英文页里指向平台主站的链接带 ?aff=…&channel=…（scripts/aff_links.py）。译文和翻译记忆库都是不带参数的写法，
+    # 所以翻译源先去掉参数，单元文本才能和已存译文对上；build() 写出页面前再补回。
+    return AFF.strip(O.strip_china_access(src))
 
 
 def extract(slug):
@@ -270,6 +274,7 @@ def build(slug, lang):
             repl.append((s.s, s.e, text))
     # FAQPage 按可见 FAQ 重建，保证两处一致
     page = O.sync_faq(localize(H.apply_spans(src, repl), slug, lang))
+    page = AFF.rewrite(page)[0]   # 补回平台链接的推广参数
     dest = os.path.join(ROOT, lang, 'models', slug + '.html')
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     io.open(dest, 'w', encoding='utf-8', newline=NL).write(page)

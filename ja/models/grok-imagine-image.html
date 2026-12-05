@@ -260,7 +260,7 @@
     <nav aria-label="メインナビゲーション">
       <ul class="o-nav-left">
         <li><a class="o-pill" href="/ja/models/">モデルガイド</a></li>
-        <li class="gk-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li class="gk-hide-sm"><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
         <li><a class="o-pill" href="#pricing">料金</a></li>
         <li><a class="o-pill" href="#enterprise">法人向け</a></li>
         <li class="gk-hide-md"><a class="o-pill" href="https://docs.anyaigc.ai" target="_blank" rel="noopener">APIドキュメント</a></li>
@@ -268,7 +268,7 @@
     </nav>
     <ul class="o-nav-right">
       <li><details class="lang-menu"><summary aria-label="Language: 日本語">JA</summary><ul class="lang-menu-list"><li><a href="/zh/models/grok-imagine-image" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a href="/en/models/grok-imagine-image" hreflang="en" lang="en">English</a></li><li><a href="/ko/models/grok-imagine-image" hreflang="ko" lang="ko">한국어</a></li><li><a href="/es/models/grok-imagine-image" hreflang="es" lang="es">Español</a></li><li><a href="/de/models/grok-imagine-image" hreflang="de" lang="de">Deutsch</a></li></ul></details></li>
-      <li class="gk-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console">ログイン</a></li>
+      <li class="gk-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">ログイン</a></li>
       <li><a class="o-btn o-btn-dark gk-nav-cta" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料登録</a></li>
     </ul>
   </div>
@@ -350,7 +350,7 @@
           </tbody>
         </table>
       </div>
-      <p class="o-note">料金は AnyAIGC のモデル一覧に基づきます（Image は1枚$0.0119、Image 2.0 は1枚$0.0179から。編集では入力画像1枚につき$0.00447が加算されます）。xAI の定価：Image は1Kでも2Kでも1枚$0.02です（<a href="https://docs.x.ai/developers/pricing" target="_blank" rel="noopener">xAI の料金</a>）。生成に成功した分のみ課金されます。最新の料金は<a href="https://anyaigc.ai/pricing">モデル一覧</a>でご確認ください。</p>
+      <p class="o-note">料金は AnyAIGC のモデル一覧に基づきます（Image は1枚$0.0119、Image 2.0 は1枚$0.0179から。編集では入力画像1枚につき$0.00447が加算されます）。xAI の定価：Image は1Kでも2Kでも1枚$0.02です（<a href="https://docs.x.ai/developers/pricing" target="_blank" rel="noopener">xAI の料金</a>）。生成に成功した分のみ課金されます。最新の料金は<a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a>でご確認ください。</p>
       <h3 class="gk-h3 o-reveal">コスト例</h3>
       <p class="o-note">上の料金をそのまま掛け算しただけで、ほかの費用は加えていません。</p>
       <ul class="o-costs">
@@ -375,7 +375,7 @@
       </ul>
       <div class="o-price-cta o-reveal">
         <a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">APIキーを取得</a>
-        <a class="o-btn o-btn-light" href="https://anyaigc.ai/pricing">モデル一覧で見る</a>
+        <a class="o-btn o-btn-light" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧で見る</a>
       </div>
     </div>
   </section>
@@ -409,7 +409,7 @@
   <section class="o-section gk-band" id="quickstart" aria-labelledby="quickstart-title">
     <div class="o-wrap">
       <h2 class="o-h2 o-reveal" id="quickstart-title">Grok Imagine Image API を始める</h2>
-      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>してください。新規アカウントには500万トークンの無料枠が付与され、$1 からチャージできます。</li><li><a href="https://anyaigc.ai/console">コンソール</a>で APIキーを作成し、環境変数 <code>ANYAIGC_API_KEY</code> に保存します。</li><li><code>POST https://anyaigc.ai/v1/images/generations</code> にリクエストを送り、<code>model</code> に <code>grok-imagine-image</code> を指定します。</li></ol>
+      <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">AnyAIGC に登録</a>してください。新規アカウントには500万トークンの無料枠が付与され、$1 からチャージできます。</li><li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a>で APIキーを作成し、環境変数 <code>ANYAIGC_API_KEY</code> に保存します。</li><li><code>POST https://anyaigc.ai/v1/images/generations</code> にリクエストを送り、<code>model</code> に <code>grok-imagine-image</code> を指定します。</li></ol>
       <ul class="o-tabs" role="tablist" aria-label="コード例">
         <li role="presentation"><button type="button" role="tab" id="tab-py" aria-controls="panel-py" aria-selected="true">Python</button></li>
         <li role="presentation"><button type="button" role="tab" id="tab-curl" aria-controls="panel-curl" aria-selected="false">cURL</button></li>
@@ -471,7 +471,7 @@ resp.raise_for_status()
       </ul>
       <div class="pay-row o-reveal" role="group" aria-label="お支払い方法"><span class="pay-label">お支払い方法</span><ul class="pay-list"><li>WeChat Pay</li><li>Alipay</li><li>USDT</li><li>クレジットカード</li></ul></div>
       <div class="o-price-cta o-reveal">
-        <a class="o-btn o-btn-dark" href="https://anyaigc.ai/customersupport">営業に問い合わせる</a>
+        <a class="o-btn o-btn-dark" href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">営業に問い合わせる</a>
         <a class="o-btn o-btn-light" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">無料アカウントで始める</a>
       </div>
     </div>
@@ -488,7 +488,7 @@ resp.raise_for_status()
         <li class="o-reveal"><h3>公式チャネル、本物のモデル</h3><p>リクエストは公式のモデルチャネルに送られ、安価な代替モデルやリバースエンジニアリングによるモデルは使いません。</p></li>
         <li class="o-reveal"><h3>保存なし、学習利用なし</h3><p>法令で求められる場合を除き、プロンプトと出力を永続的に保存せず、学習にも使用しません。<a href="/ja/privacy">プライバシーポリシー</a>をご覧ください。</p></li>
         <li class="o-reveal"><h3>明細が見える課金、利用上限</h3><p>コンソールでリクエストごとのトークン数と料金を確認でき、APIキーごとに上限（クォータ）を設定できます。</p></li>
-        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport">サポートに問い合わせる</a>ことができます。</p></li>
+        <li class="o-reveal"><h3>24/7 サポート</h3><p>連携、課金、障害について、いつでも<a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">サポートに問い合わせる</a>ことができます。</p></li>
       </ul>
       <div class="o-price-cta o-reveal"><a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">登録して500万トークンを受け取る</a></div>
     </div>
@@ -546,7 +546,7 @@ resp.raise_for_status()
       <ul class="o-related" aria-label="その他">
         <li><a class="o-pill" href="/ja/models/">モデルガイド一覧</a></li>
         <li><a class="o-pill" href="/ja/models/grok-image">Grok Image の概要</a></li>
-        <li><a class="o-pill" href="https://anyaigc.ai/pricing">モデル一覧</a></li>
+        <li><a class="o-pill" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
       </ul>
     </div>
   </section>
@@ -563,8 +563,8 @@ resp.raise_for_status()
           <h2>プロダクト</h2>
           <ul>
             <li><a href="/ja/models/">モデルガイド</a></li>
-            <li><a href="https://anyaigc.ai/pricing">モデル一覧</a></li>
-            <li><a href="https://anyaigc.ai/console">コンソール</a></li>
+            <li><a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">モデル一覧</a></li>
+            <li><a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">コンソール</a></li>
           </ul>
         </div>
         <div class="o-foot-col">
@@ -572,7 +572,7 @@ resp.raise_for_status()
           <ul>
             <li><a href="https://docs.anyaigc.ai/reference/v1/images/generations?leaf=425475208" target="_blank" rel="noopener">APIドキュメント ↗</a></li>
             <li><a href="https://docs.x.ai/developers/model-capabilities/images/generation" target="_blank" rel="noopener">xAI ドキュメント ↗</a></li>
-            <li><a href="https://anyaigc.ai/customersupport">お問い合わせ</a></li>
+            <li><a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">お問い合わせ</a></li>
           </ul>
         </div>
         <div class="o-foot-col">
