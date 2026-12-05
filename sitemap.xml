@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.anyaigc.ai/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/"/>
@@ -14500,5 +14500,71 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/glm-5.4"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/glm-5.4"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/glm-5.4"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/switch/openrouter</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
   </url>
 </urlset>

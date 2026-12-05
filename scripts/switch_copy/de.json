@@ -1,0 +1,251 @@
+{
+ "html_lang": "de",
+ "title": "OpenRouter-Alternative: Mit neuer Base-URL zu AnyAIGC wechseln",
+ "desc": "Von OpenRouter zu AnyAIGC: Base-URL, Schlüssel und Modell-ID ändern. Code vorher/nachher für SDKs und Claude Code, Modell-ID-Tabelle, Rechnungen.",
+ "keywords": "OpenRouter-Alternative,OpenRouter-Ersatz,OpenRouter Migration,OpenRouter-Alternative für Teams,OpenRouter Base-URL,OpenAI-kompatible API,OpenRouter Rechnung,Claude API,AnyAIGC",
+ "og_alt": "AnyAIGC: Von OpenRouter wechseln, indem Sie Base-URL und Modell-ID ändern",
+ "brand_aria": "AnyAIGC",
+ "skip": "Zum Hauptinhalt springen",
+ "nav_aria": "Hauptnavigation",
+ "nav": [
+  [
+   "Modellguides",
+   "/{lang}/models/"
+  ],
+  [
+   "Modellkatalog",
+   "{pricing}"
+  ],
+  [
+   "Migrationsschritte",
+   "#steps"
+  ],
+  [
+   "Codevergleich",
+   "#code"
+  ],
+  [
+   "Modell-IDs",
+   "#models"
+  ],
+  [
+   "Für Teams",
+   "#enterprise"
+  ],
+  [
+   "API-Doku",
+   "{docs}"
+  ]
+ ],
+ "login": "Anmelden",
+ "get_key": "API-Schlüssel holen",
+ "crumb_home": "Startseite",
+ "crumb_here": "Migration von OpenRouter",
+ "tags": [
+  "OpenAI-kompatible API",
+  "Anthropic-Format (Claude)",
+  "Über 300 Modelle, ein Schlüssel",
+  "Rechnungen im Self-Service"
+ ],
+ "h1": "OpenRouter-Alternative: Mit neuer Base-URL und Modell-ID zu AnyAIGC wechseln",
+ "lead": "AnyAIGC bietet eine OpenAI-kompatible API, und für Claude-Modelle gibt es zusätzlich eine API im Anthropic-Format. Ruft Ihr Projekt eine OpenAI-kompatible API auf, müssen Sie beim Wechsel von OpenRouter in der Regel nur Base-URL, Schlüssel und Modell-ID ändern. Ihr SDK und die Struktur Ihrer Anfragen bleiben gleich.",
+ "cta1": "API-Schlüssel holen",
+ "cta2": "Preise im Modellkatalog",
+ "hero_note": "Preise in USD; aktuelle Preise finden Sie im <a href=\"{pricing}\">Modellkatalog</a>. Die OpenRouter-Syntax auf dieser Seite stammt aus der offiziellen OpenRouter-Dokumentation (Stand: 2026-12-04).",
+ "steps_h2": "Drei Dinge ändern",
+ "steps_sub": "Die Struktur Ihrer Nachrichten und Ihr Streaming-Code bleiben unverändert.",
+ "steps": [
+  [
+   "1",
+   "AnyAIGC-API-Schlüssel erstellen",
+   "Registrieren Sie sich bei <a href=\"{reg}\">anyaigc.ai</a>, laden Sie Guthaben auf, erstellen Sie in der Konsole einen Token und kopieren Sie den Schlüssel, der mit <code>sk-</code> beginnt. Mit einem Schlüssel rufen Sie über 300 Modelle der Plattform auf, das Guthaben gilt für alle."
+  ],
+  [
+   "2",
+   "Base-URL ändern",
+   "OpenAI-Format: Ersetzen Sie <code>https://openrouter.ai/api/v1</code> durch <code>https://anyaigc.ai/v1</code>. Clients im Anthropic-Format wie Claude Code und das Anthropic SDK: Ersetzen Sie <code>https://openrouter.ai/api</code> durch <code>https://anyaigc.ai</code>, ohne <code>/v1</code>."
+  ],
+  [
+   "3",
+   "Modell-ID ändern",
+   "Lassen Sie das Präfix <code>vendor/</code> weg: Aus <code>openai/gpt-5.5</code> wird <code>gpt-5.5</code>. Bei Claude-Modellen ersetzen Sie außerdem den Punkt in der Version durch einen Bindestrich: Aus <code>anthropic/claude-sonnet-5.5</code> wird <code>claude-sonnet-5-5</code>."
+  ]
+ ],
+ "url_h2": "Base-URL für jedes API-Format",
+ "url_sub": "Beide Formate authentifizieren sich mit <code>Authorization: Bearer &lt;Key&gt;</code>. Nur der Schlüssel wird durch Ihren AnyAIGC-Schlüssel ersetzt.",
+ "url_head": [
+  "API-Format",
+  "Verwendet von",
+  "OpenRouter",
+  "AnyAIGC"
+ ],
+ "url_rows": [
+  [
+   "OpenAI Chat Completions",
+   "OpenAI SDK, cURL, Chat-Modelle aller Anbieter",
+   "https://openrouter.ai/api/v1",
+   "https://anyaigc.ai/v1"
+  ],
+  [
+   "Anthropic Messages",
+   "Anthropic SDK, Claude Code (Claude-Modelle)",
+   "https://openrouter.ai/api",
+   "https://anyaigc.ai"
+  ]
+ ],
+ "compat": [
+  "Chat-Modelle nutzen <code>/v1/chat/completions</code>, daher funktioniert das OpenAI SDK unverändert. Auch Gemini kann diesen OpenAI-kompatiblen Endpunkt nutzen.",
+  "Claude-Modelle nutzen <code>/v1/messages</code> (Anthropic-Format). Setzen Sie <code>base_url</code> im Anthropic SDK auf <code>https://anyaigc.ai</code>, ohne <code>/v1</code>.",
+  "Bei Chat Completions ist der Tool-Aufruf für die GPT-6-Serie eingeschränkt. Nutzen Sie für Tool-Aufrufe <code>/v1/responses</code>. gpt-5.5-pro unterstützt nur die Responses API."
+ ],
+ "code_h2": "Code vorher und nachher",
+ "code_sub": "Hervorgehoben ist, was Sie ändern. Schlüssel werden immer aus Umgebungsvariablen gelesen. Die Beispiele wurden nicht als echte, abgerechnete Anfragen ausgeführt. Maßgeblich sind daher die jeweilige Modellseite und die <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API-Doku</a>.",
+ "before": "Vorher · OpenRouter",
+ "after": "Nachher · AnyAIGC",
+ "copy": "Kopieren",
+ "copied": "Kopiert",
+ "hello": "Hallo",
+ "cc_key": "<Ihr OpenRouter-Schlüssel>",
+ "cases": [
+  {
+   "id": "openai-py",
+   "title": "OpenAI SDK · Python"
+  },
+  {
+   "id": "curl",
+   "title": "cURL"
+  },
+  {
+   "id": "anthropic-py",
+   "title": "Anthropic SDK · Python (Claude-Modelle)"
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code · ~/.claude/settings.json",
+   "tip": "Wenn Sie die Konfiguration nicht von Hand bearbeiten möchten, installieren Sie mit einer Zeile: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> (Windows PowerShell: <code>irm https://www.anyaigc.ai/install.ps1 | iex</code>)."
+  }
+ ],
+ "models_h2": "Zuordnung der Modell-IDs: OpenRouter → AnyAIGC",
+ "models_sub": "AnyAIGC-Modell-IDs haben kein Anbieter-Präfix. Die Spalte OpenRouter stammt aus der öffentlichen Modellliste (Stand: 2026-12-04), die Spalte AnyAIGC aus dem Modellkatalog. IDs mit Modellseite sind dorthin verlinkt. Neue und eingestellte Modelle richten sich nach dem Modellkatalog.",
+ "models_head": [
+  "OpenRouter-Modell-ID",
+  "AnyAIGC-Modell-ID"
+ ],
+ "models_more": "Über 300 Modelle und aktuelle Preise ansehen",
+ "carry_h2": "Was Sie nach der Migration sofort nutzen können",
+ "carry_sub": "Alles Folgende ist auf den Modellseiten bereits dokumentiert.",
+ "carry": [
+  [
+   "Ein Schlüssel",
+   "Über 300 Modelle, ein Guthaben",
+   "Um das Modell zu wechseln, ändern Sie nur das Feld <code>model</code>. Sie brauchen keinen neuen Schlüssel und keine neue Aufladung."
+  ],
+  [
+   "Streaming",
+   "stream in der Anfrage setzen",
+   "Setzen Sie <code>stream</code> in der Anfrage auf <code>true</code>, genau wie bisher."
+  ],
+  [
+   "Prompt-Caching",
+   "Claude-Modelle",
+   "Fügen Sie einem Inhaltsblock <code>cache_control</code> hinzu, mit einem Cache von 5 Minuten oder 1 Stunde."
+  ],
+  [
+   "Parallelität",
+   "Bei Claude-Modellen unbegrenzt",
+   "Die Parallelität ist bei keinem Claude-Modell begrenzt, standardmäßig für alle Nutzer. Das eignet sich für Batch-Jobs und parallele Multi-Agent-Läufe."
+  ],
+  [
+   "Abrechnung",
+   "Jede Anfrage einzeln, mit Kontingenten",
+   "Die Konsole zeigt Tokens und Kosten jeder Anfrage, und Sie können für jeden API-Schlüssel ein Kontingent festlegen."
+  ]
+ ],
+ "faq_h2": "FAQ",
+ "faq": [
+  [
+   "Kann ich meinen OpenRouter-Code unverändert zu AnyAIGC übernehmen?",
+   "Bei Code, der das OpenAI-Format aufruft (<code>/v1/chat/completions</code>), ändern Sie die Base-URL, nutzen Ihren AnyAIGC-Schlüssel und schreiben die Modell-ID so, wie AnyAIGC sie vorgibt. Das Format von Nachrichten und Streaming-Anfragen bleibt gleich. Bei Projekten mit dem Anthropic SDK oder Claude Code ändern Sie Base-URL und Schlüssel. Tool-Aufrufe der GPT-6-Serie laufen über <code>/v1/responses</code>; maßgeblich sind die Beispiele auf der jeweiligen Modellseite."
+  ],
+  [
+   "Kann ich meinen OpenRouter-Schlüssel bei AnyAIGC verwenden?",
+   "Nein. Registrieren Sie sich bei anyaigc.ai, laden Sie Guthaben auf, erstellen Sie in der Konsole Ihren eigenen Token, kopieren Sie den Schlüssel, der mit <code>sk-</code> beginnt, und tragen Sie ihn in Ihren Code oder in die Umgebungsvariable <code>ANYAIGC_API_KEY</code> ein."
+  ],
+  [
+   "Muss ich die Modell-ID ändern?",
+   "Ja. Lassen Sie das Präfix <code>vendor/</code> weg, zum Beispiel wird aus <code>openai/gpt-5.5</code> dann <code>gpt-5.5</code>. Bei Claude-Modellen ersetzen Sie außerdem den Punkt in der Version durch einen Bindestrich, zum Beispiel wird aus <code>anthropic/claude-opus-5.5</code> dann <code>claude-opus-5-5</code>. Die genauen IDs finden Sie in der Tabelle oben, auf den Modellseiten oder im Modellkatalog."
+  ],
+  [
+   "Wie stelle ich Claude Code von OpenRouter auf AnyAIGC um?",
+   "Setzen Sie <code>ANTHROPIC_BASE_URL</code> auf <code>https://anyaigc.ai</code> (ohne <code>/v1</code>) und <code>ANTHROPIC_AUTH_TOKEN</code> auf Ihren AnyAIGC-Schlüssel. Alternativ installieren und konfigurieren Sie alles in einem Schritt mit <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code>."
+  ]
+ ],
+ "final_h2": "Bereit für den Wechsel?",
+ "final_p": "Registrieren Sie sich, erstellen Sie einen Schlüssel und ändern Sie eine Zeile mit der Base-URL. Neue Konten erhalten 5 Mio. kostenlose Tokens, sodass Sie testen können, bevor Sie Guthaben aufladen.",
+ "related": [
+  [
+   "Alle Modellguides",
+   "/{lang}/models/"
+  ],
+  [
+   "Claude API",
+   "/{lang}/models/claude"
+  ],
+  [
+   "GPT API",
+   "/{lang}/models/gpt"
+  ],
+  [
+   "Modellkatalog",
+   "{pricing}"
+  ],
+  [
+   "API-Doku",
+   "{docs}"
+  ],
+  [
+   "Support kontaktieren",
+   "{support}"
+  ]
+ ],
+ "foot_links": [
+  [
+   "Startseite",
+   "{home}"
+  ],
+  [
+   "Modellguides",
+   "/{lang}/models/"
+  ],
+  [
+   "Datenschutzerklärung",
+   "{privacy}"
+  ],
+  [
+   "Nutzungsbedingungen",
+   "{terms}"
+  ],
+  [
+   "API-Doku",
+   "{docs}"
+  ],
+  [
+   "Support kontaktieren",
+   "{support}"
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. OpenRouter und die übrigen hier genannten Produkt- und Modellnamen sind Eigentum ihrer jeweiligen Inhaber. AnyAIGC ist ein unabhängiger API-Anbieter und steht in keiner Verbindung zu ihnen.",
+ "og": {
+  "kicker": "Migrationsleitfaden für OpenRouter",
+  "title": [
+   "OpenRouter-Alternative",
+   "Base-URL & Modell-ID ändern"
+  ],
+  "sub": "OpenAI-kompatible API · Anthropic-Format für Claude",
+  "tags": [
+   "Code vorher/nachher",
+   "Modell-ID-Zuordnung",
+   "Self-Service-Rechnung"
+  ]
+ }
+}

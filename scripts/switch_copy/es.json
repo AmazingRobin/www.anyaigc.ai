@@ -1,0 +1,251 @@
+{
+ "html_lang": "es",
+ "title": "Alternativa a OpenRouter: cambia la Base URL y migra | AnyAIGC",
+ "desc": "Migra de OpenRouter a AnyAIGC cambiando la Base URL, la clave y el ID del modelo. Código antes y después para los SDK y Claude Code, equivalencias y facturas.",
+ "keywords": "alternativa a OpenRouter,sustituto de OpenRouter,migrar desde OpenRouter,alternativa a OpenRouter para equipos,Base URL de OpenRouter,API compatible con OpenAI,factura OpenRouter,API de Claude,AnyAIGC",
+ "og_alt": "AnyAIGC: migra desde OpenRouter cambiando la Base URL y el ID del modelo",
+ "brand_aria": "AnyAIGC",
+ "skip": "Saltar al contenido principal",
+ "nav_aria": "Navegación principal",
+ "nav": [
+  [
+   "Guías de modelos",
+   "/{lang}/models/"
+  ],
+  [
+   "Catálogo",
+   "{pricing}"
+  ],
+  [
+   "Pasos de migración",
+   "#steps"
+  ],
+  [
+   "Comparar código",
+   "#code"
+  ],
+  [
+   "ID de modelo",
+   "#models"
+  ],
+  [
+   "Para equipos",
+   "#enterprise"
+  ],
+  [
+   "Docs de API",
+   "{docs}"
+  ]
+ ],
+ "login": "Iniciar sesión",
+ "get_key": "Obtener clave de API",
+ "crumb_home": "Inicio",
+ "crumb_here": "Migración desde OpenRouter",
+ "tags": [
+  "API compatible con OpenAI",
+  "Formato Anthropic (Claude)",
+  "Más de 300 modelos, una clave",
+  "Facturas en autoservicio"
+ ],
+ "h1": "Alternativa a OpenRouter: pasa a AnyAIGC cambiando la Base URL y el ID del modelo",
+ "lead": "AnyAIGC ofrece una API compatible con OpenAI, y los modelos Claude también disponen de una API en formato Anthropic. Si tu proyecto llama a una API compatible con OpenAI, migrar desde OpenRouter suele consistir en cambiar la Base URL, la clave y el ID del modelo. Tu SDK y la estructura de las peticiones siguen igual.",
+ "cta1": "Obtener clave de API",
+ "cta2": "Ver precios en el Catálogo de modelos",
+ "hero_note": "Los precios están en USD; los precios en tiempo real están en el <a href=\"{pricing}\">Catálogo de modelos</a>. La sintaxis de OpenRouter de esta página procede de su documentación oficial (consultada el 2026-12-04).",
+ "steps_h2": "Tres cosas que cambiar",
+ "steps_sub": "La estructura de tus mensajes y tu código de streaming se quedan como están.",
+ "steps": [
+  [
+   "1",
+   "Crea una clave de API de AnyAIGC",
+   "Regístrate y recarga saldo en <a href=\"{reg}\">anyaigc.ai</a>, crea un token en la consola y copia la clave que empieza por <code>sk-</code>. Una sola clave llama a más de 300 modelos de la plataforma, y el saldo sirve para todos."
+  ],
+  [
+   "2",
+   "Cambia la Base URL",
+   "Formato OpenAI: sustituye <code>https://openrouter.ai/api/v1</code> por <code>https://anyaigc.ai/v1</code>. Clientes en formato Anthropic, como Claude Code y el Anthropic SDK: sustituye <code>https://openrouter.ai/api</code> por <code>https://anyaigc.ai</code>, sin <code>/v1</code>."
+  ],
+  [
+   "3",
+   "Cambia el ID del modelo",
+   "Quita el prefijo <code>vendor/</code>: <code>openai/gpt-5.5</code> pasa a ser <code>gpt-5.5</code>. En los modelos Claude, sustituye además el punto de la versión por un guion: <code>anthropic/claude-sonnet-5.5</code> pasa a ser <code>claude-sonnet-5-5</code>."
+  ]
+ ],
+ "url_h2": "Base URL de cada formato de API",
+ "url_sub": "Ambos formatos se autentican con <code>Authorization: Bearer &lt;Key&gt;</code>. Lo único que cambia es la clave: usa tu clave de AnyAIGC.",
+ "url_head": [
+  "Formato de API",
+  "Lo usan",
+  "OpenRouter",
+  "AnyAIGC"
+ ],
+ "url_rows": [
+  [
+   "OpenAI Chat Completions",
+   "OpenAI SDK, cURL, modelos de chat de todos los proveedores",
+   "https://openrouter.ai/api/v1",
+   "https://anyaigc.ai/v1"
+  ],
+  [
+   "Anthropic Messages",
+   "Anthropic SDK, Claude Code (modelos Claude)",
+   "https://openrouter.ai/api",
+   "https://anyaigc.ai"
+  ]
+ ],
+ "compat": [
+  "Los modelos de chat usan <code>/v1/chat/completions</code>, así que el OpenAI SDK funciona tal cual. Gemini también puede usar este endpoint compatible con OpenAI.",
+  "Los modelos Claude usan <code>/v1/messages</code> (formato Anthropic). Define el <code>base_url</code> del Anthropic SDK como <code>https://anyaigc.ai</code>, sin <code>/v1</code>.",
+  "En Chat Completions, las llamadas a herramientas de la serie GPT-6 tienen limitaciones. Usa <code>/v1/responses</code> para las llamadas a herramientas. gpt-5.5-pro solo admite la Responses API."
+ ],
+ "code_h2": "Código antes y después",
+ "code_sub": "Las partes resaltadas son las que debes cambiar. Las claves se leen siempre de variables de entorno. Los ejemplos no se han ejecutado como peticiones reales facturadas, así que consulta cada página de modelo y la <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">documentación de la API</a> para confirmar los detalles.",
+ "before": "Antes · OpenRouter",
+ "after": "Después · AnyAIGC",
+ "copy": "Copiar",
+ "copied": "Copiado",
+ "hello": "Hola",
+ "cc_key": "<tu clave de OpenRouter>",
+ "cases": [
+  {
+   "id": "openai-py",
+   "title": "OpenAI SDK · Python"
+  },
+  {
+   "id": "curl",
+   "title": "cURL"
+  },
+  {
+   "id": "anthropic-py",
+   "title": "Anthropic SDK · Python (modelos Claude)"
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code · ~/.claude/settings.json",
+   "tip": "Para no editar la configuración a mano, instálalo con una sola línea: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> (Windows PowerShell: <code>irm https://www.anyaigc.ai/install.ps1 | iex</code>)."
+  }
+ ],
+ "models_h2": "Equivalencias de ID de modelo: OpenRouter → AnyAIGC",
+ "models_sub": "Los ID de modelo de AnyAIGC no llevan prefijo de proveedor. La columna de OpenRouter procede de su lista pública de modelos (consultada el 2026-12-04) y la de AnyAIGC, del Catálogo de modelos. Los ID que tienen página de modelo enlazan a ella. Los modelos nuevos y los retirados siguen lo que indique el Catálogo de modelos.",
+ "models_head": [
+  "ID de modelo de OpenRouter",
+  "ID de modelo de AnyAIGC"
+ ],
+ "models_more": "Ver más de 300 modelos y precios en tiempo real",
+ "carry_h2": "Lo que puedes usar justo después de migrar",
+ "carry_sub": "Cada punto de abajo ya está documentado en las páginas de modelos.",
+ "carry": [
+  [
+   "Una clave",
+   "Más de 300 modelos, un solo saldo",
+   "Para cambiar de modelo, modifica solo el campo <code>model</code>. Sin clave nueva ni nueva recarga."
+  ],
+  [
+   "Streaming",
+   "Activa stream en la petición",
+   "Define <code>stream</code> como <code>true</code> en la petición, escrito igual que antes."
+  ],
+  [
+   "Caché de prompts",
+   "Modelos Claude",
+   "Añade <code>cache_control</code> a un bloque de contenido, con caché de 5 minutos o de 1 hora."
+  ],
+  [
+   "Concurrencia",
+   "Sin límite en ningún modelo Claude",
+   "La concurrencia no está limitada en ningún modelo Claude, para todos los usuarios por defecto, lo que encaja con trabajos por lotes y ejecuciones paralelas de varios agentes."
+  ],
+  [
+   "Facturación",
+   "Cada petición desglosada, con cuotas",
+   "La consola muestra los tokens y el coste de cada petición, y puedes definir una cuota para cada clave de API."
+  ]
+ ],
+ "faq_h2": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Puedo migrar mi código de OpenRouter a AnyAIGC tal cual?",
+   "Si tu código llama al formato OpenAI (<code>/v1/chat/completions</code>), cambia la Base URL, usa tu clave de AnyAIGC y escribe el ID del modelo como se hace en AnyAIGC. El formato de las peticiones de mensajes y de streaming no cambia. En los proyectos que usan el Anthropic SDK o Claude Code, cambia la Base URL y la clave. Las llamadas a herramientas de la serie GPT-6 van por <code>/v1/responses</code>; la referencia son los ejemplos de cada página de modelo."
+  ],
+  [
+   "¿Puedo usar mi clave de OpenRouter en AnyAIGC?",
+   "No. Regístrate y recarga saldo en anyaigc.ai, crea tu propio token en la consola, copia la clave que empieza por <code>sk-</code> y ponla en tu código o en la variable de entorno <code>ANYAIGC_API_KEY</code>."
+  ],
+  [
+   "¿Tengo que cambiar el ID del modelo?",
+   "Sí. Quita el prefijo <code>vendor/</code>; por ejemplo, <code>openai/gpt-5.5</code> pasa a ser <code>gpt-5.5</code>. En los modelos Claude, sustituye además el punto de la versión por un guion; por ejemplo, <code>anthropic/claude-opus-5.5</code> pasa a ser <code>claude-opus-5-5</code>. Para los ID exactos, consulta la tabla de arriba, las páginas de modelos o el Catálogo de modelos."
+  ],
+  [
+   "¿Cómo cambio Claude Code de OpenRouter a AnyAIGC?",
+   "Define <code>ANTHROPIC_BASE_URL</code> como <code>https://anyaigc.ai</code> (sin <code>/v1</code>) y <code>ANTHROPIC_AUTH_TOKEN</code> como tu clave de AnyAIGC. También puedes ejecutar <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> para instalarlo y configurarlo en un solo paso."
+  ]
+ ],
+ "final_h2": "¿Listo para migrar?",
+ "final_p": "Regístrate, crea una clave y cambia una sola línea con la Base URL. Las cuentas nuevas reciben 5 millones de tokens gratis, para que pruebes antes de recargar.",
+ "related": [
+  [
+   "Todas las guías de modelos",
+   "/{lang}/models/"
+  ],
+  [
+   "API de Claude",
+   "/{lang}/models/claude"
+  ],
+  [
+   "API de GPT",
+   "/{lang}/models/gpt"
+  ],
+  [
+   "Catálogo de modelos",
+   "{pricing}"
+  ],
+  [
+   "Documentación de la API",
+   "{docs}"
+  ],
+  [
+   "Contacta con soporte",
+   "{support}"
+  ]
+ ],
+ "foot_links": [
+  [
+   "Inicio",
+   "{home}"
+  ],
+  [
+   "Guías de modelos",
+   "/{lang}/models/"
+  ],
+  [
+   "Política de privacidad",
+   "{privacy}"
+  ],
+  [
+   "Términos del servicio",
+   "{terms}"
+  ],
+  [
+   "Documentación de la API",
+   "{docs}"
+  ],
+  [
+   "Contacta con soporte",
+   "{support}"
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. OpenRouter y el resto de nombres de productos y modelos mencionados pertenecen a sus respectivos propietarios. AnyAIGC es un proveedor de API independiente y no está afiliado a ellos.",
+ "og": {
+  "kicker": "Guía de migración desde OpenRouter",
+  "title": [
+   "Alternativa a OpenRouter",
+   "Cambia la Base URL y el ID"
+  ],
+  "sub": "API compatible con OpenAI · formato Anthropic para Claude",
+  "tags": [
+   "Código antes y después",
+   "Equivalencia de ID",
+   "Facturas en la consola"
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "html_lang": "ja",
+ "title": "OpenRouter の代替：Base URL を変えて移行 | AnyAIGC",
+ "desc": "Base URL、キー、モデルIDを変えるだけで OpenRouter から AnyAIGC に移行できます。SDK と Claude Code の変更前後のコード、モデルIDの対応表、請求書の自己発行を説明します。",
+ "keywords": "OpenRouter 代替,OpenRouter 乗り換え,OpenRouter 移行,チーム向け OpenRouter 代替,OpenRouter Base URL,OpenAI互換API,OpenRouter 請求書,Claude API,AnyAIGC",
+ "og_alt": "AnyAIGC：Base URL とモデルIDを変えて OpenRouter から移行",
+ "brand_aria": "AnyAIGC",
+ "skip": "コンテンツへスキップ",
+ "nav_aria": "メインナビゲーション",
+ "nav": [
+  [
+   "モデルガイド",
+   "/{lang}/models/"
+  ],
+  [
+   "モデル一覧",
+   "{pricing}"
+  ],
+  [
+   "移行手順",
+   "#steps"
+  ],
+  [
+   "コード比較",
+   "#code"
+  ],
+  [
+   "モデルID",
+   "#models"
+  ],
+  [
+   "法人向け",
+   "#enterprise"
+  ],
+  [
+   "APIドキュメント",
+   "{docs}"
+  ]
+ ],
+ "login": "ログイン",
+ "get_key": "APIキーを取得",
+ "crumb_home": "ホーム",
+ "crumb_here": "OpenRouter からの移行",
+ "tags": [
+  "OpenAI互換API",
+  "Anthropic 形式（Claude）",
+  "300以上のモデルを1つのキーで",
+  "請求書をセルフサービスで発行"
+ ],
+ "h1": "OpenRouter の代替：Base URL とモデルIDを変えるだけで AnyAIGC に移行",
+ "lead": "AnyAIGC は OpenAI互換APIを提供しており、Claude モデルには Anthropic 形式の API もあります。OpenAI互換APIを呼び出しているプロジェクトなら、OpenRouter からの移行で変更するのは、通常、Base URL、キー、モデルIDの3つだけです。SDK とリクエストの構造はそのままです。",
+ "cta1": "APIキーを取得",
+ "cta2": "モデル一覧で料金を見る",
+ "hero_note": "料金は USD 表示で、最新の料金は<a href=\"{pricing}\">モデル一覧</a>で確認できます。このページの OpenRouter の記法は公式ドキュメントに基づいています（2026-12-04 確認）。",
+ "steps_h2": "変更するのは3か所",
+ "steps_sub": "メッセージの構造とストリーミングのコードは、そのまま使えます。",
+ "steps": [
+  [
+   "1",
+   "AnyAIGC の APIキーを作成する",
+   "<a href=\"{reg}\">anyaigc.ai</a> で登録してチャージし、コンソールでトークンを作成して、<code>sk-</code> で始まるキーをコピーします。1つのキーでプラットフォーム上の300以上のモデルを呼び出せて、残高はすべてのモデルで共通です。"
+  ],
+  [
+   "2",
+   "Base URL を変更する",
+   "OpenAI 形式：<code>https://openrouter.ai/api/v1</code> を <code>https://anyaigc.ai/v1</code> に置き換えます。Claude Code や Anthropic SDK など Anthropic 形式のクライアント：<code>https://openrouter.ai/api</code> を <code>https://anyaigc.ai</code> に置き換えます。<code>/v1</code> は付けません。"
+  ],
+  [
+   "3",
+   "モデルIDを変更する",
+   "<code>vendor/</code> のプレフィックスを外します。<code>openai/gpt-5.5</code> は <code>gpt-5.5</code> になります。Claude モデルでは、さらにバージョンのドットをハイフンに置き換えます。<code>anthropic/claude-sonnet-5.5</code> は <code>claude-sonnet-5-5</code> になります。"
+  ]
+ ],
+ "url_h2": "API 形式ごとのBase URL",
+ "url_sub": "どちらの形式も <code>Authorization: Bearer &lt;Key&gt;</code> で認証します。変更するのはキーだけで、AnyAIGC のキーに差し替えます。",
+ "url_head": [
+  "API 形式",
+  "利用先",
+  "OpenRouter",
+  "AnyAIGC"
+ ],
+ "url_rows": [
+  [
+   "OpenAI Chat Completions",
+   "OpenAI SDK、cURL、各ベンダーのチャットモデル",
+   "https://openrouter.ai/api/v1",
+   "https://anyaigc.ai/v1"
+  ],
+  [
+   "Anthropic Messages",
+   "Anthropic SDK、Claude Code（Claude モデル）",
+   "https://openrouter.ai/api",
+   "https://anyaigc.ai"
+  ]
+ ],
+ "compat": [
+  "チャットモデルは <code>/v1/chat/completions</code> を使うので、OpenAI SDK がそのまま使えます。Gemini もこの OpenAI互換エンドポイントを利用できます。",
+  "Claude モデルは <code>/v1/messages</code>（Anthropic 形式）を使います。Anthropic SDK の <code>base_url</code> を <code>https://anyaigc.ai</code> に設定してください。<code>/v1</code> は付けません。",
+  "Chat Completions では、GPT-6 シリーズのツール呼び出しに制限があります。ツール呼び出しには <code>/v1/responses</code> を使ってください。gpt-5.5-pro は Responses API のみに対応しています。"
+ ],
+ "code_h2": "変更前後のコード",
+ "code_sub": "ハイライトされた部分が変更箇所です。キーは常に環境変数から読み込みます。サンプルは課金される実リクエストとしては実行していないため、最終的には各モデルページと<a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">APIドキュメント</a>で確認してください。",
+ "before": "変更前 · OpenRouter",
+ "after": "変更後 · AnyAIGC",
+ "copy": "コピー",
+ "copied": "コピーしました",
+ "hello": "こんにちは",
+ "cc_key": "<あなたの OpenRouter キー>",
+ "cases": [
+  {
+   "id": "openai-py",
+   "title": "OpenAI SDK · Python"
+  },
+  {
+   "id": "curl",
+   "title": "cURL"
+  },
+  {
+   "id": "anthropic-py",
+   "title": "Anthropic SDK · Python（Claude モデル）"
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code · ~/.claude/settings.json",
+   "tip": "設定ファイルを手で編集したくない場合は、1行でインストールできます：<code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code>（Windows PowerShell：<code>irm https://www.anyaigc.ai/install.ps1 | iex</code>）。"
+  }
+ ],
+ "models_h2": "モデルIDの対応表：OpenRouter → AnyAIGC",
+ "models_sub": "AnyAIGC のモデルIDにはベンダーのプレフィックスがありません。OpenRouter 列は公開モデルリスト（2026-12-04 確認）、AnyAIGC 列はモデル一覧に基づいています。モデルページがあるモデルIDは、そのページにリンクしています。新しいモデルや提供終了のモデルは、モデル一覧の表示に従います。",
+ "models_head": [
+  "OpenRouter のモデルID",
+  "AnyAIGC のモデルID"
+ ],
+ "models_more": "300以上のモデルと最新の料金を見る",
+ "carry_h2": "移行後すぐに使えるもの",
+ "carry_sub": "以下の項目は、いずれも各モデルページで説明されています。",
+ "carry": [
+  [
+   "1つのキー",
+   "300以上のモデル、1つの残高",
+   "モデルを切り替えるときは、<code>model</code> フィールドだけを変更します。新しいキーも、追加のチャージも不要です。"
+  ],
+  [
+   "ストリーミング",
+   "リクエストで stream を指定",
+   "リクエストで <code>stream</code> を <code>true</code> に設定します。書き方はこれまでと同じです。"
+  ],
+  [
+   "プロンプトキャッシュ",
+   "Claude モデル",
+   "コンテンツブロックに <code>cache_control</code> を追加すると、5分または1時間のキャッシュが使えます。"
+  ],
+  [
+   "同時実行数",
+   "どの Claude モデルも上限なし",
+   "どの Claude モデルでも同時実行数に上限はなく、すべてのユーザーがデフォルトで利用できます。バッチ処理や、複数エージェントの並列実行に向いています。"
+  ],
+  [
+   "課金",
+   "リクエストごとの明細とクォータ",
+   "コンソールでリクエストごとのトークン数と料金を確認でき、APIキーごとにクォータを設定できます。"
+  ]
+ ],
+ "faq_h2": "よくある質問",
+ "faq": [
+  [
+   "OpenRouter のコードをそのまま AnyAIGC に移せますか？",
+   "OpenAI 形式（<code>/v1/chat/completions</code>）を呼び出しているコードは、Base URL を変更し、AnyAIGC のキーを使い、モデルIDを AnyAIGC の書き方に直せば動きます。メッセージとストリーミングのリクエスト形式は変わりません。Anthropic SDK や Claude Code を使うプロジェクトは、Base URL とキーを変更してください。GPT-6 シリーズのツール呼び出しは <code>/v1/responses</code> を使います。詳しくは各モデルページのサンプルを参照してください。"
+  ],
+  [
+   "OpenRouter のキーを AnyAIGC で使えますか？",
+   "いいえ、使えません。anyaigc.ai で登録してチャージし、コンソールでご自身のトークンを作成して、<code>sk-</code> で始まるキーをコピーしてください。そのキーをコードに設定するか、<code>ANYAIGC_API_KEY</code> 環境変数に入れて使います。"
+  ],
+  [
+   "モデルIDは変更する必要がありますか？",
+   "はい。<code>vendor/</code> のプレフィックスを外します。たとえば <code>openai/gpt-5.5</code> は <code>gpt-5.5</code> になります。Claude モデルでは、さらにバージョンのドットをハイフンに置き換えます。たとえば <code>anthropic/claude-opus-5.5</code> は <code>claude-opus-5-5</code> になります。正確なモデルIDは、上の表、各モデルページ、またはモデル一覧で確認してください。"
+  ],
+  [
+   "Claude Code を OpenRouter から AnyAIGC に切り替えるには？",
+   "<code>ANTHROPIC_BASE_URL</code> を <code>https://anyaigc.ai</code>（<code>/v1</code> なし）に、<code>ANTHROPIC_AUTH_TOKEN</code> を AnyAIGC のキーに設定します。<code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> を実行すれば、インストールと設定を一度に済ませることもできます。"
+  ]
+ ],
+ "final_h2": "移行の準備はできましたか？",
+ "final_p": "登録してキーを作成し、Base URL の1行を変更するだけです。新規アカウントには500万トークンを無料で提供するので、チャージ前にテストできます。",
+ "related": [
+  [
+   "すべてのモデルガイド",
+   "/{lang}/models/"
+  ],
+  [
+   "Claude API",
+   "/{lang}/models/claude"
+  ],
+  [
+   "GPT API",
+   "/{lang}/models/gpt"
+  ],
+  [
+   "モデル一覧",
+   "{pricing}"
+  ],
+  [
+   "APIドキュメント",
+   "{docs}"
+  ],
+  [
+   "サポートに問い合わせる",
+   "{support}"
+  ]
+ ],
+ "foot_links": [
+  [
+   "ホーム",
+   "{home}"
+  ],
+  [
+   "モデルガイド",
+   "/{lang}/models/"
+  ],
+  [
+   "プライバシーポリシー",
+   "{privacy}"
+  ],
+  [
+   "利用規約",
+   "{terms}"
+  ],
+  [
+   "APIドキュメント",
+   "{docs}"
+  ],
+  [
+   "サポートに問い合わせる",
+   "{support}"
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. OpenRouter をはじめ、ここに記載された製品名・モデル名はそれぞれの所有者に帰属します。AnyAIGC は独立した API プロバイダーであり、それらとは提携していません。",
+ "og": {
+  "kicker": "OpenRouter 移行ガイド",
+  "title": [
+   "OpenRouter の代替",
+   "URLとモデルIDだけ変更"
+  ],
+  "sub": "OpenAI互換API · Claude向けAnthropic形式",
+  "tags": [
+   "変更前後のコード",
+   "モデルIDの対応表",
+   "請求書をセルフ発行"
+  ]
+ }
+}

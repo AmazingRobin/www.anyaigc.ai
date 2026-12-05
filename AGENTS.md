@@ -28,6 +28,8 @@ assets/og/<slug>-zh.png       分享图 1200×630，中英各一张
 sitemap.xml / robots.txt / _headers
 scripts/preview.py        本地预览（模拟 Cloudflare clean URL）
 scripts/check_topics.py   专题页自检
+<lang>/switch/openrouter.html   「从 OpenRouter 迁移」指南页（zh en ja ko es de 各一页）。由 scripts/switch_pages.py 生成，不要手改；文案在 scripts/switch_copy/<lang>.json，样式 assets/models/switch.css，脚本 assets/models/switch.js
+scripts/check_guides.py   迁移页自检（复用 check_topics.py 的函数，不改它）
 ```
 
 同一厂商的系列模型共用一套样式和脚本：Claude 用 `assets/models/claude.css`、`claude.js`（总览页另加 `claude-hub.css`）；GPT 用 `assets/models/gpt.css`、`gpt.js`（OpenAI 深色风格，总览页 `/models/gpt` 也用它）。GPT 分享图用 `python scripts/og_gpt.py` 生成。GPT-6 系列在 Chat Completions 上的工具调用有限制，代码示例里工具调用一律走 `/v1/responses`；gpt-5.5-pro 只支持 Responses API。Jev（TypeSafe）系列共用 `assets/models/jev.css`、`jev.js`，分享图用 `python scripts/og_jev.py` 生成；Jev 走 `POST /v1/systemone`，不是 OpenAI 兼容接口。系列页面底部有「同系列模型」列表（`section#family`，放在 FAQ 前），新增或下线一个系列模型时，要同步更新该系列所有页面的列表、专题首页对应分类、sitemap。旧版模型（官方标为 Legacy）首屏加 `.o-notice` 提示并链接到替代型号，FAQ 加一条「停用了吗」。
@@ -294,6 +296,18 @@ python scripts/check_topics.py          # 12 自检，必须 0 错误
 - 价格表、FAQ、代码都直接写在 HTML 里，不依赖 JS 渲染
 - 可见的面包屑导航，和 BreadcrumbList 对应
 - 内部链接：专题页 ↔ 专题首页 ↔ 站点首页互相链接，语言切换用 `hreflang` 属性
+
+## 迁移指南页（/<lang>/switch/<来源>）
+
+和模型专题页是两种页面：不卖某个型号，只回答「从 X 换到 AnyAIGC 要改什么」。目前只有 OpenRouter 一页，用户 2026-12-05 确认中文页并要求做多语言。页脚入口已加进六种语言的站点首页（`scripts/home_copy/<lang>.json` 的 `foot.links` 第 2 项，链接写在 `scripts/home_page.py` 的 `foot_urls`）。
+
+- 生成：`PYTHONIOENCODING=utf-8 python scripts/switch_pages.py`（生成所有已有文案的语言，同时重写 sitemap.xml 里这个页面的条目）。检查：`python scripts/check_guides.py`。分享图：`python scripts/og_switch.py`（文案取自各语言 json 的 `og` 键，字体用系统字体）。
+- 文案：`zh.json` 是用户确认的中文原稿；`en.json` 是 ja ko es de 的翻译源；`std.json` 是非中文页的企业接入、支付方式、信任与保障和 5 条固定 FAQ，由 `python scripts/switch_std.py` 从已复核的 claude 专题页原样取出（`--check` 核对是否同步）。改了 claude 页的这些文案，要重新运行 `switch_std.py` 再生成。
+- 新语言翻译：简报 `scripts/i18n/briefs/switch.md`，工作流 `scripts/i18n/workflows/switch-i18n.js`（译者、复核人是不同代理），自检 `python scripts/i18n/check_switch_copy.py <lang>`（ERROR 必须为 0）。改了 `en.json` 就要重新翻译对应的值。
+- 口径：中文页写增值税发票、对公转账、合同；非中文页只写自助开票，企业接入只有 2 张卡片。「国内网络通常无需额外代理」只有中文页有。
+- 内容原则：只写模型页里已有出处的能力；不写令牌分组和倍率、`:floor`/`:nitro`、`provider.sort`、`models` 备选、自动换线路重试、Batch、BYOK、与 OpenRouter 的手续费对比，也不写「我们没有」。OpenRouter 的写法取自它的官方文档，文中标注核对日期。出处清单见 `scripts/switch_pages.py` 文件头。
+- 加新的迁移来源（例如 LiteLLM）：在 `switch_pages.py` 里把 `SOURCE` 改成按来源循环，每个来源一套 `switch_copy/<来源>/<lang>.json`；现在的文件名写死了 `openrouter`，加第二个来源前先改这里。
+- 已知限制：型号对照表里没有专题页的型号只显示模型名不带链接；代码示例没有对真实接口发过请求。
 
 ## 常见坑
 

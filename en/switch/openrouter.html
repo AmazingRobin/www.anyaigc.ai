@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en" class="no-js" data-scrollbar="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OpenRouter Alternative: Change the Base URL to Migrate | AnyAIGC</title>
+<meta name="description" content="Move from OpenRouter to AnyAIGC by changing the Base URL, key and model ID. Before and after code for SDKs and Claude Code, a model ID table, and invoices.">
+<meta name="keywords" content="OpenRouter alternative,OpenRouter replacement,OpenRouter migration,OpenRouter alternative for teams,OpenRouter Base URL,OpenAI compatible API,OpenRouter invoice,Claude API,AnyAIGC">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0f0b0a">
+<link rel="canonical" href="https://www.anyaigc.ai/en/switch/openrouter">
+<link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/switch/openrouter">
+<link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/switch/openrouter">
+<link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/switch/openrouter">
+<link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/switch/openrouter">
+<link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/switch/openrouter">
+<link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter">
+<link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AnyAIGC">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.anyaigc.ai/en/switch/openrouter">
+<meta property="og:title" content="OpenRouter Alternative: Change the Base URL to Migrate | AnyAIGC">
+<meta property="og:description" content="Move from OpenRouter to AnyAIGC by changing the Base URL, key and model ID. Before and after code for SDKs and Claude Code, a model ID table, and invoices.">
+<meta property="og:image" content="https://www.anyaigc.ai/assets/og/switch-openrouter-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AnyAIGC: migrate from OpenRouter by changing the Base URL and model ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenRouter Alternative: Change the Base URL to Migrate | AnyAIGC">
+<meta name="twitter:description" content="Move from OpenRouter to AnyAIGC by changing the Base URL, key and model ID. Before and after code for SDKs and Claude Code, a model ID table, and invoices.">
+<meta name="twitter:image" content="https://www.anyaigc.ai/assets/og/switch-openrouter-en.png">
+<link rel="stylesheet" href="/assets/models/scrollbar.css?v=20261125">
+<link rel="stylesheet" href="/assets/models/lang-menu.css?v=20261123c">
+<link rel="stylesheet" href="/assets/models/switch.css?v=20261205">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.anyaigc.ai/#org",
+      "name": "AnyAIGC",
+      "url": "https://www.anyaigc.ai/",
+      "logo": "https://www.anyaigc.ai/assets/home/logo-512.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.anyaigc.ai/#website",
+      "url": "https://www.anyaigc.ai/",
+      "name": "AnyAIGC",
+      "publisher": {
+        "@id": "https://www.anyaigc.ai/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.anyaigc.ai/en/switch/openrouter#webpage",
+      "url": "https://www.anyaigc.ai/en/switch/openrouter",
+      "name": "OpenRouter Alternative: Change the Base URL to Migrate | AnyAIGC",
+      "description": "Move from OpenRouter to AnyAIGC by changing the Base URL, key and model ID. Before and after code for SDKs and Claude Code, a model ID table, and invoices.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.anyaigc.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.anyaigc.ai/en/switch/openrouter#breadcrumb"
+      },
+      "dateModified": "2026-12-05"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.anyaigc.ai/en/switch/openrouter#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.anyaigc.ai/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "OpenRouter migration",
+          "item": "https://www.anyaigc.ai/en/switch/openrouter"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.anyaigc.ai/en/switch/openrouter#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I move my OpenRouter code to AnyAIGC as is?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For code that calls the OpenAI format (/v1/chat/completions), change the Base URL, use your AnyAIGC key and write the model ID the AnyAIGC way. The message and streaming request format does not change. For projects that use the Anthropic SDK or Claude Code, change the Base URL and the key. Tool calls for the GPT-6 series go through /v1/responses; the examples on each model page are the reference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use my OpenRouter key on AnyAIGC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Sign up and top up at anyaigc.ai, create your own token in the console, copy the key that starts with sk-, and put it in your code or in the ANYAIGC_API_KEY environment variable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to change the model ID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Drop the vendor/ prefix, for example openai/gpt-5.5 becomes gpt-5.5. For Claude models, also replace the dot in the version with a hyphen, for example anthropic/claude-opus-5.5 becomes claude-opus-5-5. For exact IDs, see the table above, the model pages or the Model Catalog."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I switch Claude Code from OpenRouter to AnyAIGC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set ANTHROPIC_BASE_URL to https://anyaigc.ai (without /v1) and ANTHROPIC_AUTH_TOKEN to your AnyAIGC key. You can also run curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude to install and configure it in one step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get an invoice from AnyAIGC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can issue invoices yourself in the console, for the amount you actually topped up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which payment methods are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can top up with WeChat Pay, Alipay, USDT or a credit card. Your balance is in USD and works across every model on the platform. Invoices can be issued in the console for the amount you topped up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there free trial credit for new users?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. New accounts get 5 million tokens of trial credit, so you can test before deciding to top up. Top-ups start at $1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund on my balance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Unused balance can be refunded with no fee. Contact support to start a refund."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these the real models? Is my data safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Requests go to official model channels, never cheaper or reverse-engineered substitutes. Unless the law requires it, we do not persistently store your prompts or outputs or use them for training, and the console shows tokens and cost for every request."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="sw-skip" href="#main">Skip to content</a>
+<header class="sw-nav">
+  <div class="sw-wrap sw-nav-in">
+    <a class="sw-brand" href="/en/" aria-label="AnyAIGC"><img src="/assets/home/logo.webp?v=20261123d" width="102" height="42" alt="AnyAIGC"></a>
+    <nav aria-label="Main navigation"><ul class="sw-links"><li><a href="/en/models/">Model Guides</a></li><li><a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">Model Catalog</a></li><li><a href="#steps">Migration steps</a></li><li class=sw-hide-md><a href="#code">Code comparison</a></li><li class=sw-hide-md><a href="#models">Model IDs</a></li><li><a href="#enterprise">For teams</a></li><li class=sw-hide-md><a href="https://docs.anyaigc.ai" target="_blank" rel="noopener">API Docs</a></li></ul></nav>
+    <ul class="sw-right">
+      <li><details class="lang-menu"><summary aria-label="Language: English">EN</summary><ul class="lang-menu-list"><li><a href="/zh/switch/openrouter" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a href="/ja/switch/openrouter" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/switch/openrouter" hreflang="ko" lang="ko">한국어</a></li><li><a href="/es/switch/openrouter" hreflang="es" lang="es">Español</a></li><li><a href="/de/switch/openrouter" hreflang="de" lang="de">Deutsch</a></li></ul></details></li>
+      <li><a class="sw-login" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">Log in</a></li>
+      <li><a class="sw-btn sw-btn-fill" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">Get API key</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<section class="sw-hero" aria-labelledby="h1">
+  <div class="sw-wrap">
+    <ol class="sw-crumb"><li><a href="/en/">Home</a></li><li aria-current="page">OpenRouter migration</li></ol>
+    <ul class="sw-tags"><li>OpenAI-compatible API</li><li>Anthropic format (Claude)</li><li>300+ models, one key</li><li>Self-service invoices</li></ul>
+    <h1 id="h1">OpenRouter Alternative: Switch to AnyAIGC by Changing the Base URL and Model ID</h1>
+    <p class="sw-lead">AnyAIGC offers an OpenAI-compatible API, and Claude models also have an Anthropic-format API. If your project calls an OpenAI-compatible API, moving from OpenRouter usually means changing the Base URL, the key and the model ID. Your SDK and request structure stay the same.</p>
+    <div class="sw-cta"><a class="sw-btn sw-btn-fill" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">Get API key</a><a class="sw-btn sw-btn-line" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">See prices in the Model Catalog</a></div>
+    <p class="sw-note">Prices are in USD; live prices are in the <a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">Model Catalog</a>. The OpenRouter syntax on this page comes from its official documentation (checked 2026-12-04).</p>
+  </div>
+</section>
+<section class="sw-sec" id="steps" aria-labelledby="steps-title">
+  <div class="sw-wrap">
+    <h2 id="steps-title">Three things to change</h2>
+    <p class="sw-sub">Your message structure and streaming code stay as they are.</p>
+    <ol class="sw-cards" style="list-style:none;padding:0;margin:0"><li class="sw-card"><span class="no">1</span><h3>Create an AnyAIGC API key</h3><p>Sign up and top up at <a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">anyaigc.ai</a>, create a token in the console and copy the key that starts with <code>sk-</code>. One key calls 300+ models on the platform, and the balance works across all of them.</p></li><li class="sw-card"><span class="no">2</span><h3>Change the Base URL</h3><p>OpenAI format: replace <code>https://openrouter.ai/api/v1</code> with <code>https://anyaigc.ai/v1</code>. Anthropic-format clients such as Claude Code and the Anthropic SDK: replace <code>https://openrouter.ai/api</code> with <code>https://anyaigc.ai</code>, without <code>/v1</code>.</p></li><li class="sw-card"><span class="no">3</span><h3>Change the model ID</h3><p>Drop the <code>vendor/</code> prefix: <code>openai/gpt-5.5</code> becomes <code>gpt-5.5</code>. For Claude models, also replace the dot in the version with a hyphen: <code>anthropic/claude-sonnet-5.5</code> becomes <code>claude-sonnet-5-5</code>.</p></li></ol>
+  </div>
+</section>
+<section class="sw-sec alt" id="base-url" aria-labelledby="url-title">
+  <div class="sw-wrap">
+    <h2 id="url-title">Base URL for each API format</h2>
+    <p class="sw-sub">Both formats authenticate with <code>Authorization: Bearer &lt;Key&gt;</code>. Only the key changes to your AnyAIGC key.</p>
+    <div class="sw-table"><table><thead><tr><th scope="col">API format</th><th scope="col">Used by</th><th scope="col">OpenRouter</th><th scope="col">AnyAIGC</th></tr></thead><tbody><tr><td>OpenAI Chat Completions</td><td>OpenAI SDK, cURL, chat models from every vendor</td><td class="old"><code>https://openrouter.ai/api/v1</code></td><td class="new"><code>https://anyaigc.ai/v1</code></td></tr><tr><td>Anthropic Messages</td><td>Anthropic SDK, Claude Code (Claude models)</td><td class="old"><code>https://openrouter.ai/api</code></td><td class="new"><code>https://anyaigc.ai</code></td></tr></tbody></table></div>
+    <ul class="sw-tip" style="padding-left:20px;margin-top:18px"><li>Chat models use <code>/v1/chat/completions</code>, so the OpenAI SDK works as is. Gemini can also use this OpenAI-compatible endpoint.</li><li>Claude models use <code>/v1/messages</code> (Anthropic format). Set the Anthropic SDK <code>base_url</code> to <code>https://anyaigc.ai</code>, without <code>/v1</code>.</li><li>On Chat Completions, tool calling for the GPT-6 series is limited. Use <code>/v1/responses</code> for tool calls. gpt-5.5-pro supports only the Responses API.</li></ul>
+  </div>
+</section>
+<section class="sw-sec" id="code" aria-labelledby="code-title">
+  <div class="sw-wrap">
+    <h2 id="code-title">Code before and after</h2>
+    <p class="sw-sub">Highlighted parts are what you change. Keys are always read from environment variables. The examples were not run as live billed requests, so check each model page and the <a href="https://docs.anyaigc.ai" target="_blank" rel="noopener">API docs</a> for the final word.</p>
+    <div class="sw-case">
+      <h3>OpenAI SDK · Python</h3>
+      <div class="sw-diff">
+        <figure class="sw-code before"><figcaption><b>Before · OpenRouter</b><button class="sw-copy" type="button" aria-controls="code-openai-py-before" data-done="Copied">Copy</button></figcaption><pre id="code-openai-py-before"><code>import os
+from openai import OpenAI
+
+client = OpenAI(
+    base_url="<mark>https://openrouter.ai/api/v1</mark>",
+    api_key=os.environ["<mark>OPENROUTER_API_KEY</mark>"],
+)
+resp = client.chat.completions.create(
+    model="<mark>openai/gpt-5.5</mark>",
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(resp.choices[0].message.content)</code></pre></figure>
+        <figure class="sw-code"><figcaption><b>After · AnyAIGC</b><button class="sw-copy" type="button" aria-controls="code-openai-py-after" data-done="Copied">Copy</button></figcaption><pre id="code-openai-py-after"><code>import os
+from openai import OpenAI
+
+client = OpenAI(
+    base_url="<mark>https://anyaigc.ai/v1</mark>",
+    api_key=os.environ["<mark>ANYAIGC_API_KEY</mark>"],
+)
+resp = client.chat.completions.create(
+    model="<mark>gpt-5.5</mark>",
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(resp.choices[0].message.content)</code></pre></figure>
+      </div>
+      
+    </div>
+    <div class="sw-case">
+      <h3>cURL</h3>
+      <div class="sw-diff">
+        <figure class="sw-code before"><figcaption><b>Before · OpenRouter</b><button class="sw-copy" type="button" aria-controls="code-curl-before" data-done="Copied">Copy</button></figcaption><pre id="code-curl-before"><code>curl <mark>https://openrouter.ai/api/v1</mark>/chat/completions \
+  -H "Authorization: Bearer $<mark>OPENROUTER_API_KEY</mark>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "<mark>deepseek/deepseek-v4-pro</mark>",
+    "messages": [{"role": "user", "content": "Hello"}]
+  }'</code></pre></figure>
+        <figure class="sw-code"><figcaption><b>After · AnyAIGC</b><button class="sw-copy" type="button" aria-controls="code-curl-after" data-done="Copied">Copy</button></figcaption><pre id="code-curl-after"><code>curl <mark>https://anyaigc.ai/v1</mark>/chat/completions \
+  -H "Authorization: Bearer $<mark>ANYAIGC_API_KEY</mark>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "<mark>deepseek-v4-pro</mark>",
+    "messages": [{"role": "user", "content": "Hello"}]
+  }'</code></pre></figure>
+      </div>
+      
+    </div>
+    <div class="sw-case">
+      <h3>Anthropic SDK · Python (Claude models)</h3>
+      <div class="sw-diff">
+        <figure class="sw-code before"><figcaption><b>Before · OpenRouter</b><button class="sw-copy" type="button" aria-controls="code-anthropic-py-before" data-done="Copied">Copy</button></figcaption><pre id="code-anthropic-py-before"><code>import os, anthropic
+
+client = anthropic.Anthropic(
+    base_url="<mark>https://openrouter.ai/api</mark>",
+    api_key=os.environ["<mark>OPENROUTER_API_KEY</mark>"],
+)
+message = client.messages.create(
+    model="<mark>anthropic/claude-sonnet-5.5</mark>",
+    max_tokens=1024,
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(message.content[0].text)</code></pre></figure>
+        <figure class="sw-code"><figcaption><b>After · AnyAIGC</b><button class="sw-copy" type="button" aria-controls="code-anthropic-py-after" data-done="Copied">Copy</button></figcaption><pre id="code-anthropic-py-after"><code>import os, anthropic
+
+client = anthropic.Anthropic(
+    base_url="<mark>https://anyaigc.ai</mark>",
+    api_key=os.environ["<mark>ANYAIGC_API_KEY</mark>"],
+)
+message = client.messages.create(
+    model="<mark>claude-sonnet-5-5</mark>",
+    max_tokens=1024,
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(message.content[0].text)</code></pre></figure>
+      </div>
+      
+    </div>
+    <div class="sw-case">
+      <h3>Claude Code · ~/.claude/settings.json</h3>
+      <div class="sw-diff">
+        <figure class="sw-code before"><figcaption><b>Before · OpenRouter</b><button class="sw-copy" type="button" aria-controls="code-claude-code-before" data-done="Copied">Copy</button></figcaption><pre id="code-claude-code-before"><code>{
+  "env": {
+    "ANTHROPIC_BASE_URL": "<mark>https://openrouter.ai/api</mark>",
+    "ANTHROPIC_AUTH_TOKEN": "<mark>&lt;your OpenRouter key&gt;</mark>",
+    "ANTHROPIC_API_KEY": ""
+  }
+}</code></pre></figure>
+        <figure class="sw-code"><figcaption><b>After · AnyAIGC</b><button class="sw-copy" type="button" aria-controls="code-claude-code-after" data-done="Copied">Copy</button></figcaption><pre id="code-claude-code-after"><code>{
+  "env": {
+    "ANTHROPIC_BASE_URL": "<mark>https://anyaigc.ai</mark>",
+    "ANTHROPIC_AUTH_TOKEN": "<mark>sk-your-api-key</mark>",
+    "ANTHROPIC_MODEL": "claude-opus-5-5"
+  }
+}</code></pre></figure>
+      </div>
+      <p class="sw-tip">To skip editing the config by hand, install in one line: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> (Windows PowerShell: <code>irm https://www.anyaigc.ai/install.ps1 | iex</code>).</p>
+    </div>
+  </div>
+</section>
+<section class="sw-sec alt" id="models" aria-labelledby="models-title">
+  <div class="sw-wrap">
+    <h2 id="models-title">Model ID mapping: OpenRouter → AnyAIGC</h2>
+    <p class="sw-sub">AnyAIGC model IDs have no vendor prefix. The OpenRouter column comes from its public model list (checked 2026-12-04) and the AnyAIGC column from the Model Catalog. IDs with a model page link to it. New and retired models follow the Model Catalog.</p>
+    <div class="sw-table"><table><thead><tr><th scope="col">OpenRouter model ID</th><th scope="col">AnyAIGC model ID</th></tr></thead><tbody><tr><td class="old"><code>anthropic/claude-opus-5.5</code></td><td class="new"><a href="/en/models/claude-opus-5-5"><code>claude-opus-5-5</code></a></td></tr><tr><td class="old"><code>anthropic/claude-sonnet-5.5</code></td><td class="new"><a href="/en/models/claude-sonnet-5-5"><code>claude-sonnet-5-5</code></a></td></tr><tr><td class="old"><code>anthropic/claude-haiku-5.5</code></td><td class="new"><a href="/en/models/claude-haiku-5-5"><code>claude-haiku-5-5</code></a></td></tr><tr><td class="old"><code>anthropic/claude-fable-5.2</code></td><td class="new"><a href="/en/models/claude-fable-5-2"><code>claude-fable-5-2</code></a></td></tr><tr><td class="old"><code>anthropic/claude-opus-4.8</code></td><td class="new"><a href="/en/models/claude-opus-4-8"><code>claude-opus-4-8</code></a></td></tr><tr><td class="old"><code>anthropic/claude-sonnet-4.6</code></td><td class="new"><code>claude-sonnet-4-6</code></td></tr><tr><td class="old"><code>openai/gpt-6.2-astra</code></td><td class="new"><a href="/en/models/gpt-6.2-astra"><code>gpt-6.2-astra</code></a></td></tr><tr><td class="old"><code>openai/gpt-6.2-sol</code></td><td class="new"><a href="/en/models/gpt-6.2-sol"><code>gpt-6.2-sol</code></a></td></tr><tr><td class="old"><code>openai/gpt-5.5</code></td><td class="new"><a href="/en/models/gpt-5.5"><code>gpt-5.5</code></a></td></tr><tr><td class="old"><code>openai/gpt-5.4-mini</code></td><td class="new"><code>gpt-5.4-mini</code></td></tr><tr><td class="old"><code>openai/gpt-4o-mini</code></td><td class="new"><code>gpt-4o-mini</code></td></tr><tr><td class="old"><code>google/gemini-3.1-pro-preview</code></td><td class="new"><a href="/en/models/gemini-3.1-pro-preview"><code>gemini-3.1-pro-preview</code></a></td></tr><tr><td class="old"><code>google/gemini-3.5-flash-lite</code></td><td class="new"><code>gemini-3.5-flash-lite</code></td></tr><tr><td class="old"><code>deepseek/deepseek-v4.1-flash</code></td><td class="new"><a href="/en/models/deepseek-v4.1-flash"><code>deepseek-v4.1-flash</code></a></td></tr><tr><td class="old"><code>deepseek/deepseek-v4-pro</code></td><td class="new"><a href="/en/models/deepseek-v4-pro"><code>deepseek-v4-pro</code></a></td></tr><tr><td class="old"><code>x-ai/grok-4.7</code></td><td class="new"><a href="/en/models/grok-4.7"><code>grok-4.7</code></a></td></tr><tr><td class="old"><code>moonshotai/kimi-k3</code></td><td class="new"><a href="/en/models/kimi-k3"><code>kimi-k3</code></a></td></tr><tr><td class="old"><code>z-ai/glm-5.3</code></td><td class="new"><a href="/en/models/glm-5.3"><code>glm-5.3</code></a></td></tr><tr><td class="old"><code>qwen/qwen3.8-flash</code></td><td class="new"><a href="/en/models/qwen3.8-flash"><code>qwen3.8-flash</code></a></td></tr></tbody></table></div>
+    <p class="sw-tip"><a href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">See 300+ models and live prices →</a></p>
+  </div>
+</section>
+<section class="sw-sec" id="features" aria-labelledby="carry-title">
+  <div class="sw-wrap">
+    <h2 id="carry-title">What you can use right after migrating</h2>
+    <p class="sw-sub">Each item below is already documented on the model pages.</p>
+    <ul class="sw-cards"><li class="sw-card"><strong>One key</strong><h3>300+ models, one balance</h3><p>To switch models, change only the <code>model</code> field. No new key and no new top-up.</p></li><li class="sw-card"><strong>Streaming</strong><h3>Set stream in the request</h3><p>Set <code>stream</code> to <code>true</code> in the request, written the same way as before.</p></li><li class="sw-card"><strong>Prompt caching</strong><h3>Claude models</h3><p>Add <code>cache_control</code> to a content block, with a 5-minute or 1-hour cache.</p></li><li class="sw-card"><strong>Concurrency</strong><h3>No limit on any Claude model</h3><p>Concurrency is not limited for any Claude model, for every user by default, which suits batch jobs and parallel multi-agent runs.</p></li><li class="sw-card"><strong>Billing</strong><h3>Every request itemized, with quotas</h3><p>The console shows tokens and cost for every request, and you can set a quota on each API key.</p></li></ul>
+  </div>
+</section>
+<section class="sw-sec alt" id="enterprise" aria-labelledby="ent-title">
+  <div class="sw-wrap">
+    <h2 id="ent-title">AnyAIGC API for teams and enterprises</h2>
+    <p class="sw-sub">Top up, issue invoices yourself, and work with a dedicated support and technical contact.</p>
+    <ul class="sw-cards two"><li class="sw-card"><strong>Invoices</strong><h3>Issue them yourself</h3><p>Issue an invoice in the console for the amount you actually topped up, whenever you need one.</p></li><li class="sw-card"><strong>Dedicated support</strong><h3>Account and technical contacts</h3><p>Work with a dedicated support contact and technical engineer for onboarding, migration and troubleshooting.</p></li></ul>
+      <div class="pay-row sw-reveal" role="group" aria-label="Payment methods"><span class="pay-label">Payment methods</span><ul class="pay-list"><li>WeChat Pay</li><li>Alipay</li><li>USDT</li><li>Credit card</li></ul></div>
+    <div class="sw-ent-cta"><a class="sw-btn sw-btn-fill" href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">Talk to sales</a><a class="sw-btn sw-btn-line" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">Start with a free account</a></div>
+  </div>
+</section>
+<section class="sw-sec" id="trust" aria-labelledby="trust-title">
+  <div class="sw-wrap">
+    <h2 id="trust-title">Why teams trust AnyAIGC</h2>
+    <p class="sw-sub">Trial credit, top-ups, refunds, data handling and billing, spelled out up front.</p>
+    <ul class="trust-list"><li><h3>5M free tokens to start</h3><p>New accounts get trial credit, so you can test before you top up.</p></li><li><h3>Top up from $1, refundable</h3><p>Top up from $1. Unused balance can be refunded with no fee.</p></li><li><h3>Official channels, real models</h3><p>Requests go to official model channels, never cheaper or reverse-engineered substitutes.</p></li><li><h3>No retention, no training</h3><p>Unless the law requires it, your prompts and outputs are not persistently stored or used for training. See the <a href="/en/privacy">privacy policy</a>.</p></li><li><h3>Transparent billing, spend caps</h3><p>See tokens and cost for every request in the console, and set a quota on each API key.</p></li><li><h3>24/7 support</h3><p><a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">Contact support</a> any time about integration, billing or incidents.</p></li></ul>
+    <div class="sw-ent-cta"><a class="sw-btn sw-btn-fill" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">Sign up for 5M free tokens</a></div>
+  </div>
+</section>
+<section class="sw-sec alt sw-faq" id="faq" aria-labelledby="faq-title">
+  <div class="sw-wrap">
+    <h2 id="faq-title">FAQ</h2>
+<details><summary><h3>Can I move my OpenRouter code to AnyAIGC as is?</h3></summary><div class="sw-ans"><p>For code that calls the OpenAI format (<code>/v1/chat/completions</code>), change the Base URL, use your AnyAIGC key and write the model ID the AnyAIGC way. The message and streaming request format does not change. For projects that use the Anthropic SDK or Claude Code, change the Base URL and the key. Tool calls for the GPT-6 series go through <code>/v1/responses</code>; the examples on each model page are the reference.</p></div></details>
+<details><summary><h3>Can I use my OpenRouter key on AnyAIGC?</h3></summary><div class="sw-ans"><p>No. Sign up and top up at anyaigc.ai, create your own token in the console, copy the key that starts with <code>sk-</code>, and put it in your code or in the <code>ANYAIGC_API_KEY</code> environment variable.</p></div></details>
+<details><summary><h3>Do I have to change the model ID?</h3></summary><div class="sw-ans"><p>Yes. Drop the <code>vendor/</code> prefix, for example <code>openai/gpt-5.5</code> becomes <code>gpt-5.5</code>. For Claude models, also replace the dot in the version with a hyphen, for example <code>anthropic/claude-opus-5.5</code> becomes <code>claude-opus-5-5</code>. For exact IDs, see the table above, the model pages or the Model Catalog.</p></div></details>
+<details><summary><h3>How do I switch Claude Code from OpenRouter to AnyAIGC?</h3></summary><div class="sw-ans"><p>Set <code>ANTHROPIC_BASE_URL</code> to <code>https://anyaigc.ai</code> (without <code>/v1</code>) and <code>ANTHROPIC_AUTH_TOKEN</code> to your AnyAIGC key. You can also run <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> to install and configure it in one step.</p></div></details>
+<details><summary><h3>Can I get an invoice from AnyAIGC?</h3></summary><div class="sw-ans"><p>Yes. You can issue invoices yourself in the console, for the amount you actually topped up.</p></div></details>
+<details><summary><h3>Which payment methods are supported?</h3></summary><div class="sw-ans"><p>You can top up with WeChat Pay, Alipay, USDT or a credit card. Your balance is in USD and works across every model on the platform. Invoices can be issued in the console for the amount you topped up.</p></div></details>
+<details><summary><h3>Is there free trial credit for new users?</h3></summary><div class="sw-ans"><p>Yes. New accounts get 5 million tokens of trial credit, so you can test before deciding to top up. Top-ups start at $1.</p></div></details>
+<details><summary><h3>Can I get a refund on my balance?</h3></summary><div class="sw-ans"><p>Yes. Unused balance can be refunded with no fee. Contact support to start a refund.</p></div></details>
+<details><summary><h3>Are these the real models? Is my data safe?</h3></summary><div class="sw-ans"><p>Requests go to official model channels, never cheaper or reverse-engineered substitutes. Unless the law requires it, we do not persistently store your prompts or outputs or use them for training, and the console shows tokens and cost for every request.</p></div></details>
+  </div>
+</section>
+<section class="sw-final" aria-labelledby="final-title">
+  <div class="sw-wrap">
+    <h2 id="final-title">Ready to migrate?</h2>
+    <p class="sw-sub" style="margin-left:auto;margin-right:auto">Sign up, create a key and change one Base URL line. New accounts get 5M free tokens, so you can test before you top up.</p>
+    <div class="sw-cta"><a class="sw-btn sw-btn-fill" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">Get API key</a><a class="sw-btn sw-btn-line" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">See prices in the Model Catalog</a></div>
+    <ul class="sw-cta" style="list-style:none;padding:0;margin-top:26px"><li><a class="sw-btn sw-btn-line" href="/en/models/">All model guides</a></li><li><a class="sw-btn sw-btn-line" href="/en/models/claude">Claude API</a></li><li><a class="sw-btn sw-btn-line" href="/en/models/gpt">GPT API</a></li><li><a class="sw-btn sw-btn-line" href="https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9">Model Catalog</a></li><li><a class="sw-btn sw-btn-line" href="https://docs.anyaigc.ai" target="_blank" rel="noopener">API Docs</a></li><li><a class="sw-btn sw-btn-line" href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">Contact support</a></li></ul>
+  </div>
+</section>
+</main>
+<footer class="sw-foot">
+  <div class="sw-wrap">
+    <ul><li><a href="/en/">Home</a></li><li><a href="/en/models/">Model Guides</a></li><li><a href="/en/privacy">Privacy Policy</a></li><li><a href="/en/terms">Terms of Service</a></li><li><a href="https://docs.anyaigc.ai" target="_blank" rel="noopener">API Docs</a></li><li><a href="https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9">Contact support</a></li></ul>
+    <div class="sw-foot-lang"><details class="lang-menu lang-menu--foot"><summary aria-label="Language: English">English</summary><ul class="lang-menu-list"><li><a href="/zh/switch/openrouter" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a href="/ja/switch/openrouter" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/switch/openrouter" hreflang="ko" lang="ko">한국어</a></li><li><a href="/es/switch/openrouter" hreflang="es" lang="es">Español</a></li><li><a href="/de/switch/openrouter" hreflang="de" lang="de">Deutsch</a></li></ul></details></div>
+    <p>© 2026 AnyAIGC. OpenRouter and the other product and model names mentioned here belong to their respective owners. AnyAIGC is an independent API provider and is not affiliated with them.</p>
+  </div>
+</footer>
+<script defer src="/assets/models/lang-menu.js?v=20261117c"></script>
+<script src="/assets/models/switch.js?v=20261205"></script>
+</body>
+</html>

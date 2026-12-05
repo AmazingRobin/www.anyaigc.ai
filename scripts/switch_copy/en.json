@@ -1,0 +1,251 @@
+{
+ "html_lang": "en",
+ "title": "OpenRouter Alternative: Change the Base URL to Migrate | AnyAIGC",
+ "desc": "Move from OpenRouter to AnyAIGC by changing the Base URL, key and model ID. Before and after code for SDKs and Claude Code, a model ID table, and invoices.",
+ "keywords": "OpenRouter alternative,OpenRouter replacement,OpenRouter migration,OpenRouter alternative for teams,OpenRouter Base URL,OpenAI compatible API,OpenRouter invoice,Claude API,AnyAIGC",
+ "og_alt": "AnyAIGC: migrate from OpenRouter by changing the Base URL and model ID",
+ "brand_aria": "AnyAIGC",
+ "skip": "Skip to content",
+ "nav_aria": "Main navigation",
+ "nav": [
+  [
+   "Model Guides",
+   "/{lang}/models/"
+  ],
+  [
+   "Model Catalog",
+   "{pricing}"
+  ],
+  [
+   "Migration steps",
+   "#steps"
+  ],
+  [
+   "Code comparison",
+   "#code"
+  ],
+  [
+   "Model IDs",
+   "#models"
+  ],
+  [
+   "For teams",
+   "#enterprise"
+  ],
+  [
+   "API Docs",
+   "{docs}"
+  ]
+ ],
+ "login": "Log in",
+ "get_key": "Get API key",
+ "crumb_home": "Home",
+ "crumb_here": "OpenRouter migration",
+ "tags": [
+  "OpenAI-compatible API",
+  "Anthropic format (Claude)",
+  "300+ models, one key",
+  "Self-service invoices"
+ ],
+ "h1": "OpenRouter Alternative: Switch to AnyAIGC by Changing the Base URL and Model ID",
+ "lead": "AnyAIGC offers an OpenAI-compatible API, and Claude models also have an Anthropic-format API. If your project calls an OpenAI-compatible API, moving from OpenRouter usually means changing the Base URL, the key and the model ID. Your SDK and request structure stay the same.",
+ "cta1": "Get API key",
+ "cta2": "See prices in the Model Catalog",
+ "hero_note": "Prices are in USD; live prices are in the <a href=\"{pricing}\">Model Catalog</a>. The OpenRouter syntax on this page comes from its official documentation (checked 2026-12-04).",
+ "steps_h2": "Three things to change",
+ "steps_sub": "Your message structure and streaming code stay as they are.",
+ "steps": [
+  [
+   "1",
+   "Create an AnyAIGC API key",
+   "Sign up and top up at <a href=\"{reg}\">anyaigc.ai</a>, create a token in the console and copy the key that starts with <code>sk-</code>. One key calls 300+ models on the platform, and the balance works across all of them."
+  ],
+  [
+   "2",
+   "Change the Base URL",
+   "OpenAI format: replace <code>https://openrouter.ai/api/v1</code> with <code>https://anyaigc.ai/v1</code>. Anthropic-format clients such as Claude Code and the Anthropic SDK: replace <code>https://openrouter.ai/api</code> with <code>https://anyaigc.ai</code>, without <code>/v1</code>."
+  ],
+  [
+   "3",
+   "Change the model ID",
+   "Drop the <code>vendor/</code> prefix: <code>openai/gpt-5.5</code> becomes <code>gpt-5.5</code>. For Claude models, also replace the dot in the version with a hyphen: <code>anthropic/claude-sonnet-5.5</code> becomes <code>claude-sonnet-5-5</code>."
+  ]
+ ],
+ "url_h2": "Base URL for each API format",
+ "url_sub": "Both formats authenticate with <code>Authorization: Bearer &lt;Key&gt;</code>. Only the key changes to your AnyAIGC key.",
+ "url_head": [
+  "API format",
+  "Used by",
+  "OpenRouter",
+  "AnyAIGC"
+ ],
+ "url_rows": [
+  [
+   "OpenAI Chat Completions",
+   "OpenAI SDK, cURL, chat models from every vendor",
+   "https://openrouter.ai/api/v1",
+   "https://anyaigc.ai/v1"
+  ],
+  [
+   "Anthropic Messages",
+   "Anthropic SDK, Claude Code (Claude models)",
+   "https://openrouter.ai/api",
+   "https://anyaigc.ai"
+  ]
+ ],
+ "compat": [
+  "Chat models use <code>/v1/chat/completions</code>, so the OpenAI SDK works as is. Gemini can also use this OpenAI-compatible endpoint.",
+  "Claude models use <code>/v1/messages</code> (Anthropic format). Set the Anthropic SDK <code>base_url</code> to <code>https://anyaigc.ai</code>, without <code>/v1</code>.",
+  "On Chat Completions, tool calling for the GPT-6 series is limited. Use <code>/v1/responses</code> for tool calls. gpt-5.5-pro supports only the Responses API."
+ ],
+ "code_h2": "Code before and after",
+ "code_sub": "Highlighted parts are what you change. Keys are always read from environment variables. The examples were not run as live billed requests, so check each model page and the <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API docs</a> for the final word.",
+ "before": "Before · OpenRouter",
+ "after": "After · AnyAIGC",
+ "copy": "Copy",
+ "copied": "Copied",
+ "hello": "Hello",
+ "cc_key": "<your OpenRouter key>",
+ "cases": [
+  {
+   "id": "openai-py",
+   "title": "OpenAI SDK · Python"
+  },
+  {
+   "id": "curl",
+   "title": "cURL"
+  },
+  {
+   "id": "anthropic-py",
+   "title": "Anthropic SDK · Python (Claude models)"
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code · ~/.claude/settings.json",
+   "tip": "To skip editing the config by hand, install in one line: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> (Windows PowerShell: <code>irm https://www.anyaigc.ai/install.ps1 | iex</code>)."
+  }
+ ],
+ "models_h2": "Model ID mapping: OpenRouter → AnyAIGC",
+ "models_sub": "AnyAIGC model IDs have no vendor prefix. The OpenRouter column comes from its public model list (checked 2026-12-04) and the AnyAIGC column from the Model Catalog. IDs with a model page link to it. New and retired models follow the Model Catalog.",
+ "models_head": [
+  "OpenRouter model ID",
+  "AnyAIGC model ID"
+ ],
+ "models_more": "See 300+ models and live prices",
+ "carry_h2": "What you can use right after migrating",
+ "carry_sub": "Each item below is already documented on the model pages.",
+ "carry": [
+  [
+   "One key",
+   "300+ models, one balance",
+   "To switch models, change only the <code>model</code> field. No new key and no new top-up."
+  ],
+  [
+   "Streaming",
+   "Set stream in the request",
+   "Set <code>stream</code> to <code>true</code> in the request, written the same way as before."
+  ],
+  [
+   "Prompt caching",
+   "Claude models",
+   "Add <code>cache_control</code> to a content block, with a 5-minute or 1-hour cache."
+  ],
+  [
+   "Concurrency",
+   "No limit on any Claude model",
+   "Concurrency is not limited for any Claude model, for every user by default, which suits batch jobs and parallel multi-agent runs."
+  ],
+  [
+   "Billing",
+   "Every request itemized, with quotas",
+   "The console shows tokens and cost for every request, and you can set a quota on each API key."
+  ]
+ ],
+ "faq_h2": "FAQ",
+ "faq": [
+  [
+   "Can I move my OpenRouter code to AnyAIGC as is?",
+   "For code that calls the OpenAI format (<code>/v1/chat/completions</code>), change the Base URL, use your AnyAIGC key and write the model ID the AnyAIGC way. The message and streaming request format does not change. For projects that use the Anthropic SDK or Claude Code, change the Base URL and the key. Tool calls for the GPT-6 series go through <code>/v1/responses</code>; the examples on each model page are the reference."
+  ],
+  [
+   "Can I use my OpenRouter key on AnyAIGC?",
+   "No. Sign up and top up at anyaigc.ai, create your own token in the console, copy the key that starts with <code>sk-</code>, and put it in your code or in the <code>ANYAIGC_API_KEY</code> environment variable."
+  ],
+  [
+   "Do I have to change the model ID?",
+   "Yes. Drop the <code>vendor/</code> prefix, for example <code>openai/gpt-5.5</code> becomes <code>gpt-5.5</code>. For Claude models, also replace the dot in the version with a hyphen, for example <code>anthropic/claude-opus-5.5</code> becomes <code>claude-opus-5-5</code>. For exact IDs, see the table above, the model pages or the Model Catalog."
+  ],
+  [
+   "How do I switch Claude Code from OpenRouter to AnyAIGC?",
+   "Set <code>ANTHROPIC_BASE_URL</code> to <code>https://anyaigc.ai</code> (without <code>/v1</code>) and <code>ANTHROPIC_AUTH_TOKEN</code> to your AnyAIGC key. You can also run <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> to install and configure it in one step."
+  ]
+ ],
+ "final_h2": "Ready to migrate?",
+ "final_p": "Sign up, create a key and change one Base URL line. New accounts get 5M free tokens, so you can test before you top up.",
+ "related": [
+  [
+   "All model guides",
+   "/{lang}/models/"
+  ],
+  [
+   "Claude API",
+   "/{lang}/models/claude"
+  ],
+  [
+   "GPT API",
+   "/{lang}/models/gpt"
+  ],
+  [
+   "Model Catalog",
+   "{pricing}"
+  ],
+  [
+   "API Docs",
+   "{docs}"
+  ],
+  [
+   "Contact support",
+   "{support}"
+  ]
+ ],
+ "foot_links": [
+  [
+   "Home",
+   "{home}"
+  ],
+  [
+   "Model Guides",
+   "/{lang}/models/"
+  ],
+  [
+   "Privacy Policy",
+   "{privacy}"
+  ],
+  [
+   "Terms of Service",
+   "{terms}"
+  ],
+  [
+   "API Docs",
+   "{docs}"
+  ],
+  [
+   "Contact support",
+   "{support}"
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. OpenRouter and the other product and model names mentioned here belong to their respective owners. AnyAIGC is an independent API provider and is not affiliated with them.",
+ "og": {
+  "kicker": "OpenRouter migration guide",
+  "title": [
+   "OpenRouter alternative",
+   "Change Base URL and model ID"
+  ],
+  "sub": "OpenAI-compatible API · Anthropic format for Claude",
+  "tags": [
+   "Before and after code",
+   "Model ID mapping",
+   "Self-service invoices"
+  ]
+ }
+}

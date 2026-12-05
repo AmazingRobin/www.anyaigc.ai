@@ -1,0 +1,282 @@
+{
+ "html_lang": "zh-CN",
+ "title": "OpenRouter 平替与迁移指南｜改 Base URL 和模型名 - AnyAIGC",
+ "desc": "从 OpenRouter 迁移到 AnyAIGC：OpenAI 兼容接口只需改 Base URL、换 Key、改模型名，附 SDK、Claude Code 改前改后代码和模型名对照表，支持对公转账和增值税专票。",
+ "keywords": "OpenRouter 平替,OpenRouter 替代,OpenRouter 替代方案,OpenRouter 迁移,OpenRouter 国内,OpenRouter Base URL,OpenAI 兼容接口,OpenRouter 平替 企业,OpenRouter 替代 发票,AnyAIGC",
+ "og_alt": "AnyAIGC：从 OpenRouter 迁移，改 Base URL 和模型名",
+ "brand_aria": "AnyAIGC",
+ "skip": "跳到正文",
+ "nav": [
+  [
+   "模型专题",
+   "/{lang}/models/"
+  ],
+  [
+   "模型广场",
+   "{pricing}"
+  ],
+  [
+   "迁移步骤",
+   "#steps"
+  ],
+  [
+   "代码对照",
+   "#code"
+  ],
+  [
+   "模型名对照",
+   "#models"
+  ],
+  [
+   "企业接入",
+   "#enterprise"
+  ],
+  [
+   "API 文档",
+   "{docs}"
+  ]
+ ],
+ "login": "登录",
+ "get_key": "获取 API Key",
+ "crumb_home": "首页",
+ "crumb_here": "OpenRouter 迁移",
+ "tags": [
+  "OpenAI 兼容接口",
+  "Anthropic 格式（Claude）",
+  "300+ 模型一个 Key",
+  "对公 · 专票"
+ ],
+ "h1": "OpenRouter 平替：改 Base URL 和模型名，迁移到 AnyAIGC",
+ "lead": "AnyAIGC 提供 OpenAI 兼容接口，Claude 型号另有 Anthropic 格式接口。调用 OpenAI 兼容接口的项目，从 OpenRouter 迁移通常只要改 Base URL、换 Key、改模型名，SDK 和请求结构保持不变。",
+ "cta1": "获取 API Key",
+ "cta2": "在模型广场查看价格",
+ "hero_note": "价格单位 USD，实时价格以<a href=\"{pricing}\">模型广场</a>为准。本页对照的 OpenRouter 写法取自它的官方文档（2026-12-04 核对）。",
+ "steps_h2": "迁移只改三处",
+ "steps_sub": "代码里的消息结构、流式输出的写法不用动。",
+ "steps": [
+  [
+   "1",
+   "创建 AnyAIGC API Key",
+   "在 <a href=\"{reg}\">anyaigc.ai</a> 注册并充值，进入控制台创建令牌，复制 <code>sk-</code> 开头的 Key。同一个 Key 可以调用平台上 300+ 个模型，余额通用。"
+  ],
+  [
+   "2",
+   "改 Base URL",
+   "OpenAI 格式：把 <code>https://openrouter.ai/api/v1</code> 换成 <code>https://anyaigc.ai/v1</code>。Claude Code、Anthropic SDK 这类 Anthropic 格式的客户端：把 <code>https://openrouter.ai/api</code> 换成 <code>https://anyaigc.ai</code>，不带 <code>/v1</code>。"
+  ],
+  [
+   "3",
+   "改模型名",
+   "去掉 <code>vendor/</code> 前缀：<code>openai/gpt-5.5</code> 改成 <code>gpt-5.5</code>。Claude 型号的版本号还要把点换成横杠：<code>anthropic/claude-sonnet-5.5</code> 改成 <code>claude-sonnet-5-5</code>。"
+  ]
+ ],
+ "url_h2": "各接口格式的 Base URL 对照",
+ "url_sub": "两种格式都用 <code>Authorization: Bearer &lt;Key&gt;</code> 鉴权，只是 Key 换成 AnyAIGC 的。",
+ "url_head": [
+  "接口格式",
+  "适用",
+  "OpenRouter",
+  "AnyAIGC"
+ ],
+ "url_rows": [
+  [
+   "OpenAI Chat Completions",
+   "OpenAI SDK、cURL、各家对话模型",
+   "https://openrouter.ai/api/v1",
+   "https://anyaigc.ai/v1"
+  ],
+  [
+   "Anthropic Messages",
+   "Anthropic SDK、Claude Code（Claude 型号）",
+   "https://openrouter.ai/api",
+   "https://anyaigc.ai"
+  ]
+ ],
+ "compat": [
+  "对话模型走 <code>/v1/chat/completions</code>，OpenAI SDK 直接用；Gemini 也可以走这个 OpenAI 兼容端点。",
+  "Claude 型号走 <code>/v1/messages</code>（Anthropic 格式）；Anthropic SDK 的 <code>base_url</code> 填 <code>https://anyaigc.ai</code>，不带 <code>/v1</code>。",
+  "GPT-6 系列在 Chat Completions 上的工具调用有限制，工具调用请走 <code>/v1/responses</code>；gpt-5.5-pro 只支持 Responses API。"
+ ],
+ "code_h2": "改前改后的代码",
+ "code_sub": "高亮的是要改的地方。Key 一律从环境变量读取，示例没有实测扣费请求，以各模型页和 <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API 文档</a>为准。",
+ "before": "改前 · OpenRouter",
+ "after": "改后 · AnyAIGC",
+ "copy": "复制",
+ "copied": "已复制",
+ "models_h2": "模型名对照：OpenRouter → AnyAIGC",
+ "models_sub": "AnyAIGC 的模型名不带厂商前缀。OpenRouter 一列取自它的公开模型列表（2026-12-04 核对），AnyAIGC 一列取自模型广场，有专题页的型号可以点击进入。新型号和下线型号以模型广场为准。",
+ "models_head": [
+  "OpenRouter 模型 ID",
+  "AnyAIGC 模型名"
+ ],
+ "models_more": "查看 300+ 模型和实时价格",
+ "carry_h2": "迁移之后可以直接用的能力",
+ "carry_sub": "下面都是模型页里已经写明的能力。",
+ "carry": [
+  [
+   "一个 Key",
+   "300+ 模型，余额通用",
+   "换模型只改 <code>model</code> 字段，不用再申请新的 Key，也不用重新充值。"
+  ],
+  [
+   "流式输出",
+   "请求里设置 stream",
+   "在请求里把 <code>stream</code> 设为 <code>true</code>，写法和原来一样。"
+  ],
+  [
+   "提示词缓存",
+   "Claude 型号",
+   "在内容块上加 <code>cache_control</code>，可选 5 分钟或 1 小时缓存。"
+  ],
+  [
+   "并发",
+   "Claude 全系不设限制",
+   "对 Claude 全系型号不设并发限制，所有用户默认享有，适合批量任务和多 Agent 并行。"
+  ],
+  [
+   "国内网络",
+   "通常无需额外代理",
+   "AnyAIGC 面向国内网络优化，通常无需额外代理即可调用。"
+  ],
+  [
+   "账单",
+   "逐笔可查，可设额度",
+   "控制台可查每次调用的 Token 与扣费明细，可给每个 API Key 设额度上限。"
+  ]
+ ],
+ "ent_h2": "企业接入 AnyAIGC API",
+ "ent_sub": "团队和公司可以直接走企业流程采购，财务、法务和技术对接都有对应支持。",
+ "ent_cards": [
+  [
+   "增值税发票",
+   "普票、专票都能开",
+   "按实际充值金额开具增值税普通发票或增值税专用发票，方便企业报销和抵扣。"
+  ],
+  [
+   "对公转账",
+   "公司账户直接付款",
+   "支持企业对公转账充值，无需个人垫付，账目清晰。"
+  ],
+  [
+   "签订合同",
+   "满足采购与法务流程",
+   "可与 AnyAIGC 签订服务合同，适配企业内部的采购审批要求。"
+  ],
+  [
+   "专属对接",
+   "客服与技术支持",
+   "提供专属客服和技术对接，协助完成接入、迁移和日常问题排查。"
+  ]
+ ],
+ "ent_btn1": "联系企业客服",
+ "ent_btn2": "先注册试用",
+ "faq_h2": "常见问题",
+ "faq": [
+  [
+   "OpenRouter 的代码能直接换到 AnyAIGC 吗？",
+   "调用 OpenAI 格式（<code>/v1/chat/completions</code>）的代码，改 Base URL、换成 AnyAIGC 的 Key、把模型名改成 AnyAIGC 的写法就行，消息和流式输出的请求格式不变。用 Anthropic SDK 或 Claude Code 的项目，改 Base URL 和 Key 即可。GPT-6 系列的工具调用要走 <code>/v1/responses</code>，具体以各模型页的示例为准。"
+  ],
+  [
+   "OpenRouter 的 Key 能在 AnyAIGC 上用吗？",
+   "不能。需要在 anyaigc.ai 注册并充值，进入控制台创建自己的令牌，复制 <code>sk-</code> 开头的 Key，再填进代码或环境变量 <code>ANYAIGC_API_KEY</code>。"
+  ],
+  [
+   "模型名一定要改吗？",
+   "要改。去掉 <code>vendor/</code> 前缀，例如 <code>openai/gpt-5.5</code> 改成 <code>gpt-5.5</code>；Claude 型号的版本号还要把点换成横杠，例如 <code>anthropic/claude-opus-5.5</code> 改成 <code>claude-opus-5-5</code>。准确的名字看上面的对照表、各模型页或模型广场。"
+  ],
+  [
+   "Claude Code 怎么从 OpenRouter 换到 AnyAIGC？",
+   "把 <code>ANTHROPIC_BASE_URL</code> 改成 <code>https://anyaigc.ai</code>（不带 <code>/v1</code>），<code>ANTHROPIC_AUTH_TOKEN</code> 填 AnyAIGC 的 Key；也可以运行 <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code> 一键安装并配置。"
+  ]
+ ],
+ "final_h2": "准备好迁移了吗？",
+ "final_p": "注册、创建 Key、改一行 Base URL。新用户注册送 500 万 Token 试用额度，先测效果再充值。",
+ "related": [
+  [
+   "全部模型专题",
+   "/{lang}/models/"
+  ],
+  [
+   "Claude API",
+   "/{lang}/models/claude"
+  ],
+  [
+   "GPT API",
+   "/{lang}/models/gpt"
+  ],
+  [
+   "模型广场",
+   "{pricing}"
+  ],
+  [
+   "API 文档",
+   "{docs}"
+  ],
+  [
+   "联系客服",
+   "{support}"
+  ]
+ ],
+ "foot_links": [
+  [
+   "首页",
+   "/"
+  ],
+  [
+   "模型专题",
+   "/{lang}/models/"
+  ],
+  [
+   "隐私政策",
+   "{privacy}"
+  ],
+  [
+   "服务条款",
+   "{terms}"
+  ],
+  [
+   "API 文档",
+   "{docs}"
+  ],
+  [
+   "联系客服",
+   "{support}"
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC。OpenRouter 及文中提到的其他产品和模型名称归各自权利人所有，AnyAIGC 是独立 API 服务商，与其无隶属关系。",
+ "nav_aria": "主导航",
+ "hello": "你好",
+ "cc_key": "<你的 OpenRouter Key>",
+ "cases": [
+  {
+   "id": "openai-py",
+   "title": "OpenAI SDK · Python"
+  },
+  {
+   "id": "curl",
+   "title": "cURL"
+  },
+  {
+   "id": "anthropic-py",
+   "title": "Anthropic SDK · Python（Claude 型号）"
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code · ~/.claude/settings.json",
+   "tip": "不想手改配置，也可以一行安装：<code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code>（Windows PowerShell：<code>irm https://www.anyaigc.ai/install.ps1 | iex</code>）。"
+  }
+ ],
+ "og": {
+  "kicker": "OpenRouter 迁移指南",
+  "title": [
+   "OpenRouter 平替",
+   "改 Base URL 和模型名"
+  ],
+  "sub": "OpenAI 兼容接口 · Claude 支持 Anthropic 格式",
+  "tags": [
+   "改前改后代码",
+   "模型名对照",
+   "对公 · 专票"
+  ]
+ }
+}

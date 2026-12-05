@@ -155,7 +155,7 @@ def build(lang):
     stats = ''.join(f'<div><b>{e(b)}</b><span>{e(s)}</span></div>' for b, s in c['stats'])
     nav = c['nav']
     fl = c['foot']['links']
-    foot_urls = [hub, PRICING, DOCS, SUPPORT, legal(lang, 'privacy'), legal(lang, 'terms')]
+    foot_urls = [hub, f'/{lang}/switch/openrouter', PRICING, DOCS, SUPPORT, legal(lang, 'privacy'), legal(lang, 'terms')]
     foot_links = ''.join(
         f'<a href="{u}"' + (' target="_blank" rel="noopener"' if u == DOCS else '') + f'>{e(t)}</a>' for t, u in zip(fl, foot_urls))
     other_langs = ''.join(f'<a href="{path(x)}" hreflang="{HL[x]}" lang="{HL[x]}">{NATIVE[x]}</a>' for x in LANGS if x != lang)
