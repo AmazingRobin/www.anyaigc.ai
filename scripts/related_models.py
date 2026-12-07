@@ -89,6 +89,19 @@ COPY = {
            "lead": "The same AnyAIGC API key works with these {kind} models. Compare pricing and capabilities.", "go": "View guide"},
 }
 
+# 视频类页面的相关推荐末尾多一张卡片，指向「视频生成 API」能力分类页 /<lang>/video-api（scripts/video_hub_page.py 生成）。
+# 复用 .rel-list 的卡片样式，不新增 CSS。ja/ko/es/de 的相关推荐块来自翻译渲染，这里只往已有的块里补这一张卡片。
+VIDEO_HUB = {
+    "zh": ("视频生成 API", "查看专题"), "en": ("Video generation API", "View guide"),
+    "ja": ("動画生成API", "ガイドを見る"), "ko": ("동영상 생성 API", "가이드 보기"),
+    "es": ("API de generación de vídeo", "Ver guía"), "de": ("Video-Generierungs-API", "Anleitung ansehen"),
+}
+
+
+def hub_item(lang):
+    name, go = VIDEO_HUB[lang]
+    return f'<li><a href="/{lang}/video-api"><b>{name}</b><span>{go} →</span></a></li>'
+
 
 SEC_TOKEN = re.compile(r"^[a-z]+-(?:section|wrap)$")
 
@@ -117,6 +130,8 @@ def block(lang, slug, sec_cls="", wrap_cls=""):
     items = "".join(
         f'<li><a href="/{lang}/models/{target}"><b>{name} API</b><span>{c["go"]} →</span></a></li>'
         for _, target, name in picks)
+    if kind == "video":
+        items += hub_item(lang)
     # rel-inner 包住标题、说明和列表：这样说明文字不会是容器的直接子元素，深色页的 ".o-wrap>p" 之类规则碰不到它
     inner = (f'<div class="rel-inner"><h2 id="related-title">{c["h2"]}</h2>'
              f'<p>{c["lead"].format(kind=c["kind"][kind])}</p><ul class="rel-list">{items}</ul></div>')
@@ -158,8 +173,33 @@ def apply(path, lang):
     return "written"
 
 
+def add_video_hub(path, lang):
+    """ja/ko/es/de：在已有相关推荐块的卡片列表末尾补上视频能力页入口（只处理视频页，重复运行不变）。"""
+    if category(path.stem) != "video":
+        return "skipped"
+    text = path.read_text(encoding="utf-8")
+    m = re.search(re.escape(START) + r".*?" + re.escape(END), text, flags=re.S)
+    if not m:
+        return "no-block"
+    blk = re.sub(r'<li><a href="/%s/video-api">.*?</li>' % lang, "", m.group(0), flags=re.S)
+    if blk.count("</ul>") != 1:
+        return "no-anchor"
+    blk = blk.replace("</ul>", hub_item(lang) + "</ul>")
+    new = text[:m.start()] + blk + text[m.end():]
+    if new == text:
+        return "unchanged"
+    path.write_text(new, encoding="utf-8", newline="\n")
+    return "written"
+
+
 def main():
     counts = {}
+    for lang in ("ja", "ko", "es", "de"):
+        for path in sorted((ROOT / lang / "models").glob("*.html")):
+            if path.name == "index.html":
+                continue
+            result = add_video_hub(path, lang)
+            counts[result] = counts.get(result, 0) + 1
     for lang in ("zh", "en"):
         for path in sorted((ROOT / lang / "models").glob("*.html")):
             if path.name == "index.html":

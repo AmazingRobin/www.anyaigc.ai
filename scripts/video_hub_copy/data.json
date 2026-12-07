@@ -1,0 +1,2960 @@
+{
+ "checked_on": "2026-12-07",
+ "families": [
+  {
+   "key": "seedance",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Seedance 2.5",
+     "site_slug": "doubao-seedance-2-5",
+     "role": "latest",
+     "official_release_note": "Seed 官网未给出发布日期。",
+     "diff_vs_previous": "官方教程「最新能力」写明相对 2.0：单次生成时长上限由 15 秒延长到 30 秒；参考图片上限由 9 张增至 30 张，参考音频和视频上限由 3 个增至 10 个，参考音视频总时长由 15 秒增至 30 秒；视频编辑自动保持宽高比和时长，视频延长和首帧/首尾帧自动保持宽高比；新增 mov 输出；原生支持 11 种语言；音频可单独作参考（2.0 需搭配图片或视频）；仅 2.5 本体支持样片模式。",
+     "max_duration_s": "4–30 秒（也可设为由模型自动选择）",
+     "max_resolution": "最高 4K（480p / 720p / 1080p / 4K）",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16、自适应",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "文生视频：输入文本提示词生成一段视频。",
+       "detail": ""
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "输入 1 张图作为首帧生成视频，或输入 2 张图分别作为首帧和尾帧生成视频",
+       "detail": "首帧生视频，ratio 必须为 adaptive，输出宽高比跟随首帧图"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "输入 1 张图作为首帧生成视频，或输入 2 张图分别作为首帧和尾帧生成视频",
+       "detail": "content.role 设为 first_frame / last_frame，ratio 必须为 adaptive，duration 4~30 或 -1"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "参考图片数量上限由 9 张增至 30 张（Doubao-Seedance-2.5）/ 10 张（Doubao-Seedance-2.5-flash）",
+       "detail": "最多 50 个素材：30 张图 + 10 个视频 + 10 段音频；参考音视频总时长 30 秒；支持纯音频参考，也支持图片+视频+音频组合"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "对原视频的画面或音频进行编辑操作，如替换视频主体、增删视频中对象、局部画面重绘或修复等",
+       "detail": "参考视频需 4–30 秒，ratio 必须 adaptive、duration 必须 -1；文档称提供基于时间戳的精准编辑控制；Seed 官网另称提供白模控制、绿幕编辑"
+      },
+      "video_extend": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "对原视频进行向前或向后延长",
+       "detail": "支持多轮延长（Seed 官网：支持两次视频延长）；ratio 必须 adaptive，duration 4~30 或 -1"
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "Doubao-Seedance-2.5 系列原生支持多种语言的提示词输入和有声视频生成",
+       "detail": "generate_audio 生成有声视频；覆盖中文、英语、西班牙语、印尼语、马来语、泰语、阿拉伯语、葡萄牙语、越南语、日语、韩语 11 种语言"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "",
+       "detail": ""
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://seed.bytedance.com/zh/seedance2_5",
+       "quote": "更好理解参考视频的意图与镜头语言，从动态迁移升级为创意演绎。",
+       "detail": "通过参考视频迁移动作与镜头语言，不是独立命名的「动作控制」模式；官网另称提供白模控制和专业运镜与表演调度"
+      }
+     },
+     "scenarios": [
+      "30 秒一镜到底长叙事",
+      "广告片（官方示例：多段参考视频合成果味饼干广告）",
+      "多语言有声视频与说唱 MV（官方示例）",
+      "视频局部编辑与删除对象",
+      "视频延长与多段衔接",
+      "复杂视频制作与专业创作流程（白模控制、绿幕编辑）"
+     ],
+     "strengths_official": [
+      "官方称单段时长提升到 30 秒，并支持两次视频延长",
+      "官方称对参考视频意图和镜头语言的理解更好，编辑任务的响应速度和成片可用比例有提升",
+      "官方称提供白模控制、绿幕编辑等进阶能力",
+      "官方称提供基于时间戳的精准编辑控制",
+      "参考素材上限为 50 个（30 张图、10 个视频、10 段音频）",
+      "样片模式：先出 480p Draft 验证，再生成成片，仅 2.5 本体支持"
+     ],
+     "sources": [
+      "https://seed.bytedance.com/zh/seedance2_5",
+      "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedance 2.0",
+     "site_slug": "doubao-seedance-2-0",
+     "role": "previous",
+     "official_release_note": "Seed 官网称 2.0 采用统一的多模态音视频联合生成架构，支持文字、图片、音频、视频四种模态输入。",
+     "diff_vs_previous": "",
+     "max_duration_s": "4–15 秒（也可设为由模型自动选择）",
+     "max_resolution": "2.0 本体最高 4K；Fast 和 mini 最高 720p",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "Doubao-Seedance-2.0 系列模型也支持文生视频、首帧图生视频、首尾帧图生视频",
+       "detail": ""
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "Doubao-Seedance-2.0 系列模型也支持文生视频、首帧图生视频、首尾帧图生视频",
+       "detail": "图生视频-首帧"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "Doubao-Seedance-2.0 系列模型也支持文生视频、首帧图生视频、首尾帧图生视频",
+       "detail": "配置 role 为 first_frame/last_frame；官方建议需严格保证首尾帧一致时优先用此模式"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "您可任意组合以下模态内容，注意不支持“文本+音频”、“纯音频” 输入。",
+       "detail": "图片 0~9 张、视频 0~3 个、音频 0~3 个；音频需搭配图片或视频"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "您可以提供待编辑的视频、参考图片或音频，并结合使用提示词，完成多种视频编辑任务，例如：替换视频主体、视频中对象增删改、局部画面重绘/修复等。",
+       "detail": ""
+      },
+      "video_extend": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "在原有视频基础上，向前或者向后延长视频，或多个视频片段（最多 3 个视频片段）串联成一个连贯视频。",
+       "detail": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://seed.bytedance.com/zh/seedance2_0",
+       "quote": "凭借出色的运动稳定性和物理规律还原，配合原生音画同步技术，带来沉浸式实拍质感",
+       "detail": ""
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://seed.bytedance.com/zh/seedance2_0",
+       "quote": "",
+       "detail": ""
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "可继承参考图片的角色形象、视觉风格、画面构图；参考视频的主体内容、运镜方式、动作表现、整体风格",
+       "detail": "通过参考视频迁移运镜和动作，不是独立的动作控制模式"
+      }
+     },
+     "scenarios": [
+      "广告、影视与社媒营销（官网原话：深度适配广告、影视与社媒营销场景）",
+      "第一人称果茶广告（官方示例，音视图全模态参考）",
+      "替换视频中的商品（官方示例）",
+      "多段视频衔接成连贯镜头",
+      "4K 成片（2.0 本体）"
+     ],
+     "strengths_official": [
+      "官方称统一的多模态音视频联合生成架构，支持文字、图片、音频、视频四种输入",
+      "官方称运动稳定性和物理规律还原出色，配合原生音画同步",
+      "官方称可对表演、光影、运镜做调度",
+      "官方文档对 2.0、Fast、mini 的定位：追求最高品质用 2.0，兼顾成本和速度用 Fast，追求更低成本用 mini"
+     ],
+     "sources": [
+      "https://seed.bytedance.com/zh/seedance2_0",
+      "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedance 2.5 flash",
+     "site_slug": "doubao-seedance-2-5-flash",
+     "role": "extra",
+     "official_release_note": "Seed 官网 2.5 页未提 flash。",
+     "diff_vs_previous": "相对 2.5 本体：参考上限降为 10 张图、5 个视频、5 段音频（共 20 个）；最高 720p；不支持样片模式；4K 仅 2.5 本体。时长 4~30 秒、宽高比、mp4/mov 输出与 2.5 相同。",
+     "max_duration_s": "30（4~30 秒，或 -1）",
+     "max_resolution": "720p（480p、720p，均为 8bit）",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16、adaptive",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+       "quote": "支持文生视频、首帧/首尾帧生视频、全模态参考生视频、视频编辑和视频延长，不支持样片模式，支持 480p、720p 分辨率。",
+       "detail": ""
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+       "quote": "支持文生视频、首帧/首尾帧生视频、全模态参考生视频、视频编辑和视频延长，不支持样片模式，支持 480p、720p 分辨率。",
+       "detail": ""
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+       "quote": "支持文生视频、首帧/首尾帧生视频、全模态参考生视频、视频编辑和视频延长，不支持样片模式，支持 480p、720p 分辨率。",
+       "detail": ""
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "参考图片数量上限由 9 张增至 30 张（Doubao-Seedance-2.5）/ 10 张（Doubao-Seedance-2.5-flash）",
+       "detail": "最多 20 个素材：10 张图 + 5 个视频 + 5 段音频；支持纯音频参考"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+       "quote": "支持文生视频、首帧/首尾帧生视频、全模态参考生视频、视频编辑和视频延长，不支持样片模式，支持 480p、720p 分辨率。",
+       "detail": ""
+      },
+      "video_extend": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+       "quote": "支持文生视频、首帧/首尾帧生视频、全模态参考生视频、视频编辑和视频延长，不支持样片模式，支持 480p、720p 分辨率。",
+       "detail": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "Doubao-Seedance-2.5 系列原生支持多种语言的提示词输入和有声视频生成",
+       "detail": ""
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "",
+       "detail": "官方没有单独声明"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+       "quote": "",
+       "detail": ""
+      }
+     },
+     "scenarios": [],
+     "strengths_official": [
+      "与 2.5 同系列，保留长时长（4~30 秒）、全模态参考、编辑和延长",
+      "官方文档未对 flash 写出单独的优势描述"
+     ],
+     "sources": [
+      "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedance 2.0 Fast",
+     "site_slug": "doubao-seedance-2-0-fast",
+     "role": "extra",
+     "official_release_note": "",
+     "diff_vs_previous": "官方称与 2.0、mini 支持的功能基本一致，区别在生成品质与成本。",
+     "max_duration_s": "15（4~15 秒，或 -1）",
+     "max_resolution": "720p（480p、720p，8bit）",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": "首帧"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": "9 张图 + 3 个视频 + 3 段音频，音频需搭配图片或视频"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "video_extend": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "",
+       "detail": ""
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      }
+     },
+     "scenarios": [],
+     "strengths_official": [
+      "官方称与 2.0 功能基本一致，在品质和成本之间取舍：兼顾成本与生成速度"
+     ],
+     "sources": [
+      "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedance 2.0 mini",
+     "site_slug": "doubao-seedance-2-0-mini",
+     "role": "extra",
+     "official_release_note": "官方教程把 mini（doubao-seedance-2-0-mini-260615）与 2.0、Fast 并列，定位为追求更低成本的型号。",
+     "diff_vs_previous": "官方称与 2.0、Fast 功能基本一致，区别在品质与成本。最高 720p，不支持 4K 和 1080p。",
+     "max_duration_s": "15（4~15 秒，或 -1）",
+     "max_resolution": "720p（480p、720p，8bit）",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": "9 张图 + 3 个视频 + 3 段音频，音频需搭配图片或视频"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "video_extend": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "",
+       "detail": ""
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh",
+       "quote": "三者支持的功能基本一致，主要区别在于生成品质与成本的取舍：",
+       "detail": ""
+      }
+     },
+     "scenarios": [
+      "追求更低成本的视频生成（官方推荐用途）"
+     ],
+     "strengths_official": [
+      "官方称与 2.0 功能基本一致，定位为追求更低成本的型号"
+     ],
+     "sources": [
+      "https://docs.volcengine.com/docs/ark/seedance-2-0?lang=zh"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 逐条重新打开了研究员引用的 5 个页面（Seed 官网 2.5 和 2.0、火山方舟 2.5 和 2.0 教程、模型发布公告），所有标 yes 的引文都能在对应页面原文里找到，且支持所写的能力，没有降级。时长、分辨率、宽高比、素材上限、模型 ID 的数字也与能力表一致。",
+    "VERIFIER: 修正研究员的一条错误陈述。研究员写「2.5 教程里没有写人脸限制」，实际上 2.5 教程「使用限制」里有原文「Doubao-Seedance-2.5 系列不支持直接上传含有真人人脸的参考图/视频」，并列了预置虚拟人像等方案。2.0 和 2.5 都有这条限制。",
+    "VERIFIER: 补充 2.0 和 Fast 的公告栏目月份。公告页里这两条位于 202604 标签之后、202602 标签之前，即 2026 年 4 月栏目，条目类型是「更新」，不是首发，所以仍不能写成发布日期。2.0 mini 在公告里没有条目，发布日期仍未知。",
+    "VERIFIER: 2.0 的 adaptive 宽高比两页不一致。2.0 教程自己的能力表只列 21:9 到 9:16 六种；2.5 教程的合并能力表给 2.0 各列都加了 adaptive。页面上写 2.0 的宽高比时不要写 adaptive，或先确认实际接口行为。",
+    "VERIFIER: 重新核对 2.5 的 4K。2.5 教程写「4K 视频生成（仅 Doubao-Seedance-2.5 支持）」是相对 2.5 flash 而言；2.0 教程能力表同样给 2.0 本体列了 4K（10bit）。研究员的 diff 里写「2.5 支持 4K（2.0 也支持 4K）」成立，我把 diff 里「仅 2.5 支持样片模式」改成「仅 2.5 本体」以免和 flash 混淆。",
+    "VERIFIER: 补充 2.5 的「基于时间戳的精准编辑控制」，它在 2.5 教程开头和发布公告里都有原文，之前只算在 Seed 官网名下，现已写进 video_edit 和 strengths_official。",
+    "VERIFIER: Fast 和 mini 的各项能力引文是同一句泛指引文「三者支持的功能基本一致…」，支持力度弱于能力表。能力表（2.5 教程的合并表和 2.0 教程的表）里这两列各项确为 ●，所以 yes 保留，detail 已注明依据是能力表。页面引用时以能力表为准，不要把这句泛指引文当成逐项声明。",
+    "VERIFIER: 演示片段。drafts/video-hub/clips/seedance/ 和 raw/seedance/ 都不存在，researcher 的 clips 为空，没有需要做 ffprobe 或亮度检查的片段。条款已核对：Seed 官网「网站声明」第 3 条写明未经书面许可，不得对站内文字、图片、视频等内容进行使用、复制、传播；火山引擎服务条款里「未经火山引擎许可，任何人不得擅自使用（…复制、转载…下载本官网及相关服务中的内容）」，该条款紧挨在 5.3 之前（条款编号按研究员所述为 5.2，我只核对了原文，没有单独核对编号）。因此跳过下载是对的。",
+    "本次没有交付任何演示片段。如果用户能拿到字节的书面许可，可复用的官方示例是：2.5 的 30 秒多图参考一镜到底、视频编辑（删除人物）、多语言说唱；2.0 的果茶广告全模态参考、礼盒换商品编辑、多段视频延长。这些在火山方舟 Seedance 2.5 和 2.0 教程页里，文档页都标明由对应型号生成。",
+    "仓库里已有 assets/models/seedance/seedance-2-0-official.mp4 和 seedance-2-5-official.mp4（以及 sources.json），来自 Seed 官网首屏。按上述条款，它们没有书面许可。VERIFIER: 这两个文件我只确认存在，没有逐帧检查。是否保留请用户决定。",
+    "我们的 2.5 页写「Seedance 2.5 支持 480p、720p、1080p」，官方教程还列了 4K（10bit，resolution 设为 4k）。需要用户确认 AnyAIGC 是否开放 2.5 的 4K，不开放的话页面应写成「AnyAIGC 提供 480p 至 1080p」，而不是「2.5 支持」。",
+    "scripts/seedance_notes.md 称 Seed 官网和搜索都查不到 flash 的官方说明，这已过时：火山方舟教程和发布公告都有 flash（参考上限 10 图 + 5 视频 + 5 音频，4~30 秒，480p/720p，不支持样片模式，输出 mp4/mov）。",
+    "我们的 2.0 页 meta description 写「文字、图片、音频与视频参考生成」，容易被读成可以只传文字加音频。官方明确 2.0 不支持「文本+音频」和纯音频输入（音频需搭配图片或视频）。2.5 才支持纯音频参考。",
+    "seedance_data.py 和 seedance_notes.md 对 flash 价格不一致：notes 写 $8.505 / $5.225，data.py 写 $8.330 / $5.117（页面用的是后者）。这是仓库内部不一致，不是官方问题，请对照模型广场弹窗核对。",
+    "发布日期：Seed 官网 2.5 页没有发布日期。公告只能确定 2.5 列在 2026 年 6 月栏目、flash 列在 2026 年 11 月栏目、2.0 与 Fast 的「更新」条目列在 2026 年 4 月栏目；mini 无公告。",
+    "口型同步：官方 2.5 多语言示例的提示词要求口型对位，但没有把它列为能力项，所以 lip_sync 对所有型号都标 unknown。motion_control：官方没有独立的动作控制功能，只说参考视频可迁移运镜和动作，页面上不要写成「动作控制」功能。",
+    "火山方舟官方的 RPM 和并发限制（2.0 个人 180 RPM、企业 600 RPM，4K 更低）是火山方舟自己的额度，不要拿来当 AnyAIGC 的限制。",
+    "Seed 官网 2.0 页的「业界最全面」「行业领先」属于排名性说法，没有采用。"
+   ]
+  },
+  {
+   "key": "kling",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Kling Video V4",
+     "site_slug": "kling-video-v4",
+     "role": "latest",
+     "official_release_note": "2026.11.14 画面比例新增 4:3、3:4；2026.11.19 新增 4K 分辨率，以及 1080p 和 4K 下的 HDR 输出。官方使用手册定位语：「Kling 4.0 是原生多模态视频创作模型」。官方模型 ID：kling-4.0。",
+     "max_duration_s": "3–30 秒",
+     "max_resolution": "最高 4K（另有 720p、1080p）",
+     "aspect_ratios": "21:9、16:9、1:1、9:16、4:3、3:4、自适应",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "通过文字描述主体和希望发生的事件",
+       "detail": "有独立的文生视频接口 /text-to-video/kling-4.0；文本不超过 8000 tokens。官方 6.1 节称一句话短指令即可开始，模型会扩写剧情、场景调度与运镜。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/updates/api",
+       "quote": "支持文生视频、图生视频、全能参考生视频，分别对应请求地址为/text-to-video/kling-4.0、/image-to-video/kling-4.0、/omni-video/kling-4.0。",
+       "detail": "图生视频接口 /image-to-video/kling-4.0，输出宽高比跟随首张图片，该接口不支持 aspect_ratio 参数（使用手册）。"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "使用首帧、尾帧、首尾帧或中间帧定义画面节点",
+       "detail": "支持首帧、尾帧、首尾帧、中间帧，关键帧图片最多 10 张；关键帧独立入口不支持另传参考素材。"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "单次任务可组合图片、视频、主体与音色等最多 15 项参考素材。",
+       "detail": "图片最多 10 张，视频最多 5 段且总时长不超过 30 秒，主体最多 7 个（视频主体最多 3 个），音色单次最多 3 个。"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "明确指定待编辑视频、修改对象与保留范围",
+       "detail": "用 base_video 传入待编辑视频，每次请求最多 1 段。可增加、替换、删除元素，也可改风格。"
+      },
+      "video_extend": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "视频续拍 即将上线。支持多次续拍、最长延展至 2 分钟。",
+       "detail": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-0/video-omni",
+       "quote": "native：音画同出，生成与视频画面匹配的声音。",
+       "detail": "settings.audio 默认 native。使用手册 6.6：声音输出为双通道立体声，支持中、英、日、韩、西、葡、德、法、印地语，另有中文方言（四川话、粤语）和多种口音；音频输入只支持音色参考，背景音乐和音效由模型按画面生成。"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "",
+       "detail": "官方只写「使声音、对白与表演更自然地同步」，没有把口型同步列为能力或参数。口型要求只出现在官方示例提示词里（「人物口型与对应语言同步」），属于提示词写法，不是模型能力声明。"
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "从参考视频提取动作与节奏，角色造型来自指定图片",
+       "detail": "这是全能参考里的「动作参考」。官方独立的「动作控制」接口按能力地图只适用于 Kling 3.0 和 Kling 2.6，不含 4.0。"
+      }
+     },
+     "strengths_official": [
+      "官方称单次原生生成最长 30 秒，支持长镜头和连续叙事",
+      "官方称提升了大幅度动态、连续动作与复杂运镜的稳定性",
+      "全能参考：图片、视频、主体、音色合计最多 15 项，另有最多 10 张关键帧",
+      "支持 4K 与 10-bit HDR 输出（1080p 和 4K），支持 21:9 超宽画幅",
+      "支持视频编辑和「爆款视频复刻」（借参考视频的节奏与构图，替换角色、商品或场景）",
+      "支持中文、英语、日语、韩语、西班牙语、葡萄牙语、德语、法语、印地语等语言的对白与画面文字",
+      "官方文档写明文本输入上限为 8000 tokens"
+     ],
+     "scenarios": [
+      "影视",
+      "短剧",
+      "游戏",
+      "动画",
+      "广告",
+      "MV",
+      "口播广告与多语种内容",
+      "社媒爆款与效果广告的视频复刻"
+     ],
+     "diff_vs_previous": "官方没有写「相比 O1 的改进」。官方更新公告 2026.10.28 写：新增灵活关键帧（最多 10 张）、新增 21:9 与自适应比例、提示词输入上限提升、参考图片最多 10 张、参考视频最多 5 段、全能参考接口支持直接引用音色。官方能力地图把两者并列：Kling 4.0 为 3~30 秒、720p/1080p/4K、SDR 或 10-bit HDR、含 21:9 与自适应宽高比，全能参考里有音画同出和音色参考；API 文档里 4.0 最多 5 段参考视频，O1 最多 1 段。",
+     "sources": [
+      "https://klingai.com/document-api/guides/capability-map/video",
+      "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+      "https://klingai.com/document-api/api/video/4-0/video-omni",
+      "https://klingai.com/document-api/updates/api",
+      "https://klingai.com/cn/"
+     ],
+     "clips": [
+      {
+       "capability": "t2v",
+       "caption_zh": "官方示例：只用一句英文短指令生成的文生视频（官方原片 15 秒，带声音）",
+       "source_page": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "original_url": "https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-001.6de5a1824460045b.mp4",
+       "generated_by_model": "Kling 4.0（页面 6.1「简短指令生成」，示例请求调用 /text-to-video/kling-4.0，1080p、15 秒）",
+       "prompt_shown": "An old man ranting about AI.",
+       "video": "https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-001.6de5a1824460045b.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 544,
+       "seconds": 8.0
+      },
+      {
+       "capability": "multi_reference",
+       "caption_zh": "官方示例：用两张构图草图作参考图，生成两镜头的月夜莲花场景",
+       "source_page": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "original_url": "https://p4-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-002.37e480c081dbbd9e.mp4",
+       "generated_by_model": "Kling 4.0（页面 6.2「多模态参考」，示例请求调用 /omni-video/kling-4.0）",
+       "prompt_shown": "镜头1:5s。参考 @image_1 中的构图，生成一个月明星稀的夜晚，白色散发着月光的巨大的莲花……（节选）",
+       "video": "https://p4-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-002.37e480c081dbbd9e.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "video_edit",
+       "caption_zh": "官方示例：把雪地里蹦跳的柯基改成 3D 方块像素风格，其余画面不变",
+       "source_page": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "original_url": "https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-003.cb00c3c4742ff6b7.mp4",
+       "generated_by_model": "Kling 4.0（页面 6.4「视频编辑」输出，示例请求调用 /omni-video/kling-4.0）",
+       "prompt_shown": "编辑 @视频1 中那只在雪地里蹦跳的三色柯基幼犬，替换为 3D 方块像素风格的柯基……（节选）",
+       "video": "https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/api-doc/zh-v-003.cb00c3c4742ff6b7.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 1706,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Kling Omni Video",
+     "site_slug": "kling-omni-video",
+     "role": "previous",
+     "official_release_note": "官方没有给出发布日期（更新公告只有 O1 的使用限制修订，例如 2026.03.11）。官方能力地图定位语：「大一统视频模型，全能多模态指令，超高一致性」。",
+     "max_duration_s": "3–10 秒",
+     "max_resolution": "最高 1080p（另有 720p）",
+     "aspect_ratios": "16:9、1:1、9:16",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://docs.qingque.cn/d/home/eZQCg5xHvxDaE-jP2GcnaNc6O?identityId=2Cn18n4EIHT",
+       "quote": "将参考生视频、文生视频、首尾帧生视频、视频内容增删、视频修改变换、 风格重绘、镜头延展等多种任务，融合于大一统模型之中",
+       "detail": "该使用指南由官方文档页（O1 页面右侧链接）指向。官方称 O1 把这些任务融合进一个模型。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/o1/video-omni",
+       "quote": "支持仅首帧和首尾帧，暂不支持仅尾帧。",
+       "detail": "首帧图可单独使用。"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/o1/video-omni",
+       "quote": "支持仅首帧和首尾帧，暂不支持仅尾帧。",
+       "detail": "使用首尾帧时，不支持再添加参考图和主体。"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/o1/video-omni",
+       "quote": "无参考视频+有多图主体时，参考图片与多图主体数量之和不得超过7。",
+       "detail": "有参考视频时，参考图片与主体数量之和不得超过 4；最多添加 1 段参考视频。O1 只支持多图主体，不支持视频角色主体；没有音色参考。"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/o1/video-omni",
+       "quote": "base_video：待编辑视频素材标识。",
+       "detail": "官方使用指南列出增加、删除、修改主体、背景、局部、风格、颜色、天气，以及绿幕抠像。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://docs.qingque.cn/d/home/eZQCg5xHvxDaE-jP2GcnaNc6O?identityId=2Cn18n4EIHT",
+       "quote": "",
+       "detail": "官方指南有「镜头延展」「生成下一个镜头」「生成上一个镜头」，是镜头续写，没有写成延长视频时长，所以不判断。"
+      },
+      "native_audio": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/o1/video-omni",
+       "quote": "original：生成的视频保留参考视频原声。",
+       "detail": "settings.audio 只有 original（保留参考视频原声）和 off（无声），默认 off。"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "官方能力地图写明独立「对口型」接口不区分模型版本；O1 自身的文档没有提口型同步。"
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://docs.qingque.cn/d/home/eZQCg5xHvxDaE-jP2GcnaNc6O?identityId=2Cn18n4EIHT",
+       "quote": "参考视频运镜 参考视频动作",
+       "detail": "指南的技能目录里有「参考视频运镜」和「参考视频动作」，属于参考视频的动作与运镜参考。独立的「动作控制」接口只适用于 3.0 和 2.6。"
+      }
+     },
+     "strengths_official": [
+      "官方称把参考生视频、文生视频、首尾帧生视频、视频内容增删、视频修改变换、风格重绘、镜头延展等任务融合进一个统一模型",
+      "官方称用自然语言配合视频、图片、主体等多模态描述来表达意图（MVL）",
+      "支持生成 3~10 秒的自由叙事",
+      "用 @id 在提示词里指定某张图、某个主体、某段视频"
+     ],
+     "scenarios": [
+      "影视创作",
+      "创意广告",
+      "时尚穿搭",
+      "视频后期"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://klingai.com/document-api/api/video/o1/video-omni",
+      "https://docs.qingque.cn/d/home/eZQCg5xHvxDaE-jP2GcnaNc6O?identityId=2Cn18n4EIHT",
+      "https://klingai.com/document-api/guides/capability-map/video"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Kling Video V4 Flash",
+     "site_slug": "kling-video-v4-flash",
+     "role": "extra",
+     "official_release_note": "官方 API 更新公告：2026.11.04「Kling 4.0 Flash API 上线，轻量版视频生成最长支持 20s」，支持 3–20 秒、输出 720p；2026.11.14 画面比例新增 4:3、3:4。官方模型 ID：kling-4.0-flash。能力地图一句话：「生成时长大幅度缩短，性价比极致拉高」。",
+     "max_duration_s": "3~20 秒",
+     "max_resolution": "720p（只有 720p，SDR）",
+     "aspect_ratios": "21:9、16:9、1:1、9:16、4:3、3:4、自适应",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/updates/api",
+       "quote": "支持文生视频、图生视频、全能参考生视频，分别对应请求地址为/text-to-video/kling-4.0-flash、/image-to-video/kling-4.0-flash、/omni-video/kling-4.0-flash。",
+       "detail": "文生视频接口 /text-to-video/kling-4.0-flash，已核对该接口页的路径与 3~20 秒的 duration 枚举。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/updates/api",
+       "quote": "图生视频支持单张首帧图片输入。",
+       "detail": "图生视频接口 /image-to-video/kling-4.0-flash，素材类型只有提示词和首帧图（first_frame）。"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "Kling 4.0 Flash 面向高频创意尝试和短视频创作，单次生成最长 20 秒，最高支持 720p，暂不支持首尾帧及多关键帧。",
+       "detail": "使用手册 5.1 表格写「首尾帧 不支持」，Flash 的 API 素材类型里没有 last_frame，更新公告写只支持单张首帧。"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-0-flash/video-omni",
+       "quote": "最多支持7个主体，其中视频角色主体不得超过3个。",
+       "detail": "图片最多 10 张，参考视频最多 5 段、单段和总时长 3~20 秒，图片、视频、主体合计最多 15。素材类型里没有音色，手册写明不支持音色克隆和主体绑定音色。"
+      },
+      "video_edit": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-0-flash/video-omni",
+       "quote": "视频可作为特征参考视频 feature_video，也可作为待编辑视频 base_video。",
+       "detail": "每次请求最多 1 段待编辑视频。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "",
+       "detail": "手册里「视频续拍（即将上线）」只写在 Kling 4.0 下，Flash 的入口只有全能参考和关键帧。"
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-0-flash/video-omni",
+       "quote": "native：音画同出，生成与视频画面匹配的声音。",
+       "detail": "settings.audio 默认 native（已核对），也可选 original（保留输入视频原声）。"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+       "quote": "",
+       "detail": "官方没有单独说明 Flash 的口型同步。"
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-0-flash/video-omni",
+       "quote": "参考 @video_1 的打斗动作与出招节奏，角色造型来自 @image_1 @image_2。",
+       "detail": "这是全能参考里的动作参考示例，不是独立的动作控制接口。"
+      }
+     },
+     "strengths_official": [
+      "官方称面向高频创意尝试和短视频创作，单次最长 20 秒，最高 720p",
+      "官方称生成时长大幅度缩短，性价比更高",
+      "支持全能参考和视频编辑，API 示例包含特征参考视频和视频编辑"
+     ],
+     "scenarios": [
+      "高频创意尝试",
+      "短视频创作"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://klingai.com/document-api/api/video/4-0-flash/video-omni",
+      "https://klingai.com/document-api/api/usage-guide/kling-4-0",
+      "https://klingai.com/document-api/updates/api",
+      "https://klingai.com/document-api/guides/capability-map/video"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Kling 3.0 Turbo",
+     "site_slug": "kling-3.0-turbo",
+     "role": "extra",
+     "official_release_note": "官方 API 更新公告 2026.06.17：「可灵新模型3.0 Turbo上线，支持720p、1080p的文生视频与图生视频」，按生成视频时长计费。官方模型 ID：kling-3.0-turbo。能力地图一句话：「效果稳定出色，性价比更优」。",
+     "max_duration_s": "3~15 秒",
+     "max_resolution": "1080p（另有 720p，默认 720p；SDR）",
+     "aspect_ratios": "16:9、1:1、9:16（默认 16:9）",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/3-0-turbo/text-to-video",
+       "quote": "/text-to-video/kling-3.0-turbo",
+       "detail": "可用「镜头 n, m, words;」固定格式生成多镜头视频，最多 6 个分镜；提示词长度不能超过 3072 个字符。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/3-0-turbo/image-to-video",
+       "quote": "支持仅首帧，暂不支持首帧+尾帧和仅尾帧",
+       "detail": "图生视频接口 /image-to-video/kling-3.0-turbo，只支持首帧图。"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/3-0-turbo/image-to-video",
+       "quote": "支持仅首帧，暂不支持首帧+尾帧和仅尾帧",
+       "detail": "接口页明文写不支持，素材类型只有提示词和首帧图。"
+      },
+      "multi_reference": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/3-0-turbo/image-to-video",
+       "quote": "素材类型， 支持：提示词、首帧图",
+       "detail": "素材只有提示词和首帧图"
+      },
+      "video_edit": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "文本、图片",
+       "detail": "能力地图里该型号的输入类型只有文本和图片，不接受视频输入。官方独立的「多模态视频编辑」接口写明不区分模型版本，是另一个接口。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "音画同出",
+       "detail": "但 Turbo 的 API 请求体里没有看到音频开关参数，调用方式需另行确认。"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "官方没有单独说明 Turbo 的口型同步。"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "能力地图写独立动作控制「Kling 3.0 和 Kling 2.6 模型适用」，没有提到 3.0 Turbo。"
+      }
+     },
+     "strengths_official": [
+      "官方称效果稳定出色、性价比更优",
+      "支持文生视频和首帧图生视频，可用固定格式生成最多 6 个分镜的多镜头视频"
+     ],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://klingai.com/document-api/api/video/3-0-turbo/text-to-video",
+      "https://klingai.com/document-api/api/video/3-0-turbo/image-to-video",
+      "https://klingai.com/document-api/guides/capability-map/video",
+      "https://klingai.com/document-api/updates/api"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Kling Motion Control",
+     "site_slug": "kling-motion-control",
+     "role": "extra",
+     "official_release_note": "官方 API 更新公告：2025.12.22「动作控制功能全新上线」，需同时上传参考图像和参考视频；2026.03.04「动作控制 V3.0 全新上线」，可通过绑定主体提升主体一致性。能力地图：「Kling 3.0 和 Kling 2.6 模型适用」。接口路径 /motion-control/kling-3.0。",
+     "max_duration_s": "参考视频 3~30 秒：人物朝向跟随视频时最长 30 秒，跟随图片时最长 10 秒",
+     "max_resolution": "1080p（另有 720p，默认 720p）",
+     "aspect_ratios": "官方文档没有单独列出宽高比参数",
+     "caps": {
+      "t2v": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "文档的素材包含形象参考图和动作参考视频，没有写能否只用文字调用。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "生成视频中的人物、背景等元素均以参考图为准",
+       "detail": "以形象图中的人物为主体，由参考视频驱动动作。"
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "素材是 1 张形象参考图加 1 段动作参考视频，另可引用最多 1 个主体辅助一致性（引用主体时只能参考视频中的人物朝向）。这不是多图参考，不按「多参考」判断。"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "native_audio": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "original：生成的视频保留参考视频原声。",
+       "detail": "settings.audio 只有 original（保留参考视频原声，默认）和 off（无声），不生成新的声音。"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "motion_control": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/motion-control",
+       "quote": "生成视频中的人物动作与参考视频一致",
+       "detail": "最短提取出 3 秒可用连续动作即可生成。参考视频不超过 100MB，宽高 340~3850px；形象图不超过 50MB。支持真实或风格化角色（人物、类人动物、部分纯动物、部分类人肢体比例角色）。"
+      }
+     },
+     "strengths_official": [
+      "把参考视频里的人物动作迁移到形象参考图中的角色",
+      "支持真实和风格化角色，包括类人动物和部分纯动物",
+      "可通过提示词给画面增加元素、实现运镜效果",
+      "可选 3.0 或 2.6 两个版本"
+     ],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://klingai.com/document-api/api/video/motion-control",
+      "https://klingai.com/document-api/guides/capability-map/video",
+      "https://klingai.com/document-api/updates/api"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Kling Advanced Lip Sync",
+     "site_slug": "kling-advanced-lip-sync",
+     "role": "extra",
+     "official_release_note": "官方 API 更新公告：2024.12.23 新增「对口型」能力；2025.6.30 视频时长上限从 10 秒增加到 60 秒；2025.9.15 能力更新，支持通过 face_id 指定说话人和 sound_insert_time 指定开始时间、支持裁剪音频。",
+     "max_duration_s": "视频 2~60 秒，插入音频 2~60 秒",
+     "max_resolution": "1080p（视频只支持 720p 和 1080p，边长 512~2160px）",
+     "aspect_ratios": "官方文档没有单独列出宽高比，只限制边长 512~2160px",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync/face-detection",
+       "quote": "识别视频中的人脸以进行对口型处理。",
+       "detail": "输入是已有视频（video_id 或 video_url）加音频，不从文字生成视频。"
+      },
+      "i2v": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync/face-detection",
+       "quote": "识别视频中的人脸以进行对口型处理。",
+       "detail": "输入是已有视频。从一张静态图生成说话视频是另一个「数字人」接口。"
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "",
+       "detail": "它改的是已有视频里人脸的口型，官方没有把它归入「视频编辑」，所以不判断。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "",
+       "detail": "官方没有说明。"
+      },
+      "native_audio": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "audio_id、sound_file 参数二选一，不能同时为空，也不能同时有值",
+       "detail": "声音由调用方提供（audio_id 或 sound_file），不是模型生成。音频 mp3/wav/m4a/aac，不超过 5MB，可调新音频和原视频音量（0~2）。"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "暂时仅支持指定单人对口型",
+       "detail": "先调人脸识别拿到会话 ID 和人脸 ID，再提交对口型任务。一次只能指定一个人（更新公告 2025.9.15 写支持多人画面，通过 face_id 指定说话人）。插入音频的时间段与该人脸可对口型区间至少重合 2 秒。视频文件 mp4/mov、不超过 100MB（该限制写在人脸识别接口页）。"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/api/video/lip-sync",
+       "quote": "",
+       "detail": "官方没有说明。"
+      }
+     },
+     "strengths_official": [
+      "支持指定人脸对口型，可裁剪音频并指定插入时间",
+      "可分别调节新音频和原视频的音量（0~2）"
+     ],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://klingai.com/document-api/api/video/lip-sync",
+      "https://klingai.com/document-api/api/video/lip-sync/face-detection",
+      "https://klingai.com/document-api/guides/capability-map/video",
+      "https://klingai.com/document-api/updates/api"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 复核了 4.0、Flash、O1、3.0 Turbo、Motion Control、Lip Sync 全部来源页，researcher 给的引文都能在页面上找到，数字（时长、分辨率、宽高比、15 项/10 张/5 段/7 个主体、8000 tokens、音色 3 个）都与页面一致。以下是改动。",
+    "VERIFIER: 补上官方发布日期。researcher 写「没有找到发布日期」，实际 https://klingai.com/document-api/updates/api（顶栏「更新公告」）有：Kling 4.0 API 2026.10.28 上线，4K/HDR 2026.11.19 新增，4:3/3:4 2026.11.14 新增；4.0 Flash 2026.11.04 上线；3.0 Turbo 2026.06.17 上线；动作控制 2025.12.22 上线、V3.0 2026.03.04；对口型 2024.12.23 新增。已写进各型号 official_release_note，并把更新公告加入 sources。",
+    "VERIFIER: Kling Video V4 的 lip_sync 由 yes 改为 unknown。引文「使声音、对白与表演更自然地同步」没有提口型；口型要求只在官方示例提示词里（「人物口型与对应语言同步」），是提示词写法，不是模型能力声明。页面请写「音画同出、多语种对白」。",
+    "VERIFIER: Kling Video V4 的 i2v 引文换成更新公告里三个接口路径的原句（原引文是关键帧那句，和同一行的首尾帧重复，不能单独支持图生视频）。",
+    "VERIFIER: Kling Video V4 的 video_extend 引文改为页面原文「视频续拍 即将上线。支持多次续拍、最长延展至 2 分钟。」（原引文带编号，核对时页面是这句）。状态仍为 no。",
+    "VERIFIER: Kling Video V4 的 scenarios 删掉「商品展示（电商服装示例）」。在使用手册页找不到这个说法（搜「电商」无结果）。改为官方原文有的「口播广告与多语种内容」「社媒爆款与效果广告的视频复刻」；影视、短剧、游戏、动画、广告、MV 来自手册开头「可用于影视、短剧、游戏、动画、广告及 MV 等创作场景」。",
+    "VERIFIER: Kling Video V4 的 diff_vs_previous 补上官方更新公告 2026.10.28 自己列出的新增项（关键帧 10 张、21:9 与自适应、素材上限提升、直接引用音色）。",
+    "VERIFIER: Kling Video V4 的原声片 kling-video-v4-native_audio-1 的出处接口更正：示例请求调用的是 /text-to-video/kling-4.0，不是 /omni-video/kling-4.0（researcher 写错）。仍是 Kling 4.0。",
+    "VERIFIER: 新增 Kling Video V4 的文生视频示例 kling-video-v4-t2v-1.mp4（手册 6.1「简短指令生成」，提示词只有 An old man ranting about AI.，示例请求 /text-to-video/kling-4.0）。researcher 漏了 t2v 示例。8 秒、311399 字节、H.264、已静音，亮度均值约 59（画面偏暗但不是黑屏，最亮 227）。原片 15 秒、1080p、带声音。",
+    "VERIFIER: 4 条 Kling 4.0 示例视频逐条核对：文件存在、ffprobe 为 H.264/yuv420p/960 宽/8 秒，字节数与记录一致，海报 webp 存在；重新下载原始 URL，与成片首帧 PSNR 为 39.6、45.8、40.3 dB（同一片源）；帧亮度均值 118、140、136、59，都不是黑屏；native_audio 片音轨平均 -16.6 dB，有声音。页面把每个片放在对应小节、并给出该小节的 kling-4.0 示例请求，所以归属 Kling 4.0 成立。",
+    "VERIFIER: Kling Video V4 Flash 的 first_last_frame 由 unknown 改为 no。使用手册 4.5 明文写「暂不支持首尾帧及多关键帧」，5.1 表格写「首尾帧 不支持」，Flash 接口素材类型只有 first_frame，更新公告写「图生视频支持单张首帧图片输入」。只有能力地图的图标打了勾，三处文字对一处图标，按文字为准。",
+    "VERIFIER: Kling 3.0 Turbo 的 first_last_frame 由 unknown 改为 no。理由同上：接口页明文「暂不支持首帧+尾帧和仅尾帧」，素材类型只有提示词和首帧图；只有能力地图图标打了勾。",
+    "VERIFIER: Kling Video V4 Flash 的 t2v、i2v 来源改为更新公告里的原句（原来的引文「文生视频」是能力地图的行名，不能证明该型号支持）；已另核对 Flash 文生视频、图生视频、全能参考三个接口页的路径。",
+    "VERIFIER: Kling Omni Video(O1) 的 multi_reference 引文改为「无参考视频+有多图主体时，参考图片与多图主体数量之和不得超过7。」（原引文「最多添加1段参考视频」只说明视频数量，不能证明多图参考）。t2v 引文补全为官方指南原句；motion_control 引文改为指南技能目录里的原词。",
+    "VERIFIER: Kling Motion Control 的 multi_reference 由 yes 改为 unknown。引文「最多指定1个主体」只说明主体上限为 1，素材是 1 张形象图加 1 段动作视频，不是多图参考。",
+    "VERIFIER: 核对能力地图的打勾单元格。researcher 说是凭图标判断。已确认勾选单元格的 svg 为 IconCheckboxCheckedSecondary，未支持单元格为「-」。列顺序为 4.0、4.0 Flash、3.0 Turbo、3.0、3.0 Omni、O1、2.6、2.5 Turbo。据此：O1 全能参考无音画同出、无音色参考；3.0 Turbo 的文生和图生视频都有音画同出；多关键帧只有 4.0 打勾；音色参考在图生视频行只有 2.6 打勾。",
+    "VERIFIER: 来源说明。Kling O1 的使用指南托管在 docs.qingque.cn，是官方文档 O1 页面右侧链接指向的页面，可作为官方来源；该指南含「全球首个统一多模态视频大模型」之类的自称，已不采用。",
+    "VERIFIER: 没有调整的 researcher 判断：Flash 页的其余矛盾（音色、sound、multi_shot、base 视频编辑、参考视频总时长 30 秒、画幅漏 4:3/3:4）、3.0 Turbo 页「极速出片」、Motion Control 页「手势控制」、Omni 页对应 O1 还是 3.0 Omni。其中 Flash 页「3–30 秒」已在本地页面源码里确认存在（多处），官方是 3~20 秒；「极速」和「手势控制」也都在本地页面里。其余几条未逐条回看本地页面。",
+    "我在官方《API 付费服务协议》里的搜索结果来自 researcher，verifier 没有重新搜索。这些示例视频放到我们站点上是否合规，仍需用户确认，必要时联系快手可灵。",
+    "Flash、3.0 Turbo、O1、Motion Control、Lip Sync 的官方 API 文档页没有示例视频，所以这几个型号 clips 为空。kling.ai 首页有 Kling 4.0 的视频，但页面没有写是 Flash，没有用作 Flash 示例，也没有下载。",
+    "官方文档里还有 Kling 3.0、Kling 3.0 Omni、Kling 2.6、Kling 2.5 Turbo 的接口页和独立的多模态视频编辑、数字人、视频生音效接口，本次没有逐页核对。",
+    "4.0 的 text-to-video 单独接口页、Flash 的接口页、Motion Control 的 2.6 标签页没有逐字段读完，相关结论来自使用手册、更新公告和全能参考页；Turbo 的 API 请求体里没有看到音频开关，音画同出的调用方式需另行确认。",
+    "更新公告只写日期，没有写「官方定位」或版本对比；各型号的 diff_vs_previous 除 V4、Flash 外为空。",
+    "示例片的 4 条（t2v、multi_reference、video_edit、native_audio）原片 10~15 秒，已截前 8 秒；video_edit 那条只放编辑后的输出，没有放原视频对比。成片和 raw 目录下的临时文件已清理，没有写任何仓库文件，没有 commit。"
+   ]
+  },
+  {
+   "key": "vidu",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Vidu Q4 Preview",
+     "site_slug": "viduq4-preview",
+     "role": "latest",
+     "official_release_note": "platform.vidu.com/models 首页把它列为 FEATURED MODELS 第一项，标注 PREVIEW / NEW，简介为 Synchronized audio-visual output, intelligent shot switching, and audio reference。",
+     "max_duration_s": "3–16 秒",
+     "max_resolution": "最高 4K（540p / 720p / 1080p / 2K / 4K）",
+     "aspect_ratios": "文生视频：16:9、9:16、1:1、3:4、4:3；图生视频跟随输入图",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "API 参考有 Q4 Preview 的 POST /ent/v2/text2video，model 取 viduq4-preview。",
+       "quote": "viduq4-preview: Supports audio-video synchronization, supports automatic camera switching",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/text-to-video"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "单张首帧图，png/jpeg/jpg/webp，不超过 50MB；prompt 最长 20000 字符",
+       "quote": "Vidu Q4目前支持图生视频和参考生视频。",
+       "source_url": "https://www.vidu.cn/vidu-q4"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "API 参考有 POST /ent/v2/start-end2video 页，model 取 viduq4-preview。",
+       "quote": "Q4-Preview Create Task POST https://api.vidu.com/ent/v2/start-end2video",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/start-end-to-video"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "参考生视频最多 15 张参考图；可另传 0-3 段参考音频（mp3，每段 3-12 秒，不超过 50MB）。文档注明 Q4 暂不支持主体库（subjects）调用方式。",
+       "quote": "viduq4-preview model supports uploading 1 to 15 images;",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/reference-to-video"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "detail": "Q4 文档目录有 Video Reference Edit 页，但页内参数只有 images 和 sounds，没有视频输入参数，无法确认能编辑视频。更新公告只写 viduq2-pro 在参考生视频里支持视频编辑。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/video-reference-edit"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "官方功能清单有平台级 Video Extension（延长 1-7 秒），没有写明适用哪些型号。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/function-list"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "可设为 false 输出无声视频。",
+       "quote": "true: Direct audio-video generation required, outputs video with sound (including dialogue and sound effects)",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/image-to-video"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "官网参考生视频卖点：用 0-3 段参考音色复刻角色声音，口型同步。这是随生成一起完成的口型同步，不是独立的 Lip Sync 接口。",
+       "quote": "0~3 段音色复刻角色声音，情绪自然，口型同步",
+       "source_url": "https://www.vidu.cn/vidu-q4"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方动作控制（template 取 motion_control_2 / motion_control_2.5）是 /ent/v2/template 的模板能力，页面没有 model 参数，没有写明与 Q4 的关系。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/api-reference/solutions/effects/motion-control"
+      }
+     },
+     "diff_vs_previous": "更新公告 2026/10/7 列出：支持参考音色（声音一致性更好）；高动态场景更流畅；爆炸、烟火、粒子等特效更自然；画质、光影和镜头语言升级，支持 2K 和 4K；最多 15 张参考图；生成更快、成本更低。公告没有写与 Q3 的具体对比数据。",
+     "strengths_official": [
+      "官网称图生视频的武打、奔跑、对抗等高动态场景更流畅，减少变形、卡顿",
+      "官网称爆炸、烟火、粒子与能量特效更细腻",
+      "参考生视频支持最多 15 张参考图加 3 段参考音色，音画同步输出",
+      "官网写单次最长 16 秒，多镜头叙事，2K/4K 输出",
+      "官网把适用场景写为 AI 短剧、广告营销、社交互动、影视创作"
+     ],
+     "scenarios": [
+      "AI 短剧",
+      "广告营销",
+      "社交互动",
+      "影视创作"
+     ],
+     "sources": [
+      "https://platform.vidu.com/docs/overview/model-map",
+      "https://platform.vidu.com/docs/api-reference/updates",
+      "https://platform.vidu.com/models",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/image-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/reference-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/start-end-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/text-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/video-reference-edit",
+      "https://platform.vidu.com/docs/overview/function-list",
+      "https://www.vidu.cn/vidu-q4"
+     ],
+     "clips": [
+      {
+       "capability": "multi_reference",
+       "caption_zh": "Vidu Q4 官网「参考生视频」版块的演示片段",
+       "source_page": "https://www.vidu.cn/vidu-q4",
+       "original_url": "https://image01-aliyun.vidu.zone/vidu/media-asset/2-74ad9b79.mp4",
+       "generated_by_model": "Vidu Q4（官网 Q4 产品页，未逐条标注 viduq4-preview）",
+       "prompt_shown": "",
+       "video": "https://image01-aliyun.vidu.zone/vidu/media-asset/2-74ad9b79.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "i2v",
+       "caption_zh": "Vidu Q4 官网「图生视频」版块的演示片段",
+       "source_page": "https://www.vidu.cn/vidu-q4",
+       "original_url": "https://image01-aliyun.vidu.zone/vidu/media-asset/3-3ad837f2.mp4",
+       "generated_by_model": "Vidu Q4（官网 Q4 产品页，未逐条标注 viduq4-preview）",
+       "prompt_shown": "",
+       "video": "https://image01-aliyun.vidu.zone/vidu/media-asset/3-3ad837f2.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Vidu Q3 Pro",
+     "site_slug": "viduq3-pro",
+     "role": "previous",
+     "official_release_note": "更新公告 2026/1/27：Added viduq3-pro model to Text-to-Video and Image-to-Video；2026/2/11：首尾帧新增 viduq3-pro、viduq3-turbo。",
+     "max_duration_s": "1–16 秒（默认 5 秒）",
+     "max_resolution": "最高 1080p（540p / 720p / 1080p）",
+     "aspect_ratios": "16:9、9:16、3:4、4:3、1:1",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "POST /ent/v2/text2video；支持音视频同步和视频分镜；另有 off_peak 错峰模式（消耗更少积分，任务延后生成）。",
+       "quote": "viduq3-pro: Supports audio-video synchronization, supports video storyboarding, with better results",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/text-to-video"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "POST /ent/v2/img2video，时长 1-16 秒。",
+       "quote": "viduq3-pro: default is 5, available: 1 - 16",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/image-to-video"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "更新公告写首尾帧接口新增 viduq3-pro；注意：Q3 首尾帧文档页当前只列 viduq3-turbo。",
+       "quote": "Added viduq3-pro, viduq3-turbo models to Start-End Frame",
+       "source_url": "https://platform.vidu.com/docs/api-reference/updates"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "detail": "官方没有写「不支持」，所以不判 no。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/model-map"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "detail": "Q3 Pro 页面没有视频编辑相关说明。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/model-map"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "官方功能清单有平台级 Video Extension（1-7 秒），没有写明适用型号。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/function-list"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "",
+       "quote": "Supports synchronized audio-video output",
+       "source_url": "https://platform.vidu.com/docs/overview/model-map"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方 Lip Sync 是平台级独立功能，没有写明适用 Q3 Pro。官网 Q3 页写支持多人对话，但没有写口型同步。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/function-list"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "动作控制是 /ent/v2/template 的模板能力，没有写明与 Q3 Pro 的关系。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/api-reference/solutions/effects/motion-control"
+      }
+     },
+     "diff_vs_previous": "时长 1-16 秒（Q2 系列为 1-10 秒）。Q3 官网页写支持英语、日语、中文输出和多人对话。",
+     "strengths_official": [
+      "官网 Q3 页：对话、旁白、音效、音乐四类音轨同步生成，单次最长 16 秒",
+      "官网 Q3 页：面向漫剧、电影、短剧等叙事场景，支持多人对话，输出语言为英语、日语、中文"
+     ],
+     "scenarios": [
+      "漫剧",
+      "短剧",
+      "电影感镜头",
+      "叙事广告"
+     ],
+     "sources": [
+      "https://platform.vidu.com/docs/overview/model-map",
+      "https://platform.vidu.com/docs/api-reference/updates",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/text-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/image-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/start-end-to-video",
+      "https://www.vidu.cn/vidu-q3"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Vidu Q3 Turbo",
+     "site_slug": "viduq3-turbo",
+     "role": "extra",
+     "official_release_note": "更新公告 2026/2/11：Added viduq3-turbo model to Text-to-Video and Image-to-Video，同日加入首尾帧；2026/4/13：参考生视频新增 viduq3-mix、viduq3-turbo、viduq3。",
+     "max_duration_s": "对照表 1-16 秒；参考生视频文档写 3-16 秒，默认 5 秒",
+     "max_resolution": "1080p（540p / 720p / 1080p，24fps），默认 720p",
+     "aspect_ratios": "参考生视频文档：1:1、9:16、16:9、3:4、4:3，另有 auto（按输入图或视频推荐），默认 16:9",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "",
+       "quote": "Added viduq3-turbo model to Text-to-Video and Image-to-Video",
+       "source_url": "https://platform.vidu.com/docs/api-reference/updates"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "文档写明比 Q3 Pro 生成更快。",
+       "quote": "viduq3-turbo: Compared to viduq3-pro, the generation speed is faster",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/image-to-video"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "需两张图，首张为首帧，第二张为尾帧；两图分辨率比需在 0.8-1.25 之间。",
+       "quote": "Added viduq3-pro, viduq3-turbo models to Start-End Frame",
+       "source_url": "https://platform.vidu.com/docs/api-reference/updates"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "POST /ent/v2/reference2video，model 取 viduq3-turbo，通过 subjects 主体库传参，图片或文本主体不超过 7 个；文档页有 auto_subjects 选项。",
+       "quote": "Added viduq3-mix, viduq3-turbo, viduq3 models to Reference-to-Video",
+       "source_url": "https://platform.vidu.com/docs/api-reference/updates"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "detail": "没有找到 Q3 Turbo 的视频编辑说明。Q3 参考生视频文档写 q3 系列只能用图片主体和文本主体，视频主体仅 q2-pro 可用。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "官方功能清单有平台级 Video Extension（1-7 秒），没有写明适用型号。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/function-list"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "",
+       "quote": "viduq3-turbo: Supports intelligent scene switching and simultaneous audio and video output, boasts the fastest generation speed, and offers the highest cost-effectiveness",
+       "source_url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方 Lip Sync 是平台级独立功能，没有写明适用 Q3 Turbo。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/overview/function-list"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "动作控制是模板能力，没有写明与 Q3 Turbo 的关系。",
+       "quote": "",
+       "source_url": "https://platform.vidu.com/docs/api-reference/solutions/effects/motion-control"
+      }
+     },
+     "diff_vs_previous": "更新公告：生成时间比 viduq3-pro 更短，效果稳定。",
+     "strengths_official": [
+      "更新公告称生成时间比 viduq3-pro 更短，效果稳定",
+      "参考生视频文档称生成速度最快、性价比最高"
+     ],
+     "scenarios": [
+      "快速出片与预览",
+      "参考生视频（多主体）",
+      "首尾帧过渡"
+     ],
+     "sources": [
+      "https://platform.vidu.com/docs/overview/model-map",
+      "https://platform.vidu.com/docs/api-reference/updates",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/image-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/start-end-to-video",
+      "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video",
+      "https://platform.vidu.com/models"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 重新打开了全部 cited 页面（model-map、updates、models、Q4 的 text/image/reference/start-end/video-reference-edit、Q3 的 text/image/start-end/reference、function-list、motion-control、vidu.cn 的 Q4 与 Q3 页），所有 yes 项的引文都能在原页找到，没有降级任何能力。",
+    "VERIFIER: Q3 Pro 摄像机片段的 capability 由 t2v 改为 camera_control。官网 Q3 页只把该片段放在「镜头控制」版块，没有写它是文生视频还是图生视频，原标注属于推断。文件名 cameraControl-… 与版块标题一致。",
+    "VERIFIER: Q4 Preview 的 sources 加入 https://platform.vidu.com/models，并在 official_release_note 补了该页对 Q4 的原话简介（页面型号 ID 写 viduq4，不带 -preview 后缀，带 PREVIEW 和 NEW 标签）。",
+    "VERIFIER: Q4 aspect_ratios 改得更精确：text2video 与 start-end2video 文档明确列出 1:1/9:16/16:9/3:4/4:3，默认 16:9；reference2video 页只在示例里出现 aspect_ratio，没有在读取范围内核对到取值列表。",
+    "VERIFIER: Q3 Pro 首尾帧：更新公告写新增 viduq3-pro，但 Q3 首尾帧文档页现在只写 viduq3-turbo。保留 yes（有公告引文和对照表打勾），页面写法需注意。",
+    "VERIFIER: Q3 Turbo 视频编辑的 detail 补充了文档原意：q3 系列参考生视频只能用图片主体和文本主体，视频主体只有 q2-pro 可用，所以不能写 Q3 Turbo 能编辑视频。",
+    "VERIFIER: 4 条片段都已核验。ffprobe 均为 H.264 + yuv420p，宽 960，时长与字节数和研究记录一致（894551、952730、478163、536935）。Q4 两条无音轨，Q3 音视频直出带 AAC 音轨（mean_volume -26.9 dB，有声）。第 2 秒帧平均亮度 YAVG：Q4 参考 93.9、Q4 图生 70.1、Q3 音视频 59.7、Q3 镜头 50.3，没有黑屏或花屏。4 张 webp 封面都存在，尺寸 960x540（Q3 音视频 960x538）。drafts/video-hub/raw/vidu 不存在，无需清理。",
+    "VERIFIER: vidu.cn/vidu-q4 页内实际有 3 个 video：页首 Q4-0110e797.mp4（有 poster，未采用）、参考生视频版块 2-74ad9b79.mp4、图生视频版块 3-3ad837f2.mp4，与研究记录的采用项一致。vidu.cn/vidu-q3 页有 4 个：vidu-q3-954a9d4b.mp4（页首）、directAudioVideo、longVideo、cameraControl；longVideo 没有采用。",
+    "VERIFIER: Q3 片段的版块对应关系：页面 DOM 里 directAudioVideo、longVideo、cameraControl 三条视频都挂在同一个大版块下，对应关系靠文件名与版块标题推断，不是页面逐条标注。",
+    "VERIFIER: 官方文档里还有 viduq3-pro-fast（图生视频页：Efficiently generate high-quality audio and video content with faster generation speed and high cost-effectiveness）以及 viduq3-mix、viduq3-drama、viduq3-ad。本次未建页面，如要做 Q3 系列需先确认 AnyAIGC 开放哪些。",
+    "VERIFIER: 没有补出新的 yes 项。视频编辑、视频延长、独立口型同步、动作控制在官方都是平台级功能（功能清单、Motion Sync 公告 2026/2/4、template 接口），没有逐型号标注，仍为 unknown。",
+    "本页（zh/models/viduq4-preview.html）写「需要首尾帧时对照表里 Q4 Preview 没有标出」，只列 img2video 和 reference2video 两个接口。官方 API 参考其实有 viduq4-preview 的 text2video、start-end2video 页。对照表和 vidu.cn Q4 页只列图生视频与参考生视频，官方口径互相不一致。需用户确认 AnyAIGC 是否开放这两个接口，再决定页面写法。drafts 价格快照也写「广场未列出」。",
+    "官方对照表把 Q4 Preview 时长写成 1-16 秒，API 参考写 3-16 秒。本页已写 3-16，对照表仍可能被读者引用成 1-16。",
+    "Q3 Pro 的参考生视频：对照表为空格，文档只列 turbo 和 mix。官方没有写「不支持」，没有逐字引文，所以记为 unknown，没有记为 no。",
+    "Q3 Pro 图生视频文档页头已改成 Q3 Turbo，pro 的说明只在 duration 和 resolution 字段里。",
+    "官网 Q4 页的两条演示只标「Vidu Q4」，没有逐条写 viduq4-preview。Q4 页同名型号目前只有这一个预览版，但严格按规则它仍属页面级归属，用于 viduq4-preview 页时需在说明里写「官网 Vidu Q4 页示例」。",
+    "没有找到官方对片段二次使用的授权说明。服务条款只写授予访问、下载、安装和使用服务的许可，并禁止复制、修改服务；没有明确允许或禁止转载官网演示视频。上线前需用户确认是否可以引用，或向 Vidu 取得许可。",
+    "Q3 Turbo 没有保留片段：官网 Q3 页的片段不区分型号，没有找到 Turbo 专属演示，platform.vidu.com 的场景示例中心有 500 多条模板演示，但没有标明由哪个型号生成，所以没有采用。",
+    "官网 vidu.com 的 /vidu-q4 会跳转到 vidu.cn/vidu-q4，片段 URL 来自 image01-aliyun.vidu.zone 和 image01.cf.vidu.studio。",
+    "官方积分价格没有与我们页面的美元价逐项核对：本次只核对能力和参数，价格以模型广场为准。"
+   ]
+  },
+  {
+   "key": "wan",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Wan 3.0 Video",
+     "site_slug": "wan3.0-video",
+     "role": "latest",
+     "official_release_note": "阿里云百炼官方发布页标注为 NEW RELEASE，并写明 Wan3.0 Video API Now generally available，无需申请。官方页面没有给出具体发布日期，这里不推断（使用指南页脚的 Updated at 2026-11-18 是文档更新时间，不是发布时间）。",
+     "max_duration_s": "2–30 秒",
+     "max_resolution": "最高 1080P（480P / 720P / 1080P）",
+     "aspect_ratios": "自适应、16:9、4:3、1:1、3:4、9:16",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "只传 prompt、不传 media 即为文生视频；可自由设置分辨率、宽高比和时长，最长 30 秒，并同步生成对白、BGM 和音效。",
+       "quote": "Generate videos using only a prompt, without any media input.",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "media 里传 type=first_frame（最多 1 张）作为严格的首帧。",
+       "quote": "First frame image. Maximum 1 image, strictly used as the first frame of the video.",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-api-reference"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "同时传 first_frame 和 last_frame（各最多 1 张）。首尾帧模式不能与 reference_image / reference_video / reference_audio / file / link 混用，混用会报错。",
+       "quote": "Last frame image. Maximum 1 image, strictly used as the last frame of the video.",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "官方发布页写最多 10 张图、5 段视频、5 段音频，或带入文档和网页；API 参考页的分项上限是 reference_image 最多 10 张，reference_video 和 reference_audio 各最多 5 段且各自总时长不超过 15 秒，file 和 link 各最多 1 个且二选一；三类 reference_image/video/audio 可任意组合。使用指南写单次请求最多 20 个参考素材（图、视频、音频、文档、网页）。",
+       "quote": "Combine up to 10 images, 5 videos, and 5 audio clips, or bring in documents and web pages.",
+       "source_url": "https://modelstudio.console.alibabacloud.com/model-releases/wan3.0-video"
+      },
+      "video_edit": {
+       "state": "yes",
+       "detail": "传 reference_video 加编辑意图的提示词，用自然语言指令编辑：增删改元素、风格转换、对白编辑，可再配参考图换装。官方指南示例包括转黏土风格、改台词、参考图换帽子和衬衫。",
+       "quote": "Provide a reference video and use natural language instructions to precisely edit it.",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide"
+      },
+      "video_extend": {
+       "state": "yes",
+       "detail": "传 reference_video 加延长意图的提示词，可向前、向后或双向延长；输入加输出总时长不超过 30 秒。",
+       "quote": "Extend forward/backward/both directions.",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "默认输出带声音的视频，原生生成对白、BGM 和音效；audio=false 可关闭音轨，官方写明开关不影响计价。",
+       "quote": "natively outputs dialogue, BGM, and sound effects",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "官方使用指南把音频参考列为可生成与节拍或语气同步的舞蹈或对口型动画；官方发布页的八语言演示标注了 LIP-SYNC。",
+       "quote": "Audio reference: Provide music or voice to generate dance or lip-sync animation",
+       "source_url": "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方 wan3.0-video 文档没有单独列出动作控制或动作迁移功能。官方模型选型页把角色动画放在另一个型号 wan2.2-animate-move，不属于 wan3.0-video。",
+       "quote": "",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+      }
+     },
+     "strengths_official": [
+      "原生 30 秒时长，给完整叙事、连续运镜和复杂长镜头留出空间",
+      "全能参考：图片、视频、音频、文档、网页都可作为输入，一个入口生成",
+      "原生音画同出，对白、BGM、音效一次生成",
+      "一个模型名覆盖文生、首帧、首尾帧、参考、编辑和延长，由模型根据 media 类型和提示词意图自动路由",
+      "官方发布页称强调人物、道具、声音、空间和风格的一致性，并能清晰渲染软件界面、图表和文字",
+      "按秒计费，异步任务接口：先创建任务拿到 task_id，再约每 15 秒轮询一次"
+     ],
+     "scenarios": [
+      "影视预告片（官方演示：竖屏 30 秒预告）",
+      "IP 喜剧与社交短视频",
+      "品牌创意与角色表演",
+      "高品质 UGC 与产品展示（官方演示：搅拌机）",
+      "多语言歌手表演",
+      "文档、PPT、Excel 或网页转视频（官方示例：智能眼镜广告、跨境电商 GMV 图表）",
+      "视频编辑与延长"
+     ],
+     "diff_vs_previous": "官方使用指南原话：wan3.0 系列是 All-in-One 视频生成模型，在音视频生成、多模态参考和视频编辑能力上做了 comprehensive upgrades。官方模型选型页的规格表并列显示：wan3.0-video 为 480P/720P/1080P、2-30 秒；wan2.6 系列为 720P/1080P、2-15 秒（该表是两个型号各自的规格，不是官方写的对比）。使用指南写 wan3.0 单次请求最多 20 个参考素材；官方没有写 wan2.6 的对应数字，不做比较。官方没有写 wan3.0 相对 wan2.6 的质量高低。",
+     "sources": [
+      "https://modelstudio.console.alibabacloud.com/model-releases/wan3.0-video",
+      "https://help.aliyun.com/en/model-studio/wan3-video-generation-guide",
+      "https://help.aliyun.com/en/model-studio/wan3-video-generation-api-reference",
+      "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+     ],
+     "clips": [
+      {
+       "capability": "t2v",
+       "caption_zh": "文生视频：云端盛宴（官方标注 T2V · 720P · 30 秒输出）",
+       "source_page": "https://modelstudio.console.alibabacloud.com/model-releases/wan3.0-video",
+       "original_url": "https://cloud.video.taobao.com/vod/vTwWy1i6wv6qBNxYUC3Pd6hKj2bfRm2tWjgOB4t33OY.mp4",
+       "generated_by_model": "Wan 3.0（官方发布页标注 T2V · 720P · 30S / OUTPUT，页面未区分 wan3.0-video 与 prime）",
+       "prompt_shown": "",
+       "video": "https://cloud.video.taobao.com/vod/vTwWy1i6wv6qBNxYUC3Pd6hKj2bfRm2tWjgOB4t33OY.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 538,
+       "seconds": 8.0
+      },
+      {
+       "capability": "multi_reference",
+       "caption_zh": "多图参考：3 张参考图（男角色、女角色、道场）锁定人物和空间，一次生成画面、对白和同步声音",
+       "source_page": "https://modelstudio.console.alibabacloud.com/model-releases/wan3.0-video",
+       "original_url": "https://cloud.video.taobao.com/vod/gnCbnQ1cUxZOY5UJEIMkxxUtnFYcKg-ZhgxFJwbROTo.mp4",
+       "generated_by_model": "Wan 3.0（官方发布页标注 3 reference images + full director prompt，页面未区分 wan3.0-video 与 prime）",
+       "prompt_shown": "",
+       "video": "https://cloud.video.taobao.com/vod/gnCbnQ1cUxZOY5UJEIMkxxUtnFYcKg-ZhgxFJwbROTo.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "lip_sync",
+       "caption_zh": "多语言对口型：一位主唱在八种语言间切换，口型、人声和节拍保持稳定",
+       "source_page": "https://modelstudio.console.alibabacloud.com/model-releases/wan3.0-video",
+       "original_url": "https://cloud.video.taobao.com/vod/TUx73p1QNPgWMkr6xRjz4wifuu_1UFujmA-k_NSNMHE.mp4",
+       "generated_by_model": "Wan 3.0（官方发布页标注 IDENTITY / VOICE / LIP-SYNC，页面未区分 wan3.0-video 与 prime）",
+       "prompt_shown": "",
+       "video": "https://cloud.video.taobao.com/vod/TUx73p1QNPgWMkr6xRjz4wifuu_1UFujmA-k_NSNMHE.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Wan 2.6 I2V",
+     "site_slug": "wan2.6-i2v",
+     "role": "previous",
+     "official_release_note": "官方模型页 help.aliyun.com/en/model-studio/wan2-6-i2v 的描述：intelligent shot scheduling enables multi-camera storytelling；delivers higher-quality voice generation",
+     "max_duration_s": "2–15 秒（默认 5 秒）",
+     "max_resolution": "最高 1080P（720P / 1080P）",
+     "aspect_ratios": "没有宽高比参数，输出尽量与首帧图一致",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "wan2.6-i2v 的 img_url 是必填的首帧图，没有纯文本入口。文生视频由官方单独的型号 wan2.6-t2v 提供（模型选型页有该行）。",
+       "quote": "The URL or Base64-encoded data of the first frame image.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "首帧图生视频，img_url 为必填的唯一图片输入，支持公网 URL 或 Base64。",
+       "quote": "The Wanx-I2V model generates a smooth video based on the first frame image and a text prompt.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "官方 API 参考写明本文档覆盖的 wan2.6 及更早型号只支持首帧生视频；首尾帧由新发布的 Wan2.7-I2V 提供。",
+       "quote": "The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "本型号没有参考图、参考视频参数；官方还写明只支持首帧生视频。参考生成由官方单独的型号 wan2.6-r2v 提供（2-10 秒）。",
+       "quote": "wan2.6-r2v video reference Audio sync, multi-character, narrative",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "本型号不接收视频输入，所以没有视频编辑。官方的编辑型号是 wan2.7-videoedit，不是 wan2.6-i2v。",
+       "quote": "Currently, passing in videos is not supported, so this value is fixed to 0.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "video_extend": {
+       "state": "no",
+       "detail": "官方 API 参考写明 wan2.6 系列目前不支持传入视频（该句在 wan2.6 系列返回参数段，自身无型号限定词）；视频延长由 Wan2.7-I2V 提供。",
+       "quote": "Currently, passing in videos is not supported, so this value is fixed to 0.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "没有传入 audio_url 时自动配音（背景音乐或音效）；也可传 3-30 秒、不超过 15 MB 的 wav 或 mp3 音频。audio 开关参数官方只在 wan2.6-i2v-flash 上有文档。",
+       "quote": "the model automatically generates matching background music or sound effects based on the video content",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "官方图生视频指南的音频能力段落写明可让照片中的人物说话或唱歌，口型与音频匹配，支持型号为 wan2.5 和 wan2.6 系列。",
+       "quote": "Make the person in a photo \"speak\" or sing, with lip movements matched to the audio.",
+       "source_url": "https://help.aliyun.com/en/model-studio/image-to-video-guide"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方 wan2.6-i2v 文档没有动作控制或动作迁移功能。",
+       "quote": "",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      }
+     },
+     "strengths_official": [
+      "多镜头叙事：prompt_extend 开启时设 shot_type=multi，镜头间保持主体一致；仅 wan2.6 系列支持，shot_type 优先级高于提示词",
+      "音画同步：自动配音，或传入自定义音频",
+      "官方模型页称人声生成质量更高，支持稳定的多人对话",
+      "单段最长 15 秒，2-15 秒任选整数，720P 和 1080P",
+      "异步任务接口，提交后轮询结果"
+     ],
+     "scenarios": [
+      "让照片中的人物说话或演唱（官方示例：涂鸦少年英文说唱）",
+      "多镜头短片（官方示例：海龟游动）",
+      "带自定义音频的图生视频"
+     ],
+     "diff_vs_previous": "官方图生视频指南对 wan2.6 相对 wan2.5 的说法：多镜头叙事 Supported by Wan 2.6 only；音频同步 Supported by Wan 2.5 and Wan 2.6。规格来自官方 API 参考：wan2.6 时长 2-15 秒整数且只有 720P/1080P，wan2.5-i2v-preview 只有 5 或 10 秒但有 480P。官方没有写质量排名。",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference",
+      "https://help.aliyun.com/en/model-studio/image-to-video-guide",
+      "https://help.aliyun.com/en/model-studio/wan2-6-i2v",
+      "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+     ],
+     "clips": [
+      {
+       "capability": "i2v",
+       "caption_zh": "首帧图生视频：多镜头加同步人声（官方示例：涂鸦少年从墙上跃出说唱）",
+       "source_page": "https://help.aliyun.com/en/model-studio/image-to-video-guide",
+       "original_url": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20251215/kgvqga/wan2.6.mp4",
+       "generated_by_model": "wan2.6（官方表头 Output video (wan2.6, multi-shot video)；该示例代码用 wan2.6-i2v-flash，页面没有区分 wan2.6-i2v 与 flash，使用时只能写 Wan 2.6 系列）",
+       "prompt_shown": "An urban fantasy art scene. A dynamic graffiti art character. A youth painted with spray paint is coming to life from a concrete wall. He performs an English rap at a breakneck pace……（节选）",
+       "video": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20251215/kgvqga/wan2.6.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 550,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Wan 2.5 I2V Preview",
+     "site_slug": "wan2.5-i2v-preview",
+     "role": "extra",
+     "official_release_note": "官方模型选型页把 wan2.5-i2v-preview 列为图生视频，特性 Audio sync，480P / 720P / 1080P，5 秒或 10 秒，30 fps，MP4。官方没有给出发布日期，这里不推断。（研究员称 help.aliyun.com 上没有它单独的模型信息页，访问返回 404，验证者未重新核对。）",
+     "max_duration_s": "10（只能选 5 或 10 秒，默认 5 秒）",
+     "max_resolution": "1080P（480P / 720P / 1080P，默认 1080P）；30 fps，输出 MP4",
+     "aspect_ratios": "没有宽高比参数，输出比例尽量与首帧图一致，官方称不保证完全一致，宽高会调整为 16 的倍数",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "本型号只接收首帧图（img_url 必填）。官方另有单独的 wan2.5-t2v-preview 做文生视频（模型选型页有该行）。",
+       "quote": "The URL or Base64-encoded data of the first frame image.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "首帧图生视频，img_url 为唯一图片输入。",
+       "quote": "The Wanx-I2V model generates a smooth video based on the first frame image and a text prompt.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "官方 API 参考（标题 2.1-2.6，列出 wan2.5-i2v-preview）写明其覆盖的 wan2.6 及更早型号只支持首帧生视频；首尾帧由 Wan2.7-I2V 提供。",
+       "quote": "The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "同上，官方写明只支持首帧生视频；文档只记录首帧图和可选 audio_url，没有参考图或参考视频参数。",
+       "quote": "The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "同上，官方写明只支持首帧生视频；视频编辑由 wan2.7-videoedit 提供。",
+       "quote": "The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "video_extend": {
+       "state": "no",
+       "detail": "同上，官方把视频延长列为 Wan2.7-I2V 新增的任务，本文档型号只支持首帧生视频。",
+       "quote": "The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "没有传入 audio_url 时自动生成匹配的背景音乐或音效；也可传 3-30 秒、不超过 15 MB 的 wav 或 mp3，超出视频时长的部分被截掉，不足的部分静音。",
+       "quote": "the model automatically generates matching background music or sound effects based on the video content",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "官方图生视频指南的音频能力段落写明可让照片中的人物说话或唱歌，口型与音频匹配，支持型号为 wan2.5 和 wan2.6 系列；API 参考的传入音频 cURL 示例用的就是 wan2.5-i2v-preview。",
+       "quote": "Make the person in a photo \"speak\" or sing, with lip movements matched to the audio.",
+       "source_url": "https://help.aliyun.com/en/model-studio/image-to-video-guide"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方 wan2.5-i2v-preview 文档没有动作控制或动作迁移功能。",
+       "quote": "",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference"
+      }
+     },
+     "strengths_official": [
+      "音画同步：自动配音，或传入自定义音频",
+      "480P / 720P / 1080P 三档分辨率可选",
+      "5 秒或 10 秒两档时长"
+     ],
+     "scenarios": [
+      "让照片中的人物说话或演唱",
+      "带音频的短图生视频"
+     ],
+     "diff_vs_previous": "官方没有专门写 wan2.5 与更早版本的差异。官方图生视频指南只写：音频同步 Supported by Wan 2.5 and Wan 2.6，多镜头叙事 Supported by Wan 2.6 only。",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference",
+      "https://help.aliyun.com/en/model-studio/image-to-video-guide",
+      "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: Wan 3.0 multi_reference 的 detail 改正。研究员写「官方首页写最多 20 个素材」，实际首页（发布页）写的是 up to 10 images, 5 videos, 5 audio clips 加文档和网页，「最多 20 个参考素材」是使用指南页的说法。已改成分别标注出处，并补上 API 参考页的分项上限（file 与 link 各 1 个且二选一）。",
+    "VERIFIER: Wan 3.0 diff_vs_previous 改正。研究员写「官方规格对比均来自同一份官方文档」不准确：使用指南页没有出现 wan2.6，时长和分辨率的并列来自模型选型页的规格表，是两个型号各自的规格，不是官方写的对比。「单次最多 20 个参考素材」官方没有给 wan2.6 的对应数字，已去掉比较措辞。使用指南确实有原话 comprehensive upgrades in audio-video generation, multi-modal reference, and video editing，已补入。",
+    "VERIFIER: Wan 3.0 aspect_ratios 补正。使用指南文生视频段落同样列了 21:9，只有输出规格段落没列；API 参考页 ratio 列了 21:9。",
+    "VERIFIER: Wan 3.0 video_edit 引文原为带后半句的长句，现截到句号，逐字出现在使用指南；native_audio 补入官方原话 Enabling or disabling audio does not affect pricing（API 参考页）。其余 Wan 3.0 各项（t2v、i2v、首尾帧、延长、对口型、时长、分辨率、30fps、prime 说明、GA 表述）逐一核对属实，未改动状态。",
+    "VERIFIER: Wan 2.6 first_last_frame 由 unknown 改为 no。API 参考页明写 The I2V First Frame (wan2.6 and earlier models) described in this document supports only first-frame video generation，并说明首尾帧、视频延长是 Wan2.7-I2V 的任务。研究员只看到 Wan2.7 的推荐句，漏了这句。",
+    "VERIFIER: Wan 2.6 t2v 的引文原为模型选型页 wan2.6-i2v 整行，不能支撑「不支持文生」，改为 API 参考页 img_url 必填首帧图的原话，并在 detail 里注明 wan2.6-t2v 是独立型号（选型页有该行）；i2v 引文改为 API 参考页开头句。",
+    "VERIFIER: Wan 2.6 video_extend 引文有一处限定：「不支持传入视频」那句本身没有型号限定词，是放在「wan2.6 series 返回参数」段下的，结论按 wan2.6 成立，已在 detail 里写明。",
+    "VERIFIER: Wan 2.5 的 first_last_frame、multi_reference、video_edit、video_extend 由 unknown 改为 no，依据同一句官方原话（该 API 参考标题为 2.1-2.6，型号列表含 wan2.5-i2v-preview，写明 wan2.6 and earlier models 只支持首帧生视频）。t2v 同样由 unknown 风险引文改为 no 加 img_url 必填引文，并注明独立型号 wan2.5-t2v-preview。",
+    "VERIFIER: Wan 2.6 official_release_note 补入官方模型页的原话片段（智能分镜、更高质量人声、稳定多人对话、最长 15 秒），并确认该页 Updated at 为空、没有发布日期。",
+    "VERIFIER: 3 条 Wan 3.0 视频逐条核对：原片在发布页对应的是 oriental-aesthetic（T2V · 720P · 30S）、dojo（3 reference images）、hiphop-rooftop（IDENTITY / VOICE / LIP-SYNC）三条，URL 与研究员记录一致；ffprobe 均为 H.264、yuv420p、8.0 秒，字节数与记录一致（965197 / 712519 / 1315963，均小于 1.5MB），poster 的 webp 存在（960 宽）。第 2、3 条带 AAC 音轨，t2v 条无音轨，符合记录。帧均值亮度（YAVG，第 2 秒）为 153.6 / 169.2 / 62.4，原片同一帧为 153.6 / 169.2 / 62.2，没有黑屏或损坏。",
+    "VERIFIER: Wan 2.6 视频核对：URL 确实出现在官方图生视频指南，表头为 Output video (wan2.6, multi-shot video)，提示词与研究员记录一致；ffprobe 为 H.264、yuv420p、8.0 秒、644410 字节，poster 存在，第 2 秒帧亮度 87.0，原片同一帧 86.8，正常。注意：原片只有 834×478，被放大到 960×550，清晰度略有损失；该示例的代码用 wan2.6-i2v-flash，页面表头只写 wan2.6，所以只能标 Wan 2.6 系列，不能断言是 wan2.6-i2v。",
+    "VERIFIER: 研究员漏记的官方演示：Wan 3.0 使用指南页（help.aliyun.com/en/model-studio/wan3-video-generation-guide）有首帧、首尾帧、参考图加视频加音频（换角色并配台词）、PPT 转视频、Excel 转视频、网页转视频、风格转换（黏土风格，输入 wan2.7-videoedit-style-change.mp4，输出 wan3.0-video-edit-test.mp4）、对白编辑、参考编辑、前向/后向/双向延长的成对输入输出视频，位于 help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20260825/ 下。每个型号 3 条已满，本次没有下载；页面要做编辑和延长能力演示时可以从这里取。注意同页的 wan2.7 示例（如 wan2.7-i2v-video-continuation-2.mp4、wan2.7-videoedit-style-change.mp4）是 Wan 2.7 的素材，不能当 Wan 3.0 的演示。",
+    "VERIFIER: Wan 2.5 的演示：官方图生视频指南的「video with audio」英文说唱示例页面标题只写 Supported models: wan2.5 and wan2.6 series，没有单独标明是 wan2.5-i2v-preview 生成，所以仍不能当作 Wan 2.5 的演示，clips 保持为空。",
+    "VERIFIER: 研究员 gaps 里关于 zh/models 页面现有写法、AnyAIGC 接口路径前缀、en/ja/ko/es/de 页的几条，验证者没有重新核对，原样保留。",
+    "Wan 3.0 的演示视频来自阿里云百炼发布页（cloud.video.taobao.com 的 CDN 地址）。官方页面里没有读到这些素材的复用或下载条款，下载前也没有逐条检查 wan.video 的使用政策和服务条款，上线引用前需要用户确认可以使用。",
+    "Wan 3.0 的三条片段官方发布页都没有说明用的是 wan3.0-video 还是 wan3.0-video-prime，页面只能写 Wan 3.0。",
+    "没有找到 Wan 3.0 和 Wan 2.6 的官方发布日期。官方页面只有文档更新时间（Wan 3.0 使用指南 2026-11-18，图生视频 API 参考 2026-12-01）和模型 ID 里的日期，不推断为发布日期。",
+    "三个型号的动作控制都标 unknown。官方把角色动作驱动放在独立型号 wan2.2-animate-move 和 wan2.2-animate-mix，不属于本页的三个型号。"
+   ]
+  },
+  {
+   "key": "happyhorse",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "HappyHorse 1.1 T2V",
+     "site_slug": "happyhorse-1.1-t2v",
+     "role": "latest",
+     "official_release_note": "官方文档没有给出发布日期。百炼「视频生成与编辑」总览页（更新于 2026-11-20 14:33:40）把 happyhorse-1.1-t2v 列为文生视频的推荐型号；型号页更新于 2026-12-02，API 参考页更新于 2026-12-01（这些是文档更新时间，不是发布日期）。",
+     "max_duration_s": "3–15 秒（默认 5 秒）",
+     "max_resolution": "最高 1080P（480P / 720P / 1080P）",
+     "aspect_ratios": "文生、参考生视频：16:9、9:16、1:1、4:3、3:4、4:5、5:4、9:21、21:9；图生视频跟随首帧",
+     "strengths_official": [
+      "官方型号页称文生视频在语义理解、镜头调度（cinematic shot control）和动态表现上有提升",
+      "官方称画面运动更顺滑、细节更丰富、视觉一致性更强",
+      "官方称人物动作、场景氛围和物理动态更自然"
+     ],
+     "scenarios": [
+      "通过文本提示词生成有声视频（总览页写法）"
+     ],
+     "diff_vs_previous": "官方总览表里 1.1 的输出规格比 1.0 多一档 480P（1.0 为 720P、1080P），时长 3-15 秒、24 fps、MP4 相同；1.1 型号页列出语义理解、镜头调度、动态表现的提升，API 参考页没有逐项对比 1.0。",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "只需文字提示词；提示词最长 2500 个汉字或 5000 个非汉字字符，超出自动截断",
+       "quote": "通过文本提示词生成有声视频，推荐使用happyhorse-1.1-t2v。支持1080P分辨率，单片段最长15秒。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "i2v": {
+       "state": "no",
+       "detail": "文生视频 API 的 input 只有 prompt 一个字段，没有图片输入；首帧生视频由 happyhorse-1.1-i2v 提供",
+       "quote": "HappyHorse文生视频模型，输入文本提示词生成物理真实、运动流畅的视频内容。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "API 的 input 只有 prompt，没有首帧或尾帧输入",
+       "quote": "文本提示词，用于描述期望生成的视频内容。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "API 的 input 没有 media 字段；参考图生视频由 happyhorse-1.1-r2v 提供",
+       "quote": "基于参考图片在不同场景中保持角色一致性，推荐使用happyhorse-1.1-r2v。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "视频编辑由 happyhorse-1.0-video-edit 提供，该型号不接收视频输入",
+       "quote": "通过文本指令对已有视频进行风格转换、元素替换等编辑操作，推荐使用happyhorse-1.0-video-edit。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "API 参考页没有单独的音频参数",
+       "quote": "通过文本提示词生成有声视频，推荐使用happyhorse-1.1-t2v。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方总览把动作迁移列在 wan2.2-animate-move，没有写 HappyHorse 支持",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference",
+      "https://help.aliyun.com/en/model-studio/happyhorse-1-1-t2v"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.1 I2V",
+     "site_slug": "happyhorse-1.1-i2v",
+     "role": "latest",
+     "official_release_note": "官方文档没有给出发布日期。总览页（更新于 2026-11-20）推荐 happyhorse-1.1-i2v 做首帧生视频，并写明「支持音频、1080P、3至15秒」。",
+     "max_duration_s": "15（3–15 秒整数，默认 5 秒）",
+     "max_resolution": "1080P（可选 480P / 720P / 1080P，默认 1080P）；24 fps，MP4（H.264）",
+     "aspect_ratios": "不可设置，输出宽高比与输入首帧近似一致（不支持 ratio 参数）；输入图宽高比须在 1:2.5 到 2.5:1 之间，宽高均不小于 300 px，文件不超过 20 MB，格式 JPEG/JPG/PNG/WEBP",
+     "strengths_official": [
+      "官方型号页称在皮肤质感真实度、人物 ID 跨片段一致性、运动流畅度、文字渲染稳定性和音画同步上有明显提升",
+      "总览页写明支持音频、1080P、3 至 15 秒",
+      "API 参考页称生成物理真实、运动流畅的视频"
+     ],
+     "scenarios": [
+      "把静态图片转成动态视频（首帧生视频）"
+     ],
+     "diff_vs_previous": "官方总览表里 1.1 比 1.0 多一档 480P，其余规格相同。1.1 型号页列出的提升点是皮肤质感、人物 ID 一致性、运动流畅度、文字渲染稳定性和音画同步；API 参考页没有逐项对比 1.0。",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "必须提供 1 张首帧图；文生视频由 happyhorse-1.1-t2v 提供",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "基于单张首帧图加可选文字提示词生成视频",
+       "quote": "基于单张图片生成视频，推荐使用happyhorse-1.1-i2v（支持音频、1080P、3至15秒）。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "只有首帧，且只能传 1 张；官方把首尾帧生视频推荐给 wan3.0-video",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "只接受 1 张首帧图；多参考图由 happyhorse-1.1-r2v 提供",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "视频编辑由 happyhorse-1.0-video-edit 提供",
+       "quote": "通过文本指令对已有视频进行风格转换、元素替换等编辑操作，推荐使用happyhorse-1.0-video-edit。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "总览页写明支持音频，特性栏为有声视频；型号页还提到音画同步",
+       "quote": "推荐使用happyhorse-1.1-i2v（支持音频、1080P、3至15秒）",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方型号页只提到音画同步（audio-visual synchronization），没有写口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-1-i2v"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference",
+      "https://help.aliyun.com/en/model-studio/happyhorse-1-1-i2v"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.1 R2V",
+     "site_slug": "happyhorse-1.1-r2v",
+     "role": "latest",
+     "official_release_note": "官方文档没有给出发布日期。总览页（更新于 2026-11-20）推荐 happyhorse-1.1-r2v 做参考图生视频。",
+     "max_duration_s": "15（3–15 秒整数，默认 5 秒）",
+     "max_resolution": "1080P（可选 480P / 720P / 1080P，默认 1080P）；24 fps，MP4（H.264）",
+     "aspect_ratios": "16:9（默认）、9:16、3:4、4:3、4:5、5:4、1:1、9:21、21:9",
+     "strengths_official": [
+      "官方型号页称主体、场景风格和视觉一致性的稳定性明显提升",
+      "官方称支持最多 9 张参考图",
+      "官方称在人物、场景、风格和电影化运动上的可控性与表现力更强",
+      "总览页称可基于参考图片在不同场景中保持角色一致性"
+     ],
+     "scenarios": [
+      "基于参考图片在不同场景中保持角色一致性",
+      "把多张图里的主体角色融合进一段由提示词描述的场景"
+     ],
+     "diff_vs_previous": "官方总览表里 1.1 比 1.0 多一档 480P，其余规格相同。1.1 型号页强调主体、场景风格和视觉一致性更稳；R2V API 参考页对 1.0 与 1.1 使用同一份参数说明，没有逐项对比。",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "必须提供 1 到 9 张参考图；文生视频由 happyhorse-1.1-t2v 提供",
+       "quote": "参考图像数量：1～9张。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "unknown",
+       "detail": "参考生视频与首帧生视频是两个型号，文档没有说该型号是否可当首帧用",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 9 张参考图；在提示词里用 [Image 1]、[Image 2] 指代 media 数组中对应位置的图片。media 类型只有 reference_image，没有视频或音频参考",
+       "quote": "参考图像数量：1～9张。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "视频编辑由 happyhorse-1.0-video-edit 提供；R2V 的输入视频时长固定为 0",
+       "quote": "输入视频的总时长，单位为秒。参考生视频中固定为0。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "R2V API 参考页没有单独的音频参数",
+       "quote": "有声视频",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-1-r2v"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference",
+      "https://help.aliyun.com/en/model-studio/happyhorse-1-1-r2v"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.0 T2V",
+     "site_slug": "happyhorse-1.0-t2v",
+     "role": "previous",
+     "official_release_note": "官方文档没有给出发布日期。官方型号页（更新于 2026-12-02）写「HappyHorse-1.0-T2V supports text-to-video generation, featuring highly realistic dynamic rendering.」",
+     "max_duration_s": "3–15 秒",
+     "max_resolution": "最高 1080P（720P / 1080P）",
+     "aspect_ratios": "文生、参考生视频：16:9、9:16、1:1、4:3、3:4、4:5、5:4、9:21、21:9；图生视频跟随首帧",
+     "strengths_official": [
+      "官方型号页称支持文生视频，动态表现高度真实",
+      "官方称能准确理解文本语义，生成流畅、自然、细节丰富的视频"
+     ],
+     "scenarios": [
+      "文本生成视频"
+     ],
+     "diff_vs_previous": "1.0 是被比较的旧版本。官方总览表里它只有 720P、1080P 两档，1.1 多了 480P；官方价格 1.0 为 720P 0.9 / 1080P 1.6 元每秒（阿里云自己的价格）。",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "只需文字提示词",
+       "quote": "HappyHorse-1.0-T2V supports text-to-video generation, featuring highly realistic dynamic rendering.",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-0-t2v"
+      },
+      "i2v": {
+       "state": "no",
+       "detail": "文生视频 API 的 input 只有 prompt，没有图片输入（1.0 与 1.1 共用同一份参数说明）",
+       "quote": "HappyHorse文生视频模型，输入文本提示词生成物理真实、运动流畅的视频内容。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "API 的 input 只有 prompt，没有首帧或尾帧输入",
+       "quote": "文本提示词，用于描述期望生成的视频内容。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "API 的 input 没有 media 字段；参考图生视频由 r2v 型号提供",
+       "quote": "基于参考图片在不同场景中保持角色一致性，推荐使用happyhorse-1.1-r2v。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "视频编辑由 happyhorse-1.0-video-edit 提供",
+       "quote": "通过文本指令对已有视频进行风格转换、元素替换等编辑操作，推荐使用happyhorse-1.0-video-edit。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-0-t2v"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "型号页没有写音频",
+       "quote": "有声视频",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-0-t2v"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/en/model-studio/happyhorse-1-0-t2v",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.0 I2V",
+     "site_slug": "happyhorse-1.0-i2v",
+     "role": "previous",
+     "official_release_note": "官方文档没有给出发布日期。图生视频 API 参考页（更新于 2026-12-01）的 model 取值同时列出 happyhorse-1.1-i2v 和 happyhorse-1.0-i2v。",
+     "max_duration_s": "15（3–15 秒，来自总览表）",
+     "max_resolution": "1080P（总览表 720P / 1080P）；24 fps，MP4",
+     "aspect_ratios": "不可设置，跟随输入首帧；输入图宽高比 1:2.5 到 2.5:1（与 1.1 共用同一份 API 说明）",
+     "strengths_official": [
+      "API 参考页称以首帧图片为基础，支持文本描述引导，生成物理真实、运动流畅的视频",
+      "总览表特性栏为有声视频"
+     ],
+     "scenarios": [
+      "把静态图片转成动态视频（首帧生视频）"
+     ],
+     "diff_vs_previous": "官方总览表里 1.0 只有 720P、1080P 两档，1.1 多 480P。",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "必须提供 1 张首帧图",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "基于单张首帧图加可选文字提示词生成视频",
+       "quote": "HappyHorse图生视频模型，以首帧图片为基础，支持通过文本描述进行引导，生成物理真实、运动流畅的视频。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "只有首帧，且只能传 1 张",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "只接受 1 张首帧图",
+       "quote": "素材限制：有且仅有1张首帧图像。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "视频编辑由 happyhorse-1.0-video-edit 提供",
+       "quote": "通过文本指令对已有视频进行风格转换、元素替换等编辑操作，推荐使用happyhorse-1.0-video-edit。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "",
+       "quote": "有声视频",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.0 R2V",
+     "site_slug": "happyhorse-1.0-r2v",
+     "role": "previous",
+     "official_release_note": "官方文档没有给出发布日期。参考生视频 API 参考页（更新于 2026-12-01）的 model 取值同时列出 happyhorse-1.1-r2v 和 happyhorse-1.0-r2v。",
+     "max_duration_s": "15（3–15 秒，来自总览表）",
+     "max_resolution": "1080P（总览表 720P / 1080P）；24 fps，MP4",
+     "aspect_ratios": "与 1.1 R2V 共用同一份 API 参数：16:9、9:16、3:4、4:3、4:5、5:4、1:1、9:21、21:9",
+     "strengths_official": [
+      "API 参考页称支持传入多张参考图像，通过文本提示词描述场景，把图像中的主体角色融合生成一段流畅的视频"
+     ],
+     "scenarios": [
+      "把多张参考图里的主体角色融合进一段由提示词描述的场景"
+     ],
+     "diff_vs_previous": "官方总览表里 1.0 只有 720P、1080P 两档，1.1 多 480P。",
+     "caps": {
+      "t2v": {
+       "state": "no",
+       "detail": "必须提供 1 到 9 张参考图",
+       "quote": "参考图像数量：1～9张。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "i2v": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 9 张参考图，用 [Image 1]、[Image 2] 指代；只有参考图，没有视频或音频参考",
+       "quote": "HappyHorse-参考生视频模型支持传入 多张参考图像 ，通过 文本提示词 描述场景，将图像中的主体角色融合生成一段流畅的视频。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "R2V 的输入视频时长固定为 0",
+       "quote": "输入视频的总时长，单位为秒。参考生视频中固定为0。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "",
+       "quote": "有声视频",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+     ],
+     "clips": []
+    },
+    {
+     "name": "HappyHorse 1.0 Video Edit",
+     "site_slug": "happyhorse-1.0-video-edit",
+     "role": "previous",
+     "official_release_note": "官方文档没有给出发布日期。总览页的视频编辑只列出 happyhorse-1.0-video-edit，没有 1.1 版本。官方型号页（更新于 2026-12-02）称 HappyHorse-1.0-V2V 通过自然语言指令做高级视频编辑。",
+     "max_duration_s": "15（输出最长 15 秒；输入视频 3–60 秒，超过 15 秒只取前 15 秒）",
+     "max_resolution": "1080P（可选 720P / 1080P，默认 1080P）；总览表写 24 fps，MP4（H.264）",
+     "aspect_ratios": "官方没有写输出宽高比；输入视频和参考图的宽高比须在 1:2.5 到 2.5:1 之间",
+     "strengths_official": [
+      "官方称通过自然语言指令做视频编辑",
+      "官方称可用最多 5 张参考图做局部或整体编辑",
+      "官方称精确保留原始运动动态",
+      "输入视频 3–60 秒、不超过 100 MB，接受 MP4、MOV；参考图 0–5 张，每张不超过 20 MB"
+     ],
+     "scenarios": [
+      "风格变换",
+      "局部元素替换",
+      "用参考图做局部或整体编辑"
+     ],
+     "diff_vs_previous": "视频编辑目前官方只列出 1.0 一个版本，没有可对比的 1.1 视频编辑型号。",
+     "caps": {
+      "t2v": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "i2v": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "除必传的 1 个待编辑视频外，可选 0 到 5 张参考图；没有视频参考或音频参考",
+       "quote": "数组必须包含1个 video 类型元素；可选包含0~5个 reference_image 类型元素。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "video_edit": {
+       "state": "yes",
+       "detail": "文字指令加参考图，做风格变换、局部替换等",
+       "quote": "HappyHorse 视频编辑模型支持输入视频与参考图，结合文本指令完成风格变换、局部替换等编辑任务。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "文档只说明超过 15 秒的输入会被截取前 15 秒，没有续写能力的说明",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "API 有 audio_setting：auto 由模型自行控制，origin 保留输入视频原声。文档没写 auto 是否生成新声音",
+       "quote": "origin：保留输入视频的原始声音。",
+       "source_url": "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方文档没有提到口型同步",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/en/model-studio/happyhorse-1-0-video-edit"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "官方总览把运镜复刻、动作迁移列在 wan2.7-videoedit、wan2.2-animate-move，没有写 HappyHorse 支持",
+       "quote": "",
+       "source_url": "https://help.aliyun.com/zh/model-studio/video-generation"
+      }
+     },
+     "sources": [
+      "https://help.aliyun.com/zh/model-studio/video-generation",
+      "https://help.aliyun.com/zh/model-studio/happyhorse-video-edit-api-reference",
+      "https://help.aliyun.com/en/model-studio/happyhorse-1-0-video-edit"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 重新打开百炼总览页、四份 API 参考页和 1.0/1.1 的英文型号页，逐条核对了研究员的引文、分辨率、时长、宽高比、输入限制和价格，均与页面一致，已核对项没有改动。",
+    "VERIFIER: 把 1.1 T2V、1.0 T2V 的 i2v、multi_reference 的 no 以及 first_last_frame 的 unknown→no：原引文只是「推荐用别的型号」，不能直接证明本型号不接收图片。改成以文生视频 API 参考页为依据（input 只有 prompt 字段），并在 detail 里写明依据是 API 字段而不是官方明文声明。",
+    "VERIFIER: 1.0 T2V 的 i2v 原引文是 1.1 的推荐句，与 1.0 无关，已换成 API 参考页（model 取值同时列出 1.0 与 1.1）。",
+    "VERIFIER: 1.1 R2V 的 video_edit 引文换成 R2V API 页的「输入视频的总时长…参考生视频中固定为0」，比推荐句更直接。",
+    "VERIFIER: 补上研究员漏掉的两个型号 happyhorse-1.0-i2v、happyhorse-1.0-r2v（站内已有这两页，官方 API 参考页的 model 取值与总览表都列出了它们），能力只写了 API 页和总览表能支持的部分。",
+    "VERIFIER: 补充官方事实：文档更新日期（总览 2026-11-20，API 参考 2026-12-01，型号页 2026-12-02，均不是发布日期）；I2V 输入图格式 JPEG/JPG/PNG/WEBP、宽高不小于 300 px、不超过 20 MB 且不支持 ratio 参数；视频编辑输入视频 MP4/MOV、长边不超过 4096 px、短边不小于 360 px、帧率 8-60 fps、不超过 100 MB；R2V 参考图短边不低于 400 px；官方价格和 RPM 300。",
+    "VERIFIER: 官方 API 参数 watermark 默认 true，会在视频右下角加固定文案「Happy Horse」水印，设为 false 才去掉。页面里的代码示例和成片说明应注意这一点。",
+    "VERIFIER: 研究员原先写的「官方总览页更新于 2026-11-20」已核实（页面显示 2026-11-20 14:33:40）。",
+    "VERIFIER: clips 全部为空已核实：drafts/video-hub/clips/happyhorse/ 目录为空；总览页、四份 API 参考页、百炼控制台 HappyHorse-1.1-T2V 详情页里都没有 video 元素，也没有抓到 mp4、webm、m3u8 请求。通义万相官网 tongyi.aliyun.com/wan/ 有演示视频（cdn.wanx.aliyuncs.com/static/demo-wan3/），但页面文字里没有 HappyHorse，只属于万相 3.0，不能当 HappyHorse 素材。没有可检查的 clip，因此没有做抽帧亮度检查。",
+    "VERIFIER: 站内页面现状属实：zh/models/happyhorse-1.1-t2v.html 首屏写「背景素材：Wan 3.0 官方演示」，视频编辑页写「同时生成音频」。前者的素材不是 HappyHorse；后者建议改成官方的 audio_setting 说法（auto 由模型自行控制，origin 保留原声）。研究员关于「1.1 比 1.0 多 480P」的页面写法我没有逐页复核，只核实了官方总览表的数据。",
+    "没有找到可打开的 HappyHorse 官方产品站或官方发布公告：happyhorse.ai、happyhorse.alibaba.com 无法连接。搜索结果里的发布日期、参数规模、榜单排名、口型同步等说法都来自 fal、OpenRouter、Venice、apiyi 等第三方，按规则没有采用，所以官方发布日期未知。",
+    "口型同步在所有型号上都是 unknown：百炼官方文档没有提到（1.1 I2V 型号页只写了音画同步）。",
+    "首尾帧、视频续写、运动控制在官方文档里都没有写 HappyHorse 支持。官方总览把首尾帧推荐给 wan3.0-video，动作迁移推荐给 wan2.2-animate-move，运镜复刻推荐给 wan2.7-videoedit。",
+    "视频编辑的音频行为不完全清楚：总览表标为有声视频，但 audio_setting 的 auto 只写「由模型自行控制」，没说是否生成新声音；输出帧率和输出宽高比 API 页没有写，24 fps 只来自总览表。",
+    "官方价格和限流（阿里云自己的，不是 AnyAIGC 的）：1.1 为 480P 0.45、720P 0.9、1080P 1.2 元每秒；1.0 为 720P 0.9、1080P 1.6 元每秒；RPM 300。页面价格以模型广场为准，没有写进能力表。"
+   ]
+  },
+  {
+   "key": "hailuo",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Hailuo H3 (MiniMax H3)",
+     "site_slug": "hailuo-h3",
+     "role": "latest",
+     "official_release_note": "MiniMax 官方博客标注 2026-07-31，原文 \"Today, we're launching MiniMax H3, a general-purpose multimodal generation model.\"，定位为通用多模态生成模型，把文本、图像、视频、音频作为统一上下文。",
+     "max_duration_s": "4–15 秒",
+     "max_resolution": "最高 2K（768P / 2K）",
+     "aspect_ratios": "21:9、16:9、4:3、1:1、3:4、9:16（文生视频需指定具体比例）",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "文生视频，API 只传一个 text 条目即可；文生视频的 ratio 必须是具体比例，不能是 adaptive",
+       "quote": "Supports text-to-video, image-to-video (first / last frame), and reference-to-video; 480P / 768P / 2K resolution, 4–15s duration.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "图生视频，可用首帧、尾帧或首尾帧；图生视频与参考生成互斥，不能在同一请求里混用",
+       "quote": "Supports text-to-video, image-to-video (first / last frame), and reference-to-video; 480P / 768P / 2K resolution, 4–15s duration.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "image_url 的 role 取 first_frame 或 last_frame，可只给首帧、只给尾帧或两者都给，各最多 1 张",
+       "quote": "Image-to-video, first & last frame: text + 2 image_url items with role set to first_frame and last_frame respectively.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "全能参考（Omni Reference）最多 9 张图、3 段视频、3 段音频，合计不超过 12 个文件；音频参考必须搭配图片或视频；可参考角色外观、动作、镜头、构图、声音、氛围和剪辑节奏。API 中角色为 reference_image / reference_video / reference_audio；单张图 ≤30 MB，单段视频 ≤50 MB 且 2–15 秒，单段音频 ≤15 MB 且 2–15 秒",
+       "quote": "Omni Reference accepts up to 9 images, 3 video clips, and 3 audio clips, with a combined limit of 12 files.",
+       "source_url": "https://hailuoai.video/tools/minimax-h3"
+      },
+      "video_edit": {
+       "state": "yes",
+       "detail": "Hailuo 产品页称可替换、增加、删除人物和物体，改背景、光线、特效、对白和声音，其余内容保持稳定；MiniMax API 指南概述也写支持 video editing（\"supports video generation, reference-based creation, and video editing\"）。",
+       "quote": "Replace, add, or remove people and objects; change backgrounds, lighting, effects, dialogue, and voice — while untouched content stays stable.",
+       "source_url": "https://hailuoai.video/tools/minimax-h3"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "产品页、博客、API 创建任务页和指南页均未提到视频延长。API 里有一个 Video Regeneration 接口，用途是把 768P 的 H3 视频重新生成为 2K，不是延长时长",
+       "quote": "",
+       "source_url": "https://platform.minimax.io/docs/guides/video-generation"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "每条输出自带立体声；官方博客称人声、音效、音乐联合建模",
+       "quote": "Every MiniMax H3 video is generated with native stereo sound — audio is part of the model's output, not a separate add-on.",
+       "source_url": "https://hailuoai.video/tools/minimax-h3"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方没有把口型同步列为功能。博客有一个示例提示词（让图 2 的角色演唱、人声匹配音频 3），产品页称可修改对白和人声，但都没有称之为 lip sync",
+       "quote": "",
+       "source_url": "https://www.minimax.io/blog/minimax-h3"
+      },
+      "motion_control": {
+       "state": "yes",
+       "detail": "官方文档写明可以用参考视频迁移动作和镜头到新角色（参考生成模式），官方示例提示词为 \"The character performs street dance, following the motion in reference video 1; the character's appearance follows reference images 1 and 2.\"。",
+       "quote": "Reference character, motion, camera, style, voice, or editing rhythm",
+       "source_url": "https://platform.minimax.io/docs/guides/video-generation"
+      }
+     },
+     "strengths_official": [
+      "官方称它把理解、生成、参考和编辑放进同一个模型，不再拆成独立工作流",
+      "官方称可同时参考角色、动作、镜头和声音，再迁移到新场景",
+      "官方称自带立体声，人声、音效和音乐一起生成",
+      "官方称 2K 输出由基础模型在上下文中重新生成低分辨率结果得到，不是单独的超分模块",
+      "官方称在指令遵循、文字与品牌渲染、V2V 动作迁移方面表现突出（博客原文为 excelling at ...，属官方自述）",
+      "官方写明支持多种常见画幅，API 异步返回 task_id，并提供 generate_audio 开关控制是否出声"
+     ],
+     "scenarios": [
+      "广告片和 TVC",
+      "品牌片",
+      "电商商品展示",
+      "游戏视觉",
+      "UI/UX 动效演示",
+      "影视预告和片头",
+      "社交内容",
+      "角色表演与多人编舞类镜头（官网示例标题）"
+     ],
+     "diff_vs_previous": "官方博客称：H3 把此前分开处理的任务和模态（文生、图生、首尾帧、主体参考、动作参考、声音参考、视频编辑等）统一进一个模型；放弃 Hailuo-02 架构，理由是它会给任务泛化带来 \"unnecessary complexity\"；新的 H3-VAE 分词器带来 4 倍有效序列长度；训练中把理解和生成负载拆开，训练吞吐提升近 30%。官方没有拿 H3 与 Hailuo 2.3 做逐项对比，博客未提到 2.3。",
+     "sources": [
+      "https://hailuoai.video/tools/minimax-h3",
+      "https://www.minimax.io/blog/minimax-h3",
+      "https://platform.minimax.io/docs/guides/video-generation",
+      "https://platform.minimax.io/docs/api-reference/video-generation-v2-create"
+     ],
+     "clips": [
+      {
+       "capability": "h3_gallery_example（官网示例标题 Multi-Character Choreography，官网未说明输入模式，不能归为 t2v 或 i2v）",
+       "caption_zh": "官网示例：3D 角色展示机械臂并操作装备界面",
+       "source_page": "https://hailuoai.video/tools/minimax-h3",
+       "original_url": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/50e0b63b-507c-4c6a-8025-d27554cf7f7d.mp4",
+       "generated_by_model": "MiniMax H3（示例区标题 \"MiniMax H3 Multimodal Video Examples\"，卡片标题 Multi-Character Choreography；该片没有单独的 Generated by 标注）",
+       "prompt_shown": "",
+       "video": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/50e0b63b-507c-4c6a-8025-d27554cf7f7d.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 1280,
+       "seconds": 8.0
+      },
+      {
+       "capability": "h3_gallery_example（官网示例标题 Dynamic Performance with Camera Tracking，官网未说明输入模式）",
+       "caption_zh": "官网示例：纸卷展开成海报，卡通角色从海报中探出",
+       "source_page": "https://hailuoai.video/tools/minimax-h3",
+       "original_url": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/8d5abf64-544f-426b-a1a8-12f4fd5025b2.mp4",
+       "generated_by_model": "MiniMax H3（该片同时出现在首屏，旁边标注 \"Generated by MiniMax H3 in Hailuo AI\"，示例卡片标题 Dynamic Performance with Camera Tracking）",
+       "prompt_shown": "",
+       "video": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/8d5abf64-544f-426b-a1a8-12f4fd5025b2.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 1280,
+       "seconds": 8.0
+      },
+      {
+       "capability": "h3_gallery_example（官网示例标题 Precise Object Transformation，官网未说明输入模式；画面是跑车加 MINIMAX 品牌网页，偏品牌片演示）",
+       "caption_zh": "官网示例：深色背景下的跑车与品牌网页界面",
+       "source_page": "https://hailuoai.video/tools/minimax-h3",
+       "original_url": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/9442aa33-d9dc-4a4d-9636-70777161d8c8.mp4",
+       "generated_by_model": "MiniMax H3（示例区标题 \"MiniMax H3 Multimodal Video Examples\"，卡片标题 Precise Object Transformation；该片没有单独的 Generated by 标注）",
+       "prompt_shown": "",
+       "video": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/9442aa33-d9dc-4a4d-9636-70777161d8c8.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 1280,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Hailuo 2.3（上一代官方版本，AnyAIGC 未上线）",
+     "site_slug": "previous_not_on_site",
+     "role": "previous",
+     "official_release_note": "MiniMax 官方新闻标注 2025.10.28，原文 \"Today, we are excited to introduce the MiniMax video model, Hailuo 2.3.\"，称在 Hailuo 02 基础上增强动态表现。同时发布 Hailuo 2.3 Fast，官方称生成更快、价格更低。",
+     "max_duration_s": "API 文档：6 秒或 10 秒（文生视频和图生视频接口一致）",
+     "max_resolution": "API 文档：768P（默认）或 1080P；1080P 仅支持 6 秒，10 秒只有 768P",
+     "aspect_ratios": "",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "旧版文生视频接口 /v1/video_generation 的 model 取值包含 MiniMax-Hailuo-2.3；该接口支持用 [Pan left] 等 15 种镜头指令控制运镜",
+       "quote": "Supported values: MiniMax-Hailuo-2.3, MiniMax-Hailuo-02, T2V-01-Director, T2V-01.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-t2v"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "图生视频接口的 model 取值包含 MiniMax-Hailuo-2.3 和 MiniMax-Hailuo-2.3-Fast，传 first_frame_image",
+       "quote": "Supported values: MiniMax-Hailuo-2.3, MiniMax-Hailuo-2.3-Fast, MiniMax-Hailuo-02, I2V-01-Director, I2V-01-live, I2V-01.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-i2v"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "首尾帧接口的 model 只列了 MiniMax-Hailuo-02，没有 2.3。",
+       "quote": "Supported values: MiniMax-Hailuo-02.",
+       "source_url": "https://platform.minimax.io/docs/api-reference/video-generation-fl2v"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "detail": "公告页未提。主体参考接口只列 S2V-01，不涉及 2.3，但这是另一种功能（单主体参考），不据此判定 2.3 的多参考能力。公告里 Media Agent 的上传图片、视频、音频是 Agent 产品的输入，不是 2.3 模型的输入",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      },
+      "video_edit": {
+       "state": "unknown",
+       "detail": "公告页和接口文档均未提",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "detail": "公告页和接口文档均未提",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      },
+      "native_audio": {
+       "state": "unknown",
+       "detail": "公告页和 2.3 的接口文档均未提音频生成",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "公告页未提",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "公告称对运动指令（包括物体）的响应更好，没有写运动控制功能；接口文档有 [Pan left]、[Pedestal up] 等镜头指令，那是运镜提示语法，不是参考视频的动作迁移",
+       "quote": "",
+       "source_url": "https://www.minimax.io/news/minimax-hailuo-23"
+      }
+     },
+     "strengths_official": [
+      "官方称相比 Hailuo 02，物理动作、风格化和人物微表情的表现有提升",
+      "官方称对运动指令（包括物体）的响应更紧",
+      "官方称真人面部表演更自然，支持动漫、插画、水墨、游戏 CG 等更多风格",
+      "官方称与 Hailuo 02 价格相同；同时推出 Hailuo 2.3 Fast，生成更快、价格更低"
+     ],
+     "scenarios": [
+      "人物动作与微表情场景",
+      "风格化视频（动漫、水墨、游戏 CG）",
+      "电商广告（公告里提到 Double 11 期间内测创作者的电商广告）"
+     ],
+     "diff_vs_previous": "相对 Hailuo 02：官方列出的是物理动作、风格化、微表情、运动指令响应的提升，价格不变。",
+     "sources": [
+      "https://www.minimax.io/news/minimax-hailuo-23",
+      "https://platform.minimax.io/docs/api-reference/video-generation-t2v",
+      "https://platform.minimax.io/docs/api-reference/video-generation-i2v",
+      "https://platform.minimax.io/docs/api-reference/video-generation-fl2v"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 复核结论总览。H3 的 t2v / i2v / 首尾帧 / 多参考 / 视频编辑 / 原生音频 的引文都在所引页面上找到，没有降级。数字（4–15 秒、480P/768P/2K、1440p、画幅、12 个文件上限、9/3/3 的分项）都对得上官方页面。",
+    "VERIFIER: 把 H3 的 motion_control 从 unknown 改为 yes。依据是 API 指南的参考生成说明（Reference character, motion, camera, style, voice, or editing rhythm）和官方示例提示词（following the motion in reference video 1）。官方没有叫它「运动控制」，页面上只能写成参考视频的动作和镜头，不要写成独立功能。",
+    "VERIFIER: 把 H3 的 first_last_frame 引文换成 API 页上更精确的一句（text + 2 image_url items with role first_frame / last_frame），原引文是三种模式的总括句，信息对但不够具体。",
+    "VERIFIER: 从 H3 strengths_official 删除「2K 下单秒价格低于主流模型三分之一」。这是博客里对其他模型的价格对比，属于官方营销对比，不应当作能力写进页面。同时把「官方称」的措辞限定在博客原文能对上的内容，加入博客的 excelling at 一句并标明是官方自述。",
+    "VERIFIER: 修正 diff_vs_previous 中「吞吐提升近 30%」为「训练吞吐提升近 30%」，博客原文说的是 training throughput，不是推理吞吐。",
+    "VERIFIER: 补全 Hailuo 2.3：研究员把九项能力全部记为 unknown 且没有数字。官方 API 文档（t2v / i2v / fl2v 三页）写明 2.3 支持文生视频和图生视频（含 Fast），时长 6 或 10 秒，分辨率 768P 或 1080P（1080P 仅 6 秒）。首尾帧接口只列 MiniMax-Hailuo-02，记为 no 并说明依据是枚举值。2.3 的画幅、音频、编辑、延长官方文档仍没写，保持 unknown。",
+    "VERIFIER: 三段视频的画面和描述不一致，已改写 caption_zh 并把 capability 改为 h3_gallery_example。我抽帧核对：「Multi-Character Choreography」那一段画面只有一个角色（紫色背景的 3D 角色展示机械臂），看不出多人编舞；「Dynamic Performance with Camera Tracking」那一段是纸卷展开成红白海报、卡通角色探出，画面里没有明显的跟拍。官网标题是官方写的，但页面上不要用这些标题去说明画面里没有的东西，只用中性描述。",
+    "VERIFIER: 三段视频本身通过检查：文件都在，ffprobe 显示 H.264、yuv420p、960x1280、8.0 秒、字节数与研究员记录一致（1368867 / 646356 / 116072），海报 webp 都在（960x1280），已转码为无音轨。原片是 1080x1440、约 15 秒、带 AAC 音轨，我重新下载核对过地址与画面亮度一致。亮度（YAVG）：multi-character 约 59–72，camera-tracking 约 49–108（开头是黑底纸卷所以偏暗），object-transformation 约 23–25。object-transformation 整段偏暗，因为画面是黑底跑车，不是坏片，但在页面深色卡片上对比度会低，建议海报以外不要放在深色底上。",
+    "VERIFIER: 片源归属强弱不同。camera-tracking 这段也出现在页面首屏并标注 \"Generated by MiniMax H3 in Hailuo AI\"，归属最明确。multi-character 和 object-transformation 只在 \"MiniMax H3 Multimodal Video Examples\" 示例区，用卡片标题标注，没有单独的 Generated by 字样，仍属于 H3 示例，但归属比前一段弱。三段都带右下角 MiniMax | Hailuo AI 水印。",
+    "VERIFIER: 使用条款仍未确认。Hailuo 官网 FAQ 写 \"Usage rights are governed by the Hailuo AI Terms of Use\"，条款地址是 https://intl.minimaxi.com/protocol?id=hailuo-user-agreement，我用独立页面读取只拿到 41 个字符的壳页面。官方是否允许第三方站点嵌入示例视频没有确认，上线前需要用户确认版权口径，或改为链接到官网示例。",
+    "VERIFIER: 清理：已删除我重新下载的原片和临时截图（drafts/video-hub/_verify/ 下的源片、.playwright-mcp/_hl_* 截图）。没有修改仓库文件，没有 commit。",
+    "VERIFIER: 没有重新打开 https://platform.minimax.io/docs/guides/video-prompt（研究员列入 sources 的提示词示例页），所以该页没有被复核；hailuo-h3 的 sources 里我只保留了我实际核对过的四个页面。",
+    "官网示例没有写提示词，也没有写每段用的是文生、图生还是参考模式，所以 3 段片子只能当 H3 的示例，不能标成 t2v 或 i2v。原片带立体声，按任务规则转码时去掉了音轨，页面上看不到声音能力。",
+    "video_extend、lip_sync 三项官方来源都没写，保持 unknown。API 的 Video Regeneration 接口（768P 转 2K）和 H3-Context-IR 接口（把多模态输入改写成更完整的提示词，只返回提示词）是官方文档里列出的 H3 配套接口，能力表没有对应字段，AnyAIGC 是否提供要看 docs.anyaigc.ai。",
+    "video_edit 只有 Hailuo 产品页、FAQ 和 API 指南概述写了。MiniMax API 的创建任务页没有编辑接口说明，AnyAIGC 能否通过 API 做视频编辑要看 docs.anyaigc.ai，不能凭官网产品页推断。",
+    "官方两处口径不一致：Hailuo 产品页写 5–15 秒、1440p，并称 768p 为稍后上线选项；MiniMax API 文档写 H3 为 4–15 秒、支持 480P/768P/2K（指南页只列 768P / 2K）。我们页面写 4–15 秒，与 API 文档一致。",
+    "我方页面 zh/models/hailuo-h3.html 里这些说法官方来源没有写到，无法核实：H3-Max 不支持中间帧、多模态参考和输入视频；传 1080P 按 768P 生成、传 4K 按 2K 生成；前 5 张参考图免费；H3 画质与参考能力更全；并发不限。其中 H3-Max 只出 480P/768P 与官方文档一致。（本次复核没有重新检查我方页面，沿用研究员的结论。）",
+    "我方页面写 H3 出 768P 或 2K，官方 API 文档另列 H3 支持 480P（注明由 RunningHub 提供）。AnyAIGC 是否提供 H3 的 480P 要用户确认，目前没发现矛盾。",
+    "官方 API 文档列了 H3、H3-Highspeed、H3-Lite、H3-Max、H3-Max-Turbo、H3-MG、H3-NC 七个型号，其中 MG、NC 是第三方托管。我方只覆盖 H3 和 H3-Max，其余型号 AnyAIGC 是否提供未知，没有逐个收集。",
+    "Hailuo 2.3 的 API 文档页面用的是旧接口 /v1/video_generation，字段结构和 H3 的 /v2/video_generation 不同，不要把两者的示例混写。该型号不在 AnyAIGC 上。",
+    "官网页面引用了 Artificial Analysis 的榜单名次和与 Seedance 2.5 的价格对比，按任务规则没有收录，价格和榜单也不要引用到我们页面。",
+    "权重开放情况：博客写\"coming days\"开放，没有核实是否已开放，不要在页面上写开源。"
+   ]
+  },
+  {
+   "key": "muse",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Muse Video",
+     "site_slug": "muse-video",
+     "role": "latest",
+     "official_release_note": "Meta 官方博客「Introducing Muse Image and Muse Video」（2026-07-07，Meta Superintelligence Labs）写的是 launch Muse Image 和 preview Muse Video，并称 Muse Video 与 Muse Image 基于同一个预训练底座，「coming soon to creators and in Meta AI」。",
+     "max_duration_s": "官方资料未写明",
+     "max_resolution": "官方资料未写明",
+     "aspect_ratios": "官方资料未写明",
+     "strengths_official": [
+      "Meta 称 Muse Video 在提示词贴合度、画面保真度和时间一致性上表现有竞争力（competitive performance），并称带原生音频（native audio support）",
+      "官方示例提示词里写了环境声、拟音、旁白和台词，成片带声音"
+     ],
+     "scenarios": [
+      "UGC 风格种草广告（官方示例：厨房里手持自拍介绍电水壶，提示词写 9:16）",
+      "品牌电视广告（官方示例：Blush Fizz 气泡柠檬水，慢动作倒酒、拟音和旁白）",
+      "自然与动物短片（官方示例：小熊猫滚下草坡）",
+      "第一人称漫步与氛围镜头（官方示例：雪夜半冻池塘边，带环境声）",
+      "数量遵循测试（官方示例：提示词要求恰好 5 只小鸭过路沿）"
+     ],
+     "diff_vs_previous": "",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "官方示例全部是文字提示词生成视频，博客提到 Muse Video 在文生视频上的人类偏好评测表现",
+       "quote": "On Arena, Muse Video ranks No. 3 in human-preference Elo for text-to-video at the time of writing."
+      },
+      "i2v": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "博客和 dev.meta.ai 文档都没有写图生视频（已在博客全文搜索 image-to-video、first frame，无结果）。",
+       "quote": ""
+      },
+      "first_last_frame": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "官方来源未提及首尾帧",
+       "quote": ""
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "多参考图合成只在 Muse Image 一节出现，Muse Video 一节未提及参考输入",
+       "quote": ""
+      },
+      "video_edit": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "官方来源未提及视频编辑；博客里的编辑能力只针对 Muse Image",
+       "quote": ""
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "官方来源未提及视频续写或延长",
+       "quote": ""
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "原生音频：官方示例提示词包含环境声、拟音、旁白，成片带声音。Meta 同时承认音画同步仍有差距",
+       "quote": "Muse Video, built on the same pretraining base, delivers exceptional visual fidelity with native audio support."
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "示例提示词里有人物台词，但博客没有把口型同步列为功能，反而把音画同步列为待改进项，所以不判 yes。",
+       "quote": ""
+      },
+      "motion_control": {
+       "state": "unknown",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+       "detail": "官方来源未提及动作迁移或运动控制；示例里的运镜都写在文字提示词里",
+       "quote": ""
+      }
+     },
+     "sources": [
+      "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "https://dev.meta.ai/docs/overview",
+      "https://dev.meta.ai/docs/models",
+      "https://dev.meta.ai/docs/pricing-rate-limits"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "dev.meta.ai/docs（overview、models、pricing-rate-limits）没有 Muse Video 的接口页、模型 ID、官方价格或限制（image-generation 页复核时 60 秒超时，未重读）。因此时长上限、分辨率上限、比例、图生视频、首尾帧、参考输入、编辑、续写、动作控制都查不到官方出处，全部为 unknown。AnyAIGC 页面里这些参数来自 AnyAIGC 自己的接口文档，不是 Meta 官方规格，页面应注明来源。",
+    "博客只写 preview 和「coming soon to creators and in Meta AI」，没有说明已正式上线。页面措辞应用「预览」口径。",
+    "AnyAIGC 页面若写「人物说话：口型和声音同步」需降级：Meta 博客把 audio-video synchronization 列为仍在改进的差距，示例台词没有被官方称为口型同步功能。",
+    "Meta 自己写明的短板：音画同步（audio-video synchronization）和物理上准确的快速运动（physically accurate fast motion）仍在改进。",
+    "博客还写了 Muse Video 在 Arena 文生视频 Elo 排名第 3（截至 2026-07-05）。按规则不写排名，已从 strengths 里移除。",
+    "博客提到计划把 Content Seal 隐形水印扩展到视频（「We plan to extend Content Seal to video soon」），目前只用于 Muse Image，不能写成 Muse Video 已有。",
+    "示例视频的复用条款没有核对，没有找到 Meta 对博客示例视频的单独授权说明。下载片段是否可继续使用需用户自行确认。",
+    "博客示例视频是 Meta CDN 的带签名链接，会过期，original_url 已去掉签名参数，要重新下载需从博客页面取。otter 示例下载时被 CDN 重置连接，panda 示例下载成功但按每个模型最多 3 条没有保留。已删除 drafts/video-hub/raw/muse/。",
+    "动作控制、编辑、参考输入等能力官方没有对应示例，所以没有这些能力的演示片段。",
+    "官方博客里 Blush Fizz 和小鸭的提示词在页面上被截断，prompt_shown 只记录了页面可见部分。",
+    "VERIFIER: 用 Playwright 独立页重新打开博客，确认 native audio support、ranks No. 3、coming soon to creators、audio-video synchronization、9:16、exactly FIVE、Blush Fizz、half-frozen pond 等原文都在页面上；博客日期为 July 7, 2026，与 official_release_note 一致。",
+    "VERIFIER: 博客页面上的 video 元素里能找到三条片段对应的源地址前缀（AQOMoSpQl、AQPsA4iA、AQMbkihd），且都在「Previewing Muse Video」一节，确认来源页确实展示这些片段，并归在 Muse Video 名下。",
+    "VERIFIER: 三个 mp4 用 ffprobe 核对，均为 H.264、yuv420p、960x540、8 秒，大小 476514 / 955118 / 534982 字节，与记录一致；前两条带 AAC 音轨（平均音量约 -16 dB，非静音），t2v 条无音轨，符合记录。三个 webp 海报存在，960x540。",
+    "VERIFIER: 三条片段第 3 秒截帧的平均亮度（YAVG）分别为 156、79、93，海报帧为 161、75、90，均不是黑屏或空白。目视检查了小鸭片段的一帧，画面是母鸭和 5 只小鸭，正常。另外两条只做了亮度检查，没有逐帧看画面。",
+    "VERIFIER: strengths_official 移除了 Arena 第 3 名（排名类说法）和「Meta 自己写明的短板」（不是优势，已移到 gaps）；「exceptional visual fidelity」是 Meta 的营销用语，没有写进 strengths，只保留 competitive performance 的原话口径。",
+    "VERIFIER: scenarios 删掉了「博客把 Muse Video 放在 Meta 产品生态里」这条（不是具体场景），UGC 示例改为「提示词写 9:16」，不再称竖屏成片。",
+    "VERIFIER: 小鸭片段 caption_zh 原写「数量全程一致」，我只看了一帧，不能证明全程一致，改为「提示词要求恰好 5 只小鸭」；native_audio 两条 caption 改为「提示词写了…」，只陈述官方提示词内容。",
+    "VERIFIER: sources 去掉了没有成功复核的 dev.meta.ai/docs/image-generation。researcher 称 models 页只列 Wonder/Spark/Ember、Image、Voice Transcribe、SAM，实际文本里还出现 Muse Glimmer、Muse Code，但都没有 Muse Video，结论不变。",
+    "VERIFIER: 复核时未改动任何能力的 state，所有 yes 的引文都在页面上逐字出现；没有在官方文档里发现 researcher 漏掉的视频能力。",
+    "VERIFIER: .playwright-mcp/ 里还有 muse-en-mobile.jpg、muse-sheet.jpg、muse-urls.json、muse-video-src.json、muse-zh-full.jpg，不是本次复核生成的，未删除；我自己的临时截图目录已删除。"
+   ]
+  },
+  {
+   "key": "grok",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Grok Imagine Video 1.5",
+     "site_slug": "grok-imagine-video-1.5-preview",
+     "role": "latest",
+     "official_release_note": "x.ai 发布页（x.ai/news）和 x.ai/api/imagine 本机连不上，发布日期和发布页原话未读到。文档页脚的 Last updated: November 23, 2026 是文档更新日，不是发布日。",
+     "max_duration_s": "1–15 秒",
+     "max_resolution": "最高 1080p（文生、图生；参考生视频最高 720p）",
+     "aspect_ratios": "1:1、16:9、9:16、4:3、3:4、3:2、2:3、21:9、5:2；图生视频跟随输入图",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "文生视频最高原生 1080p；官方说明内部先由提示词生成首帧再动画化，对外仍是一次请求",
+       "quote": "On grok-imagine-video-1.5, text-to-video supports native 1080p.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/generation"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "静态图作为首帧，输出比例与输入图一致，最高原生 1080p",
+       "quote": "On grok-imagine-video-1.5, image-to-video supports native 1080p.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/image-to-video"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "detail": "image 指定首帧，last_frame 指定尾帧，另可在指定时间点放最多 4 个关键帧；同一张图同时作首帧和尾帧可做循环",
+       "quote": "image sets the first frame, last_frame the last, and up to four keyframes pin frames at chosen timestamps",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 14 张参考图和 3 个预设音色（reference_audios），参考生视频最长 15 秒、最高 720p；官方文档未提及参考视频输入。用自己的音频文件做音色参考仅对受信任合作方按申请开放",
+       "quote": "Up to 14 per request on grok-imagine-video-1.5; up to 7 on grok-imagine-video",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "官方视频编辑文档的模型一栏只写 grok-imagine-video；概览对比表里 1.5 一栏的 Video editing 为空。",
+       "quote": "Video Editing: Modify an existing video with grok-imagine-video.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/generation"
+      },
+      "video_extend": {
+       "state": "no",
+       "detail": "官方视频延长文档的模型一栏只写 grok-imagine-video；概览对比表里 1.5 一栏的 Video extension 为空。文档示例用 1.5 生成源视频，再用 grok-imagine-video 延长",
+       "quote": "Video Extension: Continue an existing video from its last frame with grok-imagine-video.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/generation"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "原生音频，含口型同步的语音；预设音色输入免费（模型页）",
+       "quote": "Native audio with lip-synced speech",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "生成口型同步的语音；可用 voice_id 指定预设音色，在提示词里用 <AUDIO_0> 引用",
+       "quote": "grok-imagine-video-1.5 generates lip-synced speech",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      }
+     },
+     "strengths_official": [
+      "官方称 1.5 在文生和图生视频上原生渲染 1080p",
+      "官方称支持口型同步的语音，并可用预设音色指定说话人",
+      "官方称单次请求最多 14 张参考图，用于固定人物、商品和场景",
+      "官方称可指定首帧、尾帧和最多 4 个中间关键帧，由模型补全运动",
+      "官方称一次最长 15 秒",
+      "官方示例说明：图生视频中商品包装上的文字可保持清晰（页面示例标题：Label text stays exact）"
+     ],
+     "scenarios": [
+      "对白与叙事（两个角色加一个咖啡馆场景的参考生视频）",
+      "室内与电商陈列（1 个模特、1 个房间、12 件商品，共 14 张参考图加一个预设音色）",
+      "商品照片转视频、人像动画",
+      "汽车、风景延时摄影",
+      "广告片（官方示例：食品和商品广告的黏稠液体）",
+      "第一人称动作镜头、定格动画风格",
+      "虚拟试穿、产品置入、角色连续的故事（参考生视频文档原话：virtual try-on, product placement, and stories with recurring characters）",
+      "官方 cookbook 标题：Photo to Talking Character、Product Photo to Video Ad、Storyboard to Short Film、Video Dubbing"
+     ],
+     "diff_vs_previous": "按 docs.x.ai 视频概览对比表，相比 grok-imagine-video：文生和图生可到原生 1080p（上一代最高 720p）；参考图最多 14 张、15 秒（上一代 7 张、10 秒）；新增最多 3 个预设音色、首尾帧和最多 4 个关键帧；视频编辑和视频延长仍归 grok-imagine-video。官方价 480p $0.08、720p $0.14、1080p $0.25 每秒（上一代 480p $0.05、720p $0.07）；图片输入每张 $0.01，预设音色输入免费；每秒请求数 10。发布页未读到，其中「声音、对白、动作、物理效果提升」之类说法未核对。",
+     "sources": [
+      "https://docs.x.ai/developers/model-capabilities/video/overview",
+      "https://docs.x.ai/developers/model-capabilities/video/generation",
+      "https://docs.x.ai/developers/model-capabilities/video/reference-to-video",
+      "https://docs.x.ai/developers/model-capabilities/video/image-to-video",
+      "https://docs.x.ai/developers/models/grok-imagine-video-1.5"
+     ],
+     "clips": [
+      {
+       "capability": "t2v",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/t2v-scramble-crossing-c587d817.mp4",
+       "generated_by_model": "grok-imagine-video-1.5（页面标注：720p · 10 s · 16:9）",
+       "caption_zh": "文生视频：城市十字路口的全景镜头，人群和路牌清晰（官方示例标题：Establishing shot / Crowds and legible signage）",
+       "prompt_shown": "",
+       "video": "https://media.x.ai/v1/docs/t2v-scramble-crossing-c587d817.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "i2v",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/i2v-portrait-wave-1-5-bcc50a59.mp4",
+       "generated_by_model": "grok-imagine-video-1.5（页面标注：720p · 8 s，First frame / Portrait animation）",
+       "caption_zh": "图生视频：人像静态图作为首帧，动起来（官方示例标题：Portrait animation）",
+       "prompt_shown": "",
+       "video": "https://media.x.ai/v1/docs/i2v-portrait-wave-1-5-bcc50a59.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "first_last_frame",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/oak-seasons-loop-spring-f3694aea.mp4",
+       "generated_by_model": "grok-imagine-video-1.5（页面标注：720p · 12 s · 16:9，image + last_frame + 3 s/6 s/9 s 关键帧）",
+       "caption_zh": "首帧和关键帧：同一棵橡树的四季循环（官方示例）",
+       "prompt_shown": "",
+       "video": "https://media.x.ai/v1/docs/oak-seasons-loop-spring-f3694aea.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Grok Imagine Video",
+     "site_slug": "grok-imagine-video",
+     "role": "previous",
+     "official_release_note": "docs.x.ai 视频概览把它定位为「Video editing and extension」，即第一代视频模型，现在主要用于视频编辑和延长。发布日期未在已读取的官方页面里找到，未推断。",
+     "max_duration_s": "1–15 秒（视频编辑源片最长 8.7 秒）",
+     "max_resolution": "最高 720p",
+     "aspect_ratios": "1:1、16:9、9:16、4:3、3:4、3:2、2:3、21:9、5:2；编辑沿用源片",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "最高 720p",
+       "quote": "Text-to-video | Up to 720p",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "最高 720p，输出比例与输入图一致",
+       "quote": "Image-to-video | Up to 720p",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "官方说明指定首帧、尾帧和关键帧是 1.5 独有；上一代只有图生视频（图作首帧）",
+       "quote": "grok-imagine-video-1.5 only: image as the first frame alongside references, last_frame, and up to 4 keyframes",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 7 张参考图，最长 10 秒，最高 720p；没有音色参考",
+       "quote": "Up to 14 per request on grok-imagine-video-1.5; up to 7 on grok-imagine-video",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video"
+      },
+      "video_edit": {
+       "state": "yes",
+       "detail": "上传原视频加一句指令，保持其余内容；源片 .mp4（H.264/H.265/AV1），最长 8.7 秒，输出沿用原片时长、比例、分辨率，上限 720p",
+       "quote": "Edit an existing video by providing a source video along with your prompt.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/editing"
+      },
+      "video_extend": {
+       "state": "yes",
+       "detail": "接口 POST /v1/videos/extensions；源片 2–15 秒，追加 2–10 秒（默认 6），输出为原片加延长部分，上限 720p。模型页提示延长接口目前是促销价、可能变化",
+       "quote": "Extend an existing video by providing a source video and a text prompt describing what should happen next.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/extension"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "概览表写的是 Generated audio（生成音频）",
+       "quote": "Audio | Generated audio",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "lip_sync": {
+       "state": "unknown",
+       "detail": "官方概览只对 1.5 和 1.5 Lite 写了「口型同步的语音」，对本型号只写 Generated audio，没有明确说有或没有口型同步",
+       "quote": "",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      }
+     },
+     "strengths_official": [
+      "官方称可对已有视频做编辑：改一处，其余尽量保持与原片一致（官方原话：keeps everything else as close to the source as it can；提示词里要写明哪些必须不变）",
+      "官方称可从输入视频的最后一帧无缝接着延长",
+      "官方称参考图最多 7 张，用于人物、服饰和物体"
+     ],
+     "scenarios": [
+      "视频编辑：换衣服颜色、加帽子（官方示例：Wardrobe and props / Change one thing, keep the rest）",
+      "视频延长：接着已有片段往下写（官方示例：猫坐在窗台，接着转头看见蝴蝶跳走）",
+      "对同一源视频并发提交多种编辑（官方文档有并发示例）"
+     ],
+     "diff_vs_previous": "本型号是第一代，没有更早的对比对象。与 1.5 的差异见 1.5 一条。官方价 480p $0.05、720p $0.07 每秒，视频输入每秒 $0.01，图片输入每张 $0.002。",
+     "sources": [
+      "https://docs.x.ai/developers/model-capabilities/video/overview",
+      "https://docs.x.ai/developers/model-capabilities/video/editing",
+      "https://docs.x.ai/developers/model-capabilities/video/extension",
+      "https://docs.x.ai/developers/model-capabilities/video/reference-to-video",
+      "https://docs.x.ai/developers/models/grok-imagine-video"
+     ],
+     "clips": [
+      {
+       "capability": "video_edit",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/edit-red-dress-b9e709f7.mp4",
+       "generated_by_model": "grok-imagine-video（页面「Video editing」示例标注：Wardrobe and props / Change one thing, keep the rest）",
+       "caption_zh": "视频编辑：把女子的连衣裙改成红色，脸、手、姿势和背景保持不变（编辑后的结果）",
+       "prompt_shown": "Change the color of the woman's dress to red. Keep everything else exactly as in the original, including her face, hands, pose, and the background.",
+       "video": "https://media.x.ai/v1/docs/edit-red-dress-b9e709f7.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 544,
+       "seconds": 8.0
+      }
+     ]
+    },
+    {
+     "name": "Grok Imagine Video 1.5 Lite",
+     "site_slug": "grok-imagine-video-1.5-lite",
+     "role": "extra",
+     "official_release_note": "发布日期未在已读取的官方页面里找到。",
+     "max_duration_s": "15（1–15 秒）",
+     "max_resolution": "1080p（由 720p 放大得到，不是原生）",
+     "aspect_ratios": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2；图生视频自动与输入图一致",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "detail": "最高 1080p，由 720p 放大得到；内部先由提示词生成首帧再动画化",
+       "quote": "grok-imagine-video-1.5-lite does text-to-video and image-to-video with lip-synced speech at the lowest price per second",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "i2v": {
+       "state": "yes",
+       "detail": "最高 1080p，由 720p 放大得到",
+       "quote": "grok-imagine-video-1.5-lite does text-to-video and image-to-video with lip-synced speech at the lowest price per second",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "first_last_frame": {
+       "state": "no",
+       "detail": "官方说明指定首帧搭配参考、尾帧和关键帧只有 1.5 有；概览对比表 Lite 一栏为空（—）",
+       "quote": "grok-imagine-video-1.5 only: image as the first frame alongside references, last_frame, and up to 4 keyframes",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video"
+      },
+      "multi_reference": {
+       "state": "no",
+       "detail": "官方只写 1.5 和上一代有参考图；概览对比表 Lite 一栏的 Reference images 和 Voice references 均为空（—）",
+       "quote": "Up to 14 per request on grok-imagine-video-1.5; up to 7 on grok-imagine-video",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/reference-to-video"
+      },
+      "video_edit": {
+       "state": "no",
+       "detail": "官方只把视频编辑归在 grok-imagine-video；概览对比表 Lite 一栏为空（—）",
+       "quote": "Video Editing: Modify an existing video with grok-imagine-video.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/generation"
+      },
+      "video_extend": {
+       "state": "no",
+       "detail": "官方只把视频延长归在 grok-imagine-video；概览对比表 Lite 一栏为空（—）",
+       "quote": "Video Extension: Continue an existing video from its last frame with grok-imagine-video.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/generation"
+      },
+      "native_audio": {
+       "state": "yes",
+       "detail": "原生音频，含口型同步的语音",
+       "quote": "Native audio with lip-synced speech",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "detail": "文生和图生视频均带口型同步的语音",
+       "quote": "grok-imagine-video-1.5-lite does text-to-video and image-to-video with lip-synced speech",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/video/overview"
+      }
+     },
+     "strengths_official": [
+      "官方称每秒价格最低，推荐用于简单视频",
+      "官方称文生和图生视频带口型同步语音",
+      "官方称可到 1080p，但由 720p 放大得到"
+     ],
+     "scenarios": [
+      "简单视频（官方原话：We recommend grok-imagine-video-1.5-lite for simple videos）",
+      "需要参考图、音色、固定帧或原生 1080p 时，官方建议改用 grok-imagine-video-1.5"
+     ],
+     "diff_vs_previous": "相对 1.5：没有参考图、音色参考、首尾帧和关键帧，1080p 是放大而非原生；官方价 480p $0.02、720p $0.03、1080p $0.14 每秒（1.5 为 $0.08 / $0.14 / $0.25）。图片输入每张 $0.01。官方未写画质和复杂场景上的差异，不推断。",
+     "sources": [
+      "https://docs.x.ai/developers/model-capabilities/video/overview",
+      "https://docs.x.ai/developers/model-capabilities/video/reference-to-video",
+      "https://docs.x.ai/developers/model-capabilities/video/generation",
+      "https://docs.x.ai/developers/models/grok-imagine-video-1.5-lite"
+     ],
+     "clips": [
+      {
+       "capability": "i2v",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/i2v-portrait-wave-lite-96ff438e.mp4",
+       "generated_by_model": "grok-imagine-video-1.5-lite（页面「Video 1.5 Lite」标签下标注：720p · 8 s，First frame / Portrait animation）",
+       "caption_zh": "图生视频（Lite）：人像静态图作为首帧，动起来（官方示例标题：Portrait animation）",
+       "prompt_shown": "",
+       "video": "https://media.x.ai/v1/docs/i2v-portrait-wave-lite-96ff438e.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      },
+      {
+       "capability": "i2v",
+       "source_page": "https://docs.x.ai/developers/model-capabilities/video/overview",
+       "original_url": "https://media.x.ai/v1/docs/i2v-lunaria-reveal-lite-26c899b2.mp4",
+       "generated_by_model": "grok-imagine-video-1.5-lite（页面「Video 1.5 Lite」标签下标注：1080p · 8 s，First frame / Product photo to video）",
+       "caption_zh": "图生视频（Lite）：商品照片作为首帧，转成商品视频（官方示例标题：Product photo to video）",
+       "prompt_shown": "",
+       "video": "https://media.x.ai/v1/docs/i2v-lunaria-reveal-lite-26c899b2.mp4",
+       "poster": "",
+       "width": 960,
+       "height": 540,
+       "seconds": 8.0
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 逐条重新打开 docs.x.ai 的概览、文生、图生、参考生、视频编辑、视频延长页和三个模型页，核对了所有 yes/no 的引文、时长、分辨率、比例、价格；研究者的数字（15 秒、1080p 原生/放大、9 种比例、14/7 张参考图、3 个音色、4 个关键帧、8.7 秒、2–10 秒、各档每秒价格）全部与官方页面一致。",
+    "VERIFIER: 修正来源链接。研究者引用的 https://docs.x.ai/developers/model-capabilities/video/video-editing 是 404，真实页面是 /video/editing。1.5 和 Lite 的 video_edit、video_extend 两项「no」原来引用的是「Model | grok-imagine-video」表格行，是从表格推断的，已换成生成页里官方原话「Video Editing: Modify an existing video with grok-imagine-video.」和「Video Extension: Continue an existing video from its last frame with grok-imagine-video.」，并在 detail 里说明这是从官方对照表读出的「不支持」，官方没有写一句「不支持」。",
+    "VERIFIER: 1.5 的 t2v 引文由概览表格行换成生成页的完整句子「On grok-imagine-video-1.5, text-to-video supports native 1080p.」，来源改为 /video/generation（原表格行是拼接的，不是原文）。",
+    "VERIFIER: Lite 的 first_last_frame 和 multi_reference 原来的引文是研究者拼接的表格片段（带「|」和中文说明），不是页面原文。已换成参考生视频页里的原话（「grok-imagine-video-1.5 only: ...」和「Up to 14 per request on grok-imagine-video-1.5; up to 7 on grok-imagine-video」），状态仍是 no，这是官方只给 1.5 和上一代写了这些能力、概览对比表 Lite 栏为空得出的，官方没有写「Lite 不支持」。上一代 first_last_frame 的引文同步改为同一句原话。",
+    "VERIFIER: 上一代 video_edit 和 video_extend 的引文原来是表格行（Source length / Extension length），改为文档开头的原话；数值（8.7 秒、2–10 秒默认 6、2–15 秒源片、上限 720p）仍然引自同页并已核对。",
+    "VERIFIER: Lite 模型页 docs.x.ai/developers/models/grok-imagine-video-1.5-lite 现在能直接读到（价格、输入价、每秒 10 次请求都与研究者一致），不必再引用 docs.grok.com，已把 sources 换成 docs.x.ai。x.ai/news/grok-imagine-video-1-5 和 x.ai/api/imagine 本次仍然 ERR_CONNECTION_CLOSED，研究者引用的 x.ai/api/imagine 我没读到，已从 1.5 的 sources 里去掉。",
+    "VERIFIER: 在 official_release_note 里标明「Highest quality」「Lowest price」是官方概览表对型号的定位语，页面上不要复述成排名；文档页脚的 Last updated: November 23, 2026 是文档更新日，不是发布日。",
+    "VERIFIER: 逐个检查了 5 段研究者保留的片段。ffprobe：全部 H.264、yuv420p、时长 8.0 秒，字节数与记录一致（t2v 1411469、i2v 294303、首尾帧 1017234、多参考 408076、编辑 238401）；多参考片段带 AAC 音频，其余无音轨；4 段 960×540，视频编辑一段 960×544。首帧均存在。亮度（ffmpeg signalstats YAVG，取 3 秒和 6 秒处各一帧）：t2v 约 70，i2v 约 106，首尾帧约 140，多参考约 62–76，编辑约 105，全部不黑屏、不空白。对照概览页 DOM 里的 14 个视频地址，5 个 original_url 都在页面上，页面标注的型号与记录一致（1.5 的 4 段标 grok-imagine-video-1.5，编辑一段位于 Video editing 区块，标 grok-imagine-video）。",
+    "VERIFIER: 新增 2 段 Lite 的图生视频片段：i2v-portrait-wave-lite（页面标注 grok-imagine-video-1.5-lite · 720p · 8 s）和 i2v-lunaria-reveal-lite（标注 grok-imagine-video-1.5-lite · 1080p · 8 s）。这是点击概览页每个示例上的「Video 1.5 Lite」标签后加载出来的，原始地址在上面 clips 里。转码：960 宽、H.264、yuv420p、crf 28、无声、8 秒，大小 268788 和 342545 字节，首帧亮度约 108 和 140，海报帧已生成。研究者说 Lite 没抓到输出，其实点标签就能加载。raw/grok 已删除。",
+    "VERIFIER: 概览页 Lite 的文生视频示例（t2v-scramble-crossing-lite、t2v-claymation-fox-lite、t2v-dragon-pov-lite、t2v-honey-pancakes-lite）页面脚注写明是「Lite image-to-video from the Video 1.5 clip’s first frame, with the same prompt. Lite text-to-video renders its own first frame.」，也就是用 1.5 片段的首帧做的图生视频，不是 Lite 的文生视频输出，所以没有当 Lite 的文生视频演示收录。",
+    "VERIFIER: 视频编辑示例的页面只有「Source video / Edited result」两栏，已收录的是编辑结果；官方文档代码示例里的提示词与研究者记录的一致。",
+    "VERIFIER: 没有找到官方原话支持 motion_control（动作控制）或「上一代口型同步」，保持 unknown。没有发现需要把 unknown 改成 yes/no 的遗漏能力；官方还写了 Batch API 支持（模型页）、Files API 的 file_id 输入、预设音色 voice_id 与 Text to Speech 共用同一套内置音色，不在能力字段范围内，需要时可写进页面。",
+    "VERIFIER: .playwright-mcp 目录下有 grok-research 和 og-grok-text 两个条目，不是本次核对创建的，没有动；如果是研究阶段留下的截图，交付前请清理。",
+    "x.ai 发布页（x.ai/news/grok-imagine-video-1-5）、x.ai/api/imagine 本机连不上，1.5 的官方发布日期、发布页原话和「相比上一代提升」的说法没有读到。仓库里 zh 页写的「按 xAI 发布页，1.5 在声音、对白、动作和物理效果上都有提升」未能核对。",
+    "三个型号的发布日期都没有读到，模型页的别名 grok-imagine-video-1.5-2026-05-30 只是别名，没有当作发布日期。",
+    "没有检查 xAI 的使用条款是否允许复用或再分发这些示例视频，也没有找到页面上的下载授权说明，使用前需要用户确认。下载时 curl 需要走本机代理 127.0.0.1:7897，并带浏览器 User-Agent 和 docs.x.ai 的 Referer，否则 media.x.ai 返回 403。",
+    "示例视频旁的 Show prompt 折叠项没有展开，所以除对白和视频编辑文档里的代码示例外，没有记录提示词。",
+    "首尾帧示例（oak-seasons-loop）原片 12 秒，已截成前 8 秒，所以 9 秒处的关键帧和 last_frame 的尾帧在这段里看不到，页面上写说明时不要说它演示了尾帧。多参考片段（咖啡馆对白，15 秒）也截成了前 8 秒。除多参考外的片段都去掉了声音。",
+    "仓库里已有的 assets/models/grok-video/ 示例视频在 scripts/grok_video_data.py 里写的是「由 Grok Imagine 生成」，没有写具体型号版本，本次没有重新核对它们在官方页面上的型号标注。按规则，没有型号标注的片段不能当某个具体版本的演示。",
+    "zh/models/grok-imagine-video.html 写「按 xAI 发布页，它在 Artificial Analysis 文生视频榜排第 1」，这是排名说法，没读到发布页无法核对，且违反不写排名的规则，建议核对或删掉。",
+    "zh/models/grok-imagine-video.html 的「原生声音与对白，口型和语音同步」套用到了上一代。官方概览只对 1.5 和 1.5 Lite 写了口型同步的语音，对 grok-imagine-video 只写 Generated audio，页内 FAQ 自己写的也是「Video 1.5 和 1.5 Lite 支持口型同步的对白」。",
+    "zh/models/grok-imagine-video-1.5-preview.html 的规格写分辨率 480p / 720p、比例 16:9 / 9:16 / 1:1，而官方是 480p / 720p / 1080p 和 9 种比例；官方 1080p 价 $0.25 每秒，该页价格表里没有。AnyAIGC 是否没开放 1080p 需要用户确认。",
+    "zh/models/grok-imagine-video-1.5-preview.html 的 modes 只有文生和图生，官方 1.5 还支持参考生视频（最多 14 张参考图）、3 个预设音色、首尾帧和关键帧；AnyAIGC 接口是否开放这些参数（reference_images、reference_audios、last_frame、keyframes）没有核对。",
+    "官方上一代有视频延长接口（POST /v1/videos/extensions，追加 2–10 秒），zh/models/grok-imagine-video.html 和 scripts/grok_video_data.py 只有 generations 和 edits 两个接口，AnyAIGC 是否提供延长需要用户确认。",
+    "zh 页里的「国内能直连吗？能」「并发不限」「各档都低于 xAI 官方价」是 AnyAIGC 自己的说法，不在官方来源范围内，本次未核对。官方每个型号的限制是每秒 10 次请求。"
+   ]
+  }
+ ]
+}

@@ -326,6 +326,23 @@ python scripts/check_topics.py          # 12 自检，必须 0 错误
 - 信任版块会去掉 `std.json` 里的「24/7 客服」那一项（`enterprise_page.py` 按正则识别，各语言都有）；`matrix.json` 的 `name_en` 是非中文页的厂商名。
 - 顶栏折叠断点按语言设在 `enterprise.css` 末尾（zh en ko 1280，de 1380，es 和 ja 1420），各语言导航文字长度差很多；改了导航文案要在六种语言、1280–1440 宽度下重测是否重叠。
 
+## 视频生成 API 能力分类页（/<lang>/video-api）
+
+按能力（文生视频、图生视频、首尾帧、多图参考、视频编辑、视频延长、音画同出、口型同步、动作控制）把站内视频模型放在一起，每个厂商对比最近两个版本。用户 2026-12-07 要求先做中文，最近两个版本按型号表配对，并纳入矩阵外的型号（Grok Imagine Video、HappyHorse 1.0 等）。
+
+- 数据流：调研代理读各厂商官网和官方文档 → `drafts/video-hub/research/<厂商>.json`（被 .gitignore 忽略，复核代理改过的最终版）→ `python scripts/video_hub_publish.py` 并入 `scripts/video_hub_copy/data.json` 并把示例视频复制到 `assets/models/video-hub/` → `cd scripts && python video_hub_page.py` 生成页面并更新 sitemap。分享图 `python scripts/og_video_hub.py`；检查 `python scripts/check_guides.py`（`SINGLES` 里已登记 `video-api`）。
+- 文案 `scripts/video_hub_copy/<lang>.json` 只写页面自己的说明文字；能力有无、细节、规格、示例视频全部来自 `data.json`，不手写。企业接入、信任与保障、支付方式、开票 FAQ 复用 `enterprise_page.py` 和 `switch_pages.py` 的函数与文案，口径同企业页（非中文页走海外口径）。
+- 能力只写官方资料读到的：每个 yes / no 都要有出处链接和引文，官方没写就按不支持处理（用户 2026-12-07 决定）：总表只有 `✓`（官方写明支持）和 `—`（不支持，包括官方没有写明），不再有「?」。不替厂商补，不引用第三方站点、聚合商或榜单。不排名，不写「最强 / 第一」。
+- 示例视频：只用各厂商官网展示、且页面明确标注由哪个型号生成的视频。标不出型号的（`generated_by_model` 为 unspecified）不发布。每个型号最多 3 个，转码为 960 宽 H.264、不超过 8 秒、通常不带声音，封面 .webp 同名；页面里写明生成它的型号和来源页面，版权归原厂商。发布前人工抽看，别放黑屏或损坏的片子。
+- 价格：取各型号专题页 JSON-LD 的最低价（`video_hub_page.cheapest`），计价单位写在 `UNIT` 里；改了专题页的计价方式要同步改 `UNIT`。只写最低价，实时价格以模型广场为准。
+- 「最近两个版本」：数据里每个型号有 `role`（latest / previous / extra）。配对：Seedance 2.5 对 2.0，Kling Video V4 对 Omni Video，Vidu Q4 对 Q3 Pro，Wan 3.0 对 2.6，HappyHorse 1.1 对 1.0，Grok Imagine Video 1.5 对 1.0；Hailuo H3 和 Muse Video 只有一个版本。版本差别只写官方资料明确写出的变化。
+- 页面文字对访客说话（用户 2026-12-07 指出首屏一句「各家版本区别、起步价都放在同一页，能力说明带官方出处」是写给做页面的人看的）：不写「本页怎么组织、资料怎么来」，只写访客能做什么、怎么选、点哪里。调研原文（`data.json` 里的 `detail`、`official_release_note`、`diff_vs_previous`、`strengths_official`、`scenarios`）夹着接口字段名、「已核对」、英文原句、页面写法建议，**不能直接上页面**，访客文字都取自：`scripts/video_hub_copy/<lang>.json`（页面说明、`models` 键＝每个版本的发布、相比上一版、特点、场景；`details` 键＝每个型号每项能力的一句补充，键 `slug|能力`；`specs` 键＝时长、分辨率、画幅；`clips` 键＝示例视频的说明和提示词，键是视频 id；`family`、`units` 键＝厂商名和计价单位）。生成器里不再有中文，所有随语言变化的文字都在这个文件里；`details.json` 是历史文件，不再被读取，改 `details` 就改 `zh.json`。改调研数据后，要同步改这两个文件，没写的项显示「官方写明支持」或不显示。
+- 「去使用」链接：每个型号旁都有，跳到模型广场（带推广参数）。`video_hub_page.USE_KW` 记每个型号的筛选关键词，2026-12-07 用浏览器逐个验证过能筛出自己。Grok 视频型号在广场里目前只有 `grok-1.5-video`，和专题页写的 `grok-imagine-video-*` 对不上，先链到 Grok 厂商下的视频筛选，型号名待用户确认。
+- 示例视频有两类：`data.json` 的外链视频（各家官网地址，直接引用，不下载）；`local_clips.json` 的仓库内视频（`assets/models/` 里已有的官方示例，用户同意复用，带水印没关系），由 `video_hub_publish.LOCAL` 登记，说明以逐帧看过文件为准（Seedance 两条曾被盘点代理写反）。带第三方商标的（Grok mockup 的 SPACEX）不放。
+- happyhorse.com 站内作品（用户 2026-12-07 指定，能用链接就用链接）：来自该站首页调用的作品列表接口，只存链接，登记在 `video_hub_publish.HH_PICK`，封面和视频都是 cdn.aorizon.cn 的普通地址（带站点 Referer 返回 206 video/mp4）。归属要保守：该站 Cookie 政策写的运营方是 SLEEPLESS HORIZON TECHNOLOGY PRIVATE LIMITED（网站跑在阿里技术设施上），没写它是阿里云官方站；作品是站内模板和创作者发布的；作品的版本字段互相矛盾（taskParameters.modelVersion 写 1.5、模板 version 写 1.0、界面显示 HH 1.1），所以只归到「HappyHorse」整个系列（slug 为空），不挂在 1.0 或 1.1 下，页面上标「站内模板作品」，不叫「官方示例」。
+- 新增或下线视频型号：改调研脚本的型号清单、`video_hub_page.py` 的 `UNIT`、`scripts/enterprise_copy/matrix.json`，重新调研该厂商后重新发布。
+- 其他语言（en ja ko es de）：中文是源文，翻译走 `scripts/i18n/workflows/video-hub-i18n.js`（译者和复核人是不同代理），简报 `scripts/i18n/briefs/video-hub.md`，检查 `python scripts/i18n/check_video_hub_copy.py <lang>`（结构和 zh.json 逐键一致、海外口径、混入文字、小数逗号）。生成 `cd scripts && python video_hub_page.py`（有 `<lang>.json` 的语言都生成，并更新 sitemap）；分享图 `python scripts/og_video_hub.py`。非中文页价格取英文专题页（美元）。改了 zh.json，其余五种语言要同步重译对应的键（`check_video_hub_copy.py` 会报缺键）。站内入口（用户 2026-12-07 要求不要孤岛）：首页页脚「视频生成 API」（`home_page.py` 的 `foot_urls`、`home_copy/<lang>.json` 的 `foot.links`）；专题首页顶部入口（`scripts/video_entry_hub.py`，标记 `<!-- video-api-entry -->`）；每个视频型号页的「相关推荐」末尾一张卡片（`related_models.py`）；`llms.txt` 收录。对 ja ko es de 的视频型号页重新跑 `batch.py render` 后，「相关推荐」里的视频生成 API 卡片会丢失，必须再跑一次 `python scripts/related_models.py`。页面上所有带 `aff=` 参数的链接统一加 `rel="sponsored"`（`video_hub_page.mark_sponsored`，Google 对联盟链接的要求）。
+
 ## 常见坑
 
 - Windows 下 Python 打印中文会乱码，运行脚本前设 `PYTHONIOENCODING=utf-8`。写文件时用 `encoding='utf-8'`。

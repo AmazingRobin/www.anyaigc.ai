@@ -1,0 +1,827 @@
+{
+ "html_lang": "de",
+ "title": "Video-Generierungs-API: Seedance, Kling, Vidu, Wan – AnyAIGC",
+ "desc": "Text-zu-Video, Bild-zu-Video, Mehrfachreferenz, Videobearbeitung: Seedance, Kling, Vidu, Wan mit einem Key. Beispiele ansehen, Rechnungen selbst ausstellen.",
+ "keywords": "Video-Generierungs-API,Text-zu-Video API,Bild-zu-Video API,KI-Video-API,Videomodelle API Vergleich,Seedance API,Kling API,Vidu API,Wan API,HappyHorse API,Video-API für Unternehmen,Video-API Rechnung,video generation API,AnyAIGC",
+ "og_alt": "AnyAIGC Video-Generierungs-API nach Fähigkeit: Text-zu-Video, Bild-zu-Video, Mehrfachreferenz, Videobearbeitung, Video mit Ton",
+ "og": {
+  "kicker": "Video-Generierungs-API",
+  "title": [
+   "Videomodell nach Bedarf wählen",
+   "Ein Key für alle Modelle"
+  ],
+  "sub": "Seedance · Kling · Vidu · Wan · HappyHorse · Hailuo · Muse",
+  "tags": [
+   "Text-zu-Video",
+   "Bild-zu-Video",
+   "Mehrfachreferenz",
+   "Video mit Ton"
+  ]
+ },
+ "crumb_home": "Startseite",
+ "crumb_here": "Video-Generierungs-API",
+ "nav": [
+  [
+   "Auswahlhilfe",
+   "#pick"
+  ],
+  [
+   "Fähigkeiten",
+   "#matrix"
+  ],
+  [
+   "Letzte Versionen",
+   "#versions"
+  ],
+  [
+   "Preise",
+   "#pricing"
+  ],
+  [
+   "Unternehmen",
+   "#enterprise"
+  ],
+  [
+   "FAQ",
+   "#faq"
+  ]
+ ],
+ "hero_tag": "Auswahlhilfe Video-API",
+ "h1_a": "Video-Generierungs-API,",
+ "h1_b": " ein Key für Seedance, Kling, Vidu und weitere Videomodelle",
+ "lead": "Mit einem AnyAIGC-Key rufen Sie {n} Videomodelle der Serien Seedance, Kling, Vidu, Wan, HappyHorse, Hailuo, Muse und Grok Imagine auf. Die Modelle decken <b>Text-zu-Video, Bild-zu-Video, Mehrfachreferenz, Videobearbeitung und Video mit Ton</b> ab. Wählen Sie das Modell passend zum geplanten Video, sehen Sie sich die offiziellen Beispiele an und klicken Sie bei Ihrem Favoriten auf „Jetzt nutzen“.",
+ "hero_btn2": "Modell nach Bedarf wählen",
+ "stat_models": "Videomodelle",
+ "stat_vendors": "Herstellerserien",
+ "stat_caps": "Fähigkeiten verglichen",
+ "stat_clips": "Beispielvideos",
+ "stat_key_b": "1",
+ "stat_key": "Key für alle Modelle",
+ "matrix_tag": "Fähigkeitenvergleich",
+ "matrix_h2": "Welche Fähigkeiten welches Modell unterstützt",
+ "matrix_sub": "Auf einen Blick: Welches Modell kann, was Sie brauchen. Fahren Sie mit der Maus über ein ✓, um die Details zu sehen. Ein Klick auf den Modellnamen zeigt Preise und Aufrufbeispiele.",
+ "col_model": "Modell",
+ "col_dur": "Max. Dauer",
+ "col_res": "Max. Auflösung",
+ "col_ratio": "Seitenverhältnis",
+ "col_vendor": "Hersteller / Serie",
+ "col_from": "Preis ab",
+ "lg_yes": "Offiziell als unterstützt angegeben",
+ "lg_no": "Nicht unterstützt (offiziell nicht angegeben)",
+ "lg_note": "Die Fähigkeiten stammen aus den offiziellen Herstellerangaben und können sich mit Updates ändern. Welche Schnittstellen und Parameter AnyAIGC tatsächlich bereitstellt, steht auf den jeweiligen Modellseiten und in der Dokumentation.",
+ "role_latest": "Neueste",
+ "role_prev": "Vorgänger",
+ "caps": [
+  [
+   "t2v",
+   "Text-zu-Video",
+   "Text-zu-Video: Videos allein aus einer Textbeschreibung",
+   "Sie geben einen Prompt ein und erhalten direkt ein Video. Praktisch, solange noch kein Material vorliegt und Sie zuerst die Bildwirkung sehen wollen.",
+   "Konzepttests, Entwürfe für Werbeideen, Bildmaterial neben Sprecher-Kurzvideos, Previsualisierung von Einstellungen."
+  ],
+  [
+   "i2v",
+   "Bild-zu-Video",
+   "Bild-zu-Video: ein Bild in Bewegung bringen",
+   "Ein Bild dient als erster Frame, ein Text beschreibt die Bewegung. Motiv und Stil bestimmt das Bild, das lässt sich besser steuern als reiner Text.",
+   "Produktfotos als Präsentationsvideo, animierte Illustrationen und Poster, bewegte Porträts, Videos für Shop-Hauptbilder."
+  ],
+  [
+   "first_last_frame",
+   "Start- und Endbild",
+   "Start- und Endbild: Anfang und Ende festlegen",
+   "Sie geben den ersten und den letzten Frame vor, das Modell ergänzt die Bewegung dazwischen.",
+   "Übergänge, Vorher-nachher-Vergleiche, Produkte von Zustand A zu Zustand B, Loops mit festem Anfangs- und Endbild."
+  ],
+  [
+   "multi_reference",
+   "Mehrfachreferenz",
+   "Referenz-zu-Video: Motive mit mehreren Bildern oder Materialien festlegen",
+   "Sie liefern mehrere Referenzbilder (bei einigen Modellen auch Referenzvideos und Audio), damit Figuren, Objekte und Stil im Video konsistent bleiben.",
+   "Kurzfilmserien mit gleichbleibenden Figuren, Werbung mit einheitlichem Markenauftritt, Szenen mit mehreren Personen, Handlungsausschnitte mit bestimmten Requisiten."
+  ],
+  [
+   "video_edit",
+   "Videobearbeitung",
+   "Videobearbeitung: vorhandenes Video verändern",
+   "Sie laden ein Ausgangsvideo hoch und ändern per Textanweisung Stil oder Elemente oder passen Teile an, ohne von vorn zu generieren.",
+   "Stilübertragung auf vorhandenes Material, Hintergrund und Kleidung tauschen, mehrere Werbevarianten, Feinschliff in der Nachbearbeitung."
+  ],
+  [
+   "video_extend",
+   "Video verlängern",
+   "Video verlängern: einen Clip fortsetzen",
+   "Ein vorhandenes Video wird fortgeschrieben und dadurch länger.",
+   "Kurze Einstellungen zu langen ausbauen, die nächste Szene einer Handlung, Loop-Material verlängern."
+  ],
+  [
+   "native_audio",
+   "Video mit Ton",
+   "Video mit Ton: Bild und Ton in einem Durchgang",
+   "Ein Aufruf erzeugt Bild, Umgebungsgeräusche, Soundeffekte oder Dialog. Separate Vertonung und Lippensynchronisation entfallen.",
+   "Kurzdrama-Szenen mit Dialog, Szenen mit Umgebungston, direkt veröffentlichbare Kurzvideos."
+  ],
+  [
+   "lip_sync",
+   "Lippensynchronität",
+   "Lippensynchronität: Figuren sprechen lassen",
+   "Der Mund einer Figur wird an vorgegebenes Audio oder einen Text angepasst.",
+   "Digitale Sprecher, mehrsprachige Synchronisation, virtuelle Streamer, Produkterklärvideos."
+  ],
+  [
+   "motion_control",
+   "Bewegungssteuerung",
+   "Bewegungssteuerung: Figuren per Referenzbewegung führen",
+   "Die Bewegungen aus einem Referenzvideo steuern eine Zielperson oder Figur.",
+   "Tanz- und Bewegungsübertragung, Animation virtueller Figuren, Wiederverwendung von Figurenbewegungen."
+  ]
+ ],
+ "capsec_tag": "Auswahl nach Fähigkeit",
+ "capsec_h2": "Welche Modelle es für welche Fähigkeit gibt",
+ "capsec_sub": "Welche Modelle eine Fähigkeit beherrschen und wie weit die Unterstützung jeweils reicht, sehen Sie hier gebündelt. Offizielle Beispiele stehen direkt darunter.",
+ "scenes_lbl": "Geeignet für:",
+ "src_label": "Quelle",
+ "detail_none": "Offiziell als unterstützt angegeben",
+ "clip_prompt": "Prompt: ",
+ "clip_source": "Offizielle Quellseite ↗",
+ "ver_tag": "Letzte zwei Versionen",
+ "ver_h2": "Was unterscheidet die letzten zwei Versionen je Hersteller?",
+ "ver_sub": "Was die neue Version gegenüber der vorherigen bietet und wie weit die Spezifikationen auseinanderliegen: hier nachlesen, bevor Sie eine Version wählen. Für die kommerzielle Nutzung gelten die offiziellen Bedingungen der jeweiligen Hersteller.",
+ "diff_lbl": "Gegenüber der Vorversion:",
+ "strengths_lbl": "Vom Hersteller hervorgehoben",
+ "scen_lbl": "Vom Hersteller genannte Einsatzfälle",
+ "src_from": "Quelle: ",
+ "checked_lbl": "Angaben geprüft am: ",
+ "price_tag": "Preise",
+ "price_h2": "Niedrigster Preis je Modell",
+ "price_sub": "Unten stehen die <b>niedrigsten Preise</b> der einzelnen Modelle. Die Abrechnungseinheit richtet sich nach dem Modell (pro Sekunde, pro Aufruf, pro Clip oder pro Token), und Auflösung und Dauer beeinflussen den Preis. Die vollständige Preistabelle zeigt ein Klick auf den Modellnamen.",
+ "price_note": "Die Einheit hängt vom Modell ab, alle Preise sind in US-Dollar angegeben. Aktuelle Preise finden Sie im <a href=\"{pricing}\">Modellkatalog</a>.",
+ "price_btn2": "Im Modellkatalog ansehen",
+ "cta_h2": "Modell gewählt? Mit einem Key loslegen",
+ "cta_p": "Neue Konten erhalten <b>5 Mio. Gratis-Tokens</b> zum Testen: erst die Ergebnisse prüfen, dann Guthaben aufladen. Teams können sich an den Support wenden.",
+ "cta_hub": "Alle Modellguides",
+ "foot_brand": "AnyAIGC ist ein unabhängiger API-Anbieter: ein Key für über 300 Modelle, OpenAI-kompatible Schnittstelle, Rechnungen selbst in der Konsole ausstellen.",
+ "disclaimer": "© 2026 AnyAIGC. Die genannten Modellnamen und Marken gehören ihren jeweiligen Inhabern. Die Beispielvideos stammen von den Websites der Hersteller, sind mit Quelle gekennzeichnet und urheberrechtlich Eigentum der jeweiligen Hersteller. AnyAIGC ist ein unabhängiger API-Anbieter und steht in keiner Verbindung zu den genannten Herstellern.",
+ "foot_cols": [
+  [
+   "Produkt",
+   [
+    [
+     "Alle Modellguides",
+     "/{lang}/models/"
+    ],
+    [
+     "Modellkatalog",
+     "{pricing}"
+    ],
+    [
+     "API-Doku",
+     "{docs}"
+    ],
+    [
+     "Unternehmenszugang",
+     "/{lang}/enterprise"
+    ]
+   ]
+  ],
+  [
+   "Auf dieser Seite",
+   [
+    [
+     "Fähigkeitenvergleich",
+     "#matrix"
+    ],
+    [
+     "Letzte zwei Versionen",
+     "#versions"
+    ],
+    [
+     "Preise",
+     "#pricing"
+    ],
+    [
+     "FAQ",
+     "#faq"
+    ]
+   ]
+  ],
+  [
+   "Konto und Rechtliches",
+   [
+    [
+     "Registrieren",
+     "{reg}"
+    ],
+    [
+     "Konsole",
+     "{console}"
+    ],
+    [
+     "Datenschutzerklärung",
+     "{privacy}"
+    ],
+    [
+     "Nutzungsbedingungen",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "faq_tag": "FAQ",
+ "faq_h2": "Häufige Fragen zur Video-Generierungs-API",
+ "faq": [
+  [
+   "Was unterscheidet Text-zu-Video, Bild-zu-Video und Referenz-zu-Video?",
+   "Text-zu-Video arbeitet nur mit einer Textbeschreibung. Bild-zu-Video nutzt ein Bild als ersten Frame, sodass Motiv und Stil besser steuerbar sind. Referenz-zu-Video nutzt mehrere Referenzbilder (bei einigen Modellen auch Referenzvideos und Audio), damit Figuren und Stil konsistent bleiben. Welche Modelle welche Varianten unterstützen, zeigt die <a href=\"#matrix\">Fähigkeitenvergleich</a> oben."
+  ],
+  [
+   "Was bedeutet „—“ in der Fähigkeitentabelle?",
+   "„—“ steht für „nicht unterstützt“: Steht eine Fähigkeit nicht in der offiziellen Dokumentation des Herstellers, behandeln wir sie als nicht unterstützt. „✓“ bedeutet, dass die offiziellen Angaben die Fähigkeit ausdrücklich nennen. Fähigkeiten ändern sich mit Updates der Hersteller, maßgeblich ist die offizielle Dokumentation."
+  ],
+  [
+   "Ist die Video-Schnittstelle synchron oder asynchron? Wie erhalte ich das Ergebnis?",
+   "Videogenerierung dauert länger, die meisten Modelle arbeiten deshalb mit asynchronen Aufgaben: Sie senden die Anfrage, erhalten eine Task-ID und fragen mit dieser ID Status und Ergebnis ab. Anfragefelder und Abfrage unterscheiden sich je Modell, maßgeblich sind die jeweilige Modellseite und die <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API-Doku</a>."
+  ],
+  [
+   "Wie wird Video abgerechnet?",
+   "Die Abrechnungseinheit unterscheidet sich je Modell: Manche rechnen nach Sekunden des erzeugten Videos ab, manche pro Aufruf, Seedance nach Tokens. Innerhalb eines Modells staffelt sich der Preis zusätzlich nach Auflösung, Dauer und der Verwendung von Referenzvideos. Alle Preise sind in US-Dollar angegeben. Die Tabelle nennt nur den niedrigsten Preis. Vollständige und aktuelle Preise stehen im <a href=\"{pricing}\">Modellkatalog</a>."
+  ],
+  [
+   "Wurden die Beispielvideos auf dieser Seite mit AnyAIGC erzeugt?",
+   "Nein. Die Beispielvideos stammen von den offiziellen Websites der Hersteller. Unter jedem Video stehen das Modell, mit dem es erzeugt wurde, und die Quellseite. Das Urheberrecht liegt beim jeweiligen Hersteller. Die HappyHorse-Beispiele sind Vorlagenvideos von happyhorse.com, die von Kreativen dieser Website erstellt wurden. Eine genaue Version ist dort nicht angegeben, es gelten die Hinweise der Website."
+  ],
+  [
+   "Warum werden pro Hersteller nur zwei Versionen verglichen?",
+   "Von den bei AnyAIGC verfügbaren Modellen vergleichen wir je Hersteller die neueste und die vorherige Version. Hersteller mit nur einer Version (etwa Hailuo und Muse) werden einzeln aufgeführt. Unterschiede zwischen Versionen nennen wir nur, wenn sie in den offiziellen Angaben ausdrücklich stehen."
+  ]
+ ],
+ "wall_lbl": "Beispielvideos",
+ "wall_note": "Beispiele der Hersteller, Urheberrecht beim jeweiligen Hersteller.",
+ "strip_lbl": "Verfügbar",
+ "pick_tag": "Auswahl nach Bedarf",
+ "pick_h2": "Welches Video möchten Sie erstellen?",
+ "pick_sub": "Wählen Sie die Art von Video, die Sie brauchen, und klicken Sie neben dem Modell auf „Jetzt nutzen“. Im Modellkatalog sehen Sie den Preis und starten den Aufruf.",
+ "pick_more": "Zum Vergleich →",
+ "picks": [
+  [
+   "t2v",
+   "Nur Text, direkt zum Video",
+   "Ein Prompt genügt für ein Video. Gut, um Idee und Bildrichtung zuerst zu prüfen."
+  ],
+  [
+   "i2v",
+   "Ein Bild soll sich bewegen",
+   "Produktfoto, Poster oder Porträt als erster Frame, das Bild bestimmt das Motiv."
+  ],
+  [
+   "multi_reference",
+   "Figuren und Stil sollen gleich bleiben",
+   "Mehrere Referenzbilder (bei einigen Modellen auch Video und Audio) legen Figuren, Objekte und Szenen fest."
+  ],
+  [
+   "video_edit",
+   "Vorhandenes Material, Stil oder Elemente ändern",
+   "Ausgangsvideo hochladen und per Textanweisung Motive tauschen, den Stil ändern oder Objekte entfernen."
+  ],
+  [
+   "native_audio",
+   "Dialog und Umgebungston, direkt fertig",
+   "Bild und Ton entstehen in einem Durchgang, separate Vertonung und Lippensynchronisation entfallen."
+  ],
+  [
+   "first_last_frame",
+   "Anfang und Ende festlegen",
+   "Mit Start- und Endbild ergänzt das Modell die Bewegung dazwischen, für Übergänge und Vorher-nachher-Vergleiche."
+  ]
+ ],
+ "gal_tag": "Beispiele",
+ "gal_h2": "Erst ansehen: Beispielvideos der Hersteller",
+ "gal_sub": "Demovideos von den Websites der Hersteller, jeweils mit Angabe des Modells, mit dem sie erzeugt wurden. Bei HappyHorse sind es Vorlagenvideos der Website. Zum Abspielen auf das Vorschaubild klicken, bei Gefallen auf „Jetzt nutzen“.",
+ "gal_all": "Alle",
+ "use_label": "Jetzt nutzen",
+ "col_use": "Nutzung",
+ "clip_cr": "Offizielles Beispiel · © Hersteller",
+ "models": {
+  "doubao-seedance-2-5": {
+   "diff": "Bis zu 30 Sekunden pro Aufruf (2.0: 15 Sekunden). Das Referenzmaterial wächst von 9 Bildern, 3 Videos und 3 Audiodateien auf 30 Bilder, 10 Videos und 10 Audiodateien. Audio kann allein als Referenz dienen (2.0 braucht dazu Bilder oder Video). Neu ist die mov-Ausgabe, außerdem werden 11 Sprachen nativ unterstützt.",
+   "str": [
+    "Bis zu 30 Sekunden pro Clip, zusätzlich verlängerbar",
+    "Steuerung per White Model, Greenscreen-Bearbeitung und zeitstempelbasierte, präzise Bearbeitung",
+    "Bis zu 50 Referenzmaterialien (30 Bilder, 10 Videos, 10 Audiodateien)"
+   ],
+   "scn": [
+    "Lange Erzählungen in einer 30-Sekunden-Einstellung",
+    "Werbefilme aus mehreren Referenzvideos",
+    "Mehrsprachige Videos mit Ton, Rap-Musikvideos",
+    "Lokale Bearbeitung, Objekte entfernen"
+   ]
+  },
+  "doubao-seedance-2-0": {
+   "str": [
+    "Einheitliche multimodale Audio-Video-Generierung, Eingabe von Text, Bild, Audio und Video",
+    "Stabile Bewegung, gute Wiedergabe physikalischer Gesetze, nativ synchroner Ton und Bild",
+    "Das Hauptmodell 2.0 liefert bis zu 4K, Fast und mini bis 720p bei niedrigeren Kosten"
+   ],
+   "scn": [
+    "Werbung, Film und Social-Media-Marketing",
+    "Werbespot für Fruchttee aus der Ich-Perspektive, Produkte im Video austauschen",
+    "Mehrere Videos zu einer zusammenhängenden Einstellung verbinden"
+   ]
+  },
+  "kling-video-v4": {
+   "rel": "19.11.2026: neue Auflösung 4K sowie HDR-Ausgabe in 1080p und 4K, neue Seitenverhältnisse 4:3 und 3:4.",
+   "diff": "Bis zu 30 Sekunden pro Aufruf (Omni Video: 3–10 Sekunden), bis 4K (Omni: bis 1080p). Unterstützt flexible Keyframes (bis zu 10 Bilder), 21:9 und adaptives Seitenverhältnis. Bis zu 5 Referenzvideos (Omni: 1), Stimmen lassen sich direkt referenzieren.",
+   "str": [
+    "Bis zu 30 Sekunden pro Aufruf, geeignet für lange Einstellungen und fortlaufende Erzählungen",
+    "Omni-Referenz: Bilder, Videos, Motive und Stimmen zusammen bis zu 15 Elemente",
+    "Videobearbeitung und „Virale Videos nachbauen“: Rhythmus und Komposition eines Referenzvideos übernehmen, Figur oder Produkt austauschen",
+    "4K, 10-Bit-HDR, Ultrabreitbild 21:9"
+   ],
+   "scn": [
+    "Film, Kurzdramen, Animation",
+    "Werbung, Sprecher-Videos und mehrsprachige Inhalte",
+    "Virale Social-Media-Videos nachbauen",
+    "Spiele"
+   ]
+  },
+  "kling-omni-video": {
+   "str": [
+    "Ein Modell für Referenz-zu-Video, Text-zu-Video, Start- und Endbild, Inhalte hinzufügen oder entfernen, Stil neu zeichnen und Einstellungen verlängern",
+    "Im Prompt lässt sich per @ ein bestimmtes Bild, Motiv oder Video ansprechen",
+    "Freies Erzählen in 3–10 Sekunden"
+   ],
+   "scn": [
+    "Filmproduktion",
+    "Kreative Werbung",
+    "Mode und Outfits",
+    "Videonachbearbeitung"
+   ]
+  },
+  "viduq4-preview": {
+   "rel": "07.10.2026: Vorschauversion per offizieller Ankündigung veröffentlicht.",
+   "diff": "Unterstützt Stimmreferenz (einheitlichere Stimme), bis zu 15 Referenzbilder sowie 2K- und 4K-Ausgabe. Dynamische Szenen und Effekte wie Explosionen oder Feuerwerk wirken natürlicher, die Generierung ist schneller und günstiger. Die offizielle Ankündigung nennt keine konkreten Vergleichswerte zu Q3.",
+   "str": [
+    "Bild-zu-Video: dynamische Szenen wie Kampfszenen oder Rennen fließender, weniger Verformungen",
+    "Referenz-zu-Video: bis zu 15 Referenzbilder plus 3 Stimmreferenzen, Ton und Bild synchron",
+    "Bis zu 16 Sekunden pro Aufruf, mehrere Einstellungen in einer Erzählung, bis zu 4K"
+   ],
+   "scn": [
+    "KI-Kurzdramen",
+    "Werbung und Marketing",
+    "Soziale Interaktion",
+    "Filmproduktion"
+   ]
+  },
+  "viduq3-pro": {
+   "rel": "27.01.2026: Q3 Pro per offizieller Ankündigung hinzugefügt.",
+   "str": [
+    "Vier Tonspuren synchron erzeugt (Dialog, Erzähler, Soundeffekte, Musik), bis zu 16 Sekunden pro Aufruf",
+    "Dialoge mit mehreren Personen, Ausgabesprachen: Englisch, Japanisch, Chinesisch"
+   ],
+   "scn": [
+    "Animierte Kurzdramen und Serien",
+    "Filmische Einstellungen",
+    "Erzählende Werbung"
+   ]
+  },
+  "wan3.0-video": {
+   "rel": "Offiziell als Neuerscheinung gekennzeichnet, die API ist vollständig freigegeben, ein Antrag ist nicht nötig.",
+   "diff": "Bis zu 30 Sekunden pro Aufruf (Wan 2.6: 15 Sekunden), unterstützt 480P / 720P / 1080P. Ein Modellname deckt Text-zu-Video, erster Frame, Start- und Endbild, multimodale Referenz, Bearbeitung und Verlängerung ab (2.6 I2V kann nur Bild-zu-Video).",
+   "str": [
+    "Native 30 Sekunden, Raum für vollständige Erzählungen und fortlaufende Kamerafahrten",
+    "Omni-Referenz: Bilder, Videos, Audio, Dokumente und Webseiten als Eingabe",
+    "Bild und Ton nativ gemeinsam erzeugt: Dialog, Hintergrundmusik und Soundeffekte in einem Durchgang",
+    "Figuren, Requisiten, Stimmen, Raum und Stil bleiben konsistent"
+   ],
+   "scn": [
+    "Filmtrailer",
+    "IP-Comedy und Social-Kurzvideos",
+    "Markenkreation und Figurenspiel",
+    "Produktpräsentation",
+    "Mehrsprachige Gesangsauftritte"
+   ]
+  },
+  "wan2.6-i2v": {
+   "str": [
+    "Erzählung in mehreren Einstellungen: Das Motiv bleibt über die Einstellungen hinweg gleich (nur in der Serie 2.6)",
+    "Ton und Bild synchron, automatische Vertonung oder eigenes Audio",
+    "Bis zu 15 Sekunden pro Clip, 720P und 1080P"
+   ],
+   "scn": [
+    "Personen auf Fotos sprechen oder singen lassen",
+    "Kurzfilme mit mehreren Einstellungen",
+    "Bild-zu-Video mit eigenem Audio"
+   ]
+  },
+  "happyhorse-1.1-t2v": {
+   "diff": "Zusätzliche Ausgabestufe 480P. Dauer (3–15 Sekunden), Bildrate (24 fps) und Format (MP4) bleiben gleich. Die offizielle Modellseite nennt bei Text-zu-Video bessere Semantik, Kameraführung und Dynamik, bei Bild-zu-Video bessere Figurenkonsistenz, flüssigere Bewegung und synchronen Ton.",
+   "str": [
+    "Text-zu-Video: besseres Sprachverständnis, bessere Kameraführung und Dynamik",
+    "Bild-zu-Video: stabilere Hautstruktur, Figurenkonsistenz, Bewegungsfluss und Textdarstellung",
+    "Referenz-zu-Video: Motive und Szenenstil einheitlicher",
+    "Unterstützt Audio, 1080P und 3 bis 15 Sekunden"
+   ],
+   "scn": [
+    "Videos mit Ton aus Text erzeugen",
+    "Standbilder in bewegte Videos verwandeln",
+    "Figurenkonsistenz mit Referenzbildern",
+    "Motive aus mehreren Bildern in einer Szene verschmelzen"
+   ]
+  },
+  "happyhorse-1.0-t2v": {
+   "str": [
+    "Text-zu-Video mit realistischer Dynamik",
+    "Bild-zu-Video ausgehend vom ersten Frame, flüssige Bewegung",
+    "Referenz-zu-Video: Motive mehrerer Referenzbilder in einem Video vereint",
+    "Videobearbeitung: Stilwechsel, lokaler Elementaustausch"
+   ],
+   "scn": [
+    "Videos aus Text erzeugen",
+    "Standbilder in bewegte Videos verwandeln",
+    "Motive aus mehreren Bildern verschmelzen",
+    "Stilwechsel, lokaler Austausch"
+   ]
+  },
+  "hailuo-h3": {
+   "rel": "31.07.2026: offiziell von MiniMax veröffentlicht.",
+   "diff_lbl": "Laut Hersteller:",
+   "diff": "Aufgaben wie Text-zu-Video, Bild-zu-Video, Start- und Endbild, Motivreferenz, Bewegungsreferenz, Stimmreferenz und Videobearbeitung laufen in einem Modell zusammen, statt in getrennten Workflows.",
+   "str": [
+    "Verstehen, Generieren, Referenzieren und Bearbeiten in einem Modell",
+    "Figur, Bewegung, Kamera und Stimme lassen sich gleichzeitig als Referenz nutzen und auf neue Szenen übertragen",
+    "Eingebauter Stereoton, Stimmen, Soundeffekte und Musik werden gemeinsam erzeugt",
+    "2K-Ausgabe direkt vom Modell, kein separates Hochskalieren"
+   ],
+   "scn": [
+    "Werbefilme und TVC",
+    "Markenfilme",
+    "Produktpräsentationen im E-Commerce",
+    "Visuals für Spiele",
+    "UI/UX-Animationsdemos"
+   ]
+  },
+  "muse-video": {
+   "rel": "07.07.2026: Vorschauversion im offiziellen Meta-Blog veröffentlicht.",
+   "str": [
+    "Prompt-Treue, Bildqualität, zeitliche Konsistenz (laut Hersteller konkurrenzfähig)",
+    "Nativer Ton: Umgebungsgeräusche, Foley, Erzählstimme und Dialog gemeinsam erzeugt"
+   ],
+   "scn": [
+    "Empfehlungswerbung im UGC-Stil",
+    "Markenwerbung fürs Fernsehen",
+    "Natur- und Tierkurzfilme",
+    "Atmosphärische Einstellungen aus der Ich-Perspektive"
+   ]
+  },
+  "grok-imagine-video-1.5-preview": {
+   "diff": "Text-zu-Video und Bild-zu-Video erreichen natives 1080p (Vorgänger: bis 720p). Bis zu 14 Referenzbilder und bis zu 15 Sekunden (Vorgänger: 7 Bilder, 10 Sekunden). Neu sind voreingestellte Stimmen, Start- und Endbild sowie bis zu 4 Keyframes. Videobearbeitung und Verlängerung bietet weiterhin das Vorgängermodell.",
+   "str": [
+    "Natives 1080p bei Text-zu-Video und Bild-zu-Video",
+    "Lippensynchrone Sprache, Sprecher per voreingestellter Stimme festlegbar",
+    "Bis zu 14 Referenzbilder, um Figuren, Produkte und Szenen festzulegen",
+    "Erster Frame, letzter Frame und bis zu 4 Keyframes dazwischen vorgebbar",
+    "Bis zu 15 Sekunden pro Aufruf"
+   ],
+   "scn": [
+    "Dialog und Erzählung",
+    "Produktpräsentation im E-Commerce",
+    "Produktfotos zu Video, Porträtanimation",
+    "Zeitraffer von Autos und Landschaften",
+    "Werbefilme"
+   ]
+  },
+  "grok-imagine-video": {
+   "str": [
+    "Videobearbeitung: eine Stelle ändern, der Rest bleibt möglichst wie im Original",
+    "Videoverlängerung: ab dem letzten Frame des Eingabevideos fortsetzen",
+    "Bis zu 7 Referenzbilder"
+   ],
+   "scn": [
+    "Videobearbeitung: Kleidungsfarbe ändern, einen Hut hinzufügen",
+    "Videoverlängerung: einen vorhandenen Clip weiterschreiben",
+    "Mehrere Bearbeitungen desselben Ausgangsvideos parallel einreichen"
+   ]
+  }
+ },
+ "cap_h2_suffix": ": API-Modelle im Vergleich",
+ "clip_source_hh": "happyhorse.com-Beitrag ↗",
+ "details": {
+  "doubao-seedance-2-5|i2v": "Erster Frame zu Video, das Seitenverhältnis der Ausgabe folgt dem Bild",
+  "doubao-seedance-2-5|multi_reference": "Bis zu 50 Materialien: 30 Bilder + 10 Videos + 10 Audiodateien",
+  "doubao-seedance-2-5|video_edit": "Motive ersetzen, Objekte hinzufügen oder entfernen, lokal neu zeichnen, zeitstempelbasierte präzise Bearbeitung",
+  "doubao-seedance-2-5|video_extend": "Mehrfache Verlängerung möglich, zweimal hintereinander",
+  "doubao-seedance-2-5|native_audio": "Deckt 11 Sprachen ab, darunter Chinesisch, Englisch, Japanisch und Koreanisch",
+  "doubao-seedance-2-5|motion_control": "Bewegung und Kamerasprache über ein Referenzvideo übertragen",
+  "doubao-seedance-2-0|first_last_frame": "Laut Hersteller die bevorzugte Betriebsart, wenn Start- und Endbild exakt eingehalten werden müssen",
+  "doubao-seedance-2-0|multi_reference": "0–9 Bilder, 0–3 Videos, 0–3 Audiodateien",
+  "doubao-seedance-2-0|motion_control": "Kamerabewegung und Aktion über ein Referenzvideo übertragen",
+  "doubao-seedance-2-5-flash|multi_reference": "Bis zu 20 Materialien: 10 Bilder + 5 Videos + 5 Audiodateien",
+  "doubao-seedance-2-0-fast|multi_reference": "9 Bilder + 3 Videos + 3 Audiodateien, Audio nur zusammen mit Bildern oder Video",
+  "doubao-seedance-2-0-mini|multi_reference": "9 Bilder + 3 Videos + 3 Audiodateien, Audio nur zusammen mit Bildern oder Video",
+  "kling-video-v4|first_last_frame": "Unterstützt ersten Frame, letzten Frame, beide zusammen und Zwischenframes, bis zu 10 Keyframes",
+  "kling-video-v4|multi_reference": "Bis zu 10 Bilder, bis zu 5 Videos (Gesamtdauer höchstens 30 Sekunden), bis zu 7 Motive",
+  "kling-video-v4|video_edit": "Elemente hinzufügen, ersetzen, entfernen oder den Stil ändern",
+  "kling-video-v4|native_audio": "Hintergrundmusik und Soundeffekte erzeugt das Modell passend zum Bild",
+  "kling-video-v4|motion_control": "Bewegungsreferenz innerhalb der Omni-Referenz",
+  "kling-omni-video|i2v": "Der erste Frame kann allein verwendet werden",
+  "kling-omni-video|first_last_frame": "Bei Start- und Endbild lassen sich keine Referenzbilder und Motive mehr hinzufügen",
+  "kling-omni-video|multi_reference": "Mit Referenzvideo darf die Summe aus Referenzbildern und Motiven 4 nicht überschreiten",
+  "kling-omni-video|motion_control": "Bewegung und Kamerafahrt eines Videos als Referenz",
+  "kling-video-v4-flash|multi_reference": "Bis zu 10 Bilder, bis zu 5 Referenzvideos, Bilder, Videos und Motive zusammen höchstens 15 Elemente",
+  "kling-video-v4-flash|video_edit": "Pro Anfrage höchstens 1 zu bearbeitendes Video",
+  "kling-video-v4-flash|motion_control": "Bewegungsreferenz innerhalb der Omni-Referenz",
+  "kling-3.0-turbo|t2v": "Mehrere Einstellungen im festen Format beschreibbar, bis zu 6",
+  "kling-motion-control|i2v": "Die Person im Figurenbild ist das Motiv, ein Referenzvideo steuert die Bewegung",
+  "kling-motion-control|motion_control": "3 Sekunden zusammenhängende Bewegung im Referenzvideo reichen",
+  "kling-advanced-lip-sync|lip_sync": "Zuerst Gesichtserkennung, danach die Lippensynchronisation einreichen",
+  "viduq4-preview|multi_reference": "Bis zu 15 Referenzbilder",
+  "viduq4-preview|native_audio": "Standardmäßig Bild und Ton gemeinsam, wahlweise auch stumme Videos",
+  "viduq4-preview|lip_sync": "Referenz-zu-Video: 0–3 Stimmreferenzen bilden die Stimme der Figur nach, Lippen synchron",
+  "viduq3-pro|t2v": "Unterstützt synchronen Ton und Bild sowie automatische Einstellungsaufteilung",
+  "viduq3-turbo|i2v": "Schneller als Q3 Pro",
+  "viduq3-turbo|first_last_frame": "Zwei Bilder nötig: das erste ist der erste Frame, das zweite der letzte",
+  "wan3.0-video|t2v": "Nur Prompt, kein Material: Text-zu-Video",
+  "wan3.0-video|multi_reference": "Bis zu 10 Bilder, 5 Videos, 5 Audiodateien, zusätzlich 1 Dokument oder Weblink",
+  "wan3.0-video|video_edit": "Elemente per Anweisung in natürlicher Sprache hinzufügen, entfernen, ändern, Stil wechseln, Dialoge ändern, mit Referenzbild auch Kleidung tauschen",
+  "wan3.0-video|video_extend": "Eingabe plus Ausgabe zusammen höchstens 30 Sekunden",
+  "wan3.0-video|native_audio": "Standardmäßig Video mit Ton: Dialog, Hintergrundmusik und Soundeffekte entstehen gemeinsam",
+  "wan2.6-i2v|native_audio": "Personen auf Fotos können sprechen oder singen, auch eigenes Audio ist möglich",
+  "wan2.6-i2v|lip_sync": "Wenn Personen auf dem Foto sprechen oder singen, passen die Lippen zum Audio",
+  "wan2.5-i2v-preview|native_audio": "Audio als wav oder mp3 mit 3–30 Sekunden möglich",
+  "wan2.5-i2v-preview|lip_sync": "Wenn Personen auf dem Foto sprechen oder singen, passen die Lippen zum Audio",
+  "happyhorse-1.1-t2v|t2v": "Nur ein Text-Prompt nötig",
+  "happyhorse-1.0-t2v|t2v": "Nur ein Text-Prompt nötig",
+  "happyhorse-1.1-i2v|i2v": "Video aus einem einzelnen ersten Bild und optionalem Text-Prompt",
+  "happyhorse-1.0-i2v|i2v": "Video aus einem einzelnen ersten Bild und optionalem Text-Prompt",
+  "happyhorse-1.1-r2v|multi_reference": "Bis zu 9 Referenzbilder",
+  "happyhorse-1.0-r2v|multi_reference": "Bis zu 9 Referenzbilder, im Prompt mit [Image 1], [Image 2] angesprochen",
+  "happyhorse-1.0-video-edit|multi_reference": "Neben dem einen Ausgangsvideo optional 0 bis 5 Referenzbilder",
+  "happyhorse-1.0-video-edit|video_edit": "Textanweisung plus Referenzbild für Stilwechsel und lokalen Austausch",
+  "hailuo-h3|t2v": "Text-zu-Video erfordert ein festes Seitenverhältnis",
+  "hailuo-h3|i2v": "Erster Frame, letzter Frame oder beide zusammen",
+  "hailuo-h3|multi_reference": "Bis zu 9 Bilder, 3 Videos, 3 Audiodateien, zusammen höchstens 12 Dateien",
+  "hailuo-h3|video_edit": "Personen und Objekte ersetzen, hinzufügen, entfernen, Hintergrund, Licht und Effekte ändern",
+  "hailuo-h3|native_audio": "Jede Ausgabe enthält Stereoton",
+  "muse-video|t2v": "Alle offiziellen Beispiele wurden aus Text-Prompts erzeugt",
+  "muse-video|native_audio": "Umgebungsgeräusche, Foley, Erzählstimme und Dialog gemeinsam erzeugt, laut Hersteller wird die Synchronität von Ton und Bild noch verbessert",
+  "grok-imagine-video-1.5-preview|t2v": "Natives 1080p als Maximum",
+  "grok-imagine-video-1.5-preview|i2v": "Standbild als erster Frame, Seitenverhältnis der Ausgabe wie das Eingabebild, natives 1080p als Maximum",
+  "grok-imagine-video-1.5-preview|first_last_frame": "Erster Frame, letzter Frame und Zwischen-Keyframes vorgebbar, dasselbe Bild als Start und Ende ergibt einen Loop",
+  "grok-imagine-video-1.5-preview|multi_reference": "Bis zu 14 Referenzbilder, höchstens 15 Sekunden",
+  "grok-imagine-video-1.5-preview|native_audio": "Nativer Ton, einschließlich lippensynchroner Sprache",
+  "grok-imagine-video-1.5-preview|lip_sync": "Kann lippensynchrone Sprache erzeugen",
+  "grok-imagine-video|t2v": "Bis zu 720p",
+  "grok-imagine-video|i2v": "Seitenverhältnis der Ausgabe wie das Eingabebild, bis zu 720p",
+  "grok-imagine-video|multi_reference": "Bis zu 7 Referenzbilder, höchstens 10 Sekunden",
+  "grok-imagine-video|video_edit": "Ausgangsvideo hochladen und eine Anweisung geben, der Rest bleibt möglichst unverändert",
+  "grok-imagine-video|video_extend": "Ausgangsclip 2–15 Sekunden, pro Durchgang 2–10 Sekunden anfügen",
+  "grok-imagine-video|native_audio": "Kann Audio erzeugen",
+  "grok-imagine-video-1.5-lite|t2v": "Bis zu 1080p (von 720p hochskaliert)",
+  "grok-imagine-video-1.5-lite|i2v": "Bis zu 1080p (von 720p hochskaliert)",
+  "grok-imagine-video-1.5-lite|native_audio": "Nativer Ton, einschließlich lippensynchroner Sprache",
+  "grok-imagine-video-1.5-lite|lip_sync": "Text-zu-Video und Bild-zu-Video mit lippensynchroner Sprache"
+ },
+ "specs": {
+  "doubao-seedance-2-5": {
+   "dur": "4–30 Sekunden (alternativ automatische Wahl durch das Modell)",
+   "res": "Bis 4K (480p / 720p / 1080p / 4K)",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16, adaptiv"
+  },
+  "doubao-seedance-2-0": {
+   "dur": "4–15 Sekunden (alternativ automatische Wahl durch das Modell)",
+   "res": "Hauptmodell 2.0 bis 4K, Fast und mini bis 720p",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16"
+  },
+  "kling-video-v4": {
+   "dur": "3–30 Sekunden",
+   "res": "Bis 4K (außerdem 720p, 1080p)",
+   "ratio": "21:9, 16:9, 1:1, 9:16, 4:3, 3:4, adaptiv"
+  },
+  "kling-omni-video": {
+   "dur": "3–10 Sekunden",
+   "res": "Bis 1080p (außerdem 720p)",
+   "ratio": "16:9, 1:1, 9:16"
+  },
+  "viduq4-preview": {
+   "dur": "3–16 Sekunden",
+   "res": "Bis 4K (540p / 720p / 1080p / 2K / 4K)",
+   "ratio": "Text-zu-Video: 16:9, 9:16, 1:1, 3:4, 4:3; Bild-zu-Video folgt dem Eingabebild"
+  },
+  "viduq3-pro": {
+   "dur": "1–16 Sekunden (Standard 5 Sekunden)",
+   "res": "Bis 1080p (540p / 720p / 1080p)",
+   "ratio": "16:9, 9:16, 3:4, 4:3, 1:1"
+  },
+  "wan3.0-video": {
+   "dur": "2–30 Sekunden",
+   "res": "Bis 1080P (480P / 720P / 1080P)",
+   "ratio": "Adaptiv, 16:9, 4:3, 1:1, 3:4, 9:16"
+  },
+  "wan2.6-i2v": {
+   "dur": "2–15 Sekunden (Standard 5 Sekunden)",
+   "res": "Bis 1080P (720P / 1080P)",
+   "ratio": "Kein Seitenverhältnis-Parameter, die Ausgabe orientiert sich möglichst am ersten Frame"
+  },
+  "happyhorse-1.1-t2v": {
+   "dur": "3–15 Sekunden (Standard 5 Sekunden)",
+   "res": "Bis 1080P (480P / 720P / 1080P)",
+   "ratio": "Text-zu-Video, Referenz-zu-Video: 16:9, 9:16, 1:1, 4:3, 3:4, 4:5, 5:4, 9:21, 21:9; Bild-zu-Video folgt dem ersten Frame"
+  },
+  "happyhorse-1.0-t2v": {
+   "dur": "3–15 Sekunden",
+   "res": "Bis 1080P (720P / 1080P)",
+   "ratio": "Text-zu-Video, Referenz-zu-Video: 16:9, 9:16, 1:1, 4:3, 3:4, 4:5, 5:4, 9:21, 21:9; Bild-zu-Video folgt dem ersten Frame"
+  },
+  "hailuo-h3": {
+   "dur": "4–15 Sekunden",
+   "res": "Bis 2K (768P / 2K)",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16 (bei Text-zu-Video ist ein festes Verhältnis anzugeben)"
+  },
+  "muse-video": {
+   "dur": "Vom Hersteller nicht angegeben",
+   "res": "Vom Hersteller nicht angegeben",
+   "ratio": "Vom Hersteller nicht angegeben"
+  },
+  "grok-imagine-video-1.5-preview": {
+   "dur": "1–15 Sekunden",
+   "res": "Bis 1080p (Text-zu-Video, Bild-zu-Video; Referenz-zu-Video bis 720p)",
+   "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2; Bild-zu-Video folgt dem Eingabebild"
+  },
+  "grok-imagine-video": {
+   "dur": "1–15 Sekunden (Ausgangsclip bei der Videobearbeitung höchstens 8.7 Sekunden)",
+   "res": "Bis 720p",
+   "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2; bei der Bearbeitung wie der Ausgangsclip"
+  }
+ },
+ "clips": {
+  "zh-v-001.6de5a1824460045b": {
+   "cap": "Offizielles Beispiel: Text-zu-Video aus einer einzigen kurzen englischen Anweisung (Original 15 Sekunden, mit Ton)",
+   "prompt": "An old man ranting about AI."
+  },
+  "zh-v-002.37e480c081dbbd9e": {
+   "cap": "Offizielles Beispiel: zwei Kompositionsskizzen als Referenzbilder, daraus eine Lotusszene bei Mondschein in zwei Einstellungen",
+   "prompt": "Einstellung 1, 5 s. Nach der Komposition in @image_1: eine Nacht mit hellem Mond und wenigen Sternen, darin eine riesige weiße Lotusblume, die im Mondlicht leuchtet … (Auszug)"
+  },
+  "zh-v-003.cb00c3c4742ff6b7": {
+   "cap": "Offizielles Beispiel: Der Corgi, der im Schnee herumspringt, wird in einen 3D-Blockpixel-Stil verwandelt, der Rest des Bildes bleibt unverändert",
+   "prompt": "Bearbeite den dreifarbigen Corgi-Welpen, der in @video_1 im Schnee herumspringt, und ersetze ihn durch einen Corgi im 3D-Blockpixel-Stil … (Auszug)"
+  },
+  "2-74ad9b79": {
+   "cap": "Demoausschnitt aus dem Bereich „Referenz-zu-Video“ auf der Vidu-Q4-Website"
+  },
+  "3-3ad837f2": {
+   "cap": "Demoausschnitt aus dem Bereich „Bild-zu-Video“ auf der Vidu-Q4-Website"
+  },
+  "vTwWy1i6wv6qBNxYUC3Pd6hKj2bfRm2tWjgOB4t33OY": {
+   "cap": "Text-zu-Video: Festmahl in den Wolken (offiziell gekennzeichnet als T2V · 720P · 30 Sekunden Ausgabe)"
+  },
+  "gnCbnQ1cUxZOY5UJEIMkxxUtnFYcKg-ZhgxFJwbROTo": {
+   "cap": "Mehrfachreferenz: 3 Referenzbilder (männliche Figur, weibliche Figur, Dojo) legen Personen und Raum fest, Bild, Dialog und synchroner Ton entstehen in einem Durchgang"
+  },
+  "TUx73p1QNPgWMkr6xRjz4wifuu_1UFujmA-k_NSNMHE": {
+   "cap": "Mehrsprachige Lippensynchronisation: Ein Sänger wechselt zwischen acht Sprachen, Lippen, Stimme und Takt bleiben stabil"
+  },
+  "wan2.6": {
+   "cap": "Bild-zu-Video mit erstem Frame: mehrere Einstellungen mit synchroner Stimme (offizielles Beispiel: Ein Graffiti-Junge springt von der Wand und rappt)",
+   "prompt": "An urban fantasy art scene. A dynamic graffiti art character. A youth painted with spray paint is coming to life from a concrete wall. He performs an English rap at a breakneck pace … (Auszug)"
+  },
+  "50e0b63b-507c-4c6a-8025-d27554cf7f7d": {
+   "cap": "Beispiel der Website: Eine 3D-Figur zeigt einen Roboterarm und bedient eine Ausrüstungsoberfläche"
+  },
+  "8d5abf64-544f-426b-a1a8-12f4fd5025b2": {
+   "cap": "Beispiel der Website: Eine Papierrolle entfaltet sich zu einem Poster, eine Comicfigur lugt aus dem Poster"
+  },
+  "9442aa33-d9dc-4a4d-9636-70777161d8c8": {
+   "cap": "Beispiel der Website: Sportwagen und Markenwebseite vor dunklem Hintergrund"
+  },
+  "t2v-scramble-crossing-c587d817": {
+   "cap": "Text-zu-Video: Panoramaeinstellung einer Stadtkreuzung, Menschenmenge und Schilder gut lesbar (Titel des offiziellen Beispiels: Establishing shot / Crowds and legible signage)"
+  },
+  "i2v-portrait-wave-1-5-bcc50a59": {
+   "cap": "Bild-zu-Video: Ein statisches Porträt dient als erster Frame und wird animiert (Titel des offiziellen Beispiels: Portrait animation)"
+  },
+  "oak-seasons-loop-spring-f3694aea": {
+   "cap": "Erster Frame und Keyframes: Die vier Jahreszeiten derselben Eiche als Loop (offizielles Beispiel)"
+  },
+  "edit-red-dress-b9e709f7": {
+   "cap": "Videobearbeitung: Das Kleid der Frau wird rot, Gesicht, Hände, Pose und Hintergrund bleiben unverändert (bearbeitetes Ergebnis)",
+   "prompt": "Change the color of the woman's dress to red. Keep everything else exactly as in the original, including her face, hands, pose, and the background."
+  },
+  "i2v-portrait-wave-lite-96ff438e": {
+   "cap": "Bild-zu-Video (Lite): Ein statisches Porträt dient als erster Frame und wird animiert (Titel des offiziellen Beispiels: Portrait animation)"
+  },
+  "i2v-lunaria-reveal-lite-26c899b2": {
+   "cap": "Bild-zu-Video (Lite): Ein Produktfoto dient als erster Frame und wird zum Produktvideo (Titel des offiziellen Beispiels: Product photo to video)"
+  },
+  "seedance-2-5-official": {
+   "cap": "Tänzerin in Rot mit Flammen: mehrere Einstellungen, Nahaufnahme und Vogelperspektive (offizielles Beispiel der Startseite, 30 Sekunden)"
+  },
+  "motion": {
+   "cap": "Eine Schauspielbewegung wird auf mehrere Figuren übertragen, oben rechts das Referenzbild"
+  },
+  "panda": {
+   "cap": "Ein Pandajunges rollt einen Grashang hinunter"
+  },
+  "tiger": {
+   "cap": "Q4-Probematerial: Schnitt aus Nahaufnahmen von Tiger, Gitarrist, Arbeiter und Fußballspieler"
+  },
+  "seedance-2-0-official": {
+   "cap": "Beachvolleyball, Basketball und Billard durch ein Fischaugenobjektiv (offizielles Beispiel der Startseite, 10 Sekunden)"
+  },
+  "speech-1": {
+   "cap": "Hautpflege vor dem Spiegel, die Person spricht"
+  },
+  "hero-video": {
+   "cap": "Eine Qualle vor violettem Farbverlauf, feststehende Kamera"
+  },
+  "blush-fizz": {
+   "cap": "Werbung für ein Sprudelgetränk, das Getränk wird aus der Flasche ins Glas gegossen"
+  },
+  "football": {
+   "cap": "Bild-zu-Video: Ein Footballspieler in rot-grünem Trikot sprintet mit dem Ball durch roten Rauch"
+  },
+  "perfume": {
+   "cap": "Sanddünen im Mondlicht, Stimmungsfilm für Parfümwerbung"
+  },
+  "kettle-ad": {
+   "cap": "Empfehlungsvideo in der Küche im Handkamera-Stil, die Person spricht in die Kamera"
+  },
+  "skycity": {
+   "cap": "Referenz-zu-Video: Eine Frau mit langen Haaren blickt auf eine Stadt in den Wolken mit Luftschiffen"
+  },
+  "wan3-sparring": {
+   "cap": "Offizielle Demo von Wan 3.0: Figuren mit Katzenmerkmalen beim Sparring in Grottenruinen"
+  },
+  "flagship": {
+   "cap": "Ausschnitt mit mehreren Einstellungen: ein riesiger Drache und eine brennende Stadt"
+  },
+  "edit-a": {
+   "cap": "Videobearbeitung: Der Hoodie wird durch einen Pelz mit Leopardenmuster ersetzt"
+  },
+  "snow-pond": {
+   "cap": "Ich-Perspektive: Spaziergang in einer Schneenacht entlang eines halb zugefrorenen Teichs"
+  },
+  "video-1796468953799-cr77da4a2j-raw": {
+   "cap": "Text-zu-Video: Ein kleiner Otter rutscht eine Wasserrutsche hinunter und spritzt hinaus, 3D-Märchenanimation (Vorlagenvideo der Website)"
+  },
+  "video-1796468413594-afigwxon5ok-raw": {
+   "cap": "Text-zu-Video: Eine Staubsaugerdüse fährt über eine weiße Tischplatte, Übergang zu Licht und Schatten im Rohr (Vorlagenvideo der Website)"
+  },
+  "video-1796466074450-pk2id8xlmvn-raw": {
+   "cap": "Referenz-zu-Video: Ein Lebkuchenmännchen tanzt in einer Einstellung durch einen Spielzeugladen in der Weihnachtsnacht (Vorlagenvideo der Website)"
+  },
+  "video-1796467652415-z9o6h8s719j-raw": {
+   "cap": "Referenz-zu-Video: Ein Hasen-Konditor trägt eine Torte, das Aussehen der Figur wird durch das Referenzbild festgelegt (Vorlagenvideo der Website)"
+  },
+  "template-batch-video-1796356277412-a51icnnbmnn-origin": {
+   "cap": "Referenz-zu-Video: Wald, Fuchs und Igel aus Filz, Kurzfilm mit 30 Sekunden (Vorlagenvideo der Website)"
+  },
+  "video-1792488065032-ssc5noj8d2h-raw": {
+   "cap": "Bild-zu-Video: Ein Mädchen auf einer Leiter fängt mit einem Netz herabfallende Sterne, Dreamcore-Stil (Vorlagenvideo der Website)"
+  },
+  "video-1796467089884-ddd8ydkmt3-raw": {
+   "cap": "Video-zu-Video: Kamera und Bewegung des Originals bleiben, die Hauptfigur wird durch die Person aus dem Referenzbild ersetzt (Vorlagenvideo der Website)"
+  }
+ },
+ "family": {
+  "seedance": {
+   "name": "Seedance",
+   "vendor": "ByteDance"
+  },
+  "kling": {
+   "name": "Kling",
+   "vendor": "Kuaishou"
+  },
+  "vidu": {
+   "name": "Vidu",
+   "vendor": "Shengshu"
+  },
+  "wan": {
+   "name": "Wan",
+   "vendor": "Alibaba Cloud"
+  },
+  "happyhorse": {
+   "name": "HappyHorse",
+   "vendor": "Alibaba Cloud"
+  },
+  "hailuo": {
+   "name": "Hailuo",
+   "vendor": "MiniMax"
+  },
+  "muse": {
+   "name": "Muse",
+   "vendor": "Meta"
+  },
+  "grok": {
+   "name": "Grok Imagine",
+   "vendor": "xAI"
+  }
+ },
+ "units": {
+  "mtok": "Mio. Tokens",
+  "sec": "Sek.",
+  "call": "Aufruf",
+  "clip": "Clip",
+  "sec5": "5 Sek."
+ }
+}

@@ -14633,4 +14633,70 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
   </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/video-api</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/video-api"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/video-api"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/video-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/video-api"/>
+  </url>
 </urlset>

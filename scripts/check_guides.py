@@ -14,7 +14,7 @@ import check_topics as ct  # noqa: E402
 errors, warns = ct.errors, ct.warns
 SECTION = 'switch'
 DIRS = ('zh', 'en', 'ja', 'ko', 'es', 'de')
-SINGLES = ('enterprise',)   # 独立单页：<lang>/<name>.html
+SINGLES = ('enterprise', 'video-api')   # 独立单页：<lang>/<name>.html（video-api 是视频生成 API 能力分类页，scripts/video_hub_page.py）
 # 企业页专用：可见文字（含 FAQ）里不能出现这些说法（用户明确不写 SLA、7×24 客服、专属线路/分组、中转）
 SINGLE_BANNED = re.compile(r'(?<![A-Za-z])SLA(?![A-Za-z])|7\s*[×xX*]\s*24|24\s*小时|中转|专属线路|专属分组')
 
