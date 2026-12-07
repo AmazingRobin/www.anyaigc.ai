@@ -29,7 +29,8 @@ sitemap.xml / robots.txt / _headers
 scripts/preview.py        本地预览（模拟 Cloudflare clean URL）
 scripts/check_topics.py   专题页自检
 <lang>/switch/openrouter.html   「从 OpenRouter 迁移」指南页（zh en ja ko es de 各一页）。由 scripts/switch_pages.py 生成，不要手改；文案在 scripts/switch_copy/<lang>.json，样式 assets/models/switch.css，脚本 assets/models/switch.js
-scripts/check_guides.py   迁移页自检（复用 check_topics.py 的函数，不改它）
+scripts/check_guides.py   迁移页和企业接入页自检（复用 check_topics.py 的函数，不改它）
+<lang>/enterprise.html   独立的「企业接入」页（zh en ja ko es de 各一页）。由 scripts/enterprise_page.py 生成，不要手改；样式 assets/models/enterprise.css，脚本 assets/models/enterprise.js，型号矩阵 scripts/enterprise_copy/matrix.json，分享图 scripts/og_enterprise.py
 ```
 
 同一厂商的系列模型共用一套样式和脚本：Claude 用 `assets/models/claude.css`、`claude.js`（总览页另加 `claude-hub.css`）；GPT 用 `assets/models/gpt.css`、`gpt.js`（OpenAI 深色风格，总览页 `/models/gpt` 也用它）。GPT 分享图用 `python scripts/og_gpt.py` 生成。GPT-6 系列在 Chat Completions 上的工具调用有限制，代码示例里工具调用一律走 `/v1/responses`；gpt-5.5-pro 只支持 Responses API。Jev（TypeSafe）系列共用 `assets/models/jev.css`、`jev.js`，分享图用 `python scripts/og_jev.py` 生成；Jev 走 `POST /v1/systemone`，不是 OpenAI 兼容接口。系列页面底部有「同系列模型」列表（`section#family`，放在 FAQ 前），新增或下线一个系列模型时，要同步更新该系列所有页面的列表、专题首页对应分类、sitemap。旧版模型（官方标为 Legacy）首屏加 `.o-notice` 提示并链接到替代型号，FAQ 加一条「停用了吗」。
@@ -308,6 +309,22 @@ python scripts/check_topics.py          # 12 自检，必须 0 错误
 - 内容原则：只写模型页里已有出处的能力；不写令牌分组和倍率、`:floor`/`:nitro`、`provider.sort`、`models` 备选、自动换线路重试、Batch、BYOK、与 OpenRouter 的手续费对比，也不写「我们没有」。OpenRouter 的写法取自它的官方文档，文中标注核对日期。出处清单见 `scripts/switch_pages.py` 文件头。
 - 加新的迁移来源（例如 LiteLLM）：在 `switch_pages.py` 里把 `SOURCE` 改成按来源循环，每个来源一套 `switch_copy/<来源>/<lang>.json`；现在的文件名写死了 `openrouter`，加第二个来源前先改这里。
 - 已知限制：型号对照表里没有专题页的型号只显示模型名不带链接；代码示例没有对真实接口发过请求。
+
+## 企业接入独立页（/<lang>/enterprise）
+
+参考千匠星枢的企业页，用户 2026-12-05 要求先做中文，随后要求做多语言。入口：六种语言站点首页的页脚（`home_copy/<lang>.json` 的 `foot.links` 第 3 项，链接在 `home_page.py` 的 `foot_urls` 里）。
+
+- 生成：`cd scripts && python enterprise_page.py`（生成所有已有文案的语言，并重写 sitemap.xml 里这个页面的条目）。分享图：`python scripts/og_enterprise.py`（文案取各语言 json 的 `og` 键）。检查：`python scripts/check_guides.py`（单页规则：可见文字里不能有 SLA、7×24、24 小时、中转、专属线路、专属分组）。
+- 每个卖点的出处核对在 `drafts/enterprise/provenance.json`（32 条里 17 条有出处，已被 .gitignore 忽略）。没有出处的不写：SLA 和 99.9%、网关延迟、跨厂商容灾和智能路由、成本降低百分比、等保三级和 ISO27001、私有化部署、免费 POC 额度、按部门或项目的预算和子账户、成员权限、账单导出、审计日志、调用失败不计费、400 电话和「1 个工作日内联系」、行业方案。
+- 客服在线时间以公开的联系我们页为准：周一至周日 10:00-24:00。所以这个页面的信任版块去掉了 `trust.ITEMS` 里的「7×24 客服」。模型页和 `trust.py` 里的「7×24」与公开页矛盾，是否全站改掉待用户决定。
+- 版式（用户 2026-12-05 要求「除了配色，UI 和布局完全复刻」参考页）：固定顶栏 + 抽屉、首屏数字条、示意图、信任条、横幅、6 张能力卡片、模型矩阵标签页、深色对比区 + 4 步接入、企业接入 4 卡片、场景、FAQ 手风琴、底部 CTA、多栏页脚。参考页独有而这里没有的：成本治理版块（全是没有出处的百分比）、400 电话、企业方案留资弹窗和在线咨询浮窗、备案和资质页脚、SLA 和 99.9%、网关延迟、等保三级和 ISO27001、免费 POC。没有这些是故意的。
+- 用户 2026-12-05 要求照参考页复刻两块内容，所以页面里有这些说法，**站内没有出处**（provenance.json 里标为 UNSUPPORTED），是否属实由用户负责：网关示意图里的「智能路由、跨厂商容灾、配额与预算、计量计费、审计留痕」，和「企业场景」里的「高峰自动分流、触顶告警、按部门设置配额与预算上限、调用全程留痕可审计」等。场景数据在 `scripts/enterprise_copy/scenes.json`，已删掉参考页的「成本降低约 30%」，「官方及授权通道」改成了「官方模型渠道」。
+- 模型矩阵的厂商 logo 用 `assets/icons/` 里已有的 svg（matrix.json 的 `icon` 字段），放在浅色底块上；已按用户要求删掉 Meta（Llama）卡片。
+- 型号矩阵只列站内有专题页且在价格快照里的型号；不写价格折扣数字（模型页的「约官方 1.2 折」按型号写，且会过期）。
+- 多语言：文案在 `scripts/enterprise_copy/<lang>.json`（占位符 `{lang} {support} {reg} {console} {pricing} {docs} {privacy} {terms}`），`zh.json` 是中文原稿，`en.json` 是 ja ko es de 的翻译源。非中文页的企业接入卡片、支付方式、信任与保障、5 条固定 FAQ 取自 `switch_copy/std.json`（海外口径只有自助开票和专属对接，不写对公转账和合同），不在 enterprise_copy 里翻译，所以 en.json 比 zh.json 少 `ent_cards ent_h2 ent_sub ent_btn1 ent_btn2 trust_cta` 六个键。
+- 翻译：简报 `scripts/i18n/briefs/enterprise.md`，工作流 `scripts/i18n/workflows/enterprise-i18n.js`（译者和复核人是不同代理），自检 `python scripts/i18n/check_enterprise_copy.py <lang>`（ERROR 必须为 0）。改了 `en.json` 就要重新翻译对应的值。
+- 信任版块会去掉 `std.json` 里的「24/7 客服」那一项（`enterprise_page.py` 按正则识别，各语言都有）；`matrix.json` 的 `name_en` 是非中文页的厂商名。
+- 顶栏折叠断点按语言设在 `enterprise.css` 末尾（zh en ko 1280，de 1380，es 和 ja 1420），各语言导航文字长度差很多；改了导航文案要在六种语言、1280–1440 宽度下重测是否重叠。
 
 ## 常见坑
 

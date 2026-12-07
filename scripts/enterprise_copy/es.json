@@ -1,0 +1,427 @@
+{
+ "html_lang": "es",
+ "title": "API de IA para empresas: más de 300 modelos, una clave | AnyAIGC",
+ "desc": "Acceso empresarial a más de 300 modelos de IA con una clave de API compatible con OpenAI. Emite tus facturas en la consola y cuenta con soporte dedicado.",
+ "keywords": "API de IA para empresas,API de IA con factura,API compatible con OpenAI,una clave para más de 300 modelos,agregador de API de LLM,acceso empresarial a API de LLM,pasarela de API de IA,AnyAIGC",
+ "og_alt": "AnyAIGC para empresas: facturas en autoservicio y soporte dedicado",
+ "nav": [
+  ["Funciones", "#features"],
+  ["Modelos", "#models"],
+  ["Inicio rápido", "#steps"],
+  ["Empresas", "#enterprise"],
+  ["Casos de uso", "#scene"],
+  ["Preguntas frecuentes", "#faq"]
+ ],
+ "h1_a": "Acceso empresarial",
+ "h1_b": " a más de 300 modelos de IA",
+ "hero_h2_a": "Una clave, ",
+ "hero_h2_b": "compatible con OpenAI, con facturas que emites tú",
+ "lead": "AnyAIGC es compatible con OpenAI. Equipos y empresas obtienen una clave de API para más de 300 modelos, facturas que emiten ellos mismos en la consola por el importe realmente recargado y un contacto dedicado de soporte y técnico.",
+ "stats": [
+  ["300", "+", "Modelos, una clave"],
+  ["$1", " mín", "Recarga desde $1, saldo no utilizado reembolsable"],
+  ["5M", "", "Tokens de prueba gratis para cuentas nuevas"],
+  ["Facturas", "", "Las emites tú en la consola"],
+  ["Soporte", "", "Contacto dedicado de soporte y técnico"]
+ ],
+ "gv": {
+  "l_lab": "Tus sistemas de negocio",
+  "l": [
+   "Atención al cliente",
+   "Base de conocimiento / RAG",
+   "Análisis de datos",
+   "Agents / flujos de trabajo"
+  ],
+  "t": "AnyAIGC · Pasarela empresarial",
+  "s": "Protocolo unificado · Enrutamiento inteligente · Conmutación entre proveedores · Facturación por uso",
+  "b": [
+   "Catálogo de modelos unificado",
+   "Enrutamiento inteligente",
+   "Conmutación entre proveedores",
+   "Cuotas y presupuestos"
+  ],
+  "r_lab": "Más de 300 modelos",
+  "r": [
+   "Modelos de texto y razonamiento",
+   "Modelos de generación de imágenes",
+   "Modelos de generación de vídeo",
+   "Modelos de audio y música"
+  ]
+ },
+ "trust_bar": [
+  "Compatible con OpenAI",
+  "Facturación desglosada",
+  "Facturas en autoservicio",
+  "Canales oficiales de modelos",
+  "Saldo reembolsable"
+ ],
+ "banner": "Las cuentas nuevas reciben <b>5 millones de tokens gratis</b> para probar. Comprueba primero los resultados y decide después si recargas saldo.",
+ "banner_btn": "Reclámalos ya",
+ "why_tag": "Funciones",
+ "why_h2": "Por qué las empresas eligen AnyAIGC",
+ "why_sub": "Lo que busca cada área: compras, finanzas e ingeniería.",
+ "why": [
+  [
+   "file",
+   "",
+   "Compras y facturación",
+   "Emite una factura en la consola por el importe que hayas recargado realmente, cuando la necesites. Paga con WeChat Pay, Alipay, USDT o tarjeta de crédito."
+  ],
+  [
+   "layers",
+   "t",
+   "Una sola integración",
+   "Una clave de API llama a más de 300 modelos de la plataforma, y el saldo sirve para todos. Para cambiar de modelo, modifica solo el campo <code>model</code>. Sin clave nueva ni nueva recarga."
+  ],
+  [
+   "code",
+   "y",
+   "Compatible con OpenAI",
+   "Con el OpenAI SDK, define <code>base_url</code> como <code>https://anyaigc.ai/v1</code> y autentícate con <code>Authorization: Bearer</code>. Se admite streaming. Los modelos Claude también tienen una API <code>/v1/messages</code> de Anthropic."
+  ],
+  [
+   "chart",
+   "",
+   "Facturación y cuotas",
+   "La consola muestra los tokens y el coste de cada petición, y puedes definir una cuota para cada clave de API."
+  ],
+  [
+   "shield",
+   "t",
+   "Canales oficiales y datos",
+   "Las peticiones van a los canales oficiales de los modelos, nunca a sustitutos más baratos o de ingeniería inversa. Salvo que la ley lo exija, tus prompts y resultados no se almacenan de forma persistente ni se usan para entrenar modelos. Consulta la <a href=\"{privacy}\">política de privacidad</a>."
+  ],
+  [
+   "headset",
+   "y",
+   "Soporte dedicado",
+   "Cuenta con un contacto de soporte y un ingeniero técnico dedicados para la puesta en marcha, la migración y la resolución de problemas."
+  ]
+ ],
+ "models_tag": "Matriz de modelos",
+ "models_h2a": "Más de 300 modelos, ",
+ "models_h2b": "una clave",
+ "models_sub": "Estos son algunos de los modelos que tienen guía en este sitio. Abre uno para ver cómo conectarte y cuánto cuesta. La lista completa y los precios en tiempo real están en el catálogo de modelos.",
+ "tabs": [
+  ["t", "Texto y razonamiento"],
+  ["i", "Generación de imágenes"],
+  ["v", "Generación de vídeo"],
+  ["a", "Audio y música"]
+ ],
+ "mmore": "Consulta la lista completa y los precios en tiempo real en el",
+ "gw_tag": "Una sola integración",
+ "gw_h2": "¿Integrar cada proveedor por separado o usar una sola clave?",
+ "gw_sub": "Para una empresa, la diferencia no es si puede llamar a un modelo, sino si las compras, el pago, la facturación y la conciliación se repiten con cada proveedor.",
+ "bad_h": "Proveedores por separado: un trámite para cada uno",
+ "bad": [
+  "Alta de cuenta, recarga y factura con cada proveedor por separado, y los registros dispersos",
+  "Cada proveedor tiene su propio SDK, autenticación y formato de petición, así que cambiar de modelo implica cambiar código",
+  "Las cuotas y las facturas se revisan y concilian proveedor por proveedor",
+  "Las compras y el pago hay que tramitarlos con cada proveedor"
+ ],
+ "good_h": "AnyAIGC: una clave, un solo lugar",
+ "good": [
+  "Una clave de API llama a más de 300 modelos, y el saldo sirve para todos",
+  "Compatible con los formatos de API de OpenAI y Anthropic",
+  "Emite una factura en la consola por el importe que hayas recargado realmente",
+  "Consulta los tokens y el coste de cada petición y define una cuota para cada clave de API"
+ ],
+ "steps_tag": "Inicio rápido",
+ "steps_h2": "Cuatro pasos para el acceso empresarial",
+ "steps_sub": "Compatible con OpenAI: en tu código actual, cambia la Base URL y la clave por las de AnyAIGC. La estructura de tus mensajes y tu código de streaming no cambian.",
+ "steps": [
+  [
+   "STEP 01",
+   "Regístrate y prueba",
+   "Los equipos pueden <a href=\"{support}\">contactar con soporte</a> primero sobre facturación y pago, o <a href=\"{reg}\">registrarse</a> y probar con 5 millones de tokens de prueba gratis.",
+   "Contacta con soporte ↗",
+   "{support}"
+  ],
+  [
+   "STEP 02",
+   "Recarga saldo",
+   "Recarga desde $1. Se admiten WeChat Pay, Alipay, USDT y tarjeta de crédito. Tu saldo está en USD y sirve para todos los modelos de la plataforma.",
+   "Pago y facturas ↗",
+   "#enterprise"
+  ],
+  [
+   "STEP 03",
+   "Crea una clave de API",
+   "Crea un token en la consola y copia la clave que empieza por <code>sk-</code>. Puedes definir una cuota para cada clave de API.",
+   "Abrir la consola ↗",
+   "{console}"
+  ],
+  [
+   "STEP 04",
+   "Llama a la API",
+   "Define el <code>base_url</code> del OpenAI SDK como <code>https://anyaigc.ai/v1</code> y deja el resto de tu código sin cambios. ¿Vienes de OpenRouter? Consulta la <a href=\"/{lang}/switch/openrouter\">guía de migración</a>.",
+   "Leer la documentación de la API ↗",
+   "{docs}"
+  ]
+ ],
+ "code_h2": "Ejemplo",
+ "code_sub": "Las partes resaltadas son las que cambias. La clave se lee de una variable de entorno. El ejemplo no se ejecutó como una petición real facturada, así que consulta cada página de modelo y la <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">documentación de la API</a> para detalles como function calling. Las llamadas a herramientas de la serie GPT-6 van por <code>/v1/responses</code>.",
+ "code_title": "OpenAI SDK · Python",
+ "copy": "Copiar",
+ "copied": "Copiado",
+ "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"⟦https://anyaigc.ai/v1⟧\",\n    api_key=os.environ[\"⟦ANYAIGC_API_KEY⟧\"],\n)\nresp = client.chat.completions.create(\n    model=\"gpt-5.5\",\n    messages=[{\"role\": \"user\", \"content\": \"@@HELLO@@\"}],\n)\nprint(resp.choices[0].message.content)",
+ "steps_note": "Las cuentas nuevas reciben 5 millones de tokens de prueba gratis, así que puedes probar antes de recargar.",
+ "ent_tag": "Empresas",
+ "sc_tag": "Casos de uso",
+ "sc_h2": "Casos de uso de IA para equipos empresariales",
+ "sc_sub": "La elección de modelo, los límites de cumplimiento y la estructura de costes varían mucho de un sector a otro. Estas son formas habituales de usar AnyAIGC, y las cuentas nuevas reciben 5 millones de tokens de prueba gratis para probarlas antes con trabajo real.",
+ "faq_tag": "Preguntas frecuentes",
+ "faq_h2": "Preguntas frecuentes sobre el acceso empresarial",
+ "faq": [
+  [
+   "¿Cómo funciona la compra para empresas?",
+   "Contacta con el soporte de AnyAIGC y explica lo que necesitas. Puedes recargar saldo con WeChat Pay, Alipay, USDT o tarjeta de crédito, emitir tus propias facturas en la consola por el importe que hayas recargado realmente y contar con un contacto dedicado de soporte y un ingeniero técnico."
+  ],
+  [
+   "¿Cómo contacto con el soporte para empresas?",
+   "Abre la página de <a href=\"{support}\">contacto</a> para llegar a soporte por WeChat, QQ o Telegram."
+  ],
+  [
+   "¿Cómo conecto mi código actual de OpenAI a AnyAIGC?",
+   "Define el <code>base_url</code> del OpenAI SDK como <code>https://anyaigc.ai/v1</code>, usa tu clave de API de AnyAIGC y escribe el ID de modelo en el formato de AnyAIGC. El formato de las peticiones de mensajes y streaming no cambia. ¿Vienes de OpenRouter? Consulta la <a href=\"/{lang}/switch/openrouter\">guía de migración</a>."
+  ],
+  [
+   "¿Qué modelos puede llamar una clave?",
+   "La misma clave llama a más de 300 modelos de la plataforma, y el saldo sirve para todos. La lista completa y los precios en tiempo real están en el <a href=\"{pricing}\">catálogo de modelos</a>."
+  ],
+  [
+   "¿Hay límite de concurrencia?",
+   "La concurrencia no está limitada en ningún modelo Claude, para todos los usuarios por defecto. Para otros proveedores, consulta la página de cada modelo."
+  ],
+  [
+   "¿Puedo fijar un límite para cada clave de API?",
+   "Sí. Puedes definir una cuota para cada clave de API en la consola y ver los tokens y el coste de cada petición."
+  ]
+ ],
+ "cta_h2": "El acceso empresarial empieza con un mensaje",
+ "cta_p": "Cuéntale a soporte lo que necesitas sobre facturación y pago y te confirmará cómo conectarte. O regístrate primero y prueba con <b>5 millones de tokens gratis</b>.",
+ "cta_note": "Soporte por WeChat, QQ o Telegram",
+ "foot_brand": "AnyAIGC es un proveedor de API independiente: una clave para más de 300 modelos, compatible con OpenAI, con facturas que emites tú en la consola.",
+ "foot_cols": [
+  [
+   "Producto",
+   [
+    ["Guías de modelos", "/{lang}/models/"],
+    ["Catálogo de modelos", "{pricing}"],
+    ["Documentación de la API", "{docs}"],
+    ["Migración desde OpenRouter", "/{lang}/switch/openrouter"]
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    ["Funciones", "#features"],
+    ["Inicio rápido", "#steps"],
+    ["Preguntas frecuentes", "#faq"],
+    ["Contacta con soporte", "{support}"]
+   ]
+  ],
+  [
+   "Cuenta y legal",
+   [
+    ["Regístrate", "{reg}"],
+    ["Consola", "{console}"],
+    ["Política de privacidad", "{privacy}"],
+    ["Términos del servicio", "{terms}"]
+   ]
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. Los nombres de modelos y las marcas mencionados pertenecen a sus respectivos propietarios. AnyAIGC es un proveedor de API independiente y no está afiliado a estos proveedores.",
+ "skip": "Saltar al contenido principal",
+ "nav_aria": "Navegación principal",
+ "menu_open": "Abrir menú",
+ "menu_lbl": "Menú",
+ "menu_close": "Cerrar menú",
+ "doc_link": "Docs de API",
+ "login": "Iniciar sesión",
+ "contact": "Contacta con soporte",
+ "get_key": "Obtener clave de API",
+ "reg_try": "Empieza con una cuenta gratuita",
+ "hero_tag": "Acceso empresarial para equipos y empresas",
+ "poc_hint": "Las cuentas nuevas reciben <b>5 millones de tokens gratis</b> · prueba primero, recarga después",
+ "trust_tag": "Confianza",
+ "mtabs_aria": "Categorías de modelos",
+ "stabs_aria": "Sectores",
+ "mmore_links": [
+  ["Catálogo de modelos ↗", "{pricing}"],
+  ["Todas las guías de modelos ↗", "/{lang}/models/"]
+ ],
+ "crumb_home": "Inicio",
+ "crumb_here": "Acceso empresarial",
+ "hello": "Hola",
+ "og": {
+  "kicker": "Acceso empresarial",
+  "title": [
+   "Acceso empresarial a la API",
+   "Facturas · Soporte dedicado"
+  ],
+  "sub": "Una clave, más de 300 modelos · Compatible con OpenAI",
+  "tags": [
+   "Facturas en consola",
+   "Soporte dedicado",
+   "Más de 300 modelos",
+   "Compatible con OpenAI"
+  ]
+ },
+ "scenes": {
+  "tabs": [
+   ["pick", "Destacados"],
+   ["fin", "Finanzas"],
+   ["ec", "E-commerce y retail"],
+   ["media", "Medios y contenidos"],
+   ["dev", "Desarrollo de software"],
+   ["mfg", "Manufactura"]
+  ],
+  "data": {
+   "pick": [
+    {
+     "icon": "message",
+     "t": "Atención al cliente y posventa",
+     "d": "Diálogo de varios turnos, detección de sentimiento y derivación a tickets, conectado a tu base de conocimiento para responder durante todo el día.",
+     "h": "Dirige el tráfico de horas punta a modelos de baja latencia y pasa a modelos económicos por la noche"
+    },
+    {
+     "icon": "book",
+     "t": "Consultas sobre la base de conocimiento",
+     "d": "Respuestas con recuperación aumentada sobre políticas, productos y tickets, con fuentes rastreables.",
+     "h": "Usa modelos ligeros para la recuperación y modelos más potentes para la generación"
+    },
+    {
+     "icon": "code",
+     "t": "Asistente de código para desarrolladores",
+     "d": "Autocompletado de código, sugerencias de revisión, pruebas unitarias y ayuda con refactorizaciones en los lenguajes principales y en frameworks internos.",
+     "h": "Modelos de baja latencia para el autocompletado habitual y modelos más potentes para refactorizaciones complejas"
+    },
+    {
+     "icon": "trend",
+     "t": "Análisis de datos e informes",
+     "d": "Consultas Text2SQL, informes diarios de negocio y atribución automática de anomalías, conectados a tu almacén de datos y a tus herramientas de BI.",
+     "h": "Los trabajos por lotes se ejecutan en modelos económicos, con el uso desglosado según el presupuesto de cada departamento"
+    },
+    {
+     "icon": "pen",
+     "t": "Producción de contenido de marketing",
+     "d": "Textos en volumen, publicaciones con imagen y texto y contenido para redes sociales, ajustados al lenguaje de marca y a las listas de palabras de cumplimiento.",
+     "h": "Usa modelos por niveles para los borradores en volumen y la revisión final de calidad, en un flujo de dos etapas"
+    },
+    {
+     "icon": "building",
+     "t": "Control unificado entre departamentos",
+     "d": "Un único punto de entrada para las llamadas a modelos de toda la empresa: cuotas, presupuestos, auditoría y uso transparente.",
+     "h": "Define cuotas y topes de presupuesto por departamento, con avisos al llegar al límite y una vista de todo el gasto de la empresa"
+    }
+   ],
+   "fin": [
+    {
+     "icon": "chart",
+     "t": "Asistente de resumen de informes de análisis",
+     "d": "Resúmenes por lotes y extracción de puntos clave de comunicados, informes de análisis y noticias, con boletines programados.",
+     "h": "Modelos de contexto largo para documentos extensos y modelos ligeros para extraer puntos clave, asignados por tarea"
+    },
+    {
+     "icon": "shieldcheck",
+     "t": "Asistente de revisión de cumplimiento normativo",
+     "d": "Primer filtro de cumplimiento de documentos legales y materiales de marketing, con las expresiones sensibles marcadas y todos los resultados registrados.",
+     "h": "Cada llamada queda registrada y es auditable, y las peticiones van solo por canales oficiales de los modelos"
+    },
+    {
+     "icon": "phone",
+     "t": "Bots de atención y de devolución de llamadas",
+     "d": "Consultas comerciales, comprobación de estados y guiones de devolución de llamada, conectables a sistemas de tickets.",
+     "h": "Reparte las llamadas entre modelos en horas punta, con la facturación separada por sucursal o equipo"
+    }
+   ],
+   "ec": [
+    {
+     "icon": "cart",
+     "t": "Textos de producto y fichas de detalle",
+     "d": "Textos de puntos fuertes del producto en volumen, estructura de fichas de producto y guiones para ventas en directo adaptados a cada categoría.",
+     "h": "Los trabajos por lotes escalan en campañas grandes y evitan los canales con límites de velocidad"
+    },
+    {
+     "icon": "target",
+     "t": "Refuerzo de atención en temporada alta",
+     "d": "La atención escala para absorber los picos de las campañas y vuelve a su nivel después.",
+     "h": "Reparte el tráfico de los picos entre proveedores para que el límite de uno no afecte al servicio"
+    },
+    {
+     "icon": "star",
+     "t": "Análisis de reseñas",
+     "d": "Análisis de sentimiento y atribución sobre todas las reseñas, con sugerencias para el surtido y las operaciones.",
+     "h": "El análisis por lotes se programa en franjas de bajo coste para abaratar la misma tarea"
+    }
+   ],
+   "media": [
+    {
+     "icon": "align",
+     "t": "Resúmenes y reescritura de textos largos",
+     "d": "Lectura rápida de artículos largos, reescritura en varios estilos y generación de titulares para aumentar la producción del equipo de contenidos.",
+     "h": "Los modelos de contexto largo y los ligeros se asignan por artículo, sin cargarlo todo a un único modelo de gama alta"
+    },
+    {
+     "icon": "image",
+     "t": "Revisión de contenido multimodal",
+     "d": "Revisión de cumplimiento de contenido de texto e imagen y de portadas de vídeo, bloqueando lo sensible y derivando a revisión humana.",
+     "h": "Modelos multimodales detrás de una única interfaz, intercambiables por uno mejor sin cambiar el flujo de trabajo"
+    },
+    {
+     "icon": "bulb",
+     "t": "Generación de temas y materiales",
+     "d": "Temas de actualidad, esquemas de contenido y textos para imágenes generados en conjunto.",
+     "h": "Un flujo de dos etapas con modelos de volumen y de pulido mantiene bajo control el coste por artículo"
+    }
+   ],
+   "dev": [
+    {
+     "icon": "checksq",
+     "t": "Generación de pruebas unitarias y casos",
+     "d": "Pruebas unitarias y casos límite en volumen para cada función o API, listos para ejecutarse en CI.",
+     "h": "Los trabajos por lotes se ejecutan de noche, fuera de horas punta, para reducir costes y proteger los recursos en línea"
+    },
+    {
+     "icon": "book",
+     "t": "Base de conocimiento de ingeniería",
+     "d": "La documentación de frameworks internos y los tickets anteriores se convierten en una base de consultas, lo que acorta la incorporación.",
+     "h": "Modelos ligeros para la recuperación y modelos más potentes para la generación mantienen baratas las consultas habituales"
+    },
+    {
+     "icon": "search",
+     "t": "Apoyo en la revisión de código",
+     "d": "Revisión automática de commits, avisos de riesgo y comprobación de las convenciones del equipo.",
+     "h": "Modelos más potentes solo para los cambios clave y modelos ligeros para los commits habituales"
+    }
+   ],
+   "mfg": [
+    {
+     "icon": "tool",
+     "t": "Consultas sobre manuales de equipos",
+     "d": "Los manuales de mantenimiento y los casos de avería se convierten en una base de conocimiento para que el personal de planta localice los problemas rápido.",
+     "h": "Recuperación ligera más generación potente para respuestas más rápidas en la planta"
+    },
+    {
+     "icon": "eye",
+     "t": "Inspección visual de calidad",
+     "d": "Detecta defectos de aspecto y redacta informes de inspección, con traspaso a revisión humana.",
+     "h": "Modelos multimodales detrás de una única interfaz: cambia a un modelo mejor y el flujo de inspección sigue igual"
+    },
+    {
+     "icon": "file",
+     "t": "Análisis de documentos de proceso",
+     "d": "Análisis estructurado de SOP, planos y normas para captura y recuperación de conocimiento.",
+     "h": "Modelos de contexto largo para documentos extensos, asignados por tipo de documento"
+    },
+    {
+     "icon": "truck",
+     "t": "Resúmenes de riesgos de la cadena de suministro",
+     "d": "Resúmenes de noticias de proveedores y cambios normativos, con avisos oportunos ante anomalías.",
+     "h": "Los trabajos por lotes programados se ejecutan fuera de horas punta, con el uso desglosado según el presupuesto de cada departamento"
+    }
+   ]
+  }
+ }
+}

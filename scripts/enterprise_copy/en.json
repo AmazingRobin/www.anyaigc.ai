@@ -1,0 +1,537 @@
+{
+ "html_lang": "en",
+ "title": "Enterprise AI API Access: 300+ Models, One Key | AnyAIGC",
+ "desc": "Enterprise access to 300+ AI models with one OpenAI-compatible API key. Issue invoices yourself in the console and work with a dedicated support contact.",
+ "keywords": "enterprise AI API,AI API for business,AI API with invoice,OpenAI compatible API,one API key 300+ models,LLM API aggregator,enterprise LLM API access,AnyAIGC",
+ "og_alt": "AnyAIGC enterprise access: self-serve invoices and dedicated support",
+ "nav": [
+  [
+   "Features",
+   "#features"
+  ],
+  [
+   "Models",
+   "#models"
+  ],
+  [
+   "Quick start",
+   "#steps"
+  ],
+  [
+   "Enterprise",
+   "#enterprise"
+  ],
+  [
+   "Use cases",
+   "#scene"
+  ],
+  [
+   "FAQ",
+   "#faq"
+  ]
+ ],
+ "h1_a": "Enterprise access",
+ "h1_b": " to 300+ AI models with one API key",
+ "hero_h2_a": "One key, ",
+ "hero_h2_b": "OpenAI-compatible, invoices you issue yourself",
+ "lead": "AnyAIGC is OpenAI-compatible. Teams and companies get one API key for 300+ models, invoices they issue themselves in the console for the amount actually topped up, and a dedicated support and technical contact.",
+ "stats": [
+  [
+   "300",
+   "+",
+   "Models, one key"
+  ],
+  [
+   "$1",
+   " min",
+   "Top up from $1, unused balance refundable"
+  ],
+  [
+   "5M",
+   "",
+   "Free trial tokens for new accounts"
+  ],
+  [
+   "Invoices",
+   "",
+   "Issued by you in the console"
+  ],
+  [
+   "Support",
+   "",
+   "Dedicated support and technical contact"
+  ]
+ ],
+ "gv": {
+  "l_lab": "Your business systems",
+  "l": [
+   "Customer support",
+   "Knowledge base / RAG",
+   "Data analysis",
+   "Agents / workflows"
+  ],
+  "t": "AnyAIGC · Enterprise gateway",
+  "s": "Unified protocol · Smart routing · Cross-vendor failover · Metered billing",
+  "b": [
+   "Unified model catalog",
+   "Smart routing",
+   "Cross-vendor failover",
+   "Quotas and budgets"
+  ],
+  "r_lab": "300+ models",
+  "r": [
+   "Text and reasoning models",
+   "Image generation models",
+   "Video generation models",
+   "Audio and music models"
+  ]
+ },
+ "trust_bar": [
+  "OpenAI-compatible",
+  "Itemized billing",
+  "Self-serve invoices",
+  "Official model channels",
+  "Refundable balance"
+ ],
+ "banner": "New accounts get <b>5M free tokens</b> to test with. Check the results first, then decide whether to top up.",
+ "banner_btn": "Claim now",
+ "why_tag": "Features",
+ "why_h2": "Why enterprises choose AnyAIGC",
+ "why_sub": "What procurement, finance and engineering each look for.",
+ "why": [
+  [
+   "file",
+   "",
+   "Procurement and billing",
+   "Issue an invoice yourself in the console for the amount you actually topped up, whenever you need one. Pay with WeChat Pay, Alipay, USDT or a credit card."
+  ],
+  [
+   "layers",
+   "t",
+   "One integration",
+   "One API key calls 300+ models on the platform, and the balance works across all of them. To switch models, change only the <code>model</code> field. No new key and no new top-up."
+  ],
+  [
+   "code",
+   "y",
+   "OpenAI-compatible",
+   "With the OpenAI SDK, set <code>base_url</code> to <code>https://anyaigc.ai/v1</code> and authenticate with <code>Authorization: Bearer</code>. Streaming is supported. Claude models also have an Anthropic <code>/v1/messages</code> API."
+  ],
+  [
+   "chart",
+   "",
+   "Billing and quotas",
+   "The console shows tokens and cost for every request, and you can set a quota on each API key."
+  ],
+  [
+   "shield",
+   "t",
+   "Official channels and data",
+   "Requests go to official model channels, never cheaper or reverse-engineered substitutes. Unless the law requires it, your prompts and outputs are not persistently stored or used for training. See the <a href=\"{privacy}\">privacy policy</a>."
+  ],
+  [
+   "headset",
+   "y",
+   "Dedicated support",
+   "Work with a dedicated support contact and technical engineer for onboarding, migration and troubleshooting."
+  ]
+ ],
+ "models_tag": "Model matrix",
+ "models_h2a": "300+ models, ",
+ "models_h2b": "one key",
+ "models_sub": "These are some of the models that have a guide on this site. Open one to see how to connect and what it costs. The full list and live prices are in the model catalog.",
+ "tabs": [
+  [
+   "t",
+   "Text and reasoning"
+  ],
+  [
+   "i",
+   "Image generation"
+  ],
+  [
+   "v",
+   "Video generation"
+  ],
+  [
+   "a",
+   "Audio and music"
+  ]
+ ],
+ "mmore": "See the full list and live prices in the",
+ "gw_tag": "One integration",
+ "gw_h2": "Integrate each vendor separately, or use one key?",
+ "gw_sub": "For a company, the difference is not whether you can call a model. It is whether procurement, payment, invoicing and reconciliation have to be repeated for every vendor.",
+ "bad_h": "Separate vendors: one process each",
+ "bad": [
+  "Register, top up and get an invoice from each vendor separately, with records scattered",
+  "Each vendor has its own SDK, auth and request format, so switching models means changing code",
+  "Quotas and bills are checked and reconciled one vendor at a time",
+  "Procurement and payment have to go through for every vendor"
+ ],
+ "good_h": "AnyAIGC: one key, one place",
+ "good": [
+  "One API key calls 300+ models, and the balance works across all of them",
+  "Compatible with the OpenAI and Anthropic API formats",
+  "Issue an invoice yourself in the console for the amount you actually topped up",
+  "See tokens and cost for every request, and set a quota on each API key"
+ ],
+ "steps_tag": "Quick start",
+ "steps_h2": "Four steps to enterprise access",
+ "steps_sub": "OpenAI-compatible: in existing code, swap the Base URL and key for AnyAIGC ones. Your message structure and streaming code stay as they are.",
+ "steps": [
+  [
+   "STEP 01",
+   "Sign up and test",
+   "Teams can first <a href=\"{support}\">contact support</a> about invoicing and payment, or <a href=\"{reg}\">sign up</a> and test with 5M free trial tokens.",
+   "Contact support ↗",
+   "{support}"
+  ],
+  [
+   "STEP 02",
+   "Top up",
+   "Top up from $1. WeChat Pay, Alipay, USDT and credit card are supported. Your balance is in USD and works across every model on the platform.",
+   "Payment and invoices ↗",
+   "#enterprise"
+  ],
+  [
+   "STEP 03",
+   "Create an API key",
+   "Create a token in the console and copy the key that starts with <code>sk-</code>. You can set a quota on each API key.",
+   "Open the console ↗",
+   "{console}"
+  ],
+  [
+   "STEP 04",
+   "Call the API",
+   "Set the OpenAI SDK <code>base_url</code> to <code>https://anyaigc.ai/v1</code> and leave the rest of your code unchanged. Coming from OpenRouter? See the <a href=\"/{lang}/switch/openrouter\">migration guide</a>.",
+   "Read the API docs ↗",
+   "{docs}"
+  ]
+ ],
+ "code_h2": "Example",
+ "code_sub": "Highlighted parts are what you change. The key is read from an environment variable. The example was not run as a live billed request, so check each model page and the <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API docs</a> for details such as function calling. Tool calls for the GPT-6 series go through <code>/v1/responses</code>.",
+ "code_title": "OpenAI SDK · Python",
+ "copy": "Copy",
+ "copied": "Copied",
+ "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"⟦https://anyaigc.ai/v1⟧\",\n    api_key=os.environ[\"⟦ANYAIGC_API_KEY⟧\"],\n)\nresp = client.chat.completions.create(\n    model=\"gpt-5.5\",\n    messages=[{\"role\": \"user\", \"content\": \"@@HELLO@@\"}],\n)\nprint(resp.choices[0].message.content)",
+ "steps_note": "New accounts get 5M free trial tokens, so you can test before you top up.",
+ "ent_tag": "Enterprise",
+ "sc_tag": "Use cases",
+ "sc_h2": "AI use cases for enterprise teams",
+ "sc_sub": "Model choice, compliance limits and cost structure differ a lot between industries. These are common ways teams use AnyAIGC, and new accounts get 5M free trial tokens to try them on real work first.",
+ "faq_tag": "FAQ",
+ "faq_h2": "Enterprise access FAQ",
+ "faq": [
+  [
+   "How does enterprise procurement work?",
+   "Contact AnyAIGC support and describe your needs. You can top up with WeChat Pay, Alipay, USDT or a credit card, issue invoices yourself in the console for the amount you actually topped up, and work with a dedicated support contact and technical engineer."
+  ],
+  [
+   "How do I contact enterprise support?",
+   "Open the <a href=\"{support}\">Contact us</a> page to reach support through WeChat, QQ or Telegram."
+  ],
+  [
+   "How do I connect existing OpenAI code to AnyAIGC?",
+   "Set the OpenAI SDK <code>base_url</code> to <code>https://anyaigc.ai/v1</code>, use your AnyAIGC API key, and write the model ID the AnyAIGC way. The message and streaming request format does not change. Coming from OpenRouter? See the <a href=\"/{lang}/switch/openrouter\">migration guide</a>."
+  ],
+  [
+   "Which models can one key call?",
+   "The same key calls 300+ models on the platform, and the balance works across all of them. The full list and live prices are in the <a href=\"{pricing}\">model catalog</a>."
+  ],
+  [
+   "Is concurrency limited?",
+   "Concurrency is not limited for any Claude model, for every user by default. For other vendors, see each model page."
+  ],
+  [
+   "Can I set a limit on each API key?",
+   "Yes. You can set a quota on each API key in the console, and see tokens and cost for every request."
+  ]
+ ],
+ "cta_h2": "Enterprise access starts with a message",
+ "cta_p": "Tell support what you need for invoicing and payment and they will confirm how to connect. Or sign up first and test with <b>5M free tokens</b>.",
+ "cta_note": "Support via WeChat, QQ or Telegram",
+ "foot_brand": "AnyAIGC is an independent API provider: one key for 300+ models, OpenAI-compatible, with invoices you issue yourself in the console.",
+ "foot_cols": [
+  [
+   "Product",
+   [
+    [
+     "Model Guides",
+     "/{lang}/models/"
+    ],
+    [
+     "Model Catalog",
+     "{pricing}"
+    ],
+    [
+     "API Docs",
+     "{docs}"
+    ],
+    [
+     "Migrate from OpenRouter",
+     "/{lang}/switch/openrouter"
+    ]
+   ]
+  ],
+  [
+   "Enterprise",
+   [
+    [
+     "Features",
+     "#features"
+    ],
+    [
+     "Quick start",
+     "#steps"
+    ],
+    [
+     "FAQ",
+     "#faq"
+    ],
+    [
+     "Contact support",
+     "{support}"
+    ]
+   ]
+  ],
+  [
+   "Account and legal",
+   [
+    [
+     "Sign up",
+     "{reg}"
+    ],
+    [
+     "Console",
+     "{console}"
+    ],
+    [
+     "Privacy Policy",
+     "{privacy}"
+    ],
+    [
+     "Terms of Service",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. Model names and trademarks mentioned here belong to their respective owners. AnyAIGC is an independent API provider and is not affiliated with these vendors.",
+ "skip": "Skip to content",
+ "nav_aria": "Main navigation",
+ "menu_open": "Open menu",
+ "menu_lbl": "Menu",
+ "menu_close": "Close menu",
+ "doc_link": "API Docs",
+ "login": "Log in",
+ "contact": "Contact support",
+ "get_key": "Get API key",
+ "reg_try": "Start with a free account",
+ "hero_tag": "Enterprise access for teams and companies",
+ "poc_hint": "New accounts get <b>5M free tokens</b> · test first, top up later",
+ "trust_tag": "Trust",
+ "mtabs_aria": "Model categories",
+ "stabs_aria": "Industries",
+ "mmore_links": [
+  [
+   "Model catalog ↗",
+   "{pricing}"
+  ],
+  [
+   "All model guides ↗",
+   "/{lang}/models/"
+  ]
+ ],
+ "crumb_home": "Home",
+ "crumb_here": "Enterprise access",
+ "hello": "Hello",
+ "og": {
+  "kicker": "Enterprise access",
+  "title": [
+   "Enterprise API access",
+   "Invoices · Dedicated support"
+  ],
+  "sub": "One key for 300+ models · OpenAI-compatible",
+  "tags": [
+   "Self-serve invoices",
+   "Dedicated support",
+   "300+ models",
+   "OpenAI-compatible"
+  ]
+ },
+ "scenes": {
+  "tabs": [
+   [
+    "pick",
+    "Featured"
+   ],
+   [
+    "fin",
+    "Finance"
+   ],
+   [
+    "ec",
+    "E-commerce and retail"
+   ],
+   [
+    "media",
+    "Media and content"
+   ],
+   [
+    "dev",
+    "Software engineering"
+   ],
+   [
+    "mfg",
+    "Manufacturing"
+   ]
+  ],
+  "data": {
+   "pick": [
+    {
+     "icon": "message",
+     "t": "Customer support and after-sales",
+     "d": "Multi-turn dialogue, sentiment detection and ticket handoff, connected to your knowledge base for all-day replies.",
+     "h": "Route peak traffic to low-latency models and switch to cost-efficient models overnight"
+    },
+    {
+     "icon": "book",
+     "t": "Knowledge-base Q&A",
+     "d": "Retrieval-augmented answers over policies, products and tickets, with traceable sources.",
+     "h": "Use lightweight models for retrieval and stronger models for generation"
+    },
+    {
+     "icon": "code",
+     "t": "Developer code assistant",
+     "d": "Code completion, review suggestions, unit tests and refactoring help across mainstream languages and internal frameworks.",
+     "h": "Low-latency models for routine completion, switching to stronger models for complex refactors"
+    },
+    {
+     "icon": "trend",
+     "t": "Data analysis and reports",
+     "d": "Text2SQL queries, daily business reports and automated anomaly attribution, connected to your data warehouse and BI tools.",
+     "h": "Batch jobs run on cost-efficient models, with usage itemized against department budgets"
+    },
+    {
+     "icon": "pen",
+     "t": "Marketing content production",
+     "d": "Bulk copy, image-and-text posts and social content, constrained by brand language and compliance word lists.",
+     "h": "Use tiered models for volume drafts and final quality checks, forming a two-stage pipeline"
+    },
+    {
+     "icon": "building",
+     "t": "Unified control across departments",
+     "d": "One entry point for company-wide model calls: quotas, budgets, audit and transparent usage.",
+     "h": "Set quotas and budget caps per department, with alerts at the limit and a company-wide view of spend"
+    }
+   ],
+   "fin": [
+    {
+     "icon": "chart",
+     "t": "Research summary assistant",
+     "d": "Batch summaries and key-point extraction for announcements, research reports and news, with scheduled briefings.",
+     "h": "Long-context models for long documents, lightweight models for key-point extraction, assigned per task"
+    },
+    {
+     "icon": "shieldcheck",
+     "t": "Compliance review assistant",
+     "d": "First-pass compliance screening of legal documents and marketing materials, with sensitive wording flagged and full results logged.",
+     "h": "Every call is logged and auditable, and requests go only through official model channels"
+    },
+    {
+     "icon": "phone",
+     "t": "Support and callback bots",
+     "d": "Business inquiries, status lookups and callback scripts, connectable to ticketing systems.",
+     "h": "Spread calls across models at peak, with billing split by branch or team"
+    }
+   ],
+   "ec": [
+    {
+     "icon": "cart",
+     "t": "Product copy and detail pages",
+     "d": "Bulk selling-point copy, detail-page structure and livestream scripts that fit each category.",
+     "h": "Batch jobs scale up during big sales and avoid rate-limited channels"
+    },
+    {
+     "icon": "target",
+     "t": "Peak-season support scaling",
+     "d": "Support scales to absorb promotion-season spikes and falls back afterwards.",
+     "h": "Spread peak traffic across vendors so one vendor's rate limit does not affect service"
+    },
+    {
+     "icon": "star",
+     "t": "Review insights",
+     "d": "Sentiment analysis and attribution across all reviews, with suggestions for merchandising and operations.",
+     "h": "Batch analysis is scheduled in low-cost windows for better cost on the same task"
+    }
+   ],
+   "media": [
+    {
+     "icon": "align",
+     "t": "Long-text summaries and rewriting",
+     "d": "Speed-read long articles, rewrite in several styles and generate headlines to lift the content team's output.",
+     "h": "Long-context and lightweight models are assigned per article, so no single high-end model carries everything"
+    },
+    {
+     "icon": "image",
+     "t": "Multimodal content review",
+     "d": "Compliance review of text-and-image content and video covers, blocking sensitive items and handing off to human review.",
+     "h": "Multimodal models behind one interface, swappable for a better model without changing the workflow"
+    },
+    {
+     "icon": "bulb",
+     "t": "Topic and asset generation",
+     "d": "Trending topics, content outlines and image copy generated together.",
+     "h": "A two-stage pipeline of volume and polishing models keeps per-article cost under control"
+    }
+   ],
+   "dev": [
+    {
+     "icon": "checksq",
+     "t": "Unit test and case generation",
+     "d": "Bulk unit tests and edge cases per function or API, ready to run in CI.",
+     "h": "Batch jobs run off-peak overnight, cutting cost and protecting online resources"
+    },
+    {
+     "icon": "book",
+     "t": "Engineering knowledge base",
+     "d": "Internal framework docs and past tickets become a Q&A base, shortening onboarding.",
+     "h": "Lightweight models for retrieval and stronger models for generation keep routine queries cheap"
+    },
+    {
+     "icon": "search",
+     "t": "Code review assistance",
+     "d": "Automatic review of commits, risk hints and team-convention checks.",
+     "h": "Stronger models only for key changes, lightweight models for routine commits"
+    }
+   ],
+   "mfg": [
+    {
+     "icon": "tool",
+     "t": "Equipment manual Q&A",
+     "d": "Maintenance manuals and fault cases become a knowledge base, so frontline staff find problems quickly.",
+     "h": "Lightweight retrieval plus stronger generation for faster answers on the shop floor"
+    },
+    {
+     "icon": "eye",
+     "t": "Visual quality inspection",
+     "d": "Spot appearance defects and draft inspection reports, handed to human review.",
+     "h": "Multimodal models behind one interface: swap in a better model while the inspection flow stays the same"
+    },
+    {
+     "icon": "file",
+     "t": "Process document parsing",
+     "d": "Structured parsing of SOPs, drawings and standards for knowledge capture and retrieval.",
+     "h": "Long-context models for long documents, assigned by document type"
+    },
+    {
+     "icon": "truck",
+     "t": "Supply chain risk digests",
+     "d": "Summaries of supplier news and policy changes, with timely alerts on anomalies.",
+     "h": "Scheduled batch jobs run off-peak, with usage itemized against department budgets"
+    }
+   ]
+  }
+ }
+}

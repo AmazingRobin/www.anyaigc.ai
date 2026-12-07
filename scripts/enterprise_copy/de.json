@@ -1,0 +1,537 @@
+{
+ "html_lang": "de",
+ "title": "KI-API für Unternehmen: über 300 Modelle, ein Schlüssel | AnyAIGC",
+ "desc": "Unternehmenszugang zu über 300 KI-Modellen mit einem OpenAI-kompatiblen Schlüssel. Rechnungen selbst in der Konsole ausstellen, fester Support-Kontakt.",
+ "keywords": "KI-API für Unternehmen,KI-API Rechnung,KI-API für Teams,OpenAI-kompatible API,ein API-Schlüssel über 300 Modelle,LLM-API-Gateway,LLM-API Unternehmenszugang,AnyAIGC",
+ "og_alt": "AnyAIGC Unternehmenszugang: Rechnungen im Konto und dedizierter Support",
+ "nav": [
+  [
+   "Funktionen",
+   "#features"
+  ],
+  [
+   "Modelle",
+   "#models"
+  ],
+  [
+   "Schnellstart",
+   "#steps"
+  ],
+  [
+   "Unternehmen",
+   "#enterprise"
+  ],
+  [
+   "Anwendungsfälle",
+   "#scene"
+  ],
+  [
+   "FAQ",
+   "#faq"
+  ]
+ ],
+ "h1_a": "Unternehmenszugang",
+ "h1_b": " zu über 300 KI-Modellen mit einem Schlüssel",
+ "hero_h2_a": "Ein Schlüssel, ",
+ "hero_h2_b": "OpenAI-kompatibel, Rechnungen selbst ausgestellt",
+ "lead": "AnyAIGC ist OpenAI-kompatibel. Teams und Unternehmen erhalten einen API-Schlüssel für über 300 Modelle, Rechnungen, die sie selbst in der Konsole über den tatsächlich aufgeladenen Betrag ausstellen, sowie einen festen Ansprechpartner für Support und Technik.",
+ "stats": [
+  [
+   "300",
+   "+",
+   "Modelle, ein Schlüssel"
+  ],
+  [
+   "$1",
+   " Minimum",
+   "Aufladen ab $1, nicht genutztes Guthaben erstattungsfähig"
+  ],
+  [
+   "5 Mio.",
+   "",
+   "Gratis-Test-Tokens für neue Konten"
+  ],
+  [
+   "Rechnungen",
+   "",
+   "Von Ihnen selbst in der Konsole ausgestellt"
+  ],
+  [
+   "Support",
+   "",
+   "Dedizierter Support und technischer Ansprechpartner"
+  ]
+ ],
+ "gv": {
+  "l_lab": "Ihre Geschäftssysteme",
+  "l": [
+   "Kundenservice",
+   "Wissensdatenbank / RAG",
+   "Datenanalyse",
+   "Agents / Workflows"
+  ],
+  "t": "AnyAIGC · Enterprise-Gateway",
+  "s": "Einheitliches Protokoll · Intelligentes Routing · Failover zwischen Anbietern · Nutzungsbasierte Abrechnung",
+  "b": [
+   "Einheitlicher Modellkatalog",
+   "Intelligentes Routing",
+   "Anbieterübergreifendes Failover",
+   "Kontingente und Budgets"
+  ],
+  "r_lab": "Über 300 Modelle",
+  "r": [
+   "Text- und Reasoning-Modelle",
+   "Bildgenerierung",
+   "Videogenerierung",
+   "Audio- und Musikmodelle"
+  ]
+ },
+ "trust_bar": [
+  "OpenAI-kompatibel",
+  "Abrechnung pro Anfrage",
+  "Rechnungen im Konto",
+  "Offizielle Modellkanäle",
+  "Erstattungsfähiges Guthaben"
+ ],
+ "banner": "Neue Konten erhalten <b>5 Mio. Gratis-Tokens</b> zum Testen. Prüfen Sie zuerst die Ergebnisse und entscheiden Sie dann, ob Sie Guthaben aufladen.",
+ "banner_btn": "Jetzt sichern",
+ "why_tag": "Funktionen",
+ "why_h2": "Warum Unternehmen sich für AnyAIGC entscheiden",
+ "why_sub": "Worauf Einkauf, Finanzabteilung und Entwicklung jeweils achten.",
+ "why": [
+  [
+   "file",
+   "",
+   "Einkauf und Abrechnung",
+   "Stellen Sie in der Konsole jederzeit selbst eine Rechnung über den tatsächlich aufgeladenen Betrag aus. Bezahlen Sie mit WeChat Pay, Alipay, USDT oder Kreditkarte."
+  ],
+  [
+   "layers",
+   "t",
+   "Eine Integration",
+   "Mit einem API-Schlüssel rufen Sie über 300 Modelle der Plattform auf, und das Guthaben gilt für alle. Zum Modellwechsel ändern Sie nur das Feld <code>model</code>. Kein neuer Schlüssel und keine neue Aufladung."
+  ],
+  [
+   "code",
+   "y",
+   "OpenAI-kompatibel",
+   "Setzen Sie im OpenAI SDK <code>base_url</code> auf <code>https://anyaigc.ai/v1</code> und authentifizieren Sie sich mit <code>Authorization: Bearer</code>. Streaming wird unterstützt. Für Claude-Modelle gibt es zusätzlich eine API im Anthropic-Format unter <code>/v1/messages</code>."
+  ],
+  [
+   "chart",
+   "",
+   "Abrechnung und Kontingente",
+   "Die Konsole zeigt Tokens und Kosten jeder Anfrage, und Sie können für jeden API-Schlüssel ein Kontingent festlegen."
+  ],
+  [
+   "shield",
+   "t",
+   "Offizielle Kanäle und Daten",
+   "Anfragen laufen über offizielle Modellkanäle, nie über günstigere oder per Reverse Engineering nachgebaute Ersatzmodelle. Sofern das Gesetz es nicht verlangt, werden Ihre Prompts und Ausgaben weder dauerhaft gespeichert noch für Training verwendet. Siehe <a href=\"{privacy}\">Datenschutzerklärung</a>."
+  ],
+  [
+   "headset",
+   "y",
+   "Dedizierter Support",
+   "Arbeiten Sie bei Onboarding, Migration und Fehlersuche mit einem festen Ansprechpartner für Support und Technik zusammen."
+  ]
+ ],
+ "models_tag": "Modellmatrix",
+ "models_h2a": "Über 300 Modelle, ",
+ "models_h2b": "ein Schlüssel",
+ "models_sub": "Hier sehen Sie einige der Modelle, zu denen es auf dieser Website einen Guide gibt. Öffnen Sie einen Guide, um Anbindung und Kosten zu sehen. Die vollständige Liste und aktuelle Preise finden Sie im Modellkatalog.",
+ "tabs": [
+  [
+   "t",
+   "Text und Reasoning"
+  ],
+  [
+   "i",
+   "Bildgenerierung"
+  ],
+  [
+   "v",
+   "Videogenerierung"
+  ],
+  [
+   "a",
+   "Audio und Musik"
+  ]
+ ],
+ "mmore": "Die vollständige Liste und aktuelle Preise finden Sie im",
+ "gw_tag": "Eine Integration",
+ "gw_h2": "Jeden Anbieter einzeln anbinden oder einen Schlüssel nutzen?",
+ "gw_sub": "Für ein Unternehmen liegt der Unterschied nicht darin, ob sich ein Modell aufrufen lässt, sondern darin, ob Einkauf, Zahlung, Rechnungsstellung und Abgleich für jeden Anbieter wiederholt werden müssen.",
+ "bad_h": "Einzelne Anbieter: je ein eigener Prozess",
+ "bad": [
+  "Registrierung, Aufladung und Rechnung bei jedem Anbieter einzeln, mit verstreuten Unterlagen",
+  "Jeder Anbieter hat ein eigenes SDK, eigene Authentifizierung und ein eigenes Anfrageformat, ein Modellwechsel bedeutet also Codeänderungen",
+  "Kontingente und Rechnungen werden Anbieter für Anbieter geprüft und abgeglichen",
+  "Einkauf und Zahlung müssen für jeden Anbieter einzeln durchlaufen werden"
+ ],
+ "good_h": "AnyAIGC: ein Schlüssel, eine Anlaufstelle",
+ "good": [
+  "Ein API-Schlüssel ruft über 300 Modelle auf, und das Guthaben gilt für alle",
+  "Kompatibel mit den API-Formaten von OpenAI und Anthropic",
+  "Stellen Sie in der Konsole selbst eine Rechnung über den tatsächlich aufgeladenen Betrag aus",
+  "Tokens und Kosten jeder Anfrage einsehen und für jeden API-Schlüssel ein Kontingent festlegen"
+ ],
+ "steps_tag": "Schnellstart",
+ "steps_h2": "In vier Schritten zum Unternehmenszugang",
+ "steps_sub": "OpenAI-kompatibel: Tauschen Sie in vorhandenem Code Base-URL und Schlüssel gegen die von AnyAIGC aus. Die Struktur Ihrer Nachrichten und Ihr Streaming-Code bleiben unverändert.",
+ "steps": [
+  [
+   "STEP 01",
+   "Registrieren und testen",
+   "Teams können zuerst den <a href=\"{support}\">Support kontaktieren</a>, um Rechnungen und Zahlung zu klären, oder sich <a href=\"{reg}\">registrieren</a> und mit 5 Mio. kostenlosen Test-Tokens testen.",
+   "Support kontaktieren ↗",
+   "{support}"
+  ],
+  [
+   "STEP 02",
+   "Guthaben aufladen",
+   "Aufladung ab $1. WeChat Pay, Alipay, USDT und Kreditkarte werden unterstützt. Ihr Guthaben ist in USD und gilt für alle Modelle der Plattform.",
+   "Zahlung und Rechnungen ↗",
+   "#enterprise"
+  ],
+  [
+   "STEP 03",
+   "API-Schlüssel erstellen",
+   "Erstellen Sie in der Konsole einen Token und kopieren Sie den Schlüssel, der mit <code>sk-</code> beginnt. Für jeden API-Schlüssel können Sie ein Kontingent festlegen.",
+   "Konsole öffnen ↗",
+   "{console}"
+  ],
+  [
+   "STEP 04",
+   "API aufrufen",
+   "Setzen Sie im OpenAI SDK <code>base_url</code> auf <code>https://anyaigc.ai/v1</code> und lassen Sie den Rest Ihres Codes unverändert. Sie kommen von OpenRouter? Siehe den <a href=\"/{lang}/switch/openrouter\">Migrationsleitfaden</a>.",
+   "API-Doku lesen ↗",
+   "{docs}"
+  ]
+ ],
+ "code_h2": "Beispiel",
+ "code_sub": "Die hervorgehobenen Teile ändern Sie. Der Schlüssel wird aus einer Umgebungsvariable gelesen. Das Beispiel wurde nicht als echte, abgerechnete Anfrage ausgeführt. Details wie Function Calling finden Sie daher auf der jeweiligen Modellseite und in der <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API-Doku</a>. Tool-Aufrufe der GPT-6-Serie laufen über <code>/v1/responses</code>.",
+ "code_title": "OpenAI SDK · Python",
+ "copy": "Kopieren",
+ "copied": "Kopiert",
+ "code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"⟦https://anyaigc.ai/v1⟧\",\n    api_key=os.environ[\"⟦ANYAIGC_API_KEY⟧\"],\n)\nresp = client.chat.completions.create(\n    model=\"gpt-5.5\",\n    messages=[{\"role\": \"user\", \"content\": \"@@HELLO@@\"}],\n)\nprint(resp.choices[0].message.content)",
+ "steps_note": "Neue Konten erhalten 5 Mio. kostenlose Test-Tokens, sodass Sie testen können, bevor Sie Guthaben aufladen.",
+ "ent_tag": "Unternehmen",
+ "sc_tag": "Anwendungsfälle",
+ "sc_h2": "KI-Anwendungsfälle für Unternehmensteams",
+ "sc_sub": "Modellwahl, Compliance-Grenzen und Kostenstruktur unterscheiden sich je nach Branche stark. Dies sind häufige Einsatzweisen von AnyAIGC, und neue Konten erhalten 5 Mio. kostenlose Test-Tokens, um sie zuerst an echter Arbeit auszuprobieren.",
+ "faq_tag": "FAQ",
+ "faq_h2": "FAQ zum Unternehmenszugang",
+ "faq": [
+  [
+   "Wie läuft der Einkauf für Unternehmen ab?",
+   "Wenden Sie sich an den AnyAIGC-Support und beschreiben Sie Ihren Bedarf. Sie können Guthaben per WeChat Pay, Alipay, USDT oder Kreditkarte aufladen, in der Konsole selbst Rechnungen über den tatsächlich aufgeladenen Betrag ausstellen und mit einem festen Ansprechpartner für Support und Technik zusammenarbeiten."
+  ],
+  [
+   "Wie erreiche ich den Support für Unternehmen?",
+   "Öffnen Sie die Seite <a href=\"{support}\">Kontakt</a>, um den Support über WeChat, QQ oder Telegram zu erreichen."
+  ],
+  [
+   "Wie binde ich vorhandenen OpenAI-Code an AnyAIGC an?",
+   "Setzen Sie im OpenAI SDK <code>base_url</code> auf <code>https://anyaigc.ai/v1</code>, verwenden Sie Ihren AnyAIGC-API-Schlüssel und schreiben Sie die Modell-ID so, wie AnyAIGC sie vorgibt. Das Format von Nachrichten und Streaming-Anfragen bleibt gleich. Sie kommen von OpenRouter? Siehe den <a href=\"/{lang}/switch/openrouter\">Migrationsleitfaden</a>."
+  ],
+  [
+   "Welche Modelle kann ein Schlüssel aufrufen?",
+   "Mit demselben Schlüssel rufen Sie über 300 Modelle der Plattform auf, und das Guthaben gilt für alle. Die vollständige Liste und aktuelle Preise finden Sie im <a href=\"{pricing}\">Modellkatalog</a>."
+  ],
+  [
+   "Ist die Parallelität begrenzt?",
+   "Bei Claude-Modellen ist die Parallelität nicht begrenzt, standardmäßig für alle Nutzer. Bei anderen Anbietern finden Sie die Angaben auf der jeweiligen Modellseite."
+  ],
+  [
+   "Kann ich für jeden API-Schlüssel ein Kontingent festlegen?",
+   "Ja. In der Konsole können Sie für jeden API-Schlüssel ein Kontingent festlegen und Tokens und Kosten jeder Anfrage einsehen."
+  ]
+ ],
+ "cta_h2": "Der Unternehmenszugang beginnt mit einer Nachricht",
+ "cta_p": "Schildern Sie dem Support Ihren Bedarf bei Rechnungen und Zahlung, und er bestätigt Ihnen die Anbindung. Oder registrieren Sie sich zuerst und testen Sie mit <b>5 Mio. Gratis-Tokens</b>.",
+ "cta_note": "Support über WeChat, QQ oder Telegram",
+ "foot_brand": "AnyAIGC ist ein unabhängiger API-Anbieter: ein Schlüssel für über 300 Modelle, OpenAI-kompatibel, mit Rechnungen, die Sie selbst in der Konsole ausstellen.",
+ "foot_cols": [
+  [
+   "Produkt",
+   [
+    [
+     "Modellguides",
+     "/{lang}/models/"
+    ],
+    [
+     "Modellkatalog",
+     "{pricing}"
+    ],
+    [
+     "API-Doku",
+     "{docs}"
+    ],
+    [
+     "Migration von OpenRouter",
+     "/{lang}/switch/openrouter"
+    ]
+   ]
+  ],
+  [
+   "Unternehmen",
+   [
+    [
+     "Funktionen",
+     "#features"
+    ],
+    [
+     "Schnellstart",
+     "#steps"
+    ],
+    [
+     "FAQ",
+     "#faq"
+    ],
+    [
+     "Support kontaktieren",
+     "{support}"
+    ]
+   ]
+  ],
+  [
+   "Konto und Rechtliches",
+   [
+    [
+     "Registrieren",
+     "{reg}"
+    ],
+    [
+     "Konsole",
+     "{console}"
+    ],
+    [
+     "Datenschutzerklärung",
+     "{privacy}"
+    ],
+    [
+     "Nutzungsbedingungen",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "disclaimer": "© 2026 AnyAIGC. Die hier genannten Modellnamen und Marken sind Eigentum ihrer jeweiligen Inhaber. AnyAIGC ist ein unabhängiger API-Anbieter und steht in keiner Verbindung zu diesen Anbietern.",
+ "skip": "Zum Hauptinhalt springen",
+ "nav_aria": "Hauptnavigation",
+ "menu_open": "Menü öffnen",
+ "menu_lbl": "Menü",
+ "menu_close": "Menü schließen",
+ "doc_link": "API-Doku",
+ "login": "Anmelden",
+ "contact": "Support kontaktieren",
+ "get_key": "API-Schlüssel holen",
+ "reg_try": "Mit kostenlosem Konto starten",
+ "hero_tag": "Unternehmenszugang für Teams und Firmen",
+ "poc_hint": "Neue Konten erhalten <b>5 Mio. Gratis-Tokens</b> · erst testen, später aufladen",
+ "trust_tag": "Vertrauen",
+ "mtabs_aria": "Modellkategorien",
+ "stabs_aria": "Branchen",
+ "mmore_links": [
+  [
+   "Modellkatalog ↗",
+   "{pricing}"
+  ],
+  [
+   "Alle Modellguides ↗",
+   "/{lang}/models/"
+  ]
+ ],
+ "crumb_home": "Startseite",
+ "crumb_here": "Unternehmenszugang",
+ "hello": "Hallo",
+ "og": {
+  "kicker": "Unternehmenszugang",
+  "title": [
+   "API-Zugang für Unternehmen",
+   "Rechnungen · Dedizierter Support"
+  ],
+  "sub": "Ein Schlüssel für über 300 Modelle · OpenAI-kompatibel",
+  "tags": [
+   "Rechnungen im Konto",
+   "Dedizierter Support",
+   "Über 300 Modelle",
+   "OpenAI-kompatibel"
+  ]
+ },
+ "scenes": {
+  "tabs": [
+   [
+    "pick",
+    "Auswahl"
+   ],
+   [
+    "fin",
+    "Finanzwesen"
+   ],
+   [
+    "ec",
+    "E-Commerce und Handel"
+   ],
+   [
+    "media",
+    "Medien und Content"
+   ],
+   [
+    "dev",
+    "Softwareentwicklung"
+   ],
+   [
+    "mfg",
+    "Fertigung"
+   ]
+  ],
+  "data": {
+   "pick": [
+    {
+     "icon": "message",
+     "t": "Kundenservice und After-Sales",
+     "d": "Mehrstufige Dialoge, Stimmungserkennung und Ticket-Übergabe, angebunden an Ihre Wissensdatenbank für ganztägige Antworten.",
+     "h": "Lastspitzen auf Modelle mit niedriger Latenz leiten und nachts auf kostengünstige Modelle umschalten"
+    },
+    {
+     "icon": "book",
+     "t": "Fragen und Antworten zur Wissensdatenbank",
+     "d": "Antworten mit Retrieval-Augmented Generation auf Basis von Richtlinien, Produkten und Tickets, mit nachvollziehbaren Quellen.",
+     "h": "Schlanke Modelle für die Suche, stärkere Modelle für die Antwortgenerierung"
+    },
+    {
+     "icon": "code",
+     "t": "Code-Assistent für Entwickler",
+     "d": "Code-Vervollständigung, Review-Vorschläge, Unit-Tests und Refactoring-Hilfe für gängige Programmiersprachen und interne Frameworks.",
+     "h": "Modelle mit niedriger Latenz für die Vervollständigung im Alltag, bei komplexem Refactoring der Wechsel auf stärkere Modelle"
+    },
+    {
+     "icon": "trend",
+     "t": "Datenanalyse und Berichte",
+     "d": "Text2SQL-Abfragen, tägliche Geschäftsberichte und automatische Ursachenanalyse bei Auffälligkeiten, angebunden an Data Warehouse und BI-Tools.",
+     "h": "Batch-Jobs laufen auf kostengünstigen Modellen, die Nutzung wird nach Abteilungsbudgets aufgeschlüsselt"
+    },
+    {
+     "icon": "pen",
+     "t": "Marketing-Content-Produktion",
+     "d": "Texte in großen Mengen, Bild-Text-Beiträge und Social-Media-Inhalte, begrenzt durch Markensprache und Compliance-Wortlisten.",
+     "h": "Gestufte Modelle für Entwürfe in großer Menge und die abschließende Qualitätsprüfung ergeben eine zweistufige Pipeline"
+    },
+    {
+     "icon": "building",
+     "t": "Zentrale Steuerung über Abteilungen hinweg",
+     "d": "Ein Einstiegspunkt für alle Modellaufrufe im Unternehmen: Kontingente, Budgets, Audit und transparente Nutzung.",
+     "h": "Kontingente und Budgetobergrenzen pro Abteilung festlegen, mit Warnung am Limit und unternehmensweitem Überblick über die Ausgaben"
+    }
+   ],
+   "fin": [
+    {
+     "icon": "chart",
+     "t": "Recherche-Zusammenfassungen",
+     "d": "Zusammenfassungen und Kernaussagen für Unternehmensmitteilungen, Research-Berichte und Nachrichten in großer Zahl, mit zeitgesteuerten Briefings.",
+     "h": "Modelle mit langem Kontext für lange Dokumente, schlanke Modelle für die Kernaussagen, je Aufgabe zugewiesen"
+    },
+    {
+     "icon": "shieldcheck",
+     "t": "Compliance-Prüfassistent",
+     "d": "Erste Compliance-Prüfung von Rechtsdokumenten und Marketingmaterial, mit Markierung sensibler Formulierungen und Protokollierung aller Ergebnisse.",
+     "h": "Jeder Aufruf wird protokolliert und ist prüfbar, und Anfragen laufen nur über offizielle Modellkanäle"
+    },
+    {
+     "icon": "phone",
+     "t": "Service- und Rückruf-Bots",
+     "d": "Kundenanliegen, Statusabfragen und Rückruf-Skripte, anbindbar an Ticketsysteme.",
+     "h": "Aufrufe zu Spitzenzeiten auf mehrere Modelle verteilen, mit Abrechnung getrennt nach Filiale oder Team"
+    }
+   ],
+   "ec": [
+    {
+     "icon": "cart",
+     "t": "Produkttexte und Detailseiten",
+     "d": "Verkaufsargumente in großen Mengen, Aufbau von Detailseiten und Livestream-Skripte passend zur jeweiligen Warengruppe.",
+     "h": "Batch-Jobs skalieren bei großen Aktionen hoch und meiden Kanäle mit Ratenlimit"
+    },
+    {
+     "icon": "target",
+     "t": "Kundenservice in der Hochsaison skalieren",
+     "d": "Der Kundenservice wächst mit, um Spitzen in Aktionszeiträumen aufzufangen, und fährt danach wieder zurück.",
+     "h": "Lastspitzen auf mehrere Anbieter verteilen, damit das Ratenlimit eines Anbieters den Service nicht beeinträchtigt"
+    },
+    {
+     "icon": "star",
+     "t": "Auswertung von Kundenbewertungen",
+     "d": "Stimmungsanalyse und Ursachenzuordnung über alle Bewertungen, mit Vorschlägen für Sortiment und Betrieb.",
+     "h": "Batch-Analysen laufen in günstigen Zeitfenstern, für niedrigere Kosten bei gleicher Aufgabe"
+    }
+   ],
+   "media": [
+    {
+     "icon": "align",
+     "t": "Zusammenfassen und Umschreiben langer Texte",
+     "d": "Lange Artikel schnell erfassen, in mehreren Stilen umschreiben und Überschriften erzeugen, um die Leistung des Content-Teams zu steigern.",
+     "h": "Modelle mit langem Kontext und schlanke Modelle werden je Artikel zugewiesen, sodass nicht ein einziges High-End-Modell alles trägt"
+    },
+    {
+     "icon": "image",
+     "t": "Multimodale Inhaltsprüfung",
+     "d": "Compliance-Prüfung von Text-Bild-Inhalten und Video-Covern, mit Sperrung sensibler Elemente und Übergabe an die manuelle Prüfung.",
+     "h": "Multimodale Modelle hinter einer Schnittstelle, gegen ein besseres Modell austauschbar, ohne den Ablauf zu ändern"
+    },
+    {
+     "icon": "bulb",
+     "t": "Themen- und Asset-Generierung",
+     "d": "Trendthemen, Content-Gliederungen und Bildtexte werden gemeinsam erzeugt.",
+     "h": "Eine zweistufige Pipeline aus Modellen für Menge und Feinschliff hält die Kosten pro Beitrag im Griff"
+    }
+   ],
+   "dev": [
+    {
+     "icon": "checksq",
+     "t": "Unit-Tests und Testfälle",
+     "d": "Unit-Tests und Randfälle in großer Zahl je Funktion oder API, bereit für den Lauf in der CI.",
+     "h": "Batch-Jobs laufen nachts außerhalb der Spitzenzeiten, das senkt die Kosten und entlastet die Produktivsysteme"
+    },
+    {
+     "icon": "book",
+     "t": "Wissensdatenbank für die Entwicklung",
+     "d": "Dokumentation interner Frameworks und frühere Tickets werden zu einer Fragen-und-Antworten-Basis, die die Einarbeitung verkürzt.",
+     "h": "Schlanke Modelle für die Suche, stärkere für die Generierung, damit Routineabfragen günstig bleiben"
+    },
+    {
+     "icon": "search",
+     "t": "Unterstützung beim Code-Review",
+     "d": "Automatische Prüfung von Commits, Risikohinweise und Kontrolle der Teamkonventionen.",
+     "h": "Stärkere Modelle nur für wichtige Änderungen, schlanke Modelle für Routine-Commits"
+    }
+   ],
+   "mfg": [
+    {
+     "icon": "tool",
+     "t": "Fragen zu Gerätehandbüchern",
+     "d": "Wartungshandbücher und Störfälle werden zur Wissensdatenbank, damit das Personal vor Ort Probleme schnell findet.",
+     "h": "Schlanke Suche plus stärkere Generierung für schnellere Antworten in der Produktion"
+    },
+    {
+     "icon": "eye",
+     "t": "Visuelle Qualitätsprüfung",
+     "d": "Optische Mängel erkennen und Prüfberichte entwerfen, mit Übergabe an die manuelle Prüfung.",
+     "h": "Multimodale Modelle hinter einer Schnittstelle: Ein besseres Modell lässt sich einsetzen, während der Prüfablauf gleich bleibt"
+    },
+    {
+     "icon": "file",
+     "t": "Auswertung von Prozessdokumenten",
+     "d": "Strukturierte Auswertung von Arbeitsanweisungen (SOPs), Zeichnungen und Normen für Wissenssicherung und Suche.",
+     "h": "Modelle mit langem Kontext für lange Dokumente, je nach Dokumenttyp zugewiesen"
+    },
+    {
+     "icon": "truck",
+     "t": "Lieferkettenrisiken im Überblick",
+     "d": "Zusammenfassungen von Lieferantennachrichten und Richtlinienänderungen, mit rechtzeitigen Warnungen bei Auffälligkeiten.",
+     "h": "Zeitgesteuerte Batch-Jobs laufen außerhalb der Spitzenzeiten, die Nutzung wird nach Abteilungsbudgets aufgeschlüsselt"
+    }
+   ]
+  }
+ }
+}

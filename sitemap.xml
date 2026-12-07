@@ -14567,4 +14567,70 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/switch/openrouter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/switch/openrouter"/>
   </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/enterprise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/enterprise"/>
+  </url>
 </urlset>
