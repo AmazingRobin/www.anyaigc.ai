@@ -1,0 +1,1057 @@
+{
+ "html_lang": "en",
+ "title": "Image Generation API: GPT Image, Nano Banana, Seedream | AnyAIGC",
+ "desc": "Compare GPT Image, Nano Banana, Seedream, Qwen Image and Midjourney by capability: text to image, editing, inpainting. One key, official examples, invoices.",
+ "keywords": "image generation API,AI image API,text to image API,image to image API,image editing API,image model API comparison,GPT Image API,Nano Banana API,Seedream API,Qwen Image API,Midjourney API,Grok Imagine API,image API for business,image API invoice,AnyAIGC",
+ "og_alt": "AnyAIGC image generation API by capability: text to image, image to image, multi-reference, inpainting, text rendering",
+ "og": {
+  "kicker": "Image generation API",
+  "title": [
+   "Pick an image model by need",
+   "One key calls them all"
+  ],
+  "sub": "GPT Image · Nano Banana · Seedream · Qwen Image · Midjourney",
+  "tags": [
+   "Text to image",
+   "Image to image",
+   "Multi-reference",
+   "Inpainting"
+  ]
+ },
+ "crumb_home": "Home",
+ "crumb_here": "Image generation API",
+ "nav": [
+  [
+   "Find a model",
+   "#pick"
+  ],
+  [
+   "Capabilities",
+   "#matrix"
+  ],
+  [
+   "Versions",
+   "#versions"
+  ],
+  [
+   "Pricing",
+   "#pricing"
+  ],
+  [
+   "Enterprise",
+   "#enterprise"
+  ],
+  [
+   "FAQ",
+   "#faq"
+  ]
+ ],
+ "hero_tag": "Choosing an image generation API",
+ "h1_a": "Image generation API, ",
+ "h1_b": "one key for GPT Image, Nano Banana, Seedream and more",
+ "lead": "With one AnyAIGC key you can call {n} image models across GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine, Midjourney, Muse and Vidu, covering <b>text-to-image, image-to-image, multi-reference, inpainting and text rendering</b>. Pick a model for the image you want to make, check the examples, then click “Use it”.",
+ "hero_btn2": "Find a model by need",
+ "stat_models": "image models",
+ "stat_vendors": "vendor families",
+ "stat_caps": "capability types",
+ "stat_clips": "example images",
+ "stat_key_b": "1",
+ "stat_key": "key for all of them",
+ "matrix_tag": "Capability matrix",
+ "matrix_h2": "What each model supports",
+ "matrix_sub": "See at a glance which model can do what you need. Hover over a ✓ for details, and click a model name for pricing and call examples.",
+ "col_model": "Model",
+ "col_res": "Max resolution",
+ "col_ratio": "Aspect ratio",
+ "col_vendor": "Vendor",
+ "col_from": "Lowest price",
+ "lg_yes": "Supported per official docs",
+ "lg_no": "Not supported (not in docs)",
+ "lg_note": "Capabilities come from the vendors' official materials and change as vendors update them. The interfaces and parameters AnyAIGC actually offers are as described in each model guide and the API docs.",
+ "role_latest": "Latest",
+ "role_prev": "Previous",
+ "caps": [
+  [
+   "t2i",
+   "Text to image",
+   "Text to image: generate images from a text description alone",
+   "Enter a prompt and get an image directly. Good when you have no assets yet and want to see how the visuals look first.",
+   "Poster and cover drafts, e-commerce scene images, illustrations and concept art, social media visuals."
+  ],
+  [
+   "i2i",
+   "Image to image",
+   "Image to image: edit a picture with an image plus a text instruction",
+   "Give it an image and describe what to change: restyle it, swap the background, edit one area. The original sets the subject, so it is easier to control than text alone.",
+   "Swapping product backgrounds, portrait style transfer, refreshing old images, producing several versions of one image."
+  ],
+  [
+   "multi_reference",
+   "Multi-reference",
+   "Multi-reference: use several images to lock subject and style",
+   "Provide several reference images so characters, products and style stay consistent in the new image, or merge several images into one.",
+   "Character-consistent series, on-brand marketing materials, product combination shots, composites of several people in one photo."
+  ],
+  [
+   "inpaint",
+   "Inpainting",
+   "Inpainting: change only one part of the image",
+   "Mark the area to change with a mask or selection and the rest of the image stays untouched. Some models can also extend the image outward.",
+   "Removing clutter, replacing a product, rewriting a text area, extending a portrait image to landscape."
+  ],
+  [
+   "text_render",
+   "Text rendering",
+   "Text rendering: put readable text in the image",
+   "Titles, slogans and packaging text are generated directly in the image, with no typesetting afterward.",
+   "Poster titles, product packaging, infographics, social media images with copy."
+  ],
+  [
+   "hires",
+   "2K / 4K output",
+   "2K / 4K output: generate high-resolution images directly",
+   "The vendor's official materials state support for 2K or 4K output, which suits images for print or large displays.",
+   "Print posters, hero images for product pages, large-screen displays, assets that need cropping."
+  ],
+  [
+   "multi_output",
+   "Multiple outputs",
+   "Multiple outputs: several images in one request",
+   "One request returns several images, or a coherent set with the number you specify.",
+   "Choosing between several options at once, illustration series, storyboards and comics."
+  ],
+  [
+   "grounding",
+   "Search grounding",
+   "Search grounding: look up live information before generating",
+   "The model can call search before generating, so people, events and data in the image stay closer to reality.",
+   "News and trending-topic images, infographics with live data, scenes that need real landmarks and product appearances."
+  ],
+  [
+   "vary_upscale",
+   "Vary and upscale",
+   "Variations and upscaling: keep iterating on an existing image",
+   "Create lighter or stronger variations of a generated image, regenerate it, or upscale it to a higher resolution.",
+   "Fine-tuning an image you like, producing several close versions in batch, upscaling the final image before delivery."
+  ]
+ ],
+ "capsec_tag": "Compare by capability",
+ "capsec_h2": "Which models offer each capability",
+ "capsec_sub": "See which models can do each task and how far each one goes, all in one block. Example images, where available, appear below.",
+ "scenes_lbl": "Good for: ",
+ "src_label": "Source",
+ "detail_none": "Supported per official docs",
+ "clip_prompt": "Prompt: ",
+ "clip_source": "Source page ↗",
+ "ver_tag": "Latest two versions",
+ "ver_h2": "How each vendor's latest two versions differ",
+ "ver_sub": "See what the newer version adds and how the specs differ before you choose. Commercial licensing follows each vendor's official terms.",
+ "diff_lbl": "Compared with the previous version: ",
+ "strengths_lbl": "Highlights from the vendor",
+ "scen_lbl": "Use cases the vendor mentions",
+ "src_from": "Source: ",
+ "checked_lbl": "Official info checked on: ",
+ "price_tag": "Pricing",
+ "price_h2": "Lowest price per model",
+ "price_sub": "Below is the <b>lowest price</b> for each model. The billing unit varies by model (per image, per call or per token), and prices also change with resolution and quality. Click a model name for its full price table.",
+ "price_note": "Billing units vary by model and all prices are in USD. Prices come from each model guide; live prices are on the <a href=\"{pricing}\">Model Catalog</a>.",
+ "price_btn2": "View in Model Catalog",
+ "cta_h2": "Pick a model and start generating with one key",
+ "cta_p": "New accounts get <b>5M free tokens</b> to try out. Test the results first, then top up. Teams can contact support.",
+ "cta_hub": "All model guides",
+ "foot_brand": "AnyAIGC is an independent API provider: one key for 300+ models, OpenAI-compatible, with self-service invoices in the console.",
+ "disclaimer": "© 2026 AnyAIGC. Model names and trademarks mentioned here belong to their respective owners. Example images come from each vendor's official materials, with the source credited, and copyright remains with the original vendor. AnyAIGC is an independent API provider and is not affiliated with the vendors above.",
+ "foot_cols": [
+  [
+   "Product",
+   [
+    [
+     "Model Guides",
+     "/{lang}/models/"
+    ],
+    [
+     "Model Catalog",
+     "{pricing}"
+    ],
+    [
+     "API Docs",
+     "{docs}"
+    ],
+    [
+     "Enterprise",
+     "/{lang}/enterprise"
+    ]
+   ]
+  ],
+  [
+   "On this page",
+   [
+    [
+     "Capabilities",
+     "#matrix"
+    ],
+    [
+     "Versions",
+     "#versions"
+    ],
+    [
+     "Pricing",
+     "#pricing"
+    ],
+    [
+     "FAQ",
+     "#faq"
+    ]
+   ]
+  ],
+  [
+   "Account and legal",
+   [
+    [
+     "Sign up",
+     "{reg}"
+    ],
+    [
+     "Console",
+     "{console}"
+    ],
+    [
+     "Privacy Policy",
+     "{privacy}"
+    ],
+    [
+     "Terms of Service",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "faq_tag": "FAQ",
+ "faq_h2": "Image generation API FAQ",
+ "faq": [
+  [
+   "What's the difference between text-to-image, image-to-image and multi-reference?",
+   "Text-to-image generates from a text description alone. Image-to-image takes one image plus a text instruction, so the subject and composition are easier to control. Multi-reference uses several reference images to keep characters, products and style consistent, or to merge several images into one. To see which ones each model supports, check the <a href=\"#matrix\">capability matrix</a> above."
+  ],
+  [
+   "What does “—” mean in the capability matrix?",
+   "“—” means not supported: if the vendor's official materials don't state support for a capability, we treat it as unsupported. “✓” means the official materials state support. Capabilities change as vendors update, so the official docs are the final reference."
+  ],
+  [
+   "Are image APIs synchronous or asynchronous? How do I get the image?",
+   "Most models return an image URL or base64 data right after the request. Models submitted by operation, such as Midjourney, first return a task ID, and you then query for the result. Request fields and response formats differ by model, so follow the model guide and the <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API docs</a>."
+  ],
+  [
+   "How is image generation billed?",
+   "Each model has its own billing unit: some charge per image, some per call or operation, and GPT Image charges per token. The same model can also have tiers by resolution and quality. The table lists only the lowest price, all in USD; full and live prices are on the <a href=\"{pricing}\">Model Catalog</a>."
+  ],
+  [
+   "Are the example images generated by AnyAIGC?",
+   "No. The example images come from each vendor's official materials and model guides. Below each image we credit the model that generated it and link the source page. Copyright remains with the original vendor."
+  ],
+  [
+   "Why does each vendor have only two versions compared?",
+   "For each vendor, we compare the latest version available on AnyAIGC with the one before it. Vendors with only one version (such as Midjourney and Muse) are listed on their own. Differences between versions include only what the official materials state explicitly."
+  ]
+ ],
+ "wall_lbl": "Example images",
+ "wall_note": "Examples are from each vendor's official materials. Copyright belongs to the original vendors.",
+ "strip_lbl": "Available on AnyAIGC",
+ "pick_tag": "Find a model by need",
+ "pick_h2": "What kind of image do you want to make?",
+ "pick_sub": "Choose the kind of image you want, click “Use it” next to a model, then see prices and start calling in the Model Catalog.",
+ "pick_more": "See the full comparison →",
+ "picks": [
+  [
+   "t2i",
+   "Only text, straight to an image",
+   "Enter a prompt and get an image. Good for testing ideas and visual direction first."
+  ],
+  [
+   "i2i",
+   "Have an image and want to change its style or swap elements",
+   "Edit with text instructions. The original image sets the subject."
+  ],
+  [
+   "multi_reference",
+   "Characters and products must stay consistent",
+   "Several reference images lock in characters, products and style, or merge several images into one."
+  ],
+  [
+   "inpaint",
+   "Change only one part of the image",
+   "Mark the area with a mask and the rest stays unchanged. Some models can also extend the image."
+  ],
+  [
+   "text_render",
+   "Need clear text in the image",
+   "Titles, slogans and packaging text are generated directly, with no typesetting afterward."
+  ],
+  [
+   "hires",
+   "High-resolution images for print or large displays",
+   "Models whose official materials state 2K or 4K output."
+  ]
+ ],
+ "gal_tag": "Examples",
+ "gal_h2": "See the results first: examples from each vendor",
+ "gal_sub": "Images from each vendor's official materials and model guides, with the generating model credited. When you like a result, click “Use it”.",
+ "gal_all": "All",
+ "use_label": "Use it",
+ "col_use": "Use",
+ "clip_cr": "Official example · © vendor",
+ "cap_h2_suffix": " API models compared",
+ "family": {
+  "gpt": {
+   "name": "GPT Image",
+   "vendor": "OpenAI"
+  },
+  "nano": {
+   "name": "Nano Banana",
+   "vendor": "Google"
+  },
+  "seedream": {
+   "name": "Seedream",
+   "vendor": "ByteDance"
+  },
+  "qwen": {
+   "name": "Qwen Image",
+   "vendor": "Alibaba Cloud"
+  },
+  "grok": {
+   "name": "Grok Imagine Image",
+   "vendor": "xAI"
+  },
+  "midjourney": {
+   "name": "Midjourney",
+   "vendor": "Midjourney"
+  },
+  "muse": {
+   "name": "Muse Image",
+   "vendor": "Meta"
+  },
+  "vidu": {
+   "name": "Vidu Q2 Image",
+   "vendor": "Shengshu"
+  }
+ },
+ "units": {
+  "img": "image",
+  "mtok": "1M output tokens",
+  "call": "call",
+  "unit": "billing unit"
+ },
+ "col_n": "Max images per request",
+ "demo_tag": "Process demos",
+ "demo_h2": "See the process: multi-turn editing, transparent assets, layer splitting",
+ "demo_sub": "Process demos from each vendor's official materials: how one image is edited round after round, how a transparent asset is generated in one step, and how an image splits into layers. Click “Use it” on the one you like.",
+ "demo_groups": {
+  "edit": [
+   "Multi-turn editing and before-and-after comparisons",
+   "Edit the same image over several rounds and see what each round changed. Some demos also show a before-and-after comparison."
+  ],
+  "alpha": [
+   "Transparent assets",
+   "Generate images with a transparent background directly, with no cutout step, and use them in posters, stickers and design layouts."
+  ],
+  "layers": [
+   "Layer splitting and interactive editing",
+   "Split an image into multiple layers, then select one layer to replace or modify."
+  ],
+  "anim": [
+   "GIF animations and frame-by-frame animation",
+   "Generate each frame of a motion and combine the frames into a GIF or a frame-by-frame animation."
+  ]
+ },
+ "models": {
+  "gpt-image-2.6-sunburst": {
+   "rel": "Released Nov 4, 2026 with Images 2.6. Sunburst favors detail and precision; Flare favors speed.",
+   "diff": "Images generate 50% faster than before. Image annotation (marking on the image where to edit) is now in the API, a new complexity parameter controls how much planning happens before generation, and GIF and SVG export shipped with 2.6.",
+   "str": [
+    "Sunburst: at medium or high quality, higher image quality and better consistency across multi-turn edits",
+    "Flare: at low quality, about 6 seconds per image at the fastest",
+    "Flare: improved layouts for professional visuals such as posters and product images",
+    "Keeps character, product and brand details consistent across multi-turn edits"
+   ],
+   "scn": [
+    "Tasks that demand fine detail and precision",
+    "Multi-turn edits that keep characters, products and brands consistent",
+    "Posters, product images and other professional visuals",
+    "GIF animations of mascots, characters and product displays"
+   ]
+  },
+  "gpt-image-2.6-flare": {
+   "rel": "Released Nov 4, 2026 with Images 2.6, tuned for speed.",
+   "diff": "Images generate 50% faster than before. Image annotation (marking on the image where to edit) is now in the API, a new complexity parameter controls how much planning happens before generation, and GIF and SVG export shipped with 2.6.",
+   "str": [
+    "At low quality, about 6 seconds per image at the fastest",
+    "Improved layouts for professional visuals such as posters and product images",
+    "Keeps character, product and brand details consistent across multi-turn edits"
+   ],
+   "scn": [
+    "Posters",
+    "Product images and other professional visuals",
+    "GIF animations of mascots, characters and product displays"
+   ]
+  },
+  "gpt-image-2.5-sunburst": {
+   "rel": "Released Sep 8, 2026 with Images 2.5. Sunburst favors precision; Flare is the default choice for most applications.",
+   "str": [
+    "Sunburst: higher precision for careful creative work, with longer generation time",
+    "Sunburst: for high-end visual workflows that need fine control across many edits",
+    "Flare: higher quality than GPT-Image-2 with 50% lower latency",
+    "Flare: handles more complex layouts, including transparent backgrounds",
+    "Edits change only the parts you specify; all other details stay the same"
+   ],
+   "scn": [
+    "Production-ready marketing campaign assets",
+    "Retouched product images",
+    "Creator and social media content",
+    "Visual search",
+    "Fast image prototyping and high-volume generation"
+   ]
+  },
+  "gpt-image-2.5-flare": {
+   "rel": "Released Sep 8, 2026 with Images 2.5, the default choice for most applications.",
+   "str": [
+    "Higher quality than GPT-Image-2 with 50% lower latency",
+    "Handles more complex layouts, including transparent backgrounds",
+    "Edits change only the parts you specify; all other details stay the same",
+    "Up to 16 reference images per edit"
+   ],
+   "scn": [
+    "Creator and social media content",
+    "Visual search",
+    "Fast image prototyping",
+    "High-volume generation"
+   ]
+  },
+  "gpt-image-2": {
+   "rel": "Released Apr 21, 2026 with ChatGPT Images 2.0",
+   "str": [
+    "Supports text-to-image, image editing and mask-based inpainting",
+    "Up to 16 reference images per edit",
+    "Custom width and height up to 3840×2160 (sizes above 2560×1440 are experimental)",
+    "Up to 10 images per request"
+   ]
+  },
+  "grok-imagine-image-2.0": {
+   "rel": "xAI announced on Aug 7, 2026 that Imagine Image 2.0 is live on grok.com/imagine and in the iOS and Android apps",
+   "diff": "The quality parameter (low, medium, auto) is supported only in 2.0. Editing accepts up to 5 source images and supports the 21:9 and 5:2 aspect ratios. It renders small text clearly and preserves existing content when editing.",
+   "str": [
+    "Small text stays clear, with text and layout planned like a designer would",
+    "Edits change only what your prompt specifies; the rest stays the same",
+    "Content you provide is preserved across repeated generations and edits",
+    "Up to 5 source images per edit, with no manual compositing"
+   ],
+   "scn": [
+    "Information-dense posters, infographics and multi-part layouts",
+    "Photo editing, product images, product recoloring and e-commerce images",
+    "Professional headshots, icons, game assets and character design",
+    "Sketch to product image, product image to scene image"
+   ]
+  },
+  "grok-imagine-image": {
+   "str": [
+    "Text prompt straight to image, with 1K or 2K output",
+    "Up to 10 images per request"
+   ],
+   "scn": []
+  },
+  "midjourney": {
+   "rel": "V8.2 became the default version on Jul 24, 2026, with a focus on aesthetics, image quality and personalization.",
+   "str": [
+    "Text prompt to image, with a set of 4 per submission",
+    "Two upscale modes (Subtle and Creative) and two variation modes (Subtle and Strong)",
+    "Supports inpainting and extending the canvas outward",
+    "Put the text you want in straight double quotes to render it in the image; standard Latin letters and short phrases work best"
+   ],
+   "scn": [
+    "Get 4 candidates at once, then upscale or vary your pick",
+    "Upscale a finished image with Subtle or Creative",
+    "Inpainting: change only a selected area",
+    "Extend the image beyond its original borders"
+   ]
+  },
+  "muse-image": {
+   "rel": "Released Jul 7, 2026 by Meta Superintelligence Labs.",
+   "str": [
+    "Follows text instructions faithfully",
+    "Edits change only what you ask for, and stay consistent across multi-turn changes",
+    "Combines people, objects, clothing, styles and scenes from several reference images into one image",
+    "Can call search and code tools before generating, then corrects itself afterward"
+   ],
+   "scn": [
+    "Restoring old photos, removing haze, changing colors, editing sign text",
+    "Restyling a room, placing a specified lamp and cabinet across a multi-turn conversation",
+    "Searching for information first, then generating an explainer infographic",
+    "Generating a scannable QR code with code and laying it out in a poster"
+   ]
+  },
+  "nano-banana-2.1": {
+   "rel": "Released Oct 6, 2026, built on Gemini 3.6 Flash.",
+   "diff": "Built on Gemini 3.6 Flash (Nano Banana 2 is built on Gemini 3 Flash), with improved detail fidelity, prompt following and richness of detail.",
+   "str": [
+    "A new-generation image model with improved detail fidelity and prompt following",
+    "For image creation and editing that needs professional-grade precision and control, with fast multi-turn iteration",
+    "Supports multi-reference editing and mask / brush-style editing",
+    "Draws on Gemini's real-world knowledge, from complex infographics to historically accurate scenes"
+   ],
+   "scn": [
+    "Clear text in posters and complex diagrams",
+    "Localized text rendering in multiple languages",
+    "Infographics"
+   ]
+  },
+  "nano-banana-2": {
+   "rel": "Released Feb 26, 2026. Its official model name is Gemini 3.1 Flash Image, built on Gemini 3 Flash.",
+   "str": [
+    "Positioned as bringing Nano Banana Pro's world knowledge, quality and reasoning to Flash speed",
+    "In one workflow, keeps the likeness of up to 5 characters and the fidelity of up to 14 objects",
+    "Resolutions from 512px to 4K, with multiple aspect ratios",
+    "Can use live information and images from web search to draw specific subjects more accurately"
+   ],
+   "scn": [
+    "Marketing assets and designs with text, such as greeting cards",
+    "Turning notes into diagrams, data visualizations and infographics",
+    "Storyboards and serial narrative images"
+   ]
+  },
+  "nano-banana-pro": {
+   "rel": "Released Nov 20, 2025. Its official model name is Gemini 3 Pro Image, built on Gemini 3 Pro.",
+   "str": [
+    "Clear, readable text in images, with multilingual support and localized translation",
+    "Blends up to 14 images and keeps up to 5 people consistent",
+    "2K and 4K resolutions",
+    "Can connect to Google Search to build infographics from live information"
+   ],
+   "scn": [
+    "Prototypes, data infographics, turning handwritten notes into diagrams",
+    "Posters and mockups with text",
+    "Localizing multilingual content"
+   ]
+  },
+  "qwen-image-3.0": {
+   "rel": "3.0 Standard is a faster version of 3.0 Pro, with the same maximum images per request and resolution as Pro. Alibaba Cloud's official model selection page lists 3.0 Pro as the recommended model for text-to-image and image editing.",
+   "diff": "Prompts are recommended to stay within 4,500 tokens; the 2.0 series accepts up to 1300 tokens and truncates anything beyond that. 3.0 Pro handles complex layouts such as newspapers, storyboards, menus and exam papers, renders text as small as 10 pixels accurately, and supports multilingual fonts and photographic detail.",
+   "str": [
+    "Standard balances quality and speed; Pro is the flagship for image quality and supports intelligent prompt rewriting",
+    "Text-to-image and image editing share one model",
+    "Pro excels at text rendering, producing Chinese and English text that fits the material of the object, and suits complex layouts such as newspapers, storyboards, menus and exam papers",
+    "Up to 3 input images when editing, up to 6 images per request, with negative prompts supported"
+   ],
+   "scn": [
+    "Text-to-image and editing that need faster output",
+    "Complex layouts such as newspapers, storyboards, menus and exam papers",
+    "Multilingual text posters",
+    "Editing that merges several reference images"
+   ]
+  },
+  "qwen-image-3.0-pro": {
+   "rel": "Listed as the recommended model for text-to-image and image editing on Alibaba Cloud's official model selection page",
+   "diff": "Prompts are recommended to stay within 4,500 tokens; the 2.0 series accepts up to 1300 tokens and truncates anything beyond that. It handles complex layouts such as newspapers, storyboards, menus and exam papers, renders text as small as 10 pixels accurately, and supports multilingual fonts and photographic detail.",
+   "str": [
+    "Flagship image quality, with intelligent prompt rewriting",
+    "Excels at text rendering, producing Chinese and English text that fits the material of the object",
+    "Excels at complex layouts such as newspapers, storyboards, menus and exam papers, with multilingual fonts and photographic detail",
+    "Up to 6 images per request, up to 3 input images when editing, negative prompts supported"
+   ],
+   "scn": [
+    "Complex layouts such as newspapers, storyboards, menus and exam papers",
+    "Multilingual text posters",
+    "Editing that merges several reference images"
+   ]
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "rel": "The accelerated version, balancing quality and response speed. The 2026-03-03 in the model name is a snapshot marker.",
+   "str": [
+    "The accelerated version of Qwen image generation and editing, balancing quality and response speed",
+    "Excels at complex text rendering, with multi-line layouts and paragraph-level text",
+    "Editing can change text in the image, add, remove or move objects, change poses, transfer style and enhance detail",
+    "Up to 3 input images when editing"
+   ],
+   "scn": [
+    "Text posters and complex text-and-image layouts",
+    "Image editing and multi-image merging"
+   ]
+  },
+  "z-image-turbo": {
+   "rel": "A lightweight, fast text-to-image model",
+   "str": [
+    "Fast and lightweight; text-to-image only, with no editing",
+    "Supports Chinese and English text rendering",
+    "Flexible resolution, from 512×512 to 2048×2048",
+    "Always 1 image per request"
+   ],
+   "scn": [
+    "Realistic portraits",
+    "Product images",
+    "Text-to-image where speed and cost matter"
+   ]
+  },
+  "seedream-5.5": {
+   "rel": "A multimodal image generation model focused on creativity and precise execution",
+   "diff": "Multi-turn editing is more consistent, RGBA transparent-background images work in more scenarios with a wider range of inputs, layer splitting is finer, and rich-text OCR is supported. The layer-splitting limit goes from 1 base image plus 16 layers in 5.0 Pro to 1 base image plus 99 layers.",
+   "str": [
+    "Precise local changes in multi-turn editing, with unedited areas unchanged at the pixel level",
+    "Native support for transparent and semi-transparent backgrounds, generating RGBA images directly",
+    "Layer splitting outputs up to 1 base image and 99 layers",
+    "Regular text layers can return rich-text OCR results; artistic and handwritten text does not"
+   ],
+   "scn": [
+    "Many rounds of continuous editing",
+    "Transparent-background assets and stickers",
+    "Splitting an image into layers and re-laying it out",
+    "Interiors, portraits, interfaces, still lifes and photographic-style images"
+   ]
+  },
+  "seedream-5.0-pro": {
+   "rel": "A multimodal image generation model with advanced reasoning for efficient content creation",
+   "str": [
+    "Advanced reasoning, able to generate text-dense images",
+    "Responds to spatial annotations and sketch guidance",
+    "Supports layer splitting, with up to 1 base image and 16 layers that have alpha channels",
+    "Natively supports prompts and in-image text in more than ten common languages"
+   ],
+   "scn": [
+    "Infographics and posters for education and professional settings",
+    "Web hero page design from a hand-drawn sketch",
+    "Local edits to an image guided by annotations",
+    "Multilingual posters and menu translation"
+   ]
+  },
+  "seedream-5.0-lite": {
+   "rel": "A unified multimodal image generation model with deep thinking and search grounding",
+   "str": [
+    "Deep thinking and live search, able to illustrate real-time news and trending topics",
+    "Upgraded understanding, reasoning and generation across the board",
+    "Handles many styles and layouts, with details that follow the instructions"
+   ],
+   "scn": [
+    "Images that combine live news and trending topics",
+    "Posters with titles and text blocks"
+   ]
+  },
+  "seedream-4.5": {
+   "rel": "Improved across the board by scaling up the model as a whole",
+   "str": [
+    "Accurately identifies the subject in multi-image editing",
+    "Strictly preserves the details of the reference image",
+    "Further improved typesetting and dense text rendering",
+    "Clear improvement over Seedream 4.0 in prompt following, alignment and aesthetics (official internal evaluation)"
+   ],
+   "scn": [
+    "Posters and brand visuals",
+    "Exhibition posters, wedding invitations, perfume product pages and skincare launch visuals"
+   ]
+  },
+  "vidu-image-q2": {
+   "rel": "Dec 1, 2025: viduq2 added text-to-image, reference-based generation and image editing.",
+   "str": [
+    "One model supports text-to-image, image editing and reference-based generation",
+    "Up to 7 reference images, with results based on the subjects in the references",
+    "Resolution options of 1080p, 2K and 4K, with 1080p as the default",
+    "8 aspect ratios supported, or it can follow the aspect ratio of the first input image"
+   ],
+   "scn": [
+    "Keep outputs centered on one subject using up to 7 reference images",
+    "Text-to-image from a prompt alone",
+    "Images that need 2K or 4K output",
+    "Landscape, portrait, ultra-wide and other aspect ratios"
+   ]
+  }
+ },
+ "details": {
+  "gpt-image-2.6-sunburst|t2i": "Generate images from a text prompt; can also output GIF animations and SVG vector images",
+  "gpt-image-2.6-sunburst|i2i": "Keeps character, product and brand details consistent across multi-turn edits; you can also mark on the image where to edit",
+  "gpt-image-2.6-sunburst|inpaint": "Upload a PNG mask with transparent areas and only the transparent parts are repainted; image extension is also supported",
+  "gpt-image-2.6-sunburst|multi_output": "Up to 10 images per request",
+  "gpt-image-2.6-flare|t2i": "Generate images from a text prompt; can also output GIF animations and SVG vector images",
+  "gpt-image-2.6-flare|i2i": "Keeps character, product and brand details consistent across multi-turn edits; you can also mark on the image where to edit",
+  "gpt-image-2.6-flare|inpaint": "Upload a PNG mask with transparent areas and only the transparent parts are repainted; image extension is also supported",
+  "gpt-image-2.6-flare|multi_output": "Up to 10 images per request",
+  "gpt-image-2.5-sunburst|t2i": "Generate images from a text prompt",
+  "gpt-image-2.5-sunburst|i2i": "Edits change only the parts you specify; all other details stay the same",
+  "gpt-image-2.5-sunburst|multi_reference": "Up to 16 reference images per edit, each under 50 MB",
+  "gpt-image-2.5-sunburst|inpaint": "Upload a PNG mask with transparent areas and only the transparent parts are repainted; image extension is also supported",
+  "gpt-image-2.5-sunburst|hires": "Custom width and height up to 3840×2160; sizes above 2560×1440 are experimental",
+  "gpt-image-2.5-sunburst|multi_output": "Up to 10 images per request",
+  "gpt-image-2.5-flare|t2i": "Generate images from a text prompt",
+  "gpt-image-2.5-flare|i2i": "Edits change only the parts you specify; all other details stay the same",
+  "gpt-image-2.5-flare|multi_reference": "Up to 16 reference images per edit, each under 50 MB",
+  "gpt-image-2.5-flare|inpaint": "Upload a PNG mask with transparent areas and only the transparent parts are repainted; image extension is also supported",
+  "gpt-image-2.5-flare|hires": "Custom width and height up to 3840×2160; sizes above 2560×1440 are experimental",
+  "gpt-image-2.5-flare|multi_output": "Up to 10 images per request",
+  "gpt-image-2|t2i": "Generate images from a text prompt",
+  "gpt-image-2|i2i": "Upload one or more images plus a text instruction to edit them",
+  "gpt-image-2|multi_reference": "Up to 16 reference images per edit, each under 50 MB",
+  "gpt-image-2|inpaint": "Upload a PNG mask with transparent areas and only the transparent parts are repainted; image extension is also supported",
+  "gpt-image-2|hires": "Custom width and height up to 3840×2160; sizes above 2560×1440 are experimental",
+  "gpt-image-2|multi_output": "Up to 10 images per request",
+  "gpt-image-2.6-sunburst|multi_reference": "Add one or more images as references when editing to generate a new image",
+  "gpt-image-2.6-sunburst|hires": "Custom width and height up to 3840×2160 (total pixels from 655,360 to 8,294,400)",
+  "gpt-image-2.6-sunburst|text_render": "Raise the complexity level for text-heavy images and complex layouts",
+  "gpt-image-2.6-flare|multi_reference": "Add one or more images as references when editing to generate a new image",
+  "gpt-image-2.6-flare|hires": "Custom width and height up to 3840×2160 (total pixels from 655,360 to 8,294,400)",
+  "gpt-image-2.6-flare|text_render": "Raise the complexity level for text-heavy images and complex layouts",
+  "gpt-image-2.5-sunburst|text_render": "Text rendering is much better than before, but precision in text placement and sharpness is still limited",
+  "gpt-image-2.5-flare|text_render": "Text rendering is much better than before, but precision in text placement and sharpness is still limited",
+  "gpt-image-2|text_render": "Text rendering is much better than before, but precision in text placement and sharpness is still limited",
+  "grok-imagine-image-2.0|t2i": "Text prompt straight to image, with control over aspect ratio, resolution and quality",
+  "grok-imagine-image-2.0|i2i": "Input one image plus a text instruction to change its style and content, or keep editing the previous result",
+  "grok-imagine-image-2.0|multi_reference": "Up to 5 source images per edit; the output aspect ratio follows the first image by default",
+  "grok-imagine-image-2.0|text_render": "Small text stays clear, which suits information-dense posters and text-and-image layouts",
+  "grok-imagine-image-2.0|hires": "Up to 2K; 1K by default if not specified",
+  "grok-imagine-image-2.0|multi_output": "Up to 10 images per request",
+  "grok-imagine-image|t2i": "Text prompt straight to image, with 1K or 2K output",
+  "grok-imagine-image|hires": "Up to 2K (2048x2048)",
+  "grok-imagine-image|multi_output": "Up to 10 images per request",
+  "midjourney|t2i": "Text prompt to image, with a set of 4 per submission",
+  "midjourney|inpaint": "Change only a selected area of the image, or extend the canvas outward",
+  "midjourney|text_render": "Put the text you want in straight double quotes; standard Latin letters and short phrases work best",
+  "midjourney|multi_output": "Each submission produces a set of 4 images",
+  "midjourney|vary_upscale": "Two upscale modes (Subtle and Creative) and two variation modes (Subtle and Strong)",
+  "muse-image|t2i": "Follows text instructions faithfully",
+  "muse-image|i2i": "Add a one-line text instruction to an image and only the part you ask for changes. It can restore photos, remove haze, change colors and edit text in the image, and keeps editing across a multi-turn conversation",
+  "muse-image|multi_reference": "Combines people, objects, clothing, styles and scenes from several reference images into one image; text and images can be interleaved in the prompt",
+  "muse-image|grounding": "Can search the web before generating, backing the image with real facts, live information and visual references, so prompts about current events and knowledge come out more accurate",
+  "nano-banana-2.1|t2i": "Generate images directly from a text prompt",
+  "nano-banana-2.1|i2i": "For image creation and editing that needs professional-grade precision and control, with fast multi-turn iteration",
+  "nano-banana-2.1|multi_reference": "Supports multi-reference editing",
+  "nano-banana-2.1|inpaint": "Supports mask / brush-style editing",
+  "nano-banana-2.1|text_render": "Generates clear text for posters and complex diagrams, with localized text rendering in multiple languages",
+  "nano-banana-2|t2i": "Generate images directly from a text description",
+  "nano-banana-2|i2i": "For image creation and editing that needs professional-grade precision and control, with fast multi-turn iteration",
+  "nano-banana-2|multi_reference": "Up to 14 reference images (up to 6 in high-fidelity mode); in one workflow, keeps the likeness of up to 5 characters and the fidelity of up to 14 objects",
+  "nano-banana-2|text_render": "Generates accurate, readable text, and can translate and localize text in the image",
+  "nano-banana-2|hires": "Resolutions from 512px to 4K, with selectable aspect ratios",
+  "nano-banana-2|grounding": "Can use live information and images from web search to draw specific subjects more accurately",
+  "nano-banana-pro|t2i": "An image generation and editing model built on Gemini 3 Pro",
+  "nano-banana-pro|i2i": "Select and change any part of an image, and adjust camera angle, focus, color grading and lighting",
+  "nano-banana-pro|multi_reference": "Blends up to 14 images and keeps up to 5 people consistent and recognizable",
+  "nano-banana-pro|text_render": "Generates clear, readable multilingual text in images, from short slogans to long paragraphs",
+  "nano-banana-pro|hires": "2K and 4K resolutions with multiple aspect ratios",
+  "nano-banana-pro|grounding": "Can connect to Google Search to build infographics from live information such as weather and sports",
+  "nano-banana-2.1|hires": "Image quality and realism are improved at 1K, 2K and 4K; default is 1K",
+  "nano-banana-2|inpaint": "Specify in text which part to change; the rest stays unchanged (semantic mask)",
+  "nano-banana-pro|inpaint": "Select a part of the image for local editing and refinement",
+  "qwen-image-3.0|t2i": "Standard text-to-image balancing quality and speed, sharing one model with editing",
+  "qwen-image-3.0|i2i": "Edit by providing an image plus a text instruction, with negative prompts supported",
+  "qwen-image-3.0|multi_reference": "Up to 3 input images when editing",
+  "qwen-image-3.0|text_render": "Can render Chinese and English text in images; long text such as a whole classical poem or long paragraphs is hard to reproduce word for word",
+  "qwen-image-3.0|hires": "Total pixels up to 2048×2048 (2K)",
+  "qwen-image-3.0|multi_output": "1 to 6 images per request, 1 by default",
+  "qwen-image-3.0-pro|t2i": "Text-to-image and editing share one model; Alibaba Cloud's official model selection page recommends it for text-to-image",
+  "qwen-image-3.0-pro|i2i": "One model handles both text-to-image and instruction-based image editing, with negative prompts supported",
+  "qwen-image-3.0-pro|multi_reference": "Take 1 to 3 input images when editing and merge several references",
+  "qwen-image-3.0-pro|text_render": "Excels at Chinese and English text that fits the material of the object; long paragraphs are hard to reproduce word for word",
+  "qwen-image-3.0-pro|hires": "Up to 2048×2048 (2K)",
+  "qwen-image-3.0-pro|multi_output": "1 to 6 images per request, 1 by default",
+  "qwen-image-2.0-2026-03-03|t2i": "Accelerated text-to-image, from the same series as editing",
+  "qwen-image-2.0-2026-03-03|i2i": "Can change text in the image, add, remove or move objects, change poses, transfer style and enhance detail",
+  "qwen-image-2.0-2026-03-03|multi_reference": "1 to 3 input images when editing",
+  "qwen-image-2.0-2026-03-03|text_render": "Excels at complex text rendering, with multi-line layouts and paragraph-level text; long paragraphs are hard to reproduce word for word",
+  "qwen-image-2.0-2026-03-03|hires": "Total pixels up to 2048×2048 (2K), which is also the default",
+  "qwen-image-2.0-2026-03-03|multi_output": "Choose 1 to 6 images per request",
+  "z-image-turbo|t2i": "Lightweight, fast text-to-image with flexible resolution",
+  "z-image-turbo|text_render": "Supports Chinese and English text rendering",
+  "z-image-turbo|hires": "Up to 2048×2048 (2K); 1024×1024 to 1536×1536 recommended",
+  "seedream-5.5|t2i": "Describe the image in text to generate it directly, 1 image per request",
+  "seedream-5.5|i2i": "Single-image editing, with better consistency of subject features, composition and unedited areas across continuous multi-turn edits",
+  "seedream-5.5|multi_reference": "Up to 10 reference images",
+  "seedream-5.5|inpaint": "Supports interactive editing, called the same way as 5.0 Pro",
+  "seedream-5.5|hires": "Resolution tiers 1K / 1.5K / 2K, 2K by default; with custom width and height, total pixels up to 8,294,400",
+  "seedream-5.0-pro|t2i": "Describe the image in text to generate it directly, 1 image per request",
+  "seedream-5.0-pro|i2i": "Single-image editing, guided by annotations and sketches",
+  "seedream-5.0-pro|multi_reference": "Up to 10 reference images",
+  "seedream-5.0-pro|inpaint": "Specify a position with a box, point or arrow to generate or change a local area precisely",
+  "seedream-5.0-pro|text_render": "Generates text-dense images, such as infographics for education and professional settings; natively supports in-image text in more than ten languages",
+  "seedream-5.0-pro|hires": "Resolution tiers 1K / 1.5K / 2K, 2K by default",
+  "seedream-5.0-lite|t2i": "Describe the image in text to generate it directly",
+  "seedream-5.0-lite|i2i": "Supports single-image editing",
+  "seedream-5.0-lite|grounding": "With live search, it can illustrate real-time news and trending topics",
+  "seedream-4.5|t2i": "Describe the image in text to generate it directly",
+  "seedream-4.5|i2i": "When editing, keeps the faces, lighting and color tone of the reference image",
+  "seedream-4.5|multi_reference": "With several input images, it can identify and lock the target subject",
+  "seedream-4.5|text_render": "Excellent typesetting with clear small text, suited to posters and brand visuals",
+  "vidu-image-q2|t2i": "With no reference images, it generates from the text prompt alone",
+  "vidu-image-q2|i2i": "Supports image editing",
+  "vidu-image-q2|multi_reference": "Up to 7 reference images, with results based on the subjects in the references",
+  "vidu-image-q2|hires": "Resolution options of 1080p, 2K and 4K, with 1080p as the default"
+ },
+ "specs": {
+  "gpt-image-2.6-sunburst": {
+   "res": "Up to 3840×2160 (total pixels from 655,360 to 8,294,400)",
+   "ratio": "Any width and height, each a multiple of 16, with an aspect ratio between 1:3 and 3:1",
+   "n": "Up to 10 images"
+  },
+  "gpt-image-2.6-flare": {
+   "res": "Up to 3840×2160 (total pixels from 655,360 to 8,294,400)",
+   "ratio": "Any width and height, each a multiple of 16, with an aspect ratio between 1:3 and 3:1",
+   "n": "Up to 10 images"
+  },
+  "gpt-image-2.5-sunburst": {
+   "res": "Up to 3840×2160 (sizes above 2560×1440 are experimental)",
+   "ratio": "Any width and height, each a multiple of 16, with an aspect ratio between 1:3 and 3:1",
+   "n": "Up to 10 images"
+  },
+  "gpt-image-2.5-flare": {
+   "res": "Up to 3840×2160 (sizes above 2560×1440 are experimental)",
+   "ratio": "Any width and height, each a multiple of 16, with an aspect ratio between 1:3 and 3:1",
+   "n": "Up to 10 images"
+  },
+  "gpt-image-2": {
+   "res": "Up to 3840×2160 (sizes above 2560×1440 are experimental)",
+   "ratio": "Any width and height, each a multiple of 16, with an aspect ratio between 1:3 and 3:1",
+   "n": "Up to 10 images"
+  },
+  "grok-imagine-image-2.0": {
+   "res": "Up to 2K (1K / 2K)",
+   "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 2:1, 1:2, 19.5:9, 9:19.5, 20:9, 9:20, 21:9, 5:2, or auto (the model picks from the prompt)",
+   "n": "Up to 10 images"
+  },
+  "grok-imagine-image": {
+   "res": "Up to 2K (1K / 2K)",
+   "n": "Up to 10 images"
+  },
+  "midjourney": {
+   "res": "1:1 standard output is 1024 x 1024; upscale with Subtle or Creative to 2048 x 2048",
+   "ratio": "Aspect ratio up to 14:1 (extreme ratios are experimental and results are unpredictable)",
+   "n": "A set of 4 per submission"
+  },
+  "nano-banana-2": {
+   "res": "Up to 4K (512px to 4K)",
+   "ratio": "1:1, 2:3 / 3:2, 3:4 / 4:3, 4:5 / 5:4, 9:16 / 16:9, 21:9, plus 1:4 / 4:1, 1:8 / 8:1"
+  },
+  "nano-banana-pro": {
+   "res": "Up to 4K (2K / 4K)",
+   "ratio": "1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9, plus 1:4, 4:1, 1:8, 8:1"
+  },
+  "qwen-image-3.0": {
+   "res": "Up to 2K (2048×2048, total pixels from 512×512 to 2048×2048)",
+   "ratio": "Aspect ratio 1:8 to 8:1; if size is omitted, the model recommends one from the prompt",
+   "n": "Up to 6 images"
+  },
+  "qwen-image-3.0-pro": {
+   "res": "Up to 2K (2048×2048, total pixels from 512×512 to 2048×2048)",
+   "ratio": "Aspect ratio 1:8 to 8:1; if size is omitted, the model recommends one from the prompt",
+   "n": "Up to 6 images"
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "res": "Up to 2K (2048×2048, default 2048×2048)",
+   "ratio": "Recommended: 16:9, 9:16, 1:1, 4:3, 3:4",
+   "n": "Up to 6 images"
+  },
+  "z-image-turbo": {
+   "res": "Up to 2K (2048×2048, recommended 1024×1024 to 1536×1536)",
+   "n": "Always 1 image"
+  },
+  "seedream-5.5": {
+   "res": "Tiers up to 2K (1K / 1.5K / 2K, default 2K); with custom width and height, total pixels up to 8,294,400",
+   "ratio": "Aspect ratio 1:16 to 16:1",
+   "n": "1 image per request (up to 100 with layer splitting)"
+  },
+  "seedream-5.0-pro": {
+   "res": "Tiers up to 2K (1K / 1.5K / 2K, default 2K)",
+   "ratio": "Aspect ratio 1:16 to 16:1",
+   "n": "1 image per request (up to 17 with layer splitting)"
+  },
+  "vidu-image-q2": {
+   "res": "Up to 4K (1080p / 2K / 4K)",
+   "ratio": "16:9, 9:16, 1:1, 3:4, 4:3, 21:9, 2:3, 3:2 (default 16:9), or follow the first input image"
+  },
+  "nano-banana-2.1": {
+   "res": "Up to 4K (1K / 2K / 4K, default 1K)"
+  }
+ },
+ "clips": {
+  "chinese-comic": {
+   "cap": "A comic page with Chinese dialogue, posters and chat logs"
+  },
+  "typography-poster": {
+   "cap": "A typography poster in Japanese, Arabic, Korean and other scripts"
+  },
+  "cantor-infographic": {
+   "cap": "A teaching infographic of Cantor's diagonal argument"
+  },
+  "aliens-cafe": {
+   "cap": "Two aliens drinking at a street-side cafe, in a realistic scene"
+  },
+  "i26-knight-2": {
+   "cap": "Round 2 of a multi-turn edit: the background becomes a castle in fog, the character stays the same"
+  },
+  "i26-knight-3": {
+   "cap": "Round 3 of a multi-turn edit: the armor changes to red and gold, with pose and scene kept"
+  },
+  "i26-owl": {
+   "cap": "An owl GIF animation generated from a hand-drawn sketch (cover frame)"
+  },
+  "stag-day-night-edit": {
+   "cap": "“Make it daytime”: a one-line edit that changes a sunset to daylight"
+  },
+  "multi-character-composite": {
+   "cap": "14 character reference images composited into one sofa scene"
+  },
+  "sketch-to-car": {
+   "cap": "A line drawing plus a paper fan texture becomes a three-dimensional origami car"
+  },
+  "indie-film-posters": {
+   "cap": "A row of indie film festival posters on a Los Angeles street wall"
+  },
+  "5.0-pro-0-0-0": {
+   "cap": "Information-dense presentation",
+   "prompt": "An infographic explaining the six major tea categories. At the center is a flavor wheel chart built from delicate watercolor gradients. Around the wheel are top-down images of tea leaves showing different oxidation levels. Connecting lines … (excerpt)"
+  },
+  "5.0-pro-0-1-0": {
+   "cap": "Information-dense presentation",
+   "prompt": "A technical drawing of a futuristic sports car, in blueprint style. Line drawings of the car's front, side and rear, exploded part sketches, part assembly diagrams and exploded structure diagrams, using many lines and measurements to indicate each … (excerpt)"
+  },
+  "5.0-pro-0-3-0": {
+   "cap": "Information-dense presentation",
+   "prompt": "A vertical 9:16 educational infographic poster, topic: “What is Montessori education?”, designed for parents, in a warm, friendly, professional and easy-to-understand style. Soft palette: warm ivory, light wood … (excerpt)"
+  },
+  "5.0-pro-0-4-0": {
+   "cap": "Information-dense presentation",
+   "prompt": "Generate a 4x4 cinematic storyboard with 16 separate panels, each with a clear black border, arranged left to right and top to bottom, with a small number 1–16 in the top-left corner of each cell … (excerpt)"
+  },
+  "5.0-lite-0-0-1": {
+   "cap": "Precise creative control",
+   "prompt": "They are drinking coffee in the scene from image 4, two people at one table, chatting and laughing, clay style, like a cafe advertisement"
+  },
+  "5.0-lite-0-3-1": {
+   "cap": "Precise creative control",
+   "prompt": "Make a flower arrangement using the flowers from images 1-6, in any quantity, and add other foliage to complement them. Put all the flowers into the vase from image 7 and place the vase on the table from image 8"
+  },
+  "5.0-lite-0-7-0": {
+   "cap": "Precise creative control",
+   "prompt": "In the green rectangle, add a cartoon pink rabbit sticker with stars in its eyes. In each of the two red circles, add a cartoon pink heart sticker the same size as the circle. Turn the two green curves white … (excerpt)"
+  },
+  "5.0-lite-1-0-0": {
+   "cap": "Live search to catch what's trending now",
+   "prompt": "Search for the weather, temperature and time on February 4, 2026 in the following places: 1. Beijing, 2. New York, 3. Tokyo, 4. Sydney, 5. Madrid. High-concept composite photography … (excerpt)"
+  },
+  "4.5-0-1-0": {
+   "cap": "Keeping the original image intact",
+   "prompt": "3D render, miniature world. A night scene with a deep blue sky and moonlight on the grass. Warm orange light glows from the windows of the yurt."
+  },
+  "4.5-0-2-0": {
+   "cap": "Keeping the original image intact",
+   "prompt": "Translate the English in the image into Chinese, using a handwritten style for the Chinese, and keep everything else unchanged."
+  },
+  "4.5-0-3-0": {
+   "cap": "Keeping the original image intact",
+   "prompt": "Keep the model's pose and the flowing shape of the liquid clothing unchanged. Change the clothing material from silver metal to completely transparent clear water. The model's skin details are visible through the flowing water. The lighting changes from reflection to refraction."
+  },
+  "4.5-1-0-0": {
+   "cap": "Poster and logo typesetting",
+   "prompt": "A minimalist art exhibition poster on an off-white background, with a black line-drawn portrait sketch right of center. In the top-left corner, the title “A/W ART FAIR” in a serif font. In the bottom-left corner, three lines of very small text giving the dates, venue … (excerpt)"
+  },
+  "4.0-0-0-1": {
+   "cap": "Combining multiple images to work faster",
+   "prompt": "Using this image as reference, output 360-degree top-down, bottom-up and back views without changing the girl's appearance or outfit."
+  },
+  "4.0-0-2-0": {
+   "cap": "Combining multiple images to work faster",
+   "prompt": "Based on the style of the reference image, generate a set of images showing different sports for a series of ads with a consistent style. Keep the same layered afterimage of the person in the background."
+  },
+  "4.0-0-4-1": {
+   "cap": "Combining multiple images to work faster",
+   "prompt": "6 Japanese-style manga panels set in this villa. Panel 1: the cat's owner walks into the room, holding a huge luxurious cat bed, looking proud. The cat sits beside it, watching with curiosity. Panel … (excerpt)"
+  },
+  "4.0-1-0-0": {
+   "cap": "Instruction-based editing: what you say is what you get",
+   "prompt": "Remove the boy from this image"
+  },
+  "5.5-h-edit": {
+   "cap": "The final image after multi-turn editing: a hand placing an octopus toy in a pink miniature room."
+  },
+  "5.5-h-rgba": {
+   "cap": "Transparent asset example: a sticker of a running girl with a white outline, hanging on a wire fence against a blue sky and white clouds."
+  },
+  "5.5-h-layer": {
+   "cap": "Transparent asset example: animals, trees and small objects scattered on a checkerboard background."
+  },
+  "5.5-h-type": {
+   "cap": "A PRINT PLAY! screen-print poster with a large green headline and small text around the edges."
+  },
+  "qwen-image-3-layout": {
+   "cap": "Official Qwen Image 3.0 complex layout example: a wall of multi-panel comics, blackboard notes and infographics"
+  },
+  "qwen-image-3-whale": {
+   "cap": "Official Qwen Image 3.0 example: a long illustrated whale shark guide (dense Chinese information layout)"
+  },
+  "hero-26": {
+   "cap": "Classical Chinese ink painting: a waterfall and a robed figure"
+  },
+  "hero-32": {
+   "cap": "A shoujo manga page of a girl among cherry blossoms at dusk, with Japanese dialogue"
+  },
+  "hero-33": {
+   "cap": "A retro pixel RPG title screen"
+  },
+  "hero-37": {
+   "cap": "A vintage Italian Riviera travel poster with clear title and small text"
+  },
+  "poster-state-tech": {
+   "cap": "A retro football poster with handwritten title and ticket-stub text, both clearly readable"
+  },
+  "fog-after": {
+   "cap": "Edit: the fog clears to reveal the valley below, with the car, road sign and composition unchanged",
+   "prompt": "Edit this to clear up the fog and reveal the beautiful valley below."
+  },
+  "room-japandi": {
+   "cap": "Multi-turn edit: the living room becomes Japandi (Japanese-Scandinavian) style"
+  },
+  "picnic": {
+   "cap": "A cat-and-dog picnic composited from two pet photos"
+  },
+  "sd55-edit-room": {
+   "cap": "Multi-turn edit: the same study gets new shelves, a new rug and a new wall color round by round, and finally an octopus toy"
+  },
+  "sd55-edit-dream": {
+   "cap": "Multi-turn edit: the people, props and text in a poster with three-dimensional lettering are replaced round by round"
+  },
+  "sd55-edit-still": {
+   "cap": "Multi-turn edit: starting from an empty tabletop, a butterfly, plums, a teacup and flowers are added round by round to form a still life"
+  },
+  "sd55-edit-portrait": {
+   "cap": "Multi-turn edit: the same portrait changes hairstyle round by round, then gets a butterfly, sunglasses and a sticky note"
+  },
+  "sd55-edit-vase": {
+   "cap": "Multi-turn edit: a vase gets flower branches, red berries, an inscription and a cat painted on it round by round, becoming a Chinese painting"
+  },
+  "sd55-alpha-runner": {
+   "cap": "Transparent asset: one sentence generates a running girl on a transparent background, which is then placed on different backgrounds such as a blackboard and a folder",
+   "prompt": "Generate a series of consecutive poses of a girl running to the right, each as a separate transparent-background layer."
+  },
+  "sd55-alpha-stickers": {
+   "cap": "Transparent asset: a whole batch of sticker elements generated at once, with everything except the elements transparent, then assembled into a scene",
+   "prompt": "Generate a batch of sticker elements made up of assorted ocean elements and cartoon kittens. Everything other than the elements should be a transparent channel."
+  },
+  "sd55-alpha-flamingo": {
+   "cap": "Transparent asset: a flamingo on a transparent background, used directly in designs for ornaments, bookmarks and charms"
+  },
+  "sd55-alpha-characters": {
+   "cap": "Transparent asset: cartoon characters on transparent backgrounds, placed into scenes such as a street and a billboard"
+  },
+  "sd50pro-layers": {
+   "cap": "Layer splitting: a magazine cover is split into several layers, and one layer is selected to swap the parrot for a peacock"
+  },
+  "grok2-precise-edit": {
+   "cap": "Precise editing: circle a region of a room image and write one sentence to enlarge the chair, add a puppy and swap the painting on the wall, one step at a time"
+  },
+  "muse-flipbook": {
+   "cap": "Frame-by-frame animation: two characters punching and dodging in the same dojo, generated frame by frame and joined into an animation"
+  },
+  "gpt26-owl-gif": {
+   "cap": "Animated GIF of an owl generated from a hand-drawn sketch"
+  },
+  "gpt26-gif-montage": {
+   "cap": "Animated GIF: candy-style three-dimensional lettering of “IMAGES 2.6” in motion"
+  },
+  "muse-before-after": {
+   "cap": "Before-and-after image: the first original image next to the final version after the living room is changed to Japandi (Japanese-Scandinavian) style",
+   "prompt": "Great. Can you make a before-after picture of my first image and the last one?"
+  }
+ }
+}

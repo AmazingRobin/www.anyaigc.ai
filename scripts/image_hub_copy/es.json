@@ -1,0 +1,1057 @@
+{
+ "html_lang": "es",
+ "title": "API de imágenes: GPT Image, Nano Banana, Seedream - AnyAIGC",
+ "desc": "Texto a imagen, imagen a imagen, multirreferencia, inpainting y texto en imagen con GPT Image, Nano Banana, Seedream y más. Una clave, ejemplos y facturas.",
+ "keywords": "API de generación de imágenes,API de imágenes con IA,API texto a imagen,API imagen a imagen,comparar modelos de imagen,image generation API,text to image API,AI image API,GPT Image API,Nano Banana API,Seedream API,Qwen Image API,Midjourney API,Grok Imagine API,API de edición de imágenes,API de imágenes para empresas,API de imágenes con factura,AnyAIGC",
+ "og_alt": "AnyAIGC, API de generación de imágenes por capacidades: texto a imagen, imagen a imagen, multirreferencia, inpainting y texto en imagen",
+ "og": {
+  "kicker": "API de imágenes",
+  "title": [
+   "Elige el modelo de imagen",
+   "según lo que necesitas"
+  ],
+  "sub": "GPT Image · Nano Banana · Seedream · Qwen Image · Midjourney",
+  "tags": [
+   "Texto a imagen",
+   "Imagen a imagen",
+   "Multirreferencia",
+   "Inpainting"
+  ]
+ },
+ "crumb_home": "Inicio",
+ "crumb_here": "API de generación de imágenes",
+ "nav": [
+  [
+   "Elegir modelo",
+   "#pick"
+  ],
+  [
+   "Capacidades",
+   "#matrix"
+  ],
+  [
+   "Versiones",
+   "#versions"
+  ],
+  [
+   "Precios",
+   "#pricing"
+  ],
+  [
+   "Empresas",
+   "#enterprise"
+  ],
+  [
+   "Preguntas frecuentes",
+   "#faq"
+  ]
+ ],
+ "hero_tag": "Cómo elegir una API de imágenes",
+ "h1_a": "API de generación de imágenes, ",
+ "h1_b": "una clave para GPT Image, Nano Banana, Seedream y más modelos",
+ "lead": "Con una sola clave de AnyAIGC puedes llamar a {n} modelos de imagen de las familias GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine, Midjourney, Muse y Vidu. Cubren <b>texto a imagen, imagen a imagen, multirreferencia, inpainting y texto dentro de la imagen</b>. Elige el modelo según la imagen que quieras crear, mira primero los ejemplos y, cuando des con el adecuado, pulsa «Usar».",
+ "hero_btn2": "Elegir modelo por necesidad",
+ "stat_models": "modelos de imagen",
+ "stat_vendors": "familias de proveedores",
+ "stat_caps": "capacidades comparadas",
+ "stat_clips": "imágenes de ejemplo",
+ "stat_key_b": "1",
+ "stat_key": "clave para todos",
+ "matrix_tag": "Tabla de capacidades",
+ "matrix_h2": "Qué puede hacer cada modelo",
+ "matrix_sub": "Comprueba de un vistazo qué modelo hace lo que necesitas. Pasa el ratón sobre ✓ para ver los detalles y pulsa el nombre del modelo para ver el precio y ejemplos de llamada.",
+ "col_model": "Modelo",
+ "col_res": "Resolución máx.",
+ "col_ratio": "Proporción",
+ "col_vendor": "Proveedor",
+ "col_from": "Precio mínimo",
+ "lg_yes": "Compatible según la documentación oficial",
+ "lg_no": "No compatible (no consta en la documentación oficial)",
+ "lg_note": "Las capacidades proceden de la documentación oficial de cada proveedor y pueden cambiar con sus actualizaciones. Las interfaces y los parámetros que AnyAIGC ofrece realmente son los de la página de cada modelo y la documentación de integración.",
+ "role_latest": "Última",
+ "role_prev": "Anterior",
+ "caps": [
+  [
+   "t2i",
+   "Texto a imagen",
+   "Texto a imagen: genera imágenes solo con una descripción",
+   "Escribe un prompt y obtén la imagen directamente. Sirve para la fase en la que aún no tienes material y quieres ver cómo quedaría.",
+   "Borradores de pósteres y portadas, imágenes de producto para tiendas online, ilustraciones y concept art, imágenes para redes sociales."
+  ],
+  [
+   "i2i",
+   "Imagen a imagen",
+   "Imagen a imagen: edita una imagen con instrucciones de texto",
+   "Partes de una imagen y explicas con texto qué quieres cambiar: el estilo, el fondo o una zona. El sujeto lo marca la imagen original, así que se controla mejor que con texto solo.",
+   "Cambiar el fondo de fotos de producto, convertir el estilo de retratos, renovar imágenes antiguas, sacar varias versiones de una misma imagen."
+  ],
+  [
+   "multi_reference",
+   "Multirreferencia",
+   "Multirreferencia: varias imágenes fijan sujeto y estilo",
+   "Aportas varias imágenes de referencia para que personajes, productos y estilo se mantengan coherentes en la imagen nueva, o para fusionar varias imágenes en una.",
+   "Series con personajes coherentes, materiales con identidad visual unificada, composiciones de productos, fotos de grupo montadas a partir de varias personas."
+  ],
+  [
+   "inpaint",
+   "Inpainting",
+   "Inpainting: cambia solo una parte de la imagen",
+   "Indicas la zona que quieres cambiar con una máscara o una selección y el resto queda igual. Algunos modelos también pueden extender la imagen hacia fuera.",
+   "Quitar objetos sobrantes, sustituir un producto, cambiar la zona de texto, convertir una imagen vertical en horizontal."
+  ],
+  [
+   "text_render",
+   "Texto en imagen",
+   "Texto en imagen: escribe texto legible dentro de la imagen",
+   "Los títulos, eslóganes y textos de envases se generan directamente en la imagen, sin tener que maquetarlos después.",
+   "Títulos de pósteres, envases de producto, infografías, imágenes con texto para redes sociales."
+  ],
+  [
+   "hires",
+   "Salida 2K / 4K",
+   "Salida 2K / 4K: imágenes en alta resolución directamente",
+   "La documentación oficial indica que admite salida en 2K o 4K, útil para imágenes que se van a imprimir o mostrar en pantallas grandes.",
+   "Pósteres impresos, imágenes principales de fichas de producto, pantallas grandes, material que hay que recortar."
+  ],
+  [
+   "multi_output",
+   "Varias imágenes",
+   "Varias imágenes: una solicitud devuelve varias a la vez",
+   "Una sola solicitud devuelve varias imágenes, o genera un conjunto coherente con el número que indiques.",
+   "Elegir entre varias propuestas, ilustraciones en serie, storyboards y cómics."
+  ],
+  [
+   "grounding",
+   "Búsqueda web",
+   "Búsqueda web: consulta información en tiempo real antes de generar",
+   "Antes de generar se puede usar la búsqueda para que personajes, hechos y datos de la imagen se acerquen más a la realidad.",
+   "Imágenes para noticias y temas de actualidad, infografías con datos en tiempo real, escenas con monumentos y productos reales."
+  ],
+  [
+   "vary_upscale",
+   "Variar y ampliar",
+   "Variantes y ampliación: sigue iterando sobre una imagen ya generada",
+   "Crea variantes más suaves o más marcadas de una imagen ya generada, vuelve a generarla o amplíala a una resolución mayor.",
+   "Retocar una imagen que ya te gusta, sacar varias versiones parecidas en lote, ampliar la imagen final antes de entregarla."
+  ]
+ ],
+ "capsec_tag": "Elegir por capacidad",
+ "capsec_h2": "Qué modelos ofrece cada capacidad",
+ "capsec_sub": "Qué modelos pueden hacer cada cosa y hasta dónde llega la compatibilidad de cada uno. Si hay ejemplos, aparecen justo debajo.",
+ "scenes_lbl": "Casos de uso: ",
+ "src_label": "Fuente",
+ "detail_none": "Compatible según la documentación oficial",
+ "clip_prompt": "Prompt: ",
+ "clip_source": "Página de origen ↗",
+ "ver_tag": "Las dos últimas versiones",
+ "ver_h2": "En qué se diferencian las dos últimas versiones de cada proveedor",
+ "ver_sub": "Qué añade cada versión nueva frente a la anterior y cuánto cambian las especificaciones. Consúltalo antes de elegir versión. La licencia de uso comercial depende de las condiciones oficiales de cada proveedor.",
+ "diff_lbl": "Frente a la versión anterior: ",
+ "strengths_lbl": "Puntos que destaca el proveedor",
+ "scen_lbl": "Casos que menciona el proveedor",
+ "src_from": "Fuente: ",
+ "checked_lbl": "Datos verificados el: ",
+ "price_tag": "Precios",
+ "price_h2": "Precio mínimo de cada modelo",
+ "price_sub": "Estos son los <b>precios mínimos</b> de cada modelo. La unidad de cobro varía según el modelo (por imagen, por llamada o por token), y el precio cambia con la resolución y la calidad; pulsa el nombre del modelo para ver la tabla completa. Los precios se indican en dólares estadounidenses.",
+ "price_note": "La unidad depende del modelo y los precios son en USD; se toman de la página de cada modelo. Los precios en tiempo real están en el <a href=\"{pricing}\">catálogo de modelos</a>.",
+ "price_btn2": "Ver en el catálogo de modelos",
+ "cta_h2": "Elige modelo y empieza a generar imágenes con una sola clave",
+ "cta_p": "Las cuentas nuevas reciben <b>5 millones de tokens</b> de prueba para que veas los resultados antes de recargar. Los equipos pueden contactar con soporte.",
+ "cta_hub": "Todas las guías de modelos",
+ "foot_brand": "AnyAIGC es un proveedor de API independiente: una clave para más de 300 modelos, compatible con la interfaz de OpenAI, con facturas que puedes emitir tú mismo en la consola.",
+ "disclaimer": "© 2026 AnyAIGC. Los nombres de modelos y las marcas mencionados pertenecen a sus respectivos propietarios. Las imágenes de ejemplo proceden de los materiales oficiales de cada proveedor, con la fuente indicada, y sus derechos pertenecen al proveedor original. AnyAIGC es un proveedor de API independiente y no tiene vinculación con los proveedores mencionados.",
+ "foot_cols": [
+  [
+   "Producto",
+   [
+    [
+     "Guías de modelos",
+     "/{lang}/models/"
+    ],
+    [
+     "Catálogo de modelos",
+     "{pricing}"
+    ],
+    [
+     "Documentación de la API",
+     "{docs}"
+    ],
+    [
+     "Empresas",
+     "/{lang}/enterprise"
+    ]
+   ]
+  ],
+  [
+   "Esta página",
+   [
+    [
+     "Capacidades",
+     "#matrix"
+    ],
+    [
+     "Versiones",
+     "#versions"
+    ],
+    [
+     "Precios",
+     "#pricing"
+    ],
+    [
+     "Preguntas frecuentes",
+     "#faq"
+    ]
+   ]
+  ],
+  [
+   "Cuenta y legal",
+   [
+    [
+     "Regístrate",
+     "{reg}"
+    ],
+    [
+     "Consola",
+     "{console}"
+    ],
+    [
+     "Política de privacidad",
+     "{privacy}"
+    ],
+    [
+     "Términos del servicio",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "faq_tag": "Preguntas frecuentes",
+ "faq_h2": "Preguntas frecuentes sobre la API de generación de imágenes",
+ "faq": [
+  [
+   "¿En qué se diferencian texto a imagen, imagen a imagen y multirreferencia?",
+   "Texto a imagen genera solo a partir de una descripción. Imagen a imagen parte de una imagen y unas instrucciones de texto, y así el sujeto y la composición se controlan mejor. Multirreferencia usa varias imágenes de referencia para que personajes, productos y estilo se mantengan coherentes, o para fusionar varias imágenes. Para ver qué admite cada modelo, consulta la <a href=\"#matrix\">tabla de capacidades</a> de arriba."
+  ],
+  [
+   "¿Qué significa «—» en la tabla de capacidades?",
+   "«—» significa que no es compatible: si la documentación oficial del proveedor no indica que admita esa capacidad, se considera no compatible. «✓» significa que las fuentes oficiales indican que sí. Las capacidades cambian con las actualizaciones del proveedor, así que prevalece su documentación oficial."
+  ],
+  [
+   "¿La API de imágenes es síncrona o asíncrona? ¿Cómo obtengo la imagen?",
+   "La mayoría de los modelos devuelven en la misma respuesta la URL de la imagen o el resultado en base64. Los que funcionan por operaciones, como Midjourney, primero devuelven un ID de tarea y luego se consulta el resultado con ese ID. Los campos de la solicitud y la forma de la respuesta varían según el modelo; consulta la página del modelo y la <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">documentación de integración</a>."
+  ],
+  [
+   "¿Cómo se cobran las imágenes?",
+   "La unidad de cobro depende del modelo: unos cobran por imagen, otros por llamada u operación, y GPT Image por token. Un mismo modelo también cambia de precio según la resolución y la calidad. La tabla solo muestra el precio mínimo; los precios completos y en tiempo real están en el <a href=\"{pricing}\">catálogo de modelos</a>. Los precios se indican en dólares."
+  ],
+  [
+   "¿Las imágenes de ejemplo de esta página las ha generado AnyAIGC?",
+   "No. Las imágenes de ejemplo proceden de los materiales oficiales de cada proveedor y de lo que muestran las páginas de cada modelo. Debajo de cada una se indica el modelo que la generó y la página de origen. Los derechos pertenecen al proveedor original."
+  ],
+  [
+   "¿Por qué solo se comparan dos versiones de cada proveedor?",
+   "Entre los modelos disponibles en AnyAIGC, de cada proveedor se comparan la última versión y la anterior. Los proveedores con una sola versión (como Midjourney o Muse) se muestran por separado. Las diferencias entre versiones solo recogen lo que las fuentes oficiales indican de forma expresa."
+  ]
+ ],
+ "wall_lbl": "Imágenes de ejemplo",
+ "wall_note": "Ejemplos oficiales de cada proveedor; derechos del proveedor original.",
+ "strip_lbl": "Disponibles",
+ "pick_tag": "Elegir por necesidad",
+ "pick_h2": "¿Qué tipo de imagen quieres crear?",
+ "pick_sub": "Elige el tipo de imagen, pulsa «Usar» junto al modelo y consulta el precio en el catálogo de modelos antes de empezar a llamar a la API.",
+ "pick_more": "Ver la comparativa completa →",
+ "picks": [
+  [
+   "t2i",
+   "Solo tienes texto y quieres generar la imagen",
+   "Escribe un prompt y obtén la imagen; sirve para validar ideas y la dirección visual."
+  ],
+  [
+   "i2i",
+   "Tienes una imagen y quieres cambiar el estilo o un elemento",
+   "Edita con instrucciones de texto; el sujeto lo marca la imagen original."
+  ],
+  [
+   "multi_reference",
+   "Personajes y productos deben mantenerse coherentes",
+   "Varias imágenes de referencia fijan personaje, producto y estilo, y también permiten fusionar imágenes."
+  ],
+  [
+   "inpaint",
+   "Solo quieres cambiar una parte de la imagen",
+   "Marca la zona con una máscara y el resto queda igual. Algunos modelos también extienden la imagen."
+  ],
+  [
+   "text_render",
+   "La imagen necesita texto nítido",
+   "Títulos, eslóganes y textos de envases se generan directamente, sin maquetarlos después."
+  ],
+  [
+   "hires",
+   "Imágenes en alta resolución para imprimir o para pantallas grandes",
+   "Modelos cuya documentación oficial indica salida en 2K o 4K."
+  ]
+ ],
+ "gal_tag": "Ejemplos",
+ "gal_h2": "Mira primero los resultados: ejemplos de cada proveedor",
+ "gal_sub": "Imágenes de los materiales oficiales de cada proveedor y de las páginas de cada modelo, con el modelo que las generó. Si te gusta el resultado, pulsa «Usar».",
+ "gal_all": "Todas",
+ "use_label": "Usar",
+ "col_use": "Usar",
+ "clip_cr": "Ejemplo oficial · © proveedor",
+ "cap_h2_suffix": ": comparativa de modelos de API",
+ "family": {
+  "gpt": {
+   "name": "GPT Image",
+   "vendor": "OpenAI"
+  },
+  "nano": {
+   "name": "Nano Banana",
+   "vendor": "Google"
+  },
+  "seedream": {
+   "name": "Seedream",
+   "vendor": "ByteDance"
+  },
+  "qwen": {
+   "name": "Qwen Image",
+   "vendor": "Alibaba Cloud"
+  },
+  "grok": {
+   "name": "Grok Imagine Image",
+   "vendor": "xAI"
+  },
+  "midjourney": {
+   "name": "Midjourney",
+   "vendor": "Midjourney"
+  },
+  "muse": {
+   "name": "Muse Image",
+   "vendor": "Meta"
+  },
+  "vidu": {
+   "name": "Vidu Q2 Image",
+   "vendor": "Shengshu"
+  }
+ },
+ "units": {
+  "img": "imagen",
+  "mtok": "M de tokens de salida",
+  "call": "llamada",
+  "unit": "unidad de cobro"
+ },
+ "col_n": "Imágenes por solicitud",
+ "demo_tag": "Demostraciones del proceso",
+ "demo_h2": "Mira también el proceso: edición de varias rondas, material transparente y separación de capas",
+ "demo_sub": "Demostraciones del proceso publicadas por los propios proveedores: cómo se va modificando una imagen ronda a ronda, cómo se genera material transparente en un solo paso y cómo se separa una imagen en capas. Si te gusta alguna, pulsa «Usar».",
+ "demo_groups": {
+  "edit": [
+   "Edición de varias rondas y comparaciones de antes y después",
+   "Una misma imagen modificada durante varias rondas seguidas, para ver qué cambia en cada una; también hay imágenes que comparan el antes y el después."
+  ],
+  "alpha": [
+   "Material transparente",
+   "Genera directamente imágenes con fondo transparente, sin tener que recortarlas después, para montar pósteres, pegatinas y diseños."
+  ],
+  "layers": [
+   "Separación de capas y edición interactiva",
+   "Divide una imagen en varias capas y selecciona una de ellas para sustituirla o modificarla."
+  ],
+  "anim": [
+   "GIF animados y animación fotograma a fotograma",
+   "Genera cada fotograma de un movimiento y únelos en un GIF o en una animación fotograma a fotograma."
+  ]
+ },
+ "models": {
+  "gpt-image-2.6-sunburst": {
+   "rel": "Publicado el 4 de noviembre de 2026 con Images 2.6; Sunburst prioriza el detalle y la precisión, y Flare la velocidad",
+   "diff": "La generación es un 50 % más rápida que antes; las anotaciones sobre la imagen (marcar dónde hay que cambiar algo) llegan a la API, y un nuevo parámetro de complejidad controla cuánta planificación se hace antes de generar; la exportación a GIF animado y a SVG vectorial se lanza junto con la 2.6.",
+   "str": [
+    "Sunburst: con calidad media o alta, mayor calidad de imagen y mejor coherencia en ediciones de varias rondas",
+    "Flare: con calidad baja, una imagen en unos 6 segundos en el mejor caso",
+    "Flare: mejor maquetación en pósteres, imágenes de producto y otros trabajos visuales profesionales",
+    "Mantiene los detalles de personajes, productos y marca en ediciones de varias rondas"
+   ],
+   "scn": [
+    "Tareas que exigen mucho detalle y precisión",
+    "Ediciones de varias rondas que mantienen personaje, producto y marca",
+    "Pósteres, imágenes de producto y otros trabajos visuales profesionales",
+    "GIF animados de mascotas, personajes y presentaciones de producto"
+   ]
+  },
+  "gpt-image-2.6-flare": {
+   "rel": "Publicado el 4 de noviembre de 2026 con Images 2.6, orientado a la velocidad",
+   "diff": "La generación es un 50 % más rápida que antes; las anotaciones sobre la imagen (marcar dónde hay que cambiar algo) llegan a la API, y un nuevo parámetro de complejidad controla cuánta planificación se hace antes de generar; la exportación a GIF animado y a SVG vectorial se lanza junto con la 2.6.",
+   "str": [
+    "Con calidad baja, una imagen en unos 6 segundos en el mejor caso",
+    "Mejor maquetación en pósteres, imágenes de producto y otros trabajos visuales profesionales",
+    "Mantiene los detalles de personajes, productos y marca en ediciones de varias rondas"
+   ],
+   "scn": [
+    "Pósteres",
+    "Imágenes de producto y otros trabajos visuales profesionales",
+    "GIF animados de mascotas, personajes y presentaciones de producto"
+   ]
+  },
+  "gpt-image-2.5-sunburst": {
+   "rel": "Publicado el 8 de septiembre de 2026 con Images 2.5; Sunburst prioriza la precisión y Flare es la opción por defecto para la mayoría de las aplicaciones",
+   "str": [
+    "Sunburst: más precisión para el trabajo creativo detallado, con tiempos de generación más largos",
+    "Sunburst: para flujos visuales de gama alta que necesitan un control fino a lo largo de varias ediciones",
+    "Flare: más calidad que GPT-Image-2 y un 50 % menos de latencia",
+    "Flare: gestiona maquetaciones más complejas, incluidos los fondos transparentes",
+    "Al editar solo cambia lo que indicas y el resto de los detalles se mantiene"
+   ],
+   "scn": [
+    "Material de campañas de marketing listo para producción",
+    "Imágenes de producto retocadas",
+    "Contenido de creadores y de redes sociales",
+    "Búsqueda visual",
+    "Prototipos rápidos de imágenes y generación en grandes volúmenes"
+   ]
+  },
+  "gpt-image-2.5-flare": {
+   "rel": "Publicado el 8 de septiembre de 2026 con Images 2.5, la opción por defecto para la mayoría de las aplicaciones",
+   "str": [
+    "Más calidad que GPT-Image-2 y un 50 % menos de latencia",
+    "Gestiona maquetaciones más complejas, incluidos los fondos transparentes",
+    "Al editar solo cambia lo que indicas y el resto de los detalles se mantiene",
+    "Al editar admite hasta 16 imágenes de referencia"
+   ],
+   "scn": [
+    "Contenido de creadores y de redes sociales",
+    "Búsqueda visual",
+    "Prototipos rápidos de imágenes",
+    "Generación en grandes volúmenes"
+   ]
+  },
+  "gpt-image-2": {
+   "rel": "Publicado el 21 de abril de 2026 con ChatGPT Images 2.0",
+   "str": [
+    "Admite texto a imagen, edición de imágenes e inpainting con máscara",
+    "Al editar admite hasta 16 imágenes de referencia",
+    "Ancho y alto personalizables, hasta 3840×2160 (por encima de 2560×1440 es experimental)",
+    "Genera hasta 10 imágenes por solicitud"
+   ]
+  },
+  "grok-imagine-image-2.0": {
+   "rel": "El 7 de agosto de 2026 xAI anunció el lanzamiento de Imagine Image 2.0 en grok.com/imagine y en las apps para iOS y Android",
+   "diff": "El parámetro de calidad (low, medium, auto) solo existe en la 2.0; al editar admite hasta 5 imágenes de origen y las proporciones 21:9 y 5:2; compone con nitidez el texto pequeño y conserva el contenido existente al editar.",
+   "str": [
+    "El texto pequeño sale nítido: planifica el texto y la maquetación como lo haría un diseñador",
+    "Al editar solo cambia lo que indicas en el prompt y el resto se mantiene",
+    "En generaciones y ediciones sucesivas se conserva el contenido que aportas",
+    "Una edición admite hasta 5 imágenes de origen, sin tener que combinarlas a mano"
+   ],
+   "scn": [
+    "Pósteres, infografías y maquetaciones de varias partes con mucha información",
+    "Edición de fotos, imágenes de producto, cambios de color de producto e imágenes para tiendas online",
+    "Fotos de perfil profesionales, iconos, recursos de juegos y diseño de personajes",
+    "De boceto a imagen de producto y de imagen de producto a escena"
+   ]
+  },
+  "grok-imagine-image": {
+   "str": [
+    "Genera la imagen directamente a partir de un prompt de texto, con salida en 1K o 2K",
+    "Hasta 10 imágenes por solicitud"
+   ],
+   "scn": []
+  },
+  "midjourney": {
+   "rel": "La V8.2 pasó a ser la versión por defecto el 24 de julio de 2026 y se centra en la estética, la calidad de imagen y la personalización.",
+   "str": [
+    "Genera imágenes a partir de texto; cada envío devuelve un conjunto de 4",
+    "La ampliación tiene dos modos, Subtle y Creative, y las variantes otros dos, Subtle y Strong",
+    "Admite inpainting y extensión del lienzo hacia fuera",
+    "El texto que debe aparecer se escribe entre comillas dobles rectas y aparece escrito directamente en la imagen; funciona mejor con letras latinas estándar y frases cortas"
+   ],
+   "scn": [
+    "Obtener 4 candidatas de una vez, elegir una y luego ampliarla o crear variantes",
+    "Ampliar la imagen final con Subtle o Creative tras generarla",
+    "Inpainting: cambiar solo la zona seleccionada",
+    "Extender la imagen hacia fuera, prolongando la escena más allá de la original"
+   ]
+  },
+  "muse-image": {
+   "rel": "Publicado el 7 de julio de 2026 por Meta Superintelligence Labs.",
+   "str": [
+    "Genera imágenes que siguen fielmente las instrucciones de texto",
+    "Al editar solo cambia lo que pides y se mantiene la coherencia a lo largo de varias rondas de cambios",
+    "Combina en una misma imagen personas, objetos, ropa, estilos y escenas de varias imágenes de referencia",
+    "Antes de generar puede usar herramientas de búsqueda y de código, y después de generar se autocorrige"
+   ],
+   "scn": [
+    "Restaurar fotos antiguas, quitar la neblina, cambiar colores y cambiar el texto de un rótulo",
+    "Redecorar una habitación en un estilo concreto y, a lo largo de la conversación, añadir una lámpara y un armario concretos",
+    "Buscar información primero y generar después una infografía divulgativa",
+    "Generar con código un código QR escaneable y montarlo en un póster"
+   ]
+  },
+  "nano-banana-2.1": {
+   "rel": "Publicado el 6 de octubre de 2026, basado en Gemini 3.6 Flash.",
+   "diff": "Se basa en Gemini 3.6 Flash (Nano Banana 2 se basa en Gemini 3 Flash); mejora la fidelidad de los detalles, el seguimiento del prompt y la riqueza de detalle.",
+   "str": [
+    "Nueva generación del modelo de imágenes, con más fidelidad de detalle y mejor seguimiento del prompt",
+    "Para crear y editar imágenes que requieren precisión y control de nivel profesional, con iteraciones rápidas en varias rondas",
+    "Admite edición con varias imágenes de referencia y edición con máscara o pincel",
+    "Aprovecha el conocimiento del mundo real de Gemini, desde infografías complejas hasta escenas históricamente fieles"
+   ],
+   "scn": [
+    "Texto nítido en pósteres y diagramas complejos",
+    "Texto localizado en varios idiomas",
+    "Infografías"
+   ]
+  },
+  "nano-banana-2": {
+   "rel": "Publicado el 26 de febrero de 2026; su nombre oficial es Gemini 3.1 Flash Image y se basa en Gemini 3 Flash.",
+   "str": [
+    "Su objetivo es llevar el conocimiento del mundo, la calidad y la capacidad de razonamiento de Nano Banana Pro a la velocidad de Flash",
+    "En un mismo flujo mantiene el parecido de hasta 5 personajes y la fidelidad de hasta 14 objetos",
+    "Resoluciones de 512 px a 4K y varias proporciones a elegir",
+    "Puede usar información en tiempo real e imágenes de la búsqueda web para dibujar con más exactitud objetos concretos"
+   ],
+   "scn": [
+    "Material de marketing y diseños con texto, como tarjetas de felicitación",
+    "Convertir notas en diagramas, visualizaciones de datos e infografías",
+    "Storyboards e imágenes narrativas en serie"
+   ]
+  },
+  "nano-banana-pro": {
+   "rel": "Publicado el 20 de noviembre de 2025; su nombre oficial es Gemini 3 Pro Image y se basa en Gemini 3 Pro.",
+   "str": [
+    "Texto nítido y legible en la imagen, con soporte para varios idiomas y traducción localizada",
+    "Fusiona hasta 14 imágenes y mantiene la coherencia de hasta 5 personas",
+    "Ofrece resoluciones de 2K y 4K",
+    "Puede conectarse a la Búsqueda de Google para generar infografías con información en tiempo real"
+   ],
+   "scn": [
+    "Prototipos, infografías de datos, convertir notas escritas a mano en diagramas",
+    "Pósteres y maquetas con texto",
+    "Localización de contenido en varios idiomas"
+   ]
+  },
+  "qwen-image-3.0": {
+   "rel": "La versión estándar de 3.0 es una variante más rápida de 3.0 Pro, con el mismo máximo de imágenes por solicitud y la misma resolución que Pro. La página de selección de modelos de Alibaba Cloud recomienda 3.0 Pro para texto a imagen y edición de imágenes.",
+   "diff": "Se recomienda que el prompt no pase de 4500 tokens; la serie 2.0 admite como máximo 1300 tokens y lo que sobra se trunca. 3.0 Pro destaca en maquetaciones complejas como periódicos, storyboards, menús y exámenes, renderiza con precisión texto tan pequeño como 10 píxeles, admite tipografías de varios idiomas y detalle de nivel fotográfico.",
+   "str": [
+    "La versión estándar equilibra calidad y velocidad; Pro es la de máxima calidad y admite la reescritura inteligente del prompt",
+    "Texto a imagen y edición de imágenes usan el mismo modelo",
+    "Pro destaca en renderizado de texto: genera texto en chino e inglés que se adapta al material del objeto, y también sirve para periódicos, storyboards, menús y exámenes",
+    "Al editar admite hasta 3 imágenes de entrada, genera hasta 6 por solicitud y acepta prompt negativo"
+   ],
+   "scn": [
+    "Texto a imagen y edición cuando necesitas generar más rápido",
+    "Maquetaciones complejas como periódicos, storyboards, menús y exámenes",
+    "Pósteres con texto en varios idiomas",
+    "Edición con fusión de varias imágenes de referencia"
+   ]
+  },
+  "qwen-image-3.0-pro": {
+   "rel": "La página de selección de modelos de Alibaba Cloud lo recomienda para texto a imagen y edición de imágenes",
+   "diff": "Se recomienda que el prompt no pase de 4500 tokens; la serie 2.0 admite como máximo 1300 tokens y lo que sobra se trunca. Destaca en maquetaciones complejas como periódicos, storyboards, menús y exámenes, renderiza con precisión texto tan pequeño como 10 píxeles, admite tipografías de varios idiomas y detalle de nivel fotográfico.",
+   "str": [
+    "Máxima calidad de imagen y reescritura inteligente del prompt",
+    "Destaca en renderizado de texto: genera texto en chino e inglés que se adapta al material del objeto",
+    "Destaca en maquetaciones complejas como periódicos, storyboards, menús y exámenes, con tipografías de varios idiomas y detalle de nivel fotográfico",
+    "Hasta 6 imágenes por solicitud, hasta 3 imágenes de entrada al editar y prompt negativo"
+   ],
+   "scn": [
+    "Maquetaciones complejas como periódicos, storyboards, menús y exámenes",
+    "Pósteres con texto en varios idiomas",
+    "Edición con fusión de varias imágenes de referencia"
+   ]
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "rel": "Versión acelerada, que equilibra calidad y velocidad de respuesta. El 2026-03-03 del nombre del modelo es la marca de la instantánea.",
+   "str": [
+    "Versión acelerada de la generación y edición de imágenes de Qwen, que equilibra calidad y velocidad de respuesta",
+    "Destaca en renderizado de texto complejo, con maquetación en varias líneas y texto a nivel de párrafo",
+    "La edición permite cambiar el texto de la imagen, añadir, quitar o mover objetos, cambiar la pose, transferir estilo y mejorar detalles",
+    "Al editar admite hasta 3 imágenes de entrada"
+   ],
+   "scn": [
+    "Pósteres con texto y composiciones mixtas de texto e imagen complejas",
+    "Edición de imágenes y fusión de varias imágenes"
+   ]
+  },
+  "z-image-turbo": {
+   "rel": "Modelo ligero y rápido de texto a imagen",
+   "str": [
+    "Rápido y ligero; solo texto a imagen, sin funciones de edición",
+    "Admite renderizado de texto en chino e inglés",
+    "Resolución flexible, de 512×512 a 2048×2048",
+    "Genera siempre 1 imagen por solicitud"
+   ],
+   "scn": [
+    "Retratos realistas",
+    "Imágenes de producto",
+    "Texto a imagen cuando la velocidad y el coste importan"
+   ]
+  },
+  "seedream-5.5": {
+   "rel": "Modelo multimodal de generación de imágenes que destaca por su creatividad y su ejecución precisa",
+   "diff": "Mejora la coherencia en la edición de varias rondas, amplía los escenarios de generación y el rango de entradas de las imágenes RGBA con fondo transparente, divide las capas con más finura y admite además OCR de texto enriquecido. El máximo de la separación de capas pasa de 1 imagen base y 16 capas en 5.0 Pro a 1 imagen base y 99 capas.",
+   "str": [
+    "En la edición de varias rondas permite modificaciones locales precisas, y las zonas sin editar se mantienen idénticas a nivel de píxel",
+    "Admite de forma nativa fondos transparentes y semitransparentes, y genera imágenes RGBA directamente",
+    "La separación de capas devuelve como máximo 1 imagen base y 99 capas",
+    "Las capas de texto regulares pueden devolver resultados de OCR de texto enriquecido; el texto artístico y la escritura a mano no"
+   ],
+   "scn": [
+    "Ediciones sucesivas de varias rondas",
+    "Material con fondo transparente y pegatinas",
+    "Separar una imagen en capas y volver a maquetarla",
+    "Imágenes de interiores, retratos, interfaces, bodegones y estilo fotográfico"
+   ]
+  },
+  "seedream-5.0-pro": {
+   "rel": "Modelo multimodal de generación de imágenes con razonamiento avanzado, pensado para crear contenido de forma eficiente",
+   "str": [
+    "Con razonamiento avanzado, genera imágenes con mucho texto",
+    "Responde a anotaciones espaciales y a bocetos como guía",
+    "Admite separación de capas: como máximo 1 imagen base y 16 capas con canal de transparencia",
+    "Admite de forma nativa los prompts y el texto de la imagen en más de diez idiomas habituales"
+   ],
+   "scn": [
+    "Infografías y pósteres para educación y entornos profesionales",
+    "Diseñar la primera pantalla de una web a partir de un boceto a mano",
+    "Modificar partes de una imagen con anotaciones",
+    "Pósteres y traducción de menús en varios idiomas"
+   ]
+  },
+  "seedream-5.0-lite": {
+   "rel": "Modelo multimodal unificado de generación de imágenes con pensamiento profundo y búsqueda web",
+   "str": [
+    "Con pensamiento profundo y búsqueda web, puede dibujar noticias y temas de actualidad en tiempo real",
+    "Mejoras generales en comprensión, razonamiento y generación",
+    "Domina muchos estilos y maquetaciones, con detalles fieles a las instrucciones"
+   ],
+   "scn": [
+    "Imágenes basadas en noticias y temas de actualidad",
+    "Pósteres con títulos y bloques de texto"
+   ]
+  },
+  "seedream-4.5": {
+   "rel": "Mejora global lograda al aumentar la escala del modelo en conjunto",
+   "str": [
+    "Identifica con precisión el sujeto en la edición con varias imágenes",
+    "Conserva estrictamente los detalles de la imagen de referencia",
+    "Mejora aún más la maquetación y el renderizado de texto denso",
+    "Mejora notable frente a Seedream 4.0 en seguimiento del prompt, alineación y estética (evaluación interna oficial)"
+   ],
+   "scn": [
+    "Pósteres e identidad visual de marca",
+    "Pósteres de exposiciones, invitaciones de boda, páginas de producto de perfumes y visuales de lanzamiento de productos para el cuidado de la piel"
+   ]
+  },
+  "vidu-image-q2": {
+   "rel": "El 1 de diciembre de 2025 viduq2 incorporó texto a imagen, generación a partir de referencias y edición de imágenes.",
+   "str": [
+    "Un solo modelo admite texto a imagen, edición de imágenes y generación a partir de referencias",
+    "Hasta 7 imágenes de referencia; el resultado se basa en el sujeto de las referencias",
+    "Resolución a elegir entre 1080p, 2K y 4K, con 1080p por defecto",
+    "Admite 8 proporciones, y también puede seguir la proporción de la primera imagen de entrada"
+   ],
+   "scn": [
+    "Con hasta 7 imágenes de referencia, hacer que el resultado gire en torno a un mismo sujeto",
+    "Texto a imagen solo con un prompt",
+    "Generar imágenes grandes en 2K o 4K",
+    "Generar con distintas proporciones: horizontal, vertical, ultrapanorámica"
+   ]
+  }
+ },
+ "details": {
+  "gpt-image-2.6-sunburst|t2i": "Genera imágenes con prompts de texto; también puede exportar GIF animados y SVG vectoriales",
+  "gpt-image-2.6-sunburst|i2i": "En ediciones de varias rondas mantiene los detalles de personaje, producto y marca; también permite marcar en la imagen dónde cambiar",
+  "gpt-image-2.6-sunburst|inpaint": "Sube una máscara PNG con zonas transparentes y solo se repinta lo transparente; también admite extender la imagen",
+  "gpt-image-2.6-sunburst|multi_output": "Hasta 10 imágenes por solicitud",
+  "gpt-image-2.6-flare|t2i": "Genera imágenes con prompts de texto; también puede exportar GIF animados y SVG vectoriales",
+  "gpt-image-2.6-flare|i2i": "En ediciones de varias rondas mantiene los detalles de personaje, producto y marca; también permite marcar en la imagen dónde cambiar",
+  "gpt-image-2.6-flare|inpaint": "Sube una máscara PNG con zonas transparentes y solo se repinta lo transparente; también admite extender la imagen",
+  "gpt-image-2.6-flare|multi_output": "Hasta 10 imágenes por solicitud",
+  "gpt-image-2.5-sunburst|t2i": "Genera imágenes con prompts de texto",
+  "gpt-image-2.5-sunburst|i2i": "Al editar solo cambia lo que indicas y el resto de los detalles se mantiene",
+  "gpt-image-2.5-sunburst|multi_reference": "Al editar admite hasta 16 imágenes de referencia, de menos de 50 MB cada una",
+  "gpt-image-2.5-sunburst|inpaint": "Sube una máscara PNG con zonas transparentes y solo se repinta lo transparente; también admite extender la imagen",
+  "gpt-image-2.5-sunburst|hires": "Ancho y alto personalizables, hasta 3840×2160; por encima de 2560×1440 es experimental",
+  "gpt-image-2.5-sunburst|multi_output": "Hasta 10 imágenes por solicitud",
+  "gpt-image-2.5-flare|t2i": "Genera imágenes con prompts de texto",
+  "gpt-image-2.5-flare|i2i": "Al editar solo cambia lo que indicas y el resto de los detalles se mantiene",
+  "gpt-image-2.5-flare|multi_reference": "Al editar admite hasta 16 imágenes de referencia, de menos de 50 MB cada una",
+  "gpt-image-2.5-flare|inpaint": "Sube una máscara PNG con zonas transparentes y solo se repinta lo transparente; también admite extender la imagen",
+  "gpt-image-2.5-flare|hires": "Ancho y alto personalizables, hasta 3840×2160; por encima de 2560×1440 es experimental",
+  "gpt-image-2.5-flare|multi_output": "Hasta 10 imágenes por solicitud",
+  "gpt-image-2|t2i": "Genera imágenes con prompts de texto",
+  "gpt-image-2|i2i": "Sube una o varias imágenes con instrucciones de texto para editarlas",
+  "gpt-image-2|multi_reference": "Al editar admite hasta 16 imágenes de referencia, de menos de 50 MB cada una",
+  "gpt-image-2|inpaint": "Sube una máscara PNG con zonas transparentes y solo se repinta lo transparente; también admite extender la imagen",
+  "gpt-image-2|hires": "Ancho y alto personalizables, hasta 3840×2160; por encima de 2560×1440 es experimental",
+  "gpt-image-2|multi_output": "Hasta 10 imágenes por solicitud",
+  "gpt-image-2.6-sunburst|multi_reference": "Al editar se pueden usar una o varias imágenes como referencia para generar una imagen nueva",
+  "gpt-image-2.6-sunburst|hires": "Ancho y alto personalizables, hasta 3840×2160 (total de 655.360 a 8.294.400 píxeles)",
+  "gpt-image-2.6-sunburst|text_render": "Al subir el nivel de complejidad (complexity), resulta más adecuado para imágenes con mucho texto y diseños complejos",
+  "gpt-image-2.6-flare|multi_reference": "Al editar se pueden usar una o varias imágenes como referencia para generar una imagen nueva",
+  "gpt-image-2.6-flare|hires": "Ancho y alto personalizables, hasta 3840×2160 (total de 655.360 a 8.294.400 píxeles)",
+  "gpt-image-2.6-flare|text_render": "Al subir el nivel de complejidad (complexity), resulta más adecuado para imágenes con mucho texto y diseños complejos",
+  "gpt-image-2.5-sunburst|text_render": "El renderizado de texto mejora claramente respecto a versiones anteriores, aunque la precisión en la posición y la nitidez del texto sigue siendo limitada",
+  "gpt-image-2.5-flare|text_render": "El renderizado de texto mejora claramente respecto a versiones anteriores, aunque la precisión en la posición y la nitidez del texto sigue siendo limitada",
+  "gpt-image-2|text_render": "El renderizado de texto mejora claramente respecto a versiones anteriores, aunque la precisión en la posición y la nitidez del texto sigue siendo limitada",
+  "grok-imagine-image-2.0|t2i": "Genera la imagen directamente a partir de un prompt de texto, con control de proporción, resolución y calidad",
+  "grok-imagine-image-2.0|i2i": "Sube una imagen con una instrucción de texto para cambiar el estilo y el contenido, y sigue editando sobre el resultado anterior",
+  "grok-imagine-image-2.0|multi_reference": "Una edición admite hasta 5 imágenes de origen; por defecto, la proporción de salida es la de la primera imagen",
+  "grok-imagine-image-2.0|text_render": "El texto pequeño sale nítido, ideal para pósteres e imágenes con mucha información",
+  "grok-imagine-image-2.0|hires": "Hasta 2K; si no se indica, 1K por defecto",
+  "grok-imagine-image-2.0|multi_output": "Hasta 10 imágenes por solicitud",
+  "grok-imagine-image|t2i": "Genera la imagen directamente a partir de un prompt de texto, con salida en 1K o 2K",
+  "grok-imagine-image|hires": "Hasta 2K (2048x2048)",
+  "grok-imagine-image|multi_output": "Hasta 10 imágenes por solicitud",
+  "midjourney|t2i": "Genera imágenes con prompts de texto; cada envío devuelve un conjunto de 4",
+  "midjourney|inpaint": "Permite modificar solo la zona seleccionada de la imagen y también extender el lienzo hacia fuera",
+  "midjourney|text_render": "El texto que debe aparecer se escribe entre comillas dobles rectas; funciona mejor con letras latinas estándar y frases cortas",
+  "midjourney|multi_output": "Cada envío devuelve un conjunto de 4 imágenes",
+  "midjourney|vary_upscale": "La ampliación tiene dos modos, Subtle y Creative, y las variantes otros dos, Subtle y Strong",
+  "muse-image|t2i": "Genera imágenes que siguen fielmente las instrucciones de texto",
+  "muse-image|i2i": "Añade una instrucción de texto a la imagen y solo cambia lo que pides; puede restaurar, quitar la neblina, cambiar colores y cambiar el texto de la imagen, y permite seguir modificando en varias rondas dentro de una conversación",
+  "muse-image|multi_reference": "Combina en una misma imagen personas, objetos, ropa, estilos y escenas de varias imágenes de referencia; en el prompt se puede alternar texto e imágenes",
+  "muse-image|grounding": "Antes de generar puede buscar en la web y apoyar la imagen en hechos reales, información en tiempo real y referencias visuales, con más exactitud en prompts de actualidad y de conocimiento",
+  "nano-banana-2.1|t2i": "Genera imágenes directamente con prompts de texto",
+  "nano-banana-2.1|i2i": "Para crear y editar imágenes que requieren precisión y control de nivel profesional, con iteraciones rápidas en varias rondas",
+  "nano-banana-2.1|multi_reference": "Admite edición con varias imágenes de referencia",
+  "nano-banana-2.1|inpaint": "Admite edición con máscara o pincel",
+  "nano-banana-2.1|text_render": "Genera texto nítido en pósteres y diagramas complejos, con renderizado de texto localizado en varios idiomas",
+  "nano-banana-2|t2i": "Genera imágenes directamente a partir de una descripción de texto",
+  "nano-banana-2|i2i": "Para crear y editar imágenes que requieren precisión y control de nivel profesional, con iteraciones rápidas en varias rondas",
+  "nano-banana-2|multi_reference": "Hasta 14 imágenes de referencia (hasta 6 en el modo de alta fidelidad); en un mismo flujo mantiene el parecido de hasta 5 personajes y la fidelidad de hasta 14 objetos",
+  "nano-banana-2|text_render": "Genera texto preciso y legible, y puede traducir y localizar el texto de la imagen",
+  "nano-banana-2|hires": "Resolución de 512 px a 4K, con proporción a elegir",
+  "nano-banana-2|grounding": "Puede usar información en tiempo real e imágenes de la búsqueda web para dibujar con más exactitud objetos concretos",
+  "nano-banana-pro|t2i": "Modelo de generación y edición de imágenes basado en Gemini 3 Pro",
+  "nano-banana-pro|i2i": "Permite seleccionar y cambiar cualquier parte de la imagen, y también ajustar el ángulo de cámara, el enfoque, la gradación de color y la luz",
+  "nano-banana-pro|multi_reference": "Fusiona hasta 14 imágenes y mantiene la coherencia y el parecido de hasta 5 personas",
+  "nano-banana-pro|text_render": "Genera texto legible en varios idiomas dentro de la imagen, desde eslóganes cortos hasta párrafos largos",
+  "nano-banana-pro|hires": "Ofrece resoluciones de 2K y 4K y varias proporciones",
+  "nano-banana-pro|grounding": "Puede conectarse a la Búsqueda de Google para generar infografías con información en tiempo real, como el tiempo o el deporte",
+  "nano-banana-2.1|hires": "La calidad de imagen y el realismo mejoran en las salidas de 1K, 2K y 4K; por defecto, 1K",
+  "nano-banana-2|inpaint": "Se indica con texto la parte que se quiere cambiar y el resto del contenido se mantiene igual (máscara semántica)",
+  "nano-banana-pro|inpaint": "Permite seleccionar una parte de la imagen para hacer edición local y retoques",
+  "qwen-image-3.0|t2i": "Texto a imagen en versión estándar, que equilibra calidad y velocidad; usa el mismo modelo que la edición",
+  "qwen-image-3.0|i2i": "Se edita con una imagen y una instrucción de texto; admite prompt negativo",
+  "qwen-image-3.0|multi_reference": "Al editar admite hasta 3 imágenes de entrada",
+  "qwen-image-3.0|text_render": "Genera texto en chino e inglés dentro de la imagen; los textos largos, como un poema clásico completo o párrafos largos, son difíciles de reproducir carácter por carácter",
+  "qwen-image-3.0|hires": "Hasta 2048×2048 (2K) en píxeles totales",
+  "qwen-image-3.0|multi_output": "Una solicitud puede devolver de 1 a 6 imágenes; por defecto, 1",
+  "qwen-image-3.0-pro|t2i": "Texto a imagen y edición usan el mismo modelo; la página de selección de modelos de Alibaba Cloud lo recomienda para texto a imagen",
+  "qwen-image-3.0-pro|i2i": "El mismo modelo sirve para texto a imagen y para editar imágenes con instrucciones; admite prompt negativo",
+  "qwen-image-3.0-pro|multi_reference": "Al editar admite de 1 a 3 imágenes de entrada y fusiona varias referencias",
+  "qwen-image-3.0-pro|text_render": "Genera texto en chino e inglés que se adapta al material del objeto; los textos largos son difíciles de reproducir carácter por carácter",
+  "qwen-image-3.0-pro|hires": "Hasta 2048×2048 (2K)",
+  "qwen-image-3.0-pro|multi_output": "Una solicitud puede devolver de 1 a 6 imágenes; por defecto, 1",
+  "qwen-image-2.0-2026-03-03|t2i": "Texto a imagen en versión acelerada, de la misma serie que la edición",
+  "qwen-image-2.0-2026-03-03|i2i": "Permite cambiar el texto de la imagen, añadir, quitar o mover objetos, cambiar la pose, transferir estilo y mejorar detalles",
+  "qwen-image-2.0-2026-03-03|multi_reference": "Al editar admite de 1 a 3 imágenes de entrada",
+  "qwen-image-2.0-2026-03-03|text_render": "Destaca en renderizado de texto complejo, con maquetación en varias líneas y texto a nivel de párrafo; los textos largos son difíciles de reproducir carácter por carácter",
+  "qwen-image-2.0-2026-03-03|hires": "Hasta 2048×2048 (2K) en píxeles totales, que también es el valor por defecto",
+  "qwen-image-2.0-2026-03-03|multi_output": "Se pueden elegir de 1 a 6 imágenes por solicitud",
+  "z-image-turbo|t2i": "Texto a imagen ligero y rápido, con resolución flexible",
+  "z-image-turbo|text_render": "Admite renderizado de texto en chino e inglés",
+  "z-image-turbo|hires": "Hasta 2048×2048 (2K); se recomienda entre 1024×1024 y 1536×1536",
+  "seedream-5.5|t2i": "Genera la imagen directamente a partir de una descripción de texto, 1 imagen por solicitud",
+  "seedream-5.5|i2i": "Edición con una sola imagen; en ediciones sucesivas de varias rondas mejora la coherencia de las características del sujeto, la composición y las zonas sin editar",
+  "seedream-5.5|multi_reference": "Hasta 10 imágenes de referencia",
+  "seedream-5.5|inpaint": "Admite edición interactiva, con la misma forma de llamada que 5.0 Pro",
+  "seedream-5.5|hires": "Niveles de resolución 1K / 1.5K / 2K, con 2K por defecto; con ancho y alto personalizados, hasta 8.294.400 píxeles en total",
+  "seedream-5.0-pro|t2i": "Genera la imagen directamente a partir de una descripción de texto, 1 imagen por solicitud",
+  "seedream-5.0-pro|i2i": "Edición con una sola imagen, guiada por anotaciones y bocetos",
+  "seedream-5.0-pro|multi_reference": "Hasta 10 imágenes de referencia",
+  "seedream-5.0-pro|inpaint": "Se indica la posición con recuadros, puntos y flechas para generar o modificar con precisión una zona concreta",
+  "seedream-5.0-pro|text_render": "Genera imágenes con mucho texto, como infografías para educación y entornos profesionales; admite de forma nativa texto en la imagen en más de diez idiomas",
+  "seedream-5.0-pro|hires": "Niveles de resolución 1K / 1.5K / 2K, con 2K por defecto",
+  "seedream-5.0-lite|t2i": "Genera la imagen directamente a partir de una descripción de texto",
+  "seedream-5.0-lite|i2i": "Admite edición con una sola imagen",
+  "seedream-5.0-lite|grounding": "Con búsqueda web, puede dibujar noticias y temas de actualidad en tiempo real",
+  "seedream-4.5|t2i": "Genera la imagen directamente a partir de una descripción de texto",
+  "seedream-4.5|i2i": "Al editar conserva el rostro, la luz y el tono de la imagen de referencia",
+  "seedream-4.5|multi_reference": "Con varias imágenes de entrada, identifica y fija el sujeto objetivo",
+  "seedream-4.5|text_render": "Excelente maquetación y texto pequeño legible, adecuado para pósteres e identidad visual de marca",
+  "vidu-image-q2|t2i": "Sin imágenes de referencia, genera la imagen solo con el prompt de texto",
+  "vidu-image-q2|i2i": "Admite edición de imágenes",
+  "vidu-image-q2|multi_reference": "Admite hasta 7 imágenes de referencia y se basa en el sujeto de las referencias",
+  "vidu-image-q2|hires": "Resolución a elegir entre 1080p, 2K y 4K, con 1080p por defecto"
+ },
+ "specs": {
+  "gpt-image-2.6-sunburst": {
+   "res": "Hasta 3840×2160 (total de 655.360 a 8.294.400 píxeles)",
+   "ratio": "Cualquier ancho y alto, múltiplos de 16, con una proporción entre 1:3 y 3:1",
+   "n": "Hasta 10 imágenes"
+  },
+  "gpt-image-2.6-flare": {
+   "res": "Hasta 3840×2160 (total de 655.360 a 8.294.400 píxeles)",
+   "ratio": "Cualquier ancho y alto, múltiplos de 16, con una proporción entre 1:3 y 3:1",
+   "n": "Hasta 10 imágenes"
+  },
+  "gpt-image-2.5-sunburst": {
+   "res": "Hasta 3840×2160 (por encima de 2560×1440 es experimental)",
+   "ratio": "Cualquier ancho y alto, múltiplos de 16, con una proporción entre 1:3 y 3:1",
+   "n": "Hasta 10 imágenes"
+  },
+  "gpt-image-2.5-flare": {
+   "res": "Hasta 3840×2160 (por encima de 2560×1440 es experimental)",
+   "ratio": "Cualquier ancho y alto, múltiplos de 16, con una proporción entre 1:3 y 3:1",
+   "n": "Hasta 10 imágenes"
+  },
+  "gpt-image-2": {
+   "res": "Hasta 3840×2160 (por encima de 2560×1440 es experimental)",
+   "ratio": "Cualquier ancho y alto, múltiplos de 16, con una proporción entre 1:3 y 3:1",
+   "n": "Hasta 10 imágenes"
+  },
+  "grok-imagine-image-2.0": {
+   "res": "Hasta 2K (1K / 2K)",
+   "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 2:1, 1:2, 19.5:9, 9:19.5, 20:9, 9:20, 21:9, 5:2 y automática (el modelo la elige según el prompt)",
+   "n": "Hasta 10 imágenes"
+  },
+  "grok-imagine-image": {
+   "res": "Hasta 2K (1K / 2K)",
+   "n": "Hasta 10 imágenes"
+  },
+  "midjourney": {
+   "res": "Salida estándar 1:1 a 1024 x 1024; se amplía a 2048 x 2048 con Subtle o Creative",
+   "ratio": "Proporción de hasta 14:1 (las proporciones extremas son experimentales y el resultado es impredecible)",
+   "n": "Un conjunto de 4 por envío"
+  },
+  "nano-banana-2": {
+   "res": "Hasta 4K (de 512 px a 4K)",
+   "ratio": "1:1, 2:3 / 3:2, 3:4 / 4:3, 4:5 / 5:4, 9:16 / 16:9, 21:9, y además 1:4 / 4:1, 1:8 / 8:1"
+  },
+  "nano-banana-pro": {
+   "res": "Hasta 4K (2K / 4K)",
+   "ratio": "1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9, y además 1:4, 4:1, 1:8, 8:1"
+  },
+  "nano-banana-2.1": {
+   "res": "Hasta 4K (1K / 2K / 4K, por defecto 1K)"
+  },
+  "qwen-image-3.0": {
+   "res": "Hasta 2K (2048×2048; píxeles totales entre 512×512 y 2048×2048)",
+   "ratio": "Proporción de 1:8 a 8:1; si no se indica el tamaño, el modelo lo recomienda según el prompt",
+   "n": "Hasta 6 imágenes"
+  },
+  "qwen-image-3.0-pro": {
+   "res": "Hasta 2K (2048×2048; píxeles totales entre 512×512 y 2048×2048)",
+   "ratio": "Proporción de 1:8 a 8:1; si no se indica el tamaño, el modelo lo recomienda según el prompt",
+   "n": "Hasta 6 imágenes"
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "res": "Hasta 2K (2048×2048, también por defecto)",
+   "ratio": "Se recomiendan 16:9, 9:16, 1:1, 4:3 y 3:4",
+   "n": "Hasta 6 imágenes"
+  },
+  "z-image-turbo": {
+   "res": "Hasta 2K (2048×2048; se recomienda entre 1024×1024 y 1536×1536)",
+   "n": "Siempre 1 imagen"
+  },
+  "seedream-5.5": {
+   "res": "Nivel máximo 2K (1K / 1.5K / 2K, por defecto 2K); con ancho y alto personalizados, hasta 8.294.400 píxeles en total",
+   "ratio": "Proporción de 1:16 a 16:1",
+   "n": "1 imagen por solicitud (hasta 100 con separación de capas)"
+  },
+  "seedream-5.0-pro": {
+   "res": "Nivel máximo 2K (1K / 1.5K / 2K, por defecto 2K)",
+   "ratio": "Proporción de 1:16 a 16:1",
+   "n": "1 imagen por solicitud (hasta 17 con separación de capas)"
+  },
+  "vidu-image-q2": {
+   "res": "Hasta 4K (1080p / 2K / 4K)",
+   "ratio": "16:9, 9:16, 1:1, 3:4, 4:3, 21:9, 2:3, 3:2 (16:9 por defecto), o la de la primera imagen de entrada"
+  }
+ },
+ "clips": {
+  "chinese-comic": {
+   "cap": "Página de cómic con diálogos en chino, un póster y un historial de chat"
+  },
+  "typography-poster": {
+   "cap": "Póster tipográfico con texto en japonés, árabe, coreano y otros alfabetos"
+  },
+  "cantor-infographic": {
+   "cap": "Infografía didáctica de la demostración diagonal de Cantor"
+  },
+  "aliens-cafe": {
+   "cap": "Dos extraterrestres tomando algo en una cafetería de calle, escena realista"
+  },
+  "i26-knight-2": {
+   "cap": "Edición de varias rondas, ronda 2: el fondo pasa a un castillo entre la niebla y el personaje no cambia"
+  },
+  "i26-knight-3": {
+   "cap": "Edición de varias rondas, ronda 3: la armadura pasa a rojo y dorado, y se conservan la pose y la escena"
+  },
+  "i26-owl": {
+   "cap": "GIF animado de un búho generado a partir de un boceto a mano (fotograma de portada)"
+  },
+  "stag-day-night-edit": {
+   "cap": "«Hazlo de día»: edición con una sola frase que cambia un atardecer por luz de día"
+  },
+  "multi-character-composite": {
+   "cap": "14 imágenes de referencia de personajes combinadas en una misma escena de sofá"
+  },
+  "sketch-to-car": {
+   "cap": "Un dibujo lineal con textura de abanico de papel se convierte en un coche de papiroflexia tridimensional"
+  },
+  "indie-film-posters": {
+   "cap": "Una hilera de pósteres de un festival de cine independiente en la pared de una calle de Los Ángeles"
+  },
+  "5.0-pro-0-0-0": {
+   "cap": "Presentación de información de alta densidad",
+   "prompt": "Una infografía que explica las seis grandes categorías de té. En el centro hay un gráfico de rueda de sabores hecho con delicados degradados de acuarela. Alrededor de la rueda, imágenes de hojas de té vistas desde arriba muestran distintos grados de oxidación. Líneas de conexión unen… (extracto)"
+  },
+  "5.0-pro-0-1-0": {
+   "cap": "Presentación de información de alta densidad",
+   "prompt": "Plano técnico de un coche deportivo futurista, en estilo blueprint. Dibujos lineales del coche visto de frente, de lado y por detrás, bocetos de despiece, esquemas de ensamblaje de piezas y diagramas de construcción de piezas despiezadas, con abundantes líneas y cotas para indicar cada… (extracto)"
+  },
+  "5.0-pro-0-3-0": {
+   "cap": "Presentación de información de alta densidad",
+   "prompt": "Póster infográfico educativo vertical 9:16 con el tema «¿Qué es la educación Montessori?», diseñado para padres, con un estilo cálido, amable, profesional y fácil de entender. Paleta suave: blanco marfil cálido, madera clara, gris ratón… (extracto)"
+  },
+  "5.0-pro-0-4-0": {
+   "cap": "Presentación de información de alta densidad",
+   "prompt": "Genera un storyboard de cine de 4x4 con 16 viñetas independientes, cada una con un borde negro nítido, ordenadas de izquierda a derecha y de arriba abajo, y con un pequeño número del 1 al 16 en la esquina superior izquierda de cada casilla… (extracto)"
+  },
+  "5.0-lite-0-0-1": {
+   "cap": "Control preciso de la creación",
+   "prompt": "Ellos están sentados en la escena de la imagen 4 tomando café, dos personas en una mesa, conversando y riendo, estilo arcilla, como si fuera un anuncio de una cafetería"
+  },
+  "5.0-lite-0-3-1": {
+   "cap": "Control preciso de la creación",
+   "prompt": "Haz un arreglo floral con las flores de las imágenes 1 a 6, sin límite en el número de flores, y puedes añadir otras hojas como acompañamiento; coloca todas las flores en el jarrón de la imagen 7 y pon el jarrón sobre la mesa de la imagen 8"
+  },
+  "5.0-lite-0-7-0": {
+   "cap": "Control preciso de la creación",
+   "prompt": "En el rectángulo verde añade una pegatina de conejo rosa de dibujos animados con estrellas en los ojos; dentro de los dos círculos rojos añade, en cada uno, una pegatina de corazón rosa de dibujos animados, del mismo tamaño que el círculo rojo; las dos curvas verdes pasan a ser blancas… (extracto)"
+  },
+  "5.0-lite-1-0-0": {
+   "cap": "Búsqueda en tiempo real para estar al tanto de lo que es tendencia",
+   "prompt": "Busca el tiempo, la temperatura y la hora del 4 de febrero de 2026 en estos lugares: 1. Pekín, 2. Nueva York, 3. Tokio, 4. Sídney, 5. Madrid; fotografía de composición de alto concepto… (extracto)"
+  },
+  "4.5-0-1-0": {
+   "cap": "Conservación de la imagen original",
+   "prompt": "Render 3D, mundo en miniatura. Escena nocturna, cielo azul oscuro, la luz de la luna cae sobre la hierba. En la ventana de la yurta se ve una cálida luz naranja."
+  },
+  "4.5-0-2-0": {
+   "cap": "Conservación de la imagen original",
+   "prompt": "Traduce al chino el inglés de la imagen, con el chino en letra manuscrita, y deja el resto igual."
+  },
+  "4.5-0-3-0": {
+   "cap": "Conservación de la imagen original",
+   "prompt": "Mantén sin cambios la pose de la modelo y la forma fluida del vestido líquido. Cambia el material del vestido de metal plateado a agua limpia completamente transparente. A través del flujo de agua se ve el detalle de la piel de la modelo. La luz y las sombras pasan de reflejo a refracción."
+  },
+  "4.5-1-0-0": {
+   "cap": "Maquetación de pósteres y diseño de logotipos",
+   "prompt": "Póster minimalista de una exposición de arte, fondo blanco roto, un retrato a línea negra algo a la derecha del centro. En la esquina superior izquierda, el título «A/W ART FAIR» en tipografía con serifa. En la esquina inferior izquierda, en tres líneas con letra muy pequeña, las fechas, el lugar… (extracto)"
+  },
+  "4.0-0-0-1": {
+   "cap": "Combinación de varias imágenes para crear más rápido",
+   "prompt": "Toma esta imagen como referencia y genera vistas de 360 grados desde arriba, desde abajo y por detrás, sin cambiar el aspecto ni el atuendo de la chica."
+  },
+  "4.0-0-2-0": {
+   "cap": "Combinación de varias imágenes para crear más rápido",
+   "prompt": "Según el estilo de la imagen de referencia, genera un conjunto de imágenes que muestren distintos deportes, para hacer una serie publicitaria de estilo unificado. Cuida de mantener la estela superpuesta de la misma persona al fondo"
+  },
+  "4.0-0-4-1": {
+   "cap": "Combinación de varias imágenes para crear más rápido",
+   "prompt": "6 viñetas de cómic de estilo japonés, ambientadas en esta villa. Primera: el dueño del gato entra en la habitación con una enorme y lujosa cama para gatos en brazos, muy orgulloso. El gato está sentado al lado y mira con curiosidad. Segun… (extracto)"
+  },
+  "4.0-1-0-0": {
+   "cap": "Edición por instrucciones: lo que dices es lo que obtienes",
+   "prompt": "Quita al chico de esta imagen"
+  },
+  "5.5-h-edit": {
+   "cap": "Imagen final tras la edición en varias rondas: en una habitación en miniatura de color rosa, una mano coloca un muñeco de pulpo."
+  },
+  "5.5-h-rgba": {
+   "cap": "Ejemplo de material transparente: una pegatina de una chica corriendo con borde blanco, colgada de una valla de alambre, con cielo azul y nubes blancas de fondo."
+  },
+  "5.5-h-layer": {
+   "cap": "Ejemplo de material transparente: animales, árboles y pequeños objetos dispersos sobre un fondo de tablero de ajedrez."
+  },
+  "5.5-h-type": {
+   "cap": "Póster serigrafiado PRINT PLAY! con un gran título verde y varios textos pequeños alrededor."
+  },
+  "qwen-image-3-layout": {
+   "cap": "Ejemplo oficial de maquetación compleja de Qwen Image 3.0: un mural de cómics de varias viñetas, pizarras e infografías"
+  },
+  "qwen-image-3-whale": {
+   "cap": "Ejemplo oficial de Qwen Image 3.0: imagen larga tipo guía del tiburón ballena (maquetación densa de información en chino)"
+  },
+  "hero-26": {
+   "cap": "Pintura clásica china a tinta: una cascada y una figura con túnica"
+  },
+  "hero-32": {
+   "cap": "Página de manga de una chica entre cerezos al atardecer, con diálogos en japonés"
+  },
+  "hero-33": {
+   "cap": "Pantalla de título de un RPG retro de píxeles"
+  },
+  "hero-37": {
+   "cap": "Póster de viaje retro de la Riviera italiana, con título y texto pequeño nítidos"
+  },
+  "poster-state-tech": {
+   "cap": "Póster retro de fútbol americano, con el título manuscrito y el texto pequeño de la entrada perfectamente legibles"
+  },
+  "fog-after": {
+   "cap": "Edición: la niebla se disipa y deja ver el valle de abajo; el coche, la señal y la composición no cambian",
+   "prompt": "Edit this to clear up the fog and reveal the beautiful valley below."
+  },
+  "room-japandi": {
+   "cap": "Edición de varias rondas: el salón pasa a un estilo Japandi (japonés-nórdico)"
+  },
+  "picnic": {
+   "cap": "Un picnic de un gato y un perro creado con dos fotos de mascotas como referencia"
+  },
+  "sd55-edit-room": {
+   "cap": "Edición de varias rondas: en un mismo estudio se cambian la estantería, la alfombra y el color de la pared ronda a ronda, y al final se coloca un muñeco de pulpo"
+  },
+  "sd55-edit-dream": {
+   "cap": "Edición de varias rondas: en un póster con letras tridimensionales, los personajes, los objetos y el texto se sustituyen ronda a ronda"
+  },
+  "sd55-edit-still": {
+   "cap": "Edición de varias rondas: sobre una mesa vacía se añaden ronda a ronda mariposas, ciruelas, una taza de té y flores hasta formar un bodegón"
+  },
+  "sd55-edit-portrait": {
+   "cap": "Edición de varias rondas: en un mismo retrato se cambia el peinado ronda a ronda y se añaden mariposas, gafas de sol y notas adhesivas"
+  },
+  "sd55-edit-vase": {
+   "cap": "Edición de varias rondas: sobre un jarrón se pintan ronda a ronda ramas con flores, frutos rojos, una inscripción y un gato, hasta formar una pintura tradicional china"
+  },
+  "sd55-alpha-runner": {
+   "cap": "Material transparente: una sola frase genera imágenes de una niña corriendo con fondo transparente, que luego se colocan sobre distintos fondos, como una pizarra o una carpeta",
+   "prompt": "Genera una serie de imágenes de una niña corriendo hacia la derecha en movimiento continuo; cada imagen es una capa independiente con fondo transparente."
+  },
+  "sd55-alpha-stickers": {
+   "cap": "Material transparente: se genera de una vez todo un lote de pegatinas, con canal transparente en todo menos en los elementos, y luego se montan en una escena",
+   "prompt": "Genera un lote de pegatinas formado por distintos elementos marinos y gatitos de dibujos animados; todo excepto los elementos debe ser canal transparente."
+  },
+  "sd55-alpha-flamingo": {
+   "cap": "Material transparente: la imagen de un flamenco con fondo transparente, usada directamente en diseños de figuras decorativas, marcapáginas y colgantes"
+  },
+  "sd55-alpha-characters": {
+   "cap": "Material transparente: personajes de dibujos animados con fondo transparente, colocados en escenas como una calle o una valla publicitaria"
+  },
+  "sd50pro-layers": {
+   "cap": "Separación de capas: la portada de una revista se divide en varias capas; se selecciona una de ellas y el loro se sustituye por un pavo real"
+  },
+  "grok2-precise-edit": {
+   "cap": "Edición precisa: se marca una zona de la imagen de la habitación y se escribe una frase para ir ampliando la silla, añadir un perrito y cambiar el cuadro de la pared"
+  },
+  "muse-flipbook": {
+   "cap": "Animación fotograma a fotograma: dos personajes lanzan golpes y esquivan en el mismo dojo; los fotogramas se generan uno a uno y se unen en una animación"
+  },
+  "gpt26-owl-gif": {
+   "cap": "GIF animado de un búho generado a partir de un boceto a mano"
+  },
+  "gpt26-gif-montage": {
+   "cap": "GIF animado: animación de las letras tridimensionales de caramelo «IMAGES 2.6»"
+  },
+  "muse-before-after": {
+   "cap": "Imagen de antes y después: tras pasar el salón a un estilo Japandi (japonés-nórdico), comparación entre la imagen original y la última versión",
+   "prompt": "Great. Can you make a before-after picture of my first image and the last one?"
+  }
+ }
+}

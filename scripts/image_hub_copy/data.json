@@ -1,0 +1,1938 @@
+{
+ "checked_on": "2026-12-07",
+ "families": [
+  {
+   "key": "gpt",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "GPT Image 2.6 Sunburst",
+     "site_slug": "gpt-image-2.6-sunburst",
+     "role": "latest",
+     "official_release_note": "2026-11-04 随 Images 2.6 发布；发布页写明 GPT-Image-2.6 Sunburst 和 GPT-Image-2.6 Flare 已在 API 提供。Sunburst 偏细节与精度。",
+     "max_resolution": "最高 3840×2160（总像素 655,360 到 8,294,400）",
+     "aspect_ratios": "任意宽高，须为 16 的倍数，宽高比在 1:3 到 3:1 之间",
+     "max_output_n": "10",
+     "max_input_images": "",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词生成图片，也可输出 GIF 动图和 SVG 矢量图",
+       "quote": "Creates an image given a prompt using a GPT Image model.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "多轮改图时保持角色、产品和品牌细节一致，也可在图上标注要改的位置",
+       "quote": "keeping characters, products, and brand details consistent as you edit",
+       "source_url": "https://openai.com/index/introducing-images-2-6/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "改图时可以放入一张或多张图片作为参考，生成新图",
+       "quote": "You can use one or more images as a reference to generate a new image.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "上传带透明区域的 PNG 蒙版，只重绘透明处；编辑接口也支持扩展图像",
+       "quote": "An additional image whose fully transparent areas (e.g. where alpha",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "调高 complexity 档位，更适合文字密集和版式复杂的画面",
+       "quote": "Higher complexity can help with dense text, complex layouts, and relationships between objects.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "可自定义宽高，最高 3840×2160，总像素 655,360 到 8,294,400（4K）",
+       "quote": "Width and height must be multiples of 16, the aspect ratio must be between 1:3 and 3:1, and neither edge may exceed 3840 pixels. The total pixel count must be between 655,360 and 8,294,400 (4K).",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求可生成 1 到 10 张图",
+       "quote": "The number of images to generate. Must be between 1 and 10.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "no",
+       "detail": "变体接口已停用，仅限旧的 DALL·E 2 模型",
+       "quote": "Legacy request for the retired image variations endpoint.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      }
+     },
+     "strengths_official": [
+      "官方称 Images 2.6 出图比之前快 50%",
+      "官方称质量设为中或高时，Sunburst 生成质量更高的图像，跨多轮编辑的一致性更好"
+     ],
+     "scenarios": [
+      "对细节和精度要求高的任务",
+      "保持角色、产品和品牌一致的多轮编辑",
+      "GIF 动图（吉祥物、角色、产品展示）"
+     ],
+     "diff_vs_previous": "官方称 Images 2.6 生成速度比之前快 50%；发布页写明图像标注（markup）进入 API，并新增复杂度参数（控制出图前的规划量）；GIF 动图和 SVG 导出随 2.6 一同发布。",
+     "sources": [
+      "https://openai.com/index/introducing-images-2-6/",
+      "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+     ],
+     "clips": []
+    },
+    {
+     "name": "GPT Image 2.6 Flare",
+     "site_slug": "gpt-image-2.6-flare",
+     "role": "latest",
+     "official_release_note": "2026-11-04 随 Images 2.6 发布；发布页写明 GPT-Image-2.6 Sunburst 和 GPT-Image-2.6 Flare 已在 API 提供。Flare 偏速度。",
+     "max_resolution": "最高 3840×2160（总像素 655,360 到 8,294,400）",
+     "aspect_ratios": "任意宽高，须为 16 的倍数，宽高比在 1:3 到 3:1 之间",
+     "max_output_n": "10",
+     "max_input_images": "",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词生成图片，也可输出 GIF 动图和 SVG 矢量图",
+       "quote": "Creates an image given a prompt using a GPT Image model.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "多轮改图时保持角色、产品和品牌细节一致，也可在图上标注要改的位置",
+       "quote": "keeping characters, products, and brand details consistent as you edit",
+       "source_url": "https://openai.com/index/introducing-images-2-6/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "改图时可以放入一张或多张图片作为参考，生成新图",
+       "quote": "You can use one or more images as a reference to generate a new image.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "上传带透明区域的 PNG 蒙版，只重绘透明处；编辑接口也支持扩展图像",
+       "quote": "An additional image whose fully transparent areas (e.g. where alpha",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "调高 complexity 档位，更适合文字密集和版式复杂的画面",
+       "quote": "Higher complexity can help with dense text, complex layouts, and relationships between objects.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "可自定义宽高，最高 3840×2160，总像素 655,360 到 8,294,400（4K）",
+       "quote": "Width and height must be multiples of 16, the aspect ratio must be between 1:3 and 3:1, and neither edge may exceed 3840 pixels. The total pixel count must be between 655,360 and 8,294,400 (4K).",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求可生成 1 到 10 张图",
+       "quote": "The number of images to generate. Must be between 1 and 10.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "no",
+       "detail": "变体接口已停用，仅限旧的 DALL·E 2 模型",
+       "quote": "Legacy request for the retired image variations endpoint.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      }
+     },
+     "strengths_official": [
+      "官方称 Images 2.6 出图比之前快 50%",
+      "官方称质量设为低时，Flare 最快约 6 秒出一张图",
+      "官方称 Flare 改进了海报、产品图和其他专业视觉作品的版式"
+     ],
+     "scenarios": [
+      "海报",
+      "产品图",
+      "专业视觉作品",
+      "GIF 动图（吉祥物、角色、产品展示）"
+     ],
+     "diff_vs_previous": "官方称 Images 2.6 生成速度比之前快 50%；发布页写明图像标注（markup）进入 API，并新增复杂度参数（控制出图前的规划量）；GIF 动图和 SVG 导出随 2.6 一同发布。",
+     "sources": [
+      "https://openai.com/index/introducing-images-2-6/",
+      "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+     ],
+     "clips": []
+    },
+    {
+     "name": "GPT Image 2.5 Sunburst",
+     "site_slug": "gpt-image-2.5-sunburst",
+     "role": "previous",
+     "official_release_note": "2026-09-08 随 Images 2.5 发布，发布页写明 GPT-Image-2.5 Sunburst 和 GPT-Image-2.5 Flare 已在 API 提供。Sunburst 偏精度。",
+     "max_resolution": "3840×2160（超过 2560×1440 为实验性）",
+     "aspect_ratios": "任意宽高，须为 16 的倍数，宽高比在 1:3 到 3:1 之间",
+     "max_output_n": "10",
+     "max_input_images": "16",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词生成图片",
+       "quote": "Creates an image given a prompt using a GPT Image model.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "改图时只改你指定的部分，其余细节保持不变",
+       "quote": "Images 2.5 is better at editing only what you’ve asked for, while keeping the rest of the details the same",
+       "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "改图时最多可传 16 张参考图，每张小于 50MB",
+       "quote": "file less than 50MB. You can provide up to 16 images.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "上传带透明区域的 PNG 蒙版，只重绘透明处；编辑接口也支持扩展图像",
+       "quote": "An additional image whose fully transparent areas (e.g. where alpha",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "文字渲染较以往明显提升，文字位置和清晰度的精确度仍有限",
+       "quote": "Text Rendering: Although significantly improved, the model can still struggle with precise text placement and clarity.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "可自定义宽高，最高 3840×2160，超过 2560×1440 为实验性",
+       "quote": "experimental, and the maximum supported resolution is `3840x2160`.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求可生成 1 到 10 张图",
+       "quote": "The number of images to generate. Must be between 1 and 10.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "no",
+       "detail": "变体接口已停用，仅限旧的 DALL·E 2 模型",
+       "quote": "Legacy request for the retired image variations endpoint.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      }
+     },
+     "strengths_official": [
+      "官方称 Sunburst 为细致的创意工作提供更高的精准度，生成时间更长",
+      "官方称 Sunburst 面向需要在多次编辑中更精细控制的高端视觉工作流"
+     ],
+     "scenarios": [
+      "可直接用于制作的营销活动素材",
+      "精修产品图"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+     ],
+     "clips": []
+    },
+    {
+     "name": "GPT Image 2.5 Flare",
+     "site_slug": "gpt-image-2.5-flare",
+     "role": "previous",
+     "official_release_note": "2026-09-08 随 Images 2.5 发布，发布页写明 GPT-Image-2.5 Sunburst 和 GPT-Image-2.5 Flare 已在 API 提供。Flare 是官方称的默认选择。",
+     "max_resolution": "3840×2160（超过 2560×1440 为实验性）",
+     "aspect_ratios": "任意宽高，须为 16 的倍数，宽高比在 1:3 到 3:1 之间",
+     "max_output_n": "10",
+     "max_input_images": "16",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词生成图片",
+       "quote": "Creates an image given a prompt using a GPT Image model.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "改图时只改你指定的部分，其余细节保持不变",
+       "quote": "Images 2.5 is better at editing only what you’ve asked for, while keeping the rest of the details the same",
+       "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "改图时最多可传 16 张参考图，每张小于 50MB",
+       "quote": "file less than 50MB. You can provide up to 16 images.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "上传带透明区域的 PNG 蒙版，只重绘透明处；编辑接口也支持扩展图像",
+       "quote": "An additional image whose fully transparent areas (e.g. where alpha",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "文字渲染较以往明显提升，文字位置和清晰度的精确度仍有限",
+       "quote": "Text Rendering: Although significantly improved, the model can still struggle with precise text placement and clarity.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "可自定义宽高，最高 3840×2160，超过 2560×1440 为实验性",
+       "quote": "experimental, and the maximum supported resolution is `3840x2160`.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求可生成 1 到 10 张图",
+       "quote": "The number of images to generate. Must be between 1 and 10.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "no",
+       "detail": "变体接口已停用，仅限旧的 DALL·E 2 模型",
+       "quote": "Legacy request for the retired image variations endpoint.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      }
+     },
+     "strengths_official": [
+      "官方称 Flare 是大多数应用的默认选择，生成质量高于 GPT-Image-2，延迟低 50%",
+      "官方称可以处理更复杂的版式，包括透明背景"
+     ],
+     "scenarios": [
+      "创作者与社交媒体内容",
+      "产品体验",
+      "视觉搜索",
+      "快速图像原型设计",
+      "大批量生成"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+     ],
+     "clips": []
+    },
+    {
+     "name": "GPT Image 2",
+     "site_slug": "gpt-image-2",
+     "role": "extra",
+     "official_release_note": "2026-04-21 随 ChatGPT 图像 2.0 发布（发布页标注日期）；API 型号 gpt-image-2，固定快照 gpt-image-2-2026-04-21 见 OpenAI 官方接口规格。发布页现已提示最新体验为 Images 2.5。",
+     "max_resolution": "3840×2160（超过 2560×1440 为实验性）",
+     "aspect_ratios": "任意宽高，须为 16 的倍数，宽高比在 1:3 到 3:1 之间",
+     "max_output_n": "10",
+     "max_input_images": "16",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词生成图片",
+       "quote": "Creates an image given a prompt using a GPT Image model.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "上传一张或多张图加文字指令来改图",
+       "quote": "Creates an edited or extended image given one or more source images",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "改图时最多可传 16 张参考图，每张小于 50MB",
+       "quote": "file less than 50MB. You can provide up to 16 images.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "上传带透明区域的 PNG 蒙版，只重绘透明处；编辑接口也支持扩展图像",
+       "quote": "An additional image whose fully transparent areas (e.g. where alpha",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "文字渲染较以往明显提升，文字位置和清晰度的精确度仍有限",
+       "quote": "Text Rendering: Although significantly improved, the model can still struggle with precise text placement and clarity.",
+       "source_url": "https://developers.openai.com/api/docs/guides/image-generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "可自定义宽高，最高 3840×2160，超过 2560×1440 为实验性",
+       "quote": "experimental, and the maximum supported resolution is `3840x2160`.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求可生成 1 到 10 张图",
+       "quote": "The number of images to generate. Must be between 1 and 10.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "no",
+       "detail": "变体接口已停用，仅限旧的 DALL·E 2 模型",
+       "quote": "Legacy request for the retired image variations endpoint.",
+       "source_url": "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+      }
+     },
+     "strengths_official": [],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://openai.com/index/introducing-chatgpt-images-2-0/",
+      "https://github.com/openai/openai-openapi/blob/master/openapi.yaml"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "developers.openai.com（含 /api/docs/models/gpt-image-2 和图像生成指南）对本机一律返回 403，读不到。专题页 seo_specs_data.json 里 gpt-image-2 的「性能较高、速度中等、仅文本和图像输入」没能在该页核对，未写入。",
+    "接口层面的能力出处用的是 OpenAI 官方 GitHub 仓库 openai/openai-openapi 的 openapi.yaml（厂商官方接口规格，文件里直接列出 gpt-image-2.6-sunburst/flare），不是 developers.openai.com 页面，请确认是否接受为官方出处。quote 都是该文件里的逐字原文。",
+    "2.6 的 2K/4K：openapi.yaml 的 size 说明（任意宽高、最高 3840x2160、超过 2560x1440 为实验性）明确列出的型号只到 gpt-image-2 和 2.5 两个后缀，没有列 2.6，所以 2.6 的 hires 按 unknown。站内 2.6 页写最大 3840×2160 官方规格没单列。可能只是规格文件滞后，请用户决定是否按 2.5 同口径写 yes。",
+    "2.6 的多图参考写 yes 的依据是 /images/edits 的 image 字段（数组最多 16 张，该字段对所有型号通用，枚举里含 2.6），但文字说明里列出的型号只到 2.5。蒙版 mask、一次 1 到 10 张 n 也是同类通用字段说明。若要更严格，可把 2.6 的这三项改 unknown。",
+    "文字渲染：Images 2.5、2.6 发布页正文没有写文字渲染。Images 2.0 英文发布页本机只读到页头和导航，正文读不到；中文页只有图片 alt 文本写「多语言文本渲染能力的提升」，alt 文本不算明确宣传，所以 5 个型号 text_render 都按 unknown。站内 gpt-image-2 页的「文字渲染的一次跃升」官方可读内容里没有明文，请用户确认；若认可 alt 文本，可只把 gpt-image-2 改 yes。",
+    "联网检索生图：2.0 中文发布页只有图片 alt 文本提到「思考模式下的搜索能力」，那是 ChatGPT 思考模式；2.5、2.6 发布页没写 API 图片接口能联网，5 个型号都是 unknown。",
+    "变体：官方规格里 /images/variations 标为 retired（只留 dall-e-2），GPT Image 型号标 no，引文是「Legacy request for the retired image variations endpoint.」。官方没单独写「GPT Image 不支持变体」，是依据接口停用推断；页面显示和 unknown 一样（—）。官方没有放大（upscale）和重绘（reroll）接口。",
+    "站内 2.6 页写 GIF 的 frame_count 是 2–64，官方规格是 2 到 16（默认 9，Responses 里 frame_duration_ms 最大 2000），需要核对并改站内页。官方规格还写明 GIF 需要「访问该型号的 GIF 预览」，SVG 输出需要支持的模型和项目权限，不是所有账号默认可用。",
+    "站内 2.6 页写质量档位含 xhigh、max、尺寸比例 3:1、总像素 655,360 到 8,294,400；官方规格只写 2.5 两个后缀支持 xhigh 和 max，像素限制只写「必须满足模型当前的像素和边长限制」，没有这些具体数字。这些站内说法官方资料没写，不要当事实。",
+    "站内页写按张计费版（-c）每次请求出 1 张、不支持 n 和 mask，那是 AnyAIGC 的限制。caps 里 multi_output 和 inpaint 写的是 OpenAI 官方能力（按 Token 计费版），页面上不要让访客误以为按张计费版也能一次出 10 张。",
+    "官方规格里 markup 字段说明有两处：/images/edits 内写 Supports GPT Image 2.5，通用定义写 Supports GPT Image 2.5 and 2.6；2.6 发布页明说 markup 来到 API。markup 不能和 mask 同时用。",
+    "Sunburst 和 Flare 在同一代内接口字段和参数范围官方写法相同，差别只在定位（Flare 偏速度，低质量最快约 6 秒；Sunburst 偏细节和多轮编辑一致性），能力并集无差异。官方没写 2.5 两个后缀的具体生成时长。",
+    "发布页只给价格页链接，没有价格数字，本文件不含价格。发布日期取自页面标注：2.0 为 2026-04-21，2.5 为 2026-09-08，2.6 为 2026-11-04。",
+    "VERIFIER 2026-12-07：已逐条打开 introducing-images-2-6、introducing-chatgpt-images-2-5、introducing-chatgpt-images-2-0 三个发布页，并下载 raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml 全文，核对所有 quote 在原文里逐字存在（多行文字按换行拼接后一致），型号名、日期、50% 速度、约 6 秒、默认选择、透明背景、markup/complexity、GIF 2–16 帧、n 1–10、尺寸 3840x2160 等均与原文一致。",
+    "VERIFIER：2.6 的多图参考（16 张）改为 unknown，max_input_images 清空：openapi.yaml 里 /images/edits 的 image 字段说明「For the GPT image models (...)」只列到 gpt-image-2.5 系列，没有列 gpt-image-2.6-*，不能替厂商补。mask、n 的字段说明没有型号限定，且 edits 的 model 枚举与说明明确列出 2.6，所以 2.6 的 inpaint、multi_output 保持 yes。",
+    "VERIFIER：2.6 的 scenarios 删掉「表情」：发布页只写吉祥物、角色、产品图做成循环动图，以及社交媒体的反应图和梗图，没有写表情包。diff_vs_previous 删掉「API 新增 GIF、SVG」：发布页只把图像标注和复杂度参数标为新进 API，GIF、SVG 是作为 2.6 发布内容写的，没有标「API 新增」。",
+    "VERIFIER：source_url 里的 github.com/openai/openai-openapi 是 OpenAI 官方组织的仓库，不是 openai.com 域名；developers.openai.com 对本机 403（WebFetch 复测仍是 403，WebSearch 限定官方域名无结果），无法改用官方文档页。vary_upscale=no 依据是官方规格把变体接口标为 deprecated 并写「This endpoint no longer accepts requests」，官方没有单独写「GPT Image 不支持变体」。",
+    "VERIFIER：2.0 发布页正文读不到，只有图片 alt 文字（含 Stronger across languages、Typography、thinking mode 搜索），alt 文字不算明确宣传，text_render 和 grounding 仍为 unknown，没有升级。2.5、2.6 发布页都没有文字渲染、分辨率、张数的说明。",
+    "2026-12-07 按用户要求把 GPT Image 的多图参考（2.6）、2K / 4K（2.6）、文字渲染（五个型号）改为 yes，出处是 OpenAI 图像生成指南 developers.openai.com/api/docs/guides/image-generation（浏览器读到）：2.6 的文字渲染依据 complexity 说明，2.5 和 gpt-image-2 依据指南「Text Rendering: Although significantly improved…」这句（同句也写了精确度仍有限）。"
+   ]
+  },
+  {
+   "key": "nano",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Nano Banana 2.1",
+     "site_slug": "nano-banana-2.1",
+     "role": "latest",
+     "official_release_note": "Google DeepMind 官方模型卡页面标注发布日期 2026-10-06（Published 6 October 2026），卡片正文写 Published: October 2026。模型卡写明 Nano Banana 2.1 基于 Gemini 3.6 Flash。",
+     "max_resolution": "4K（1K / 2K / 4K，默认 1K）",
+     "aspect_ratios": "",
+     "max_output_n": "",
+     "max_input_images": "",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "官方列为图片生成模型，可用文字提示词生成图片",
+       "quote": "Nano-Banana 2.1 (gemini-nano-banana-2.1): The next-generation image generation model with enhanced fidelity, prompt adherence, and rich detailing.",
+       "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "官方模型卡写明适合创建和编辑图片，强调专业级的精度与控制，并支持多轮快速迭代",
+       "quote": "creation and editing of images with professional levels of precision and control and multiple, quick iterations",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "官方模型卡把多参考图编辑列为该模型的编辑能力之一",
+       "quote": "Multi-Reference Editing",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "官方模型卡把蒙版或涂抹式编辑列为该模型的编辑能力之一",
+       "quote": "Mask/Ink-Based Editing",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "可为海报和复杂图表生成清晰文字，并支持多种语言的本地化文字渲染",
+       "quote": "generation of clear text for posters and intricate diagrams",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "1K、2K、4K 输出的画质和真实感都有提升，默认 1K",
+       "quote": "Improved visual quality and realism across 1K, 2K, and 4K output resolutions (default 1K)",
+       "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1"
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称是下一代图片生成模型，细节保真度、提示词遵循和细节丰富度有提升",
+      "官方称适合需要专业级精度与控制、可多轮快速迭代的图片创建和编辑",
+      "官方称能利用 Gemini 的真实世界知识，从复杂信息图到符合史实的场景都能画"
+     ],
+     "scenarios": [
+      "海报和复杂图表里的清晰文字",
+      "多语言的本地化文字渲染",
+      "信息图"
+     ],
+     "diff_vs_previous": "官方模型卡写明 Nano Banana 2.1 基于 Gemini 3.6 Flash（Nano Banana 2 即 Gemini 3.1 Flash Image，基于 Gemini 3 Flash）；官方称它是下一代图片生成模型，保真度、提示词遵循和细节丰富度有增强。",
+     "sources": [
+      "https://deepmind.google/models/model-cards/nano-banana-2-1/",
+      "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Nano Banana 2",
+     "site_slug": "nano-banana-2",
+     "role": "previous",
+     "official_release_note": "Google 官方博客发布日期 2026-02-26，页面写「Nano Banana 2 is rolling out today across Google products」。官方定位：「Introducing Nano Banana 2 (Gemini 3.1 Flash Image), our latest state-of-the-art image model.」发布时在 Gemini API 中为预览版（页面写「Available in preview with the Gemini API」）。官方模型卡写明它基于 Gemini 3 Flash。",
+     "max_resolution": "4K（官方写明分辨率从 512px 到 4K）",
+     "aspect_ratios": "官方 cookbook 的画幅表列出 1:1、2:3 / 3:2、3:4 / 4:3、4:5 / 5:4、9:16 / 16:9、21:9，以及 1:4 / 4:1 和 1:8 / 8:1（后两组只有 Nano Banana 2 和 Pro 支持）",
+     "max_output_n": "",
+     "max_input_images": "14（cookbook：Nano Banana 2 和 Pro 最多 14 张，其中高保真最多 6 张）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字描述直接生成图片，Gemini 3.1 Flash Image",
+       "quote": "Introducing Nano Banana 2 (Gemini 3.1 Flash Image), our latest state-of-the-art image model.",
+       "source_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "官方模型卡写明适合创建和编辑图片，强调专业级精度与控制，并支持多轮快速迭代",
+       "quote": "creation and editing of images with professional levels of precision and control and multiple, quick iterations",
+       "source_url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-image/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 14 张参考图，其中高保真模式最多 6 张；可同时保持最多 5 个角色的相似度和 14 个物体的还原度",
+       "quote": "up to 14 with Nano-Banana 2 and Pro, 6 with high fidelity",
+       "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "用文字指定要改的部分，其余内容保持不变（语义蒙版）",
+       "quote": "Conversationally define a \"mask\" to edit a specific part of an image while leaving the rest untouched.",
+       "source_url": "https://aistudio.google.com/docs/image-generation"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "可生成准确、清晰可读的文字，并能翻译和本地化图中文字",
+       "quote": "generate accurate, legible text for marketing mockups or greeting cards",
+       "source_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "官方写明分辨率覆盖 512px 到 4K，并可控制多种画幅",
+       "quote": "full control of various aspect ratios and resolutions from 512px to 4K",
+       "source_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "yes",
+       "detail": "可调用网页搜索的实时信息和图片来更准确地画出具体对象",
+       "quote": "powered by real-time information and images from web search to more accurately render specific subjects",
+       "source_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称把 Nano Banana Pro 的世界知识、质量和推理能力带到 Flash 速度",
+      "官方称单次工作流可保持最多 5 个角色的相似度和最多 14 个物体的还原度",
+      "官方称对复杂指令的遵循更严格"
+     ],
+     "scenarios": [
+      "营销素材和贺卡等带文字的设计",
+      "把笔记变成图表、生成数据可视化和信息图",
+      "故事板和系列叙事图"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+      "https://deepmind.google/models/model-cards/gemini-3-1-flash-image/",
+      "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Nano Banana Pro",
+     "site_slug": "nano-banana-pro",
+     "role": "extra",
+     "official_release_note": "Google 官方博客发布日期 2025-11-20，定位原话：「Nano Banana Pro (Gemini 3 Pro Image), our new state-of-the art image generation and editing model.」基于 Gemini 3 Pro（页面写「Built on Gemini 3 Pro」）。",
+     "max_resolution": "4K（官方写明可用 2K 和 4K）",
+     "aspect_ratios": "官方写明有多种画幅可选；cookbook 的画幅表列出 1:1、2:3、3:2、3:4、4:3、4:5、5:4、9:16、16:9、21:9，以及 1:4、4:1、1:8、8:1",
+     "max_output_n": "",
+     "max_input_images": "14（官方写明最多 14 张图融合，并保持最多 5 个人物的相似度；cookbook 写明高保真最多 6 张）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "基于 Gemini 3 Pro 的图片生成和编辑模型",
+       "quote": "Nano Banana Pro (Gemini 3 Pro Image)",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "可选中并改动图片的任意部分，还能调整镜头角度、焦点、调色和光线",
+       "quote": "Select, refine and transform any part of an image with improved localized editing.",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多融合 14 张图，并保持最多 5 个人物的一致性和相似度",
+       "quote": "using up to 14 images and maintaining the consistency and resemblance of up to 5 people",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "可选中图中的某个部分做局部编辑和精修",
+       "quote": "Select, refine and transform any part of an image with improved localized editing.",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "可在图中生成清晰可读的多语言文字，从短标语到长段落",
+       "quote": "Generate better visuals with more accurate, legible text directly in the image in multiple languages",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "提供 2K 和 4K 分辨率及多种画幅",
+       "quote": "available 2K and 4K resolution",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "yes",
+       "detail": "可连接 Google 搜索，用天气、体育等实时信息生成信息图",
+       "quote": "Nano Banana Pro can also connect to Google Search",
+       "source_url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称在图中生成清晰可读文字的能力突出，支持多语言和本地化翻译",
+      "官方称可融合最多 14 张图并保持最多 5 个人物的一致性",
+      "官方称基于 Gemini 3 的推理和真实世界知识来生成信息图"
+     ],
+     "scenarios": [
+      "原型、数据信息图、把手写笔记变成图表",
+      "带文字的海报和样机",
+      "多语言内容的本地化"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
+      "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+      "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER 2026-12-07：逐条重新打开 blog.google 两篇发布页（nano-banana-2、nano-banana-pro）、Google 官方 GitHub 的 Gemini cookbook（取 raw 文件的 markdown 单元）和 deepmind.google 的模型卡，已核对原 JSON 里所有 yes 条目的 quote 在原页逐字存在（Pro 页的 quote 中间有一个链接，页面上括号后多一个空格）。cookbook 页面 WebFetch 读不出内容，改用 raw.githubusercontent.com 的同一文件核对。",
+    "VERIFIER：发现原调研漏了 Nano Banana 2.1 的官方模型卡 https://deepmind.google/models/model-cards/nano-banana-2-1/ （deepmind.google 的 Model Cards 列表页有链接）。已据此把 2.1 的 i2i、multi_reference、inpaint、text_render 从 unknown 升为 yes，并补上发布日期 2026-10-06、基于 Gemini 3.6 Flash、强项和场景。发布日期与专题页一致。",
+    "VERIFIER：2.1 的 multi_reference 和 inpaint 依据是模型卡「Capabilities: Editing」评测表里的 Multi-Reference Editing 和 Mask/Ink-Based Editing 两行，属于官方列出的评测能力，不是逐句承诺；参考图数量和蒙版用法官方未写。NB2（模型卡）和 Pro（PDF 模型卡）只在「已知限制」里提到 masked/doodle based editing，没有评测行，所以这两个型号的 inpaint 仍为 unknown。若认为评测表不算「官方写明支持」，2.1 的这两项应改回 unknown。",
+    "VERIFIER：2.1 的 hires、grounding、multi_output、vary_upscale 仍为 unknown。模型卡没有写分辨率档位、画幅、参考图数量、搜索联网；cookbook 写 2K / 4K 只有 Nano-Banana 2 和 Pro 支持、Google Search grounding 只写 gemini-3.1-flash-image 和 gemini-3-pro-image、1:4 和 1:8 画幅只点名 NB2 和 Pro，都没有提 2.1。模型卡写 2.1「often blurry in 1k model」说明有 1K 档，但没写 2K / 4K。",
+    "VERIFIER：专题页 / seo_specs_data.json 里 Nano Banana 2.1 的这些说法官方原页读不到，不能当事实：1K / 2K / 4K 档位、最多 14 张参考图（4 角色 + 10 物体）、Google 搜索联网、思考档位 minimal / medium / high、输入 131,072 与输出 32,768 Token、去掉 512px 档、「Pro 不支持视频输入」。其出处 aistudio.google.com/docs/models/gemini-nano-banana-2.1 与 ai.google.dev 文档本机连不上（连接被拒绝），WebSearch 无结果。",
+    "VERIFIER：官方模型卡与专题页 / seo_specs_data.json 的 Token 数字不一致。2.1 和 Gemini 3.1 Flash Image 的模型卡都写「token context window of up to 1M」，输出「Image, with a 4K token output and text, with a 64K token output」；Gemini 3 Pro Image 的 PDF 模型卡写上下文最多 1M、「Image, with a 64K token output」。专题页写的是 NB2 输入 131,072、输出 32,768，Pro 输入 65,536。这些数字属于 API 文档口径，两处可能口径不同，页面上建议先不写。",
+    "VERIFIER：2.1 的模型 ID gemini-nano-banana-2.1 只在 cookbook 里出现，模型卡只写显示名。",
+    "NB2 的参考图口径有两处：发布页写「up to five characters and the fidelity of up to 14 objects in a single workflow」，cookbook 写最多 14 张输入图、高保真最多 6 张。页面上建议分开写，不要合并。",
+    "multi_output：cookbook 的「You can ask Gemini to generate multiple images in a single interaction」是对 Gemini 图片模型的通用说明，没有逐型号写明，所以 NB2 也降为 unknown（原先判为 yes）。一次最多几张官方未写。",
+    "inpaint（NB2、Pro）和 vary_upscale（三个型号）：官方资料没有写蒙版、局部重绘、扩图或变体放大。Pro 发布页的「localized editing」是用文字指令改图的一部分，不是蒙版。",
+    "NB2 发布页没有单独写 1K、2K，只写「resolutions from 512px to 4K」；档位名称（512px、1K、2K、4K）来自 cookbook。cookbook 写 512px 只有 Nano-Banana 2 Lite 和 Nano-Banana 2 支持。",
+    "Nano Banana Pro 的发布页写「Select, refine and transform any part of an image with improved localized editing」，页面上建议写成局部编辑，不要写成蒙版重绘。NB2 发布页写「Nano Banana Pro for high-fidelity tasks requiring maximum factual accuracy」是官方的使用建议，页面上不要写成排名。",
+    "cookbook 里还有 Nano-Banana 2 Lite（gemini-3.1-flash-lite-image，deepmind 模型卡写 Gemini 3.1 Flash-Lite Image，更新于 2026-06-30），专题页没有这个型号，是否上架待用户确认。cookbook 还写 NB2 支持视频转图片输入和图像检索联网（image grounding），页面上可作为补充卖点，但未列入 9 个能力键。",
+    "cookbook 属于 Google 官方 GitHub 组织（google-gemini）的示例代码仓库，不是产品文档页；若用户认为不算官方出处，NB2 的 multi_reference 与 aspect_ratios 以及 2.1 的 t2i 需要改依据或降为 unknown（2.1 的 t2i 可改用模型卡「Nano Banana 2.1 can comprehend input … including text and images. Image and text output is generated in the response.」）。",
+    "模型卡的评测表有 Elo 分数对比 2.1、NB2 和 Pro，不要写进页面，避免变成排名。",
+    "2026-12-07 按用户要求把 Nano Banana 2.1 的 2K / 4K、Nano Banana 2 和 Pro 的局部重绘改为 yes：2.1 出处是 aistudio.google.com 的 2.1 型号页，NB2 出处是 Gemini API 的 Nano Banana 图像生成文档（语义蒙版，不是像素蒙版），Pro 出处是 blog.google 发布页「localized editing」。"
+   ]
+  },
+  {
+   "key": "seedream",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Seedream 5.5",
+     "site_slug": "seedream-5.5",
+     "role": "latest",
+     "official_release_note": "官方发布时间读不到：Seed 官方页和火山方舟文档都没有写发布日期，文档页脚只有最近更新时间（2026.12.05），不是发布日。Seed 官方页对它的定位语是「A multimodal image generation model with greater creativity and more precise execution.」",
+     "max_resolution": "档位 1K / 1.5K / 2K（默认 2K）；也可自定义宽高，总像素 921,600（1280x720）到 8,294,400（2880x2880）",
+     "aspect_ratios": "宽高比范围 1/16 到 16（官方文档；档位和宽高像素值二选一）",
+     "max_output_n": "文生图和图生图每次 1 张；图层拆分一次最多 100 张（1 张底图加 99 个图层）",
+     "max_input_images": "10",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "支持文字生成图片",
+       "quote": "支持文生图、单图生图和多参考图生图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "支持单图生图，官方称增强连续多轮编辑中主体特征、构图和未编辑区域的一致性",
+       "quote": "支持文生图、单图生图和多参考图生图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多可输入 10 张参考图",
+       "quote": "最多输入 10 张参考图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "支持交互编辑，调用方式与 5.0 Pro 一致",
+       "quote": "多参考图生图和交互编辑调用方式与 Doubao-Seedream-5.0-pro / Doubao-Seedream-5.0-flash 一致",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh"
+      },
+      "text_render": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "分辨率档位最高 2K（默认 2K）；自定义宽高时总像素上限为 8,294,400",
+       "quote": "方式 1：指定分辨率档位：1K、1.5K、2K",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh"
+      },
+      "multi_output": {
+       "state": "no",
+       "detail": "每次请求只出 1 张图，不支持组图",
+       "quote": "暂不支持组图生成、流式输出",
+       "source_url": "https://docs.volcengine.com/docs/82379/1541523"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称多轮编辑中可做精准的局部修改，未编辑区域在像素级保持不变",
+      "官方称原生支持透明和半透明背景，可直接生成 RGBA 图",
+      "官方称图层拆分最多输出 1 张底图和 99 个图层",
+      "官方称对规整文字图层可返回富文本 OCR 结果，艺术字、手写体不返回"
+     ],
+     "scenarios": [
+      "连续多轮改图",
+      "透明背景素材和贴纸",
+      "把一张图拆成图层后重新排版",
+      "室内、人像、界面、静物和摄影风格图"
+     ],
+     "diff_vs_previous": "官方文档写 5.5「重点增强多轮编辑一致性，并扩展 RGBA 图片生成的场景和输入范围，支持更精细的图层拆分和富文本 OCR」；图层拆分上限 5.5 为 1 张底图加最多 99 个图层，5.0 Pro / 5.0 flash 为最多 16 个图层。文档没有逐项对比其他能力。",
+     "sources": [
+      "https://seed.bytedance.com/en/seedream5_5",
+      "https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh",
+      "https://docs.volcengine.com/docs/82379/1541523"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedream 5.0 Pro",
+     "site_slug": "seedream-5.0-pro",
+     "role": "previous",
+     "official_release_note": "官方发布时间读不到：Seed 官方页和火山方舟文档都没有写发布日期（文档页脚只有最近更新时间）。Seed 官方页定位语：「A multimodal image generation model that features advanced reasoning and efficient content creation.」",
+     "max_resolution": "档位 1K / 1.5K / 2K（默认 2K）；也可自定义宽高，总像素 921,600 到 4,624,220",
+     "aspect_ratios": "宽高比范围 1/16 到 16（官方文档）",
+     "max_output_n": "文生图和图生图每次 1 张；图层拆分一次最多 17 张（1 张底图加 16 个图层）",
+     "max_input_images": "10",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "支持文字生成图片",
+       "quote": "支持文生图、单张图生图、多参考图生图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "支持单图生图，可按标注和草图指引修改",
+       "quote": "支持文生图、单张图生图、多参考图生图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多可输入 10 张参考图",
+       "quote": "最多传入 10 张参考图",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "按框选、点位、箭头指定位置，对局部区域生成或修改",
+       "quote": "实现对局部区域的精准生成或修改",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称可生成文字密集的图，如教育和专业场景的信息图，原生支持十余种语言的图中文字",
+       "quote": "Can generate text-rich images for education, professional, and other specialized scenarios.",
+       "source_url": "https://seed.bytedance.com/en/seedream5_0_pro"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "最高 2K 档，默认 2K",
+       "quote": "可选值：1K、1.5K、2K",
+       "source_url": "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh"
+      },
+      "multi_output": {
+       "state": "no",
+       "detail": "每次请求只出 1 张图，不支持组图",
+       "quote": "暂不支持组图生成、流式输出",
+       "source_url": "https://docs.volcengine.com/docs/82379/1541523"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称具备高级推理能力，可生成文字密集的图",
+      "官方称能响应空间标注和草图指引",
+      "官方称支持图层拆分，最多 1 张底图和 16 个带透明通道的图层",
+      "官方称原生支持十余种常用语言的提示词和图中文字"
+     ],
+     "scenarios": [
+      "教育和专业场景的信息图、海报",
+      "漫画",
+      "按手绘草图做网页首屏设计",
+      "带标注的图片局部修改",
+      "多语言海报和菜单翻译"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://seed.bytedance.com/en/seedream5_0_pro",
+      "https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh",
+      "https://docs.volcengine.com/docs/82379/1541523"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedream 5.0 lite",
+     "site_slug": "seedream-5.0-lite",
+     "role": "extra",
+     "official_release_note": "官方发布时间读不到：Seed 官方页没有写发布日期。官方页写：「Seedream 5.0 Lite is a unified multimodal image generation model endowed with deep thinking and online search capabilities」。",
+     "max_resolution": "官方资料未写明",
+     "aspect_ratios": "官方资料未写明",
+     "max_output_n": "官方资料未写明",
+     "max_input_images": "官方资料未写明",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "支持文字生成图片",
+       "quote": "Text-to-Image Radar Chart",
+       "source_url": "https://seed.bytedance.com/en/seedream5_0_lite"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "官方评测页列有单图编辑项，并附编辑示例提示词",
+       "quote": "Single-Image Editing Radar Chart",
+       "source_url": "https://seed.bytedance.com/en/seedream5_0_lite"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "hires": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "yes",
+       "detail": "官方称带联网检索，可把实时新闻和热点画出来",
+       "quote": "Accompanies with online search capability, real-time news and topics can be visualized in an instant.",
+       "source_url": "https://seed.bytedance.com/en/seedream5_0_lite"
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称是带深度思考和联网检索的统一多模态生图模型",
+      "官方称在理解、推理和生成上全面升级",
+      "官方称可驾驭多种风格和版式，每个细节贴合指令"
+     ],
+     "scenarios": [
+      "结合实时新闻和热点的画面",
+      "带标题和文字块的海报（来自官方示例提示词）"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://seed.bytedance.com/en/seedream5_0_lite"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Seedream 4.5",
+     "site_slug": "seedream-4.5",
+     "role": "extra",
+     "official_release_note": "官方发布时间读不到：Seed 官方页没有写发布日期。官方页写：「Seedream 4.5 achieves an all-round improvement through the overall scaling of the model.」",
+     "max_resolution": "官方资料未写明",
+     "aspect_ratios": "官方资料未写明",
+     "max_output_n": "官方资料未写明",
+     "max_input_images": "官方资料未写明张数（官方文档只写了 4.0 最多 14 张，不能算到 4.5）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "支持文字生成图片",
+       "quote": "Text-to-Image Radar Chart",
+       "source_url": "https://seed.bytedance.com/en/seedream4_5"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "改图时保留参考图的人脸、光影和色调",
+       "quote": "Preserves the reference image's facial features, lighting, color tone, and other details",
+       "source_url": "https://seed.bytedance.com/en/seedream4_5"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "多图输入时可识别并锁定目标主体",
+       "quote": "Accurately identifies the target elements across multiple input images",
+       "source_url": "https://seed.bytedance.com/en/seedream4_5"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称排版出色，小字清晰可读，适合海报和品牌视觉",
+       "quote": "Offers designer-level composition and typography.",
+       "source_url": "https://seed.bytedance.com/en/seedream4_5"
+      },
+      "hires": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称在多图编辑中能准确识别主体",
+      "官方称严格保留参考图的细节",
+      "官方称进一步增强了排版和密集文字渲染",
+      "官方称在提示词遵循、对齐和美感上相比 Seedream 4.0 有明显提升（官方内部评测 MagicBench）"
+     ],
+     "scenarios": [
+      "海报、品牌视觉",
+      "展览海报、香水产品页、婚礼邀请函、护肤品发布视觉（来自官方示例提示词）"
+     ],
+     "diff_vs_previous": "官方页写 4.5 相比 Seedream 4.0 在提示词遵循、对齐和美感上有明显提升（官方内部评测 MagicBench）。",
+     "sources": [
+      "https://seed.bytedance.com/en/seedream4_5"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "没有读到任何一个型号的官方发布日期：Seed 官方页和火山方舟文档都没写，文档页脚只有最近更新时间（2026.12.05、2026.12.07），不是发布日。",
+    "Seedream 5.0 lite 和 Seedream 4.5：火山方舟 API 文档（82379/1541523）以及 5.5、5.0 Pro 教程页只列了 5.5、5.0-pro、5.0-flash、4.0，没有 5.0 lite 和 4.5，所以这两个型号的分辨率、参考图张数、组图都没有官方出处，按 unknown 处理（页面显示为不支持）。",
+    "专题页 seedream-5.0-lite 写「2K/3K/4K、最多 14 张参考图、组图最多 15 张、联网搜索」，只有联网搜索在 Seed 官方页有出处；3K、4K、14 张、15 张组图在官方资料里读不到（官方文档里 14 张参考图和 15 张组图是 Seedream 4.0 的参数）。需要用户确认这些数字的出处，或页面改成不写。",
+    "专题页 seedream-4.5 写「最高 4K、最多 14 张参考图、组图最多 15 张」，同样读不到 4.5 的官方出处；Seed 官方 4.5 页只写了多图编辑、保留细节和排版，没写张数和分辨率。",
+    "命名冲突：火山方舟文档里 5.0 系列有 Doubao-Seedream-5.0-flash（doubao-seedream-5-0-flash-260915），站内的 5.0 lite 是 doubao-seedream-5-0-260128，官方文档里没有这个 ID，不能确认 lite 和 flash 是否同一个型号，需要用户确认。",
+    "专题页对比表写 5.0 Pro 支持「透明背景」；官方文档表格写 5.0-pro 的原生 RGBA 只支持单张透明 PNG 的图生图（5.5 才支持文生图和图生图），写法需要用户确认。",
+    "联网搜索：火山方舟文档侧边栏有「联网搜索工具」，但 5.5、5.0 Pro 教程正文没写它适用于哪些型号，所以 5.5 和 5.0 Pro 的联网检索按 unknown 处理；若用户确认模型广场里的 web_search 可用于这两个型号，需要补官方出处。",
+    "蒙版、局部重绘、扩图：官方文档只写「交互编辑」（坐标、框选、箭头指定位置），没有写蒙版（mask）和扩图，页面文字不能写「支持蒙版」。5.0 Pro 的出处是 5.0 Pro 教程页和 API 文档 5.0-pro/flash 小节；5.5 的 API 文档小节没有列交互编辑，只有 5.5 教程页一句「多参考图生图和交互编辑调用方式与 Doubao-Seedream-5.0-pro / Doubao-Seedream-5.0-flash 一致」，所以 5.5 的 inpaint 只写「支持交互编辑」，不写具体的框选、坐标、箭头。",
+    "变体 / 放大（vary_upscale）：四个型号的官方资料都没有写，全部 unknown。",
+    "文字渲染：5.5 官方资料只写了文字图层 OCR，没有宣传生成可读文字，按 unknown；5.0 lite 官方页只有示例提示词涉及文字，没有写成能力，按 unknown。",
+    "多图输出：5.5 和 5.0 Pro 官方文档写明不支持组图（判 no）；5.0 lite、4.5 官方资料没写（unknown）。官方文档里组图只写给 Seedream 4.0（最多 15 张），本次不在要调研的型号里。",
+    "Seed 官方页以图片为主，页面文字很少，没有分辨率和参考图张数；这些数字取自火山方舟文档。5.0 lite 和 4.5 页的能力判定只用到页面能读到的英文原文，部分 yes（t2i、i2i）依据的是评测图标题，证据偏弱。",
+    "本次没读完的内容：API 文档页最后约 11,600 字符，以及 ark.volcengine.com 的 model-list 页，可能有 4.5 / 5.0 lite 的补充信息。",
+    "VERIFIER：2026-12-07 逐条重开官方页复核。5.5 的 max_resolution 原写「最高 2K」不对：官方除 1K/1.5K/2K 档位外还允许自定义宽高，总像素最高 8,294,400，已改写；5.5 教程页另有 16:9 可达 3840x2160 的说法，本次只读到摘要未逐字核对，没写进字段。",
+    "VERIFIER：5.0 Pro 的自定义总像素上限，官方表格写作 2048x2048x1.1025（4624220），写法疑似笔误，字段里只写数字 4,624,220；以弹窗或接口实测为准。",
+    "VERIFIER：5.0 Pro 的 strengths 原写「擅长复杂推理和信息组织」，「信息组织」官方页没有，已改成「高级推理能力」；scenarios 里原有的「技术图纸、游戏界面、分镜」没有在官方页读到，已删。5.0 lite 的「PPT 封面、App 界面、信息卡片」和 4.5 的「电商商品展示图、产品详情页」同样没读到，已删或改成官方示例里能读到的说法。",
+    "VERIFIER：5.0 lite 和 4.5 的 t2i、i2i 依据仍是评测图标题加示例提示词，证据偏弱；火山方舟 API 文档没有这两个型号，再次搜索官方资料没有找到可升级的内容，保持原判定。5.0 lite、4.5 官方页只读了前 100000 字符，页面后段未读到，可能还有未读到的内容。",
+    "VERIFIER：5.5 的「暂不支持组图生成、流式输出」在 API 文档（82379/1541523）的 5.5 小节原文存在；5.5 教程页正文里没有这句，所以 multi_output 的 source_url 保持指向 API 文档。",
+    "VERIFIER：4.5 的三条 quote 原文后半句没能逐字核对（页面工具只返回截断摘录），已截短到逐字核对过的前半句；同页「clear and readable small text rendering」原文存在。"
+   ]
+  },
+  {
+   "key": "qwen",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Qwen Image 3.0",
+     "site_slug": "qwen-image-3.0",
+     "role": "latest",
+     "official_release_note": "官方文档没有写发布日期和更新记录，只有页面更新日（生成与编辑接口页 2026-12-07），不是模型发布日。官方选型页称它是 qwen-image-3.0-pro 的更快版本。",
+     "max_resolution": "2048×2048（总像素 512×512 到 2048×2048，约 2K）",
+     "aspect_ratios": "宽高比 1:8 到 8:1；不填 size 时由模型按提示词自动推荐",
+     "max_output_n": "6（n 默认 1，可选 1 到 6）",
+     "max_input_images": "3（图生图/编辑输入 1 到 3 张）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "标准版，兼顾质量和速度，文生图和编辑共用同一个型号",
+       "quote": "Qwen-Image generation and editing 3.0 standard model, supporting both text-to-image (T2I) and image-to-image/image editing (I2I), balancing quality and speed.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "输入图片加文字指令即可编辑，支持负向提示词",
+       "quote": "Qwen-Image generation and editing 3.0 standard model, supporting both text-to-image (T2I) and image-to-image/image editing (I2I), balancing quality and speed.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "编辑时最多输入 3 张图",
+       "quote": "the qwen-image-3.0 series supports passing 1 to 3 images",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方文档称可在图中生成中英文文字，长段文字难以逐字还原",
+       "quote": "The model can generate Chinese and English text in the image",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/text-to-image"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "总像素最高 2048×2048（2K），官方未写 4K",
+       "quote": "qwen-image-3.0 series and qwen-image-2.1 series: 512*512 to 2048*2048, aspect ratio 1:8 to 8:1.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/text-to-image"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求最多返回 6 张，默认 1 张",
+       "quote": "The number of output images. Supports outputting 1 to 6 images; the default value is 1.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称是 3.0 标准版，兼顾质量与速度，文生图和图像编辑共用同一个型号",
+      "官方称是 qwen-image-3.0-pro 的更快版本，最大输出和分辨率与 Pro 相同（6 张，2048×2048）",
+      "官方称支持负向提示词"
+     ],
+     "scenarios": [
+      "需要更快出图的文生图与编辑",
+      "多张参考图融合编辑"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "https://www.alibabacloud.com/help/en/model-studio/image-model",
+      "https://www.alibabacloud.com/help/en/model-studio/text-to-image",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Qwen Image 3.0 Pro",
+     "site_slug": "qwen-image-3.0-pro",
+     "role": "latest",
+     "official_release_note": "官方文档没有写发布日期和更新记录。文档页只有页面更新日（图片模型选型页 2026-11，生成与编辑接口页 2026-12-07），这是文档更新日，不是模型发布日。官方选型页把 qwen-image-3.0-pro 列为文生图和图像编辑的首选推荐。",
+     "max_resolution": "2048×2048（总像素 512×512 到 2048×2048，约 2K）；计费分 1K / 2K 两档",
+     "aspect_ratios": "宽高比 1:8 到 8:1；不填 size 时由模型按提示词自动推荐",
+     "max_output_n": "6（n 默认 1，可选 1 到 6）",
+     "max_input_images": "3（图生图/编辑输入 1 到 3 张）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "文生图和图生图/编辑共用同一个型号，官方把它列为文生图的首选推荐",
+       "quote": "Qwen-Image generation and editing 3.0 Pro series, supporting both text-to-image (T2I) and image-to-image/image editing (I2I).",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "同一个型号既能文生图也能按指令编辑图片，支持负向提示词",
+       "quote": "Qwen-Image generation and editing 3.0 Pro series, supporting both text-to-image (T2I) and image-to-image/image editing (I2I).",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "编辑时最多输入 3 张图，可融合多张参考图",
+       "quote": "It accepts one to three input images, so you can fuse multiple references.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-model"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称擅长文字渲染，能生成贴合物体材质的中英文文字；长段文字难以逐字还原",
+       "quote": "qwen-image-3.0-pro: Flagship quality, supports intelligent prompt rewriting, excels at text rendering, and can precisely generate Chinese and English text that fits physical materials.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/text-to-image"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "最高 2048×2048（2K），官方未写 4K",
+       "quote": "supports resolutions up to 2048×2048",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-model"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求最多返回 6 张，默认 1 张",
+       "quote": "The number of output images. Supports outputting 1 to 6 images; the default value is 1.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称旗舰画质，支持智能提示词改写，擅长文字渲染，能生成贴合物体材质的中英文文字",
+      "官方称擅长生成报纸、分镜、菜单、试卷等复杂版面，可精准渲染小至 10 像素的文字，支持多语言字体和摄影级细节",
+      "官方称支持负向提示词，一次最多输出 6 张，生成和编辑使用同一个型号",
+      "官方建议提示词不超过 4,500 tokens，并称擅长生成报纸、分镜、菜单、试卷等复杂版面"
+     ],
+     "scenarios": [
+      "报纸、分镜、菜单、试卷等复杂版面",
+      "多语言文字海报",
+      "多张参考图融合编辑"
+     ],
+     "diff_vs_previous": "官方写 qwen-image-3.0 系列提示词建议不超过 4,500 tokens，qwen-image-2.0 系列提示词最长 1300 Token（超出会被截断）；官方选型页称 qwen-image-3.0-pro 擅长生成报纸、分镜、菜单、试卷等复杂版面，可精准渲染小至 10 像素的文字，支持多语言字体和摄影级细节。",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/text-to-image",
+      "https://www.alibabacloud.com/help/en/model-studio/image-model",
+      "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Qwen Image 2.0",
+     "site_slug": "qwen-image-2.0-2026-03-03",
+     "role": "previous",
+     "official_release_note": "官方只列出模型名里的快照标记 2026-03-03，没有写发布日期和发布页，页面更新日（2026-11）是文档日期。官方称 qwen-image-2.0 是加速版，兼顾质量与响应速度。",
+     "max_resolution": "2048×2048（总像素 512×512 到 2048×2048，默认 2048×2048）",
+     "aspect_ratios": "官方未写宽高比范围；推荐尺寸有 2688×1536（16:9）、1536×2688（9:16）、2048×2048（1:1）、2368×1728（4:3）、1728×2368（3:4）",
+     "max_output_n": "6（官方参数说明写 1 到 6；但官方示例报错信息写 n must be 1，两处不一致）",
+     "max_input_images": "3（编辑输入 1 到 3 张）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "加速版，兼顾质量与响应速度，文生图和编辑共用同一系列",
+       "quote": "The qwen-image-2.0 series is billed by image and supports text-to-image and image-to-image/image editing.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "可改图中文字、增删移动物体、换姿势、迁移风格、增强细节",
+       "quote": "Edit text within images, add, remove, or move objects, change subject poses, transfer styles, and enhance details",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-edit-api"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "编辑时最多输入 3 张图",
+       "quote": "You can provide one to three images.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-edit-api"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称擅长复杂文字渲染，支持多行排版和段落级文字",
+       "quote": "excels at complex text rendering. The model supports multi-line layouts, paragraph-level text generation, and fine-grained detail depiction",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-api"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "总像素最高 2048×2048（2K），默认也是 2048×2048",
+       "quote": "For qwen-image-2.0 series models, the total pixels of the output image must be between 512*512 and 2048*2048, and the default resolution is 2048*2048.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-api"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "官方参数说明写一次可选 1 到 6 张",
+       "quote": "For qwen-image-2.0 series models, you can choose to output 1-6 images.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-api"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称是千问图像生成与编辑模型的加速版，兼顾质量与响应速度",
+      "官方称擅长复杂文字渲染，支持多行排版和段落级文字生成",
+      "官方称 Pro 系列在文字渲染、真实质感和语义遵循上更强"
+     ],
+     "scenarios": [
+      "文字海报与复杂图文混排",
+      "图片编辑与多图融合"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/qwen-image-api",
+      "https://www.alibabacloud.com/help/en/model-studio/qwen-image-edit-api",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Z-Image Turbo",
+     "site_slug": "z-image-turbo",
+     "role": "extra",
+     "official_release_note": "官方文档没有写发布日期和更新记录，只有页面更新日（2026-10）。官方文档里能看到的是域名迁移通知，不是版本说明。",
+     "max_resolution": "2048×2048（512×512 到 2048×2048，推荐 1024×1024 到 1536×1536）",
+     "aspect_ratios": "官方未写宽高比范围，只写了总分辨率区间，size 默认 1024*1536",
+     "max_output_n": "1（固定）",
+     "max_input_images": "0（只做文生图，不支持编辑）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "轻量快速的文生图模型，生成中英文文字，分辨率灵活",
+       "quote": "A lightweight text-to-image model for fast generation, with Chinese and English text rendering, and flexible resolutions.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/z-image-api-reference"
+      },
+      "i2i": {
+       "state": "no",
+       "detail": "只做文生图，官方明确不含编辑功能",
+       "quote": "For image generation only (no editing functionality).",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/image-model"
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称支持中英文文字渲染",
+       "quote": "A lightweight text-to-image model for fast generation, with Chinese and English text rendering, and flexible resolutions.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/z-image-api-reference"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "最高 2048×2048（2K）",
+       "quote": "Image resolution: 512×512 to 2048×2048 pixels.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/z-image-api-reference"
+      },
+      "multi_output": {
+       "state": "no",
+       "detail": "每次只出 1 张",
+       "quote": "Number of images: Fixed at 1.",
+       "source_url": "https://www.alibabacloud.com/help/en/model-studio/z-image-api-reference"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称是快速轻量的图像生成模型，支持中英文文字渲染和灵活分辨率",
+      "官方称生成速度约快 10 倍、成本约为五分之一，适合写实人像和产品图",
+      "官方称开启提示词改写后会同时返回优化后的提示词和推理过程，费用和响应时间增加"
+     ],
+     "scenarios": [
+      "写实人像",
+      "产品图",
+      "对速度和成本敏感的文生图"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/z-image-api-reference",
+      "https://www.alibabacloud.com/help/en/model-studio/image-model",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "【计费基价】官方没有「计费基价/计费单位」这个说法。官方价格页（model-pricing）只写按张计费，Fee = Unit price × number of successfully generated images，并区分输入图和输出图、1k 和 2k 两档（接口返回里档位名为 qima_input_1k / qima_output_1k / qima_output_2k，按输出分辨率总像素是否大于 2,250,000 判定）。官方单价（美元/张）：qwen-image-3.0 新加坡输入 0.003、输出 0.03（1k 和 2k 同价）；中国内地（北京）输入 0.002750、输出 0.024754。qwen-image-3.0-pro 新加坡输入 0.003、1k 输出 0.04、2k 输出 0.075；北京输入 0.002750、1k 输出 0.034380、2k 输出 0.068761。官方价格页里没有任何一处出现 0.01 这个数。",
+    "【计费基价，推算，非官方说法】专题页写的倍率（3.0 输出 ×18、参考图 ×2；3.0 Pro 1K 输出 ×25、2K 输出 ×50、参考图 ×2）与官方单价比例吻合：官方 3.0 输出价是输入价的 9 倍（18÷2），3.0 Pro 的 1k 输出是输入价的 12.5 倍、2k 输出是 25 倍（25÷2、50÷2）。所以「计费单位」应是 AnyAIGC 自己设的内部计价单位，约等于官方单张输入图价格的一半，不是官方概念。页面上的「计费基价」若要让访客看懂，建议改写成按张的最终价格（输出一张约多少钱）。",
+    "【价格数据对不上，需核对】专题页示例写 qwen-image-3.0「1 张输出 ¥0.19」（基价 × 18），但 drafts/pricing.json 里 qwen-image-3.0 的最低价是 $0.0011/次（约 ¥0.0074），换算 ×18 约 ¥0.13，与页面的 ¥0.19 不一致；页面标的 ¥0.01 是 ¥0.0074 取两位小数的结果。pricing 接口的价格对分档型号不可信，请以模型广场详情弹窗为准。",
+    "【qwen-image-max 没有官方资料】在 alibabacloud.com 和 help.aliyun.com 的 qwen-image-api、qwen-image-edit-api、text-to-image、image-model、model-pricing、legacy-qwen-image-models 页都搜不到 qwen-image-max（qwen-image-max-api 等猜测地址是 404）。9 项能力全部按 unknown 处理，页面上只能显示模型名和价格。专题页写的「聚焦写实质感、人物细节、自然纹理与文字渲染」没有官方出处。价格快照里它走 dall-e-3 风格接口，专题页写 ¥0.44/次，也无法和官方价格页核对。是否保留该型号请用户确认。",
+    "【局部重绘/蒙版】官方 qwen-image 系列文档没有蒙版、局部重绘、扩图参数；英文接口页只在 OpenAI 兼容模式说明里写了不支持 /images/edits 和 mask（这是兼容接口的限制，不是对模型的声明），所以 qwen 三个型号按 unknown 处理。wan2.7-image-pro 有 bbox_list（Bounding box regions for interactive editing，每张图最多 2 个框），是框选区域的交互式编辑，不是蒙版，也没有写局部重绘，按 unknown 处理；若用户认为框选编辑算局部编辑，可改成 yes 并在 detail 里写明「框选」。",
+    "【变体/放大】官方 Qwen 和 Wan 文档没有变体、放大、重绘一类操作。image-model 页写 qwen-image-3.0-pro「can output up to 6 variant images per call」，这是一次出多张，已计入 multi_output，没有算作变体操作。",
+    "【联网检索】官方 Qwen、Wan、Z-Image 图片文档里都没有联网检索生图的说法（只有 prompt_extend 提示词改写和 wan 的 thinking_mode），grounding 全部 unknown。",
+    "【文字渲染的出处范围】qwen-image-3.0 标准版和 2.0 的文字渲染引文来自文生图总览页和 qwen-image-api 的通用描述（The model can generate Chinese and English text in the image / excels at complex text rendering），不是针对该型号的单独声明；官方明确写擅长文字渲染的是 qwen-image-3.0-pro 和 2.0 Pro 系列。同一页还写明长段文字（整首古诗、长段落、多行文字）难以逐字还原，会出现错字、漏字、形近字替换，页面上不要写成能完美渲染长文。",
+    "【与专题页站内写法冲突】seo_specs_data.json 里 qwen-image-2.0-2026-03-03 写「提示词最多 1,300 个 Token，qwen-image-2.0-pro 的上限是 800 个 Token」，官方 qwen-image-api 写的是「qwen-image-2.0 系列提示词最长 1300 Token，其他模型 800 Token」，Pro 同属 2.0 系列，所以 Pro 是 800 的说法与官方不符，需改正。",
+    "【2.0 的 n 值冲突】官方 qwen-image-api 参数说明写「qwen-image-2.0 系列可选择输出 1-6 张」，但同页示例错误信息是 n must be 1，响应里 image_count 也固定为 1。专题页写「每次 1 到 6 张」，本调研按参数说明标 yes 并写 6，实际一次最多几张建议用户实测核对。",
+    "【版本配对】官方文档里 qwen-image-3.0 和 3.0-pro 之外还有更新的 qwen-image-2.1-pro / 2.1-turbo（最多输入 10 张参考图，能自动输出带透明通道的图），以及 qwen-image-2.0-pro 的 2026-06-22 快照。站内没有这些型号的专题页，所以页面只对比站内有的 3.0 和 2.0-2026-03-03。官方没有写 3.0 相比 2.0 的版本差异，diff_vs_previous 只写了能从官方文档对出来的提示词长度（4.5k 对 1300 Token）和版面、小字渲染描述，3.0 标准版的差异留空。 VERIFIER: 「能自动输出带透明通道的图」在 image-model 页没读到，未核实，页面不要写。",
+    "【分辨率口径】官方 qwen-image-3.0 系列最高 2048×2048，没有 4K；wan2.7-image-pro 的 4K 只限文生图，编辑和组图最高 2K。",
+    "【z-image-turbo 价格】官方价格页：新加坡关闭提示词改写 $0.015/张、开启 $0.03/张；北京 $0.01434 / $0.02868。专题页写 ¥0.07/次起，与官方口径对不上，需用户核对模型广场。seo_specs 里「提示词最多 800 个字符」已在官方 z-image-api-reference 页核实（超出部分被截断）。",
+    "【文档日期】所有官方页的 Last Updated 只是文档更新日（qwen-image 接口页 2026-12-07，其余 2026-10 到 2026-11），官方没有给任何型号写发布日期，页面上不要把这些日期写成发布时间。",
+    "VERIFIER: 2026-12-07 用 WebFetch 逐条重读各 source_url，全部 yes/no 的 quote 在官方页面逐字存在，域名均为 alibabacloud.com，state 与原文一致（3.0 标准版和 3.0 Pro 的描述单元格较长，核对者按整句匹配得到命中）。",
+    "VERIFIER: qwen-image-3.0-pro 的 4.5k 只是官方「建议提示词不超过 4,500 tokens」（qwen-image-generation-and-editing-api-reference），不是硬上限；原稿写的「最大 4.5k token 输入」「图中图与密集信息排版」官方页都没有，已改写。2.0 的 1300 Token 来自 qwen-image-api（超出自动截断）。",
+    "VERIFIER: qwen-image-3.0-pro 文字渲染条的「小至 10 像素」出自 image-model 页（原句 accurately rendering small text down to 10 pixels），quote 和 source_url 指向 text-to-image 页，该页没有 10 像素的说法。",
+    "VERIFIER: 搜索 qwen-image-max 在官方站没有结果，维持全 unknown。z-image-turbo 的 multi_reference/inpaint、3.0 系列的 inpaint 官方没写，没有可升级的项。2.0 的 n：参数说明写 1-6，同页示例报错写 n must be 1，已在 gaps 说明，保持原样。",
+    "VERIFIER: qwen-image-3.0-pro 文字渲染条已去掉 detail 里的「10 像素」，该说法出自 image-model 页，保留在 strengths_official 和 diff_vs_previous。qwen-image-2.0 与其快照「能力相同」只在官方页对 2.0-pro 与其 2026-04-22 快照读到，对非 Pro 的 2.0 没有逐字确认，已从 official_release_note 删掉。"
+   ]
+  },
+  {
+   "key": "grok",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Grok Imagine Image 2.0",
+     "site_slug": "grok-imagine-image-2.0",
+     "role": "latest",
+     "official_release_note": "xAI 发布页日期为 2026 年 8 月 7 日，写明 Imagine Image 2.0 已在 grok.com/imagine 和 iOS、Android 应用中作为新的 Quality Mode 正式上线（now generally available）。官方文档的发布说明没有写 API 首次上线日期，只记录了 2026 年 8 月的 Image API 更新：5 张参考图、21:9 和 5:2 新画幅、auto 画质；2026 年 11 月 2 日起 grok-imagine-image-quality 的请求改由 2.0 的 low 画质处理。",
+     "max_resolution": "2K（官方文档写明支持 1k 默认档和 2k；模型页价格表另列 1.5K 档）",
+     "aspect_ratios": "1:1、16:9、9:16、4:3、3:4、3:2、2:3、2:1、1:2、19.5:9、9:19.5、20:9、9:20、21:9、5:2，另有 auto（省略时默认，由模型按提示词选择）",
+     "max_output_n": "10（n 参数 1–10，默认 1）",
+     "max_input_images": "5（多图编辑，官方称一次最多 5 张源图）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词直接出图，可控制画幅、分辨率和画质。",
+       "quote": "Generate images from text prompts with Grok image models.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "输入一张图加文字指令，可改风格、改内容，也能把上一次的结果接着再改。",
+       "quote": "Edit an existing image by providing a source image along with your prompt.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/editing"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "一次编辑最多输入 5 张源图，默认输出画幅跟随第一张图。",
+       "quote": "Use up to five source images for a single image edit.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/multi-image-editing"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "官方称它像设计师一样规划文字和版式，小字也清晰，适合信息密集的海报和图文。",
+       "quote": "It plans typography and layout the way a designer would, so dense, multi-part visuals hold together and small text comes out sharp.",
+       "source_url": "https://x.ai/news/grok-imagine-image-2"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "最高 2K 输出，默认 1K。",
+       "quote": "Currently supported image resolutions are: 1k (default when omitted) 2k",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求最多返回 10 张图。",
+       "quote": "Generate multiple images in a single request with the n parameter",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称紧跟提示词的细节，像设计师一样规划文字和版式",
+      "官方称多次生成和编辑时会保留你给的内容",
+      "官方称编辑时只改你指定的部分，其余保持不变",
+      "官方称一张图可以换多种画幅，由模型重新构图填满画面",
+      "官方称一次编辑最多输入 5 张源图，不用手动合成"
+     ],
+     "scenarios": [
+      "信息密集的海报、信息图和多部分版式",
+      "照片编辑、商品图、商品换色和电商图",
+      "职业头像、图标、游戏素材和角色设定",
+      "草图变产品图、产品图变场景图（官方 API 首页示例）",
+      "为视频准备角色、场景和道具图，保持同一画风（官方发布页示例）"
+     ],
+     "diff_vs_previous": "官方文档写明：质量参数 quality（low、medium、auto）只有 2.0 支持；2.0 的编辑最多 5 张源图，并支持 21:9 和 5:2 画幅（官方迁移说明）；官方发布页称 2.0 能把小字排清晰、编辑时保留已有内容。官方价格：2.0 每张 $0.04 起，1.0 每张 $0.02。",
+     "sources": [
+      "https://docs.x.ai/developers/model-capabilities/images/generation",
+      "https://docs.x.ai/developers/model-capabilities/images/editing",
+      "https://docs.x.ai/developers/model-capabilities/images/multi-image-editing",
+      "https://docs.x.ai/developers/models/grok-imagine-image-2.0",
+      "https://x.ai/news/grok-imagine-image-2",
+      "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2"
+     ],
+     "clips": []
+    },
+    {
+     "name": "Grok Imagine Image",
+     "site_slug": "grok-imagine-image",
+     "role": "previous",
+     "official_release_note": "官方模型页列出日期别名 grok-imagine-image-2026-03-02，但没有写发布日期。官方迁移说明称 grok-imagine-image 为 1.0，不受 2026 年 11 月 2 日 grok-imagine-image-quality 退役的影响。官方发布说明 2026 年 1 月条目写「Video generation & next-gen image generation ... now available」，没有写具体型号，读不到 1.0 的发布日期。",
+     "max_resolution": "2K（官方模型页价格表：1K 为 1024x1024，2K 为 2048x2048，每张同价 $0.02）",
+     "aspect_ratios": "官方模型页没有单独列出画幅；图像生成文档的 aspect_ratio 参数说明未限定型号，示例使用 2.0",
+     "max_output_n": "10（图像生成文档的 n 参数 1–10，说明未限定型号）",
+     "max_input_images": "官方未写",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用文字提示词出图，输出 1K 或 2K。",
+       "quote": "Generate images from text prompts with Grok image models.",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+      },
+      "i2i": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "multi_reference": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "最高 2K（2048x2048），1K 和 2K 每张同价。",
+       "quote": "2K (2048x2048)",
+       "source_url": "https://docs.x.ai/developers/models/grok-imagine-image"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "一次请求最多返回 10 张图。",
+       "quote": "Generate multiple images in a single request with the n parameter",
+       "source_url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方价格每张 $0.02，1K 和 2K 同价"
+     ],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://docs.x.ai/developers/models/grok-imagine-image",
+      "https://docs.x.ai/developers/model-capabilities/images/generation",
+      "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2",
+      "https://docs.x.ai/developers/release-notes"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 复核时 docs.x.ai、x.ai、docs.grok.com、grok.com 全部连不上（curl 超时、WebFetch ECONNREFUSED，example.com 正常），无法逐字核对 quote，所以 Grok Imagine Image 2.0 的以下 yes 项暂改为 unknown。原调研内容原样保存在此，联网核对通过后可恢复：[{\"cap\": \"t2i\", \"detail\": \"用文字提示词直接出图，可控制画幅、分辨率和画质。\", \"quote\": \"Generate images from text prompts with Grok image models.\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/generation\"}, {\"cap\": \"i2i\", \"detail\": \"输入一张图加文字指令，可改风格、改内容，也能把上一次的结果接着再改。\", \"quote\": \"Edit an existing image by providing a source image along with your prompt.\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/editing\"}, {\"cap\": \"multi_reference\", \"detail\": \"一次编辑最多输入 5 张源图，默认输出画幅跟随第一张图。\", \"quote\": \"Use up to five source images for a single image edit.\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/multi-image-editing\"}, {\"cap\": \"text_render\", \"detail\": \"官方称它像设计师一样规划文字和版式，小字也清晰，适合信息密集的海报和图文。\", \"quote\": \"It plans typography and layout the way a designer would, so dense, multi-part visuals hold together and small text comes out sharp.\", \"source_url\": \"https://x.ai/news/grok-imagine-image-2\"}, {\"cap\": \"hires\", \"detail\": \"最高 2K 输出，默认 1K。\", \"quote\": \"Currently supported image resolutions are: 1k (default when omitted) 2k\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/generation\"}, {\"cap\": \"multi_output\", \"detail\": \"一次请求最多返回 10 张图。\", \"quote\": \"Generate multiple images in a single request with the n parameter\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/generation\"}]",
+    "VERIFIER: 复核时 docs.x.ai、x.ai、docs.grok.com、grok.com 全部连不上（curl 超时、WebFetch ECONNREFUSED，example.com 正常），无法逐字核对 quote，所以 Grok Imagine Image 的以下 yes 项暂改为 unknown。原调研内容原样保存在此，联网核对通过后可恢复：[{\"cap\": \"t2i\", \"detail\": \"用文字提示词出图，输出 1K 或 2K。\", \"quote\": \"Generate images from text prompts with Grok image models.\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/generation\"}, {\"cap\": \"i2i\", \"detail\": \"官方模型页写明输入支持文本和图片，输出为图片，图片输入按张另计费。\", \"quote\": \"You are also charged when using image as an input.\", \"source_url\": \"https://docs.x.ai/developers/models/grok-imagine-image\"}, {\"cap\": \"hires\", \"detail\": \"最高 2K（2048x2048），1K 和 2K 每张同价。\", \"quote\": \"2K (2048x2048)\", \"source_url\": \"https://docs.x.ai/developers/models/grok-imagine-image\"}, {\"cap\": \"multi_output\", \"detail\": \"一次请求最多返回 10 张图。\", \"quote\": \"Generate multiple images in a single request with the n parameter\", \"source_url\": \"https://docs.x.ai/developers/model-capabilities/images/generation\"}]",
+    "VERIFIER: 复核时 docs.x.ai、x.ai、docs.grok.com、grok.com 全部连不上（curl 超时、WebFetch ECONNREFUSED，example.com 正常），无法逐字核对 quote，所以 Grok Imagine Image Quality 的以下 yes 项暂改为 unknown。原调研内容原样保存在此，联网核对通过后可恢复：[{\"cap\": \"t2i\", \"detail\": \"官方已退役，旧请求现在由 2.0 的 low 画质处理，生成接口不变。\", \"quote\": \"Requests to grok-imagine-image-quality on /v1/images/generations and /v1/images/edits are served by grok-imagine-image-2.0 with quality: \\\"low\\\".\", \"source_url\": \"https://docs.x.ai/developers/migration/imagine-image-quality-nov-2\"}, {\"cap\": \"i2i\", \"detail\": \"官方已退役，旧的改图请求现在由 2.0 的 low 画质处理，编辑接口不变。\", \"quote\": \"Requests to grok-imagine-image-quality on /v1/images/generations and /v1/images/edits are served by grok-imagine-image-2.0 with quality: \\\"low\\\".\", \"source_url\": \"https://docs.x.ai/developers/migration/imagine-image-quality-nov-2\"}]",
+    "VERIFIER: 同样因官方页面打不开，未能核对以下字段与 diff_vs_previous 的官方出处，调研原文保留未改，发布前必须重新核对：各型号的 max_resolution、aspect_ratios、max_output_n、max_input_images、official_release_note、strengths_official、scenarios、diff_vs_previous。在核对完成前，不要把它们写进访客页面。",
+    "docs.x.ai 和 x.ai 现在都 301 跳转：文档到 docs.grok.com（页面标题带 SpaceXSI Docs），官网到 grok.com 和 spacexsi.com。source_url 保留了用户给的 docs.x.ai 和 x.ai 地址，访问会自动跳到新域名。厂商署名在官方页面上已出现 SpaceXSI、SpaceXAI（Arena 榜单写 SpaceXAI），专题页和对比页里继续写 xAI 是否合适，需要用户确认。",
+    "x.ai/news/grok-imagine-image-2 页面（2026-08-07）是面向 grok.com 消费端产品的发布稿，没有逐条说明哪些功能开放给 API。文字渲染（typography、small text sharp）按 yes 处理，因为它是对模型 Image 2.0 本身的描述；魔棒局部编辑（magic wand）、分割选区（segmentation）、背景移除（background removal）、智能改画幅（Smart resize）都写在同一页，但官方 API 文档里没有对应的接口、参数或蒙版字段，所以局部重绘 inpaint 记 unknown，不当作 API 能力。",
+    "inpaint：官方 API 文档的编辑页只有「源图加提示词」，没有 mask 参数，也没有扩图或局部重绘的说明。AnyAIGC 站内页写「只写需要修改的部分，其余会保持不变」是官方提示词写法，不是蒙版编辑。",
+    "grounding：官方图像生成接口没有联网检索参数。官方 Image generation tool 页（docs.x.ai/developers/tools/image-generation）写了在 Responses API 里让 grok-4.7 先调用 web_search，再调用 image_generation 出图的组合用法，但检索由对话模型完成，不是图片模型本身的能力，所以记 unknown。如果要写「搭配搜索工具出图」，需要用户决定是否算数，且 AnyAIGC 是否开放 Responses 工具待确认。",
+    "vary_upscale：官方文档没有变体、放大、重绘（reroll）操作。n 参数是同一个提示词一次出多张，文档示例的输出标签是 Variation 1、2，但没有写成「变体功能」，记 unknown。",
+    "参考图数量三处写法不一致：官方多图编辑页和 2026 年 8 月发布说明写最多 5 张（原来是 3 张）；x.ai/api/imagine 官网 API 首页写「One to three source images」，是旧数字；站内 zh/models/grok-imagine-image-2.0.html 写 5 张且提醒以 AnyAIGC 接口文档为准，AnyAIGC 是否开放多图要用户确认。以官方文档的 5 张为准。",
+    "分辨率：官方图像生成文档写「Currently supported image resolutions are: 1k、2k」，没有 1.5k；但 2.0 模型页价格表列了 1K、1.5K、2K 三档（每档 Low 和 Medium）。站内专题页的 1k / 1.5k / 2k 与模型页价格表一致，官方生成文档没写 1.5k。官方没有写 4K。",
+    "画幅：官方生成文档现列 15 个画幅加 auto（1:1、16:9、9:16、4:3、3:4、3:2、2:3、2:1、1:2、19.5:9、9:19.5、20:9、9:20、21:9、5:2）。scripts/seo_specs_data.json 里 2.0 的事实只写了 9 个，是旧数；站内 zh 页写「15 种宽高比」与官方一致。",
+    "grok-imagine-image（1.0）的编辑能力：官方模型页写 Modalities 为 Text, Image → Image，图片输入单价 $0.002/张，所以 i2i 记 yes。但官方编辑页的示例和说明全部用 2.0，没有明确写 1.0 支持 /v1/images/edits。站内 zh/models/grok-imagine-image.html 写「不支持改图」，与官方模型页的输入模态写法有出入，需要用户确认 AnyAIGC 实际是否支持，页面上以 AnyAIGC 实际能力为准。",
+    "grok-imagine-image（1.0）的文字渲染、多参考图：官方没有为 1.0 写这两项，记 unknown。官方发布稿里的文字渲染和 5 张参考图都是 2.0 的。1.0 的画幅、n 的上限，官方只有不限定型号的通用说明，已按通用说明写 yes 的 multi_output，但没有 1.0 自己的明文，需要时可改成 unknown。",
+    "grok-imagine-image-quality：官方文档已无单独模型页（docs.x.ai/developers/models/grok-imagine-image-quality 跳到模型总览）。能力只能从迁移说明推断：旧请求走 generations 和 edits 两个接口，所以 t2i、i2i 记 yes；其余项官方没写，记 unknown。站内 zh/models/grok-imagine-image-quality.html 写「2026 年 5 月推出的高画质生图与改图模式，主打更真实的画面和更好的多语言文字渲染」，我没有在官方资料里找到这段话的出处（x.ai 新闻列表页没有该条），未核实，不能当事实用。迁移说明只给了排名数据，不写。",
+    "grok-imagine-image-quality 已于 2026-11-02 退役（旧请求由 2.0 的 low 画质处理）。官方迁移说明建议直接改用 2.0。AnyAIGC 上这个型号是否继续单独展示，建议由用户决定；放在对比页里只适合作为「已并入 2.0」的说明，不适合作为可选型号。",
+    "官方发布稿和迁移说明里有 Arena 排名（第 2、第 3）和 Elo 数字，按仓库规则不写排名，没有收进 strengths。站内 zh/models/grok-imagine-image-2.0.html 引用了「Arena 图像编辑榜和文生图榜都排第 2」，页面规则允许写出处，但对比页不用。",
+    "官方 2.0 的 API 上线日期没有找到：发布稿只写了 grok.com 和 App 的上线日期（2026-08-07），文档发布说明没有对应条目。页面上写发布时间时只能写「2026 年 8 月」且注明是 xAI 发布页的日期。",
+    "官方价格（仅供核对，AnyAIGC 价格以模型广场为准）：2.0 输出 1K·Low $0.04、1.5K·Low $0.05、2K·Low $0.06、1K·Medium $0.06、1.5K·Medium $0.07、2K·Medium $0.08，输入图每张 $0.01；1.0 输出每张 $0.02（1K、2K 同价），输入图每张 $0.002。",
+    "2026-12-07 已用浏览器在 docs.grok.com（docs.x.ai 的新域名）和 grok.com/news 逐条核对 Grok Imagine Image 2.0 与 1.0 的 yes 条目引文，核对通过的已恢复；grok-imagine-image（1.0）的 i2i 只有计费说明作旁证，保持 unknown；grok-imagine-image-quality 官方已退役（请求改由 2.0 low 画质处理），不收录进图片页。"
+   ]
+  },
+  {
+   "key": "midjourney",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Midjourney",
+     "site_slug": "midjourney",
+     "role": "latest",
+     "official_release_note": "官方版本说明写：V8.2 于 2026 年 7 月 24 日成为默认版本，侧重美学、画质和个性化，并带来新的 Edit Model（取代 Omni Reference、Character Reference 和 Retexture 工具）。V8.1 于 2026 年 4 月 14 日发布，官方称是当时最快的模型，标准任务渲染速度约为早期版本的 4 到 5 倍，并新增 2K 的 HD 出图。",
+     "max_resolution": "HD 档 2048 x 2048（1:1，V8.2）；SD 档 1024 x 1024，可用 Subtle 或 Creative 放大到 2048 x 2048。16:9 时 SD 为 1456 x 816，放大或 HD 为 2912 x 1632。",
+     "aspect_ratios": "最大 14:1（HD 为 4:1）；--ar 不接受小数；极端的宽高比属于实验性，结果不可预测。",
+     "max_output_n": "每次提交出一组 4 张图。",
+     "max_input_images": "Edit Model 最多 4 张参考图。",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "用一段文字提示词生成图片，一次出一组 4 张。",
+       "quote": "A prompt is simply the text or phrase you use to tell Midjourney what kind of image or video you want.",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "Edit Model 可以按文字指令修改已有图片。",
+       "quote": "Make changes to an existing image using written instructions.",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "Edit Model 最多可用 4 张参考图生成新图，可用于多角色或多元素组合。",
+       "quote": "Generate new images using up to 4 reference images (replacing Omni Reference and Character Reference).",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model"
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "编辑器支持局部修改（inpainting）和向外扩展画布（outpainting）。",
+       "quote": "Use the Editor to change specific areas of an image (inpainting) and expand its canvas beyond the original frame (outpainting).",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model"
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "把要出现的文字放进英文双引号即可，标准拉丁字母、较短的词句效果更好。",
+       "quote": "you can get words or phrases to show up in your images by putting them inside double quotation marks",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/32502277092109-Text-Generation"
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "HD 档直接出 2K 图（1:1 为 2048 x 2048），无需放大。",
+       "quote": "V8.1 features HD images, allowing you to generate higher resolution 2K images, without upscaling.",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+      },
+      "multi_output": {
+       "state": "yes",
+       "detail": "每次提交出一组 4 张图。",
+       "quote": "Midjourney creates a set of four images",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide"
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "yes",
+       "detail": "放大有 Subtle 和 Creative 两种；变体有 Subtle 和 Strong 两种。",
+       "quote": "In the latest Midjourney versions, you have two options to upscale your images: Subtle and Creative.",
+       "source_url": "https://docs.midjourney.com/hc/en-us/articles/32804058614669-Upscalers"
+      }
+     },
+     "strengths_official": [
+      "官方称 V8.2 侧重美学、画质和个性化",
+      "官方称 V8.1 标准任务的渲染速度约为早期版本的 4 到 5 倍",
+      "官方称 Edit Model 可用文字指令改图，并最多带 4 张参考图",
+      "官方称 HD 档可直接生成 2K 图"
+     ],
+     "scenarios": [
+      "用文字指令修改已有图片",
+      "用多张参考图组合出新画面",
+      "局部重绘和向外扩图",
+      "生成后用 Subtle 或 Creative 放大"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics",
+      "https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide",
+      "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model",
+      "https://docs.midjourney.com/hc/en-us/articles/32502277092109-Text-Generation",
+      "https://docs.midjourney.com/hc/en-us/articles/32804058614669-Upscalers",
+      "https://docs.midjourney.com/hc/en-us/articles/32692978437005-Variations",
+      "https://docs.midjourney.com/hc/en-us/articles/33329374594957-Image-Size-Resolution",
+      "https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER: 原调研说官方资料读不到。实际 www.midjourney.com 和 docs.midjourney.com 的网页对 WebFetch 返回 403，但 docs.midjourney.com 的 Zendesk 帮助中心文章接口 https://docs.midjourney.com/api/v2/help_center/en-us/articles.json（官方域名，共 105 篇，分 2 页）可以直接读到正文。本次条目的引文都从这些文章正文逐字核对，文章更新时间见各文章 updated_at（Version 为 2026-09-01，Edit Model 为 2026-09-24）。注意：引文核对用的是接口返回的正文，不是浏览器渲染页。",
+    "VERIFIER: 官方 Community Guidelines 写明 Midjourney 通常不提供 API，且禁止自动化调用：「With a few rare exceptions that are explicitly granted, Midjourney does not provide an API, nor provide third-party apps or scripts, and automating interactions with Midjourney service is strictly prohibited according to our Terms of Service.」（https://docs.midjourney.com/hc/en-us/articles/32013696484109-Community-Guidelines）。AnyAIGC 专题页的接口来源和授权情况，需要用户确认；图片页不要写成「官方 API」。",
+    "VERIFIER: 以下能力是官方对 Midjourney 产品的描述，不代表 AnyAIGC 接口一定开放。AnyAIGC 专题页列出的 14 种操作为：Imagine、Blend、Describe、Upscale、Variation、Vary Strong、Vary Subtle、Reroll、Zoom Out、Pan、Custom Zoom、Vary Region、Modal、上传参考图。专题页没有 Edit Model、HD 档和 --edit 参数的接口操作，所以 i2i、multi_reference、hires 这三项在 AnyAIGC 上是否可用待用户或接口文档确认（docs.anyaigc.ai 只能说明开放了哪些参数，不是厂商出处）。",
+    "VERIFIER: 官方文档里不同版本的功能范围不一致：Pan、Zoom Out、Vary Region 官方写「目前仍使用 V6.1」；Zoom Out 和 Pan 在 Discord 里只对 V8.1 的 SD 图可用；Vary Region 在 Discord 里对 V8.2 的 SD 图可用，HD 图要用网页编辑器且结果降为 SD。Omni Reference 官方写只兼容 V7，V8.X 改用 Edit Model。页面若写具体版本，要按这些限制表述。",
+    "VERIFIER: inpaint 一项的出处选了 Edit Model 文章（V8.1 和 V8.2 的编辑器），不是 Discord 的 Vary Region；Vary Region 文章（https://docs.midjourney.com/hc/en-us/articles/32794723105549-Vary-Region）同样写明可局部重绘，但它使用 V6.1。",
+    "VERIFIER: grounding（联网检索）：官方文档里没有任何说明，保持 unknown。原调研对 text_render 标 unknown，现根据 Text Generation 文章升级为 yes；官方同时写明这对非拉丁字母效果较差，页面不要写成「文字渲染很强」。",
+    "VERIFIER: hires 一项的引文来自 Version 文章里对 V8.1 的描述；Image Size & Resolution 文章写 V8.2 的 HD 为 2048 x 2048（1:1）。官方还写 HD 图不能再放大，用 Pan、Zoom Out、Edit 或 Vary Region 编辑 HD 图会降为 SD。",
+    "VERIFIER: max_output_n 的「4 张」来自 Getting Started Guide 对网页创作的描述；Describe 返回 4 条提示词，不是图。AnyAIGC 专题页写 Imagine 一次 4 张，与官方一致。",
+    "VERIFIER: max_input_images 写 4 是 Edit Model 的参考图张数；Image Prompts 文章没有写张数上限，Discord 的 /blend 为 2 到 5 张（Blend Images in Discord 文章），官方写超过 5 张要用 /imagine 加图片提示。上传文件最大 10MB（Creating on Web 文章）。",
+    "VERIFIER: 没有 previous 型号：AnyAIGC 只有一个 midjourney 专题页，不按版本拆分，所以 diff_vs_previous 留空。版本变化已写进 official_release_note（取自 Version 文章）。官方 V8.2 发布文章（Version 8.2 post）和 updates.midjourney.com 没有读到；发布日期以 Version 文章为准。",
+    "专题页里「Midjourney 官方目前没有面向开发者的公开 API」这句话与官方 Community Guidelines 的措辞（通常不提供 API，有极少数例外）大体一致，但专题页写的是「没有」，更绝对；改页面时要对照上面第二条。专题页的社区作品段落、价格、14 种操作都不是官方出处，没有用作事实。",
+    "专题页的 botType NIJI_JOURNEY 和 Niji：官方 Version 文章写 Niji 7 于 2026 年 1 月 9 日发布，是与 Spellbrush 合作、侧重东方和动漫风格的系列，有独立网站和 Discord 服务器。AnyAIGC 是否开放 Niji 7 未核对。",
+    "视频模型不在图片页范围内，没有核对。"
+   ]
+  },
+  {
+   "key": "muse",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Muse Image",
+     "site_slug": "muse-image",
+     "role": "latest",
+     "official_release_note": "2026-07-07，Meta Superintelligence Labs 发布 Muse Image：「We're excited to launch Muse Image and preview Muse Video, the first media generation models developed by Meta Superintelligence Labs.」当天已在 Meta AI 应用和 meta.ai、美国的 Instagram Stories、部分国家的 WhatsApp 上可用，Facebook 即将上线。",
+     "max_resolution": "",
+     "aspect_ratios": "",
+     "max_output_n": "",
+     "max_input_images": "",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "官方称 Muse Image 是图片生成模型，按文字指令忠实地生成图片。",
+       "quote": "Muse Image is our most advanced image generation model yet: it follows instructions faithfully, edits with precision, and composes from multiple references.",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "给一张图加文字指令，只改你要求的部分，可以修复、去雾、改颜色、改画面里的文字，也能在对话里连续多轮修改。",
+       "quote": "Muse Image edits images with precision, changing exactly what the user asks for.",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "可以把多张参考图里的人物、物品、服装、风格和场景组合进同一张图，提示词里可以穿插文字和图片。",
+       "quote": "Muse Image can compose elements from many input reference images in the prompt, including people, objects, clothing, styles, and environments.",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "text_render": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "hires": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "grounding": {
+       "state": "yes",
+       "detail": "生成前可以先搜索网页，用真实的事实、实时信息和参考图来支撑画面，时事和知识密集型提示词更准确。",
+       "quote": "Search. Muse Image learns to search the web to ground generated images in factual and real-time information and visual references.",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      }
+     },
+     "strengths_official": [
+      "官方称它能忠实遵循指令、精准编辑、从多张参考图合成画面",
+      "官方称它以智能体方式工作：生成前可以调用搜索和代码工具提高准确度，并对自己的生成结果做自我修正",
+      "官方称它在训练中学会写代码并运行，用来生成准确的图表和二维码，再据此出图",
+      "官方称它在多轮编辑中能保持前后一致，支持反复修改和开放式探索",
+      "官方称在 Meta AI 应用和 meta.ai 里生成的图片带有不可见的 Content Seal 水印"
+     ],
+     "scenarios": [
+      "官方示例：恢复老照片、去雾、改颜色、改招牌上的文字",
+      "官方示例：把客厅改成 Japandi 风格，并在多轮对话里放入指定的灯和柜子",
+      "官方示例：把宠物和咖啡馆画进同一组连续场景，再设计咖啡馆的纸质菜单",
+      "官方示例：检索二手平台上的复古家具，用搜到的物品重新布置卧室",
+      "官方示例：先搜索资料再生成科普信息图（月球形成）",
+      "官方示例：用代码生成可扫描的二维码和分形图，排成海报",
+      "官方示例：为小企业生成营销素材，在 Instagram 里使用个性化预设"
+     ],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "VERIFIER（2026-12-07）：ai.meta.com 博客页和 dev.meta.ai 文档本次用 WebFetch 全部返回 ECONNREFUSED，WebSearch 无结果，无法重新联网打开 source_url。改为把 drafts/video-hub/_muse_blog.txt（此前保存的该博客页正文，标题 Introducing Muse Image and Muse Video，July 7, 2026）当作原文，逐字比对：t2i、i2i、multi_reference、grounding 的 quote 以及 strengths、scenarios 里的说法都能在其中找到。因此 4 个 yes 保留，但没有联网复核过，网络恢复后应对 https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/ 再核一遍。",
+    "VERIFIER：max_resolution、aspect_ratios、max_output_n、max_input_images 原先写的是「官方没有写明」的说明文字，已清空为空字符串（官方博客没有这些数据：分辨率、画幅范围、一次几张都没写；参考图只写 many input reference images，没有数量上限；博客里 3:2 只出现在示例的内部推理过程里，不能当作支持画幅）。",
+    "VERIFIER：t2i 原引文是 Arena 排名句，属于排名，已换成「most advanced image generation model yet: it follows instructions faithfully...」这句发布原文，detail 同步去掉评测排名说法。",
+    "dev.meta.ai/docs/image-generation、overview、models、pricing-rate-limits 本次全部连不上（WebFetch 返回 ECONNREFUSED，curl 超时），WebSearch 也没有结果。所以本文件只依据 Meta 官方发布博客，其正文取自此前保存的 drafts/video-hub/_muse_blog.txt（视频页调研时已用浏览器核对过原文）。所有只可能写在开发者文档里的信息（size 只定宽高比、n 参数、一次最多几张、最多几张参考图、输出格式 webp/png/jpeg、最高分辨率、蒙版、变体放大）都没有核对，一律按 unknown 处理。网络恢复后建议重读 dev.meta.ai/docs/image-generation，可能把 multi_output、hires、max_input_images 等项补成 yes。",
+    "scripts/seo_specs_data.json 里 muse-image 的 facts（来源 dev.meta.ai/docs/image-generation）写了：一次请求可传多张参考图、后续轮次可加新参考图、渲染前可检索网页并运行代码排版信息图、接口兼容 OpenAI Images API、size 只决定画幅比例、输出格式默认 webp。其中搜索和代码在发布博客里有逐字出处，多张参考图也有；其余几项本次没能在官方原页复核，不要当成已确认事实。",
+    "专题页 zh/models/muse-image.html 写「一次 1–10 张（n）」和「Meta 官方价 $0.01 / 张」：这两项来自 AnyAIGC 自己的接口或价格资料，本次没有 Meta 官方出处。能力页里 multi_output 因此按 unknown，不写成 yes，也不要把「1–10 张」当作 Meta 官方规格。",
+    "专题页把「文字排版」列为 Muse Image 的卖点（标题、小字、日期、票价）。官方博客的编辑示例里有「改成 '$3.00 ALL DAY'、把 no free parking 改成 'FREE PARKING ON WEEKENDS'、改电话号码」，但博客没有一句话明确宣称能生成可读文字，所以 text_render 按 unknown。如果用户认为这个官方示例足够，可以改成 yes，引文用该示例提示词（逐字：Can you change this image to be '$3.00 ALL DAY', change the no free parking text to instead say 'FREE PARKING ON WEEKENDS' and change the phone number to be 555-5555），需用户拍板。",
+    "专题页写「Arena 文生图、单图编辑、多图编辑均位列第 2（2026-07-05 数据）」。这是官方博客原话，但属于排名，按规则不写进能力页。",
+    "专题页标题写「生成并自我修正」「联网检索 · 图片检索 · 代码」：联网检索、代码、自我修正在博客有逐字出处；「图片检索」博客只写 visual references（视觉参考），没有写单独的图片检索工具。",
+    "角色：站内只有 muse-image 一个型号，没有上一版本，所以只有 latest，diff_vs_previous 为空。该页对比栏应只显示一个版本。",
+    "官方博客示例图的复用条款没有核对；Meta 博客的示例图是签名过期的 lookaside.fbsbx.com 地址。若图片页要放示例图，需用户确认能否复用，并且只能在页面上标明由 Muse Image 生成、来源为 Meta 官方博客。",
+    "Muse Image 的访问方式：博客只写在 Meta AI 应用、meta.ai、Instagram Stories（美国）、WhatsApp（部分国家）可用，没有提到 API。API 可用性和价格只能以 dev.meta.ai 为准，本次未读到。"
+   ]
+  },
+  {
+   "key": "vidu",
+   "checked_on": "2026-12-07",
+   "models": [
+    {
+     "name": "Vidu Q2 Image",
+     "site_slug": "vidu-image-q2",
+     "role": "latest",
+     "official_release_note": "Vidu 开发者文档「更新日志」2025/12/01 条目：「[Model Capability Upgrade] The viduq2 model now adds Text-to-Image, Reference-to-Image, and Image Editing capabilities」，即 viduq2 在这一天加入文生图、参考生图和图片编辑。参考生图接口最早在 2025/9/8 上线（当时写「Supports uploading 1-7 images」「Image resolution 1080p」）。官方没有把 Vidu Q2 Image 作为独立产品发布，能力写在 viduq2 模型名下。",
+     "max_resolution": "4K（官方写明 viduq2 可选 1080p、2K、4K，默认 1080p）",
+     "aspect_ratios": "16:9、9:16、1:1、3:4、4:3、21:9、2:3、3:2（默认 16:9），另有 auto 选项，表示与第一张输入图画幅一致",
+     "max_output_n": "",
+     "max_input_images": "7（viduq2 支持输入 0–7 张，不传图时按提示词生成）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "不传参考图时，只凭文字提示词就能生成图片",
+       "quote": "Supports text-to-image, image editing, and reference-to-image",
+       "source_url": "https://platform.vidu.com/docs/api-reference/image-generation"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "官方写明 viduq2 支持图片编辑",
+       "quote": "The viduq2 model now adds Text-to-Image, Reference-to-Image, and Image Editing capabilities",
+       "source_url": "https://platform.vidu.com/docs/api-reference/updates"
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多可输入 7 张参考图，生成结果以参考图中的主体为依据",
+       "quote": "viduq2: Supports input of 0–7 images",
+       "source_url": "https://platform.vidu.com/docs/api-reference/image-generation"
+      },
+      "inpaint": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "text_render": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "分辨率可选 1080p、2K、4K，默认 1080p",
+       "quote": "viduq2: Default 1080p, options: 1080p, 2K, 4K",
+       "source_url": "https://platform.vidu.com/docs/api-reference/image-generation"
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "vary_upscale": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      }
+     },
+     "strengths_official": [
+      "官方称 viduq2 同一个模型支持文生图、图片编辑和参考生图",
+      "官方称参考图会作为主体依据，最多 7 张",
+      "官方称输出分辨率可选 1080p、2K、4K",
+      "官方称支持 8 种画幅，也可以跟随第一张输入图的画幅"
+     ],
+     "scenarios": [],
+     "diff_vs_previous": "",
+     "sources": [
+      "https://platform.vidu.com/docs/api-reference/image-generation",
+      "https://platform.vidu.com/docs/api-reference/updates"
+     ],
+     "clips": []
+    }
+   ],
+   "gaps": [
+    "官方图片接口页同时列出 viduq2 和 viduq1（viduq1 只支持参考生图，只有 1080p，画幅 5 种，输入 1–7 张）。AnyAIGC 只上线了 vidu-image-q2，没有 viduq1 的专题页，所以本次只放一个型号（role=latest），没有 previous。是否要把 viduq1 作为对比版本需要用户确认。",
+    "官方资料没有写：局部重绘/蒙版（接口没有 mask 参数，「image editing」只在型号说明里出现一次，没有编辑方式的说明）、图中文字渲染、一次多图（没有 n 参数，查询结果里的 creations 是数组，但官方没写数量规则）、联网检索、变体/放大。这 5 项按 unknown 处理，页面上显示「—」。 max_output_n 因此留空。",
+    "i2i 判定依据只有型号说明里的「image editing」一句话，官方没有给出编辑的具体用法或示例；是否与「参考生图」有区别没有写。如果用户认为这一项证据太薄，可改为 unknown。",
+    "专题页（zh/en vidu-image-q2）的「官方示例」视频段落展示的是 Vidu 视频模型（Q4、参考生视频等）的片段，不是 Q2 图片的生成结果。放进图片能力页时不能当作该图片型号的示例。",
+    "专题页写「并发不限」「国内直连」等是 AnyAIGC 站内说法，不是 Vidu 官方资料，本文件没有采用。",
+    "专题页价格表按参考图数量分三档（0 张 / 1–3 张 / 4–7 张）和三种分辨率共 9 个价格，Vidu 官方图片接口页没有写价格，价格以模型广场为准（最低 $0.0298/张，1080p 文生图）。",
+    "官方图片接口页里「images」参数说明写的是「generates a video with a subject consistent with the images」，示例值也只有 data:image/png，明显是从视频文档复制的，不影响能力判断但引用时不要照搬。",
+    "画幅 auto 选项已核实：官方图片接口页写「auto: Indicates the same aspect ratio as the first input image」，在 viduq2 列表之后单独列出，页面没有写它是否只适用于 viduq2。",
+    "官方更新日志里「2026/10/7 Vidu Q4 preview」的 2K/4K 和 15 张参考图属于视频模型，不是图片能力，已排除。",
+    "docs.vidu 的 llms.txt、sitemap 以外没有找到 Vidu 官网（vidu.com / vidu.cn）上的 Q2 图片发布页或博客，vidu.cn/create/image 返回 404；官方发布日期只有更新日志这一条。web 搜索没有返回结果。",
+    "VERIFIER: 2026-12-07 用 WebFetch 重新读取 platform.vidu.com 的 image-generation 和 updates 页面，t2i、i2i、multi_reference、hires 的 quote 与来源逐字（忽略反引号标记）一致，8 种画幅、0–7 张输入、1080p/2K/4K 均核实；接口参数只有 model、images、prompt、seed、aspect_ratio、resolution、payload、callback_url，没有 n 和 mask。i2i 的 detail 原先写了「传入图片并用提示词修改」，官方没有这样写，已收窄为「官方写明支持图片编辑」。",
+    "VERIFIER: 未能核实 vidu.cn/create/image 返回 404 一条，也没有重新搜到 vidu.com / vidu.cn 上的 Q2 图片发布页（WebSearch 无结果）；inpaint、text_render、multi_output、grounding、vary_upscale 保持 unknown。"
+   ]
+  }
+ ]
+}

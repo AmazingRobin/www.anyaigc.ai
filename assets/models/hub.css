@@ -168,3 +168,10 @@ h3.af-section-head{padding-top:28px;border-top:1px solid var(--line);scroll-marg
 .af-entry a{color:var(--tx);font-weight:600;text-decoration:underline;text-decoration-color:rgba(71,180,182,.6);text-underline-offset:3px;transition:color .2s ease}
 .af-entry a:hover{color:var(--te)}
 @media (max-width:760px){.af-entry{margin-top:22px;padding:12px 14px;font-size:14.5px}}
+
+/* 图片生成 API 能力页入口（scripts/image_entry_hub.py 维护） */
+.af-entry{display:flex;align-items:baseline;gap:10px;max-width:44em;margin:28px 0 0;padding:14px 18px;border:1px solid rgba(71,180,182,.35);border-left:3px solid var(--te);border-radius:12px;background:rgba(71,180,182,.07);color:var(--mu);font-size:15px;line-height:1.7}
+.af-entry-ic{flex:none;align-self:center;width:18px;height:18px;color:var(--te)}
+.af-entry a{color:var(--tx);font-weight:600;text-decoration:underline;text-decoration-color:rgba(71,180,182,.6);text-underline-offset:3px;transition:color .2s ease}
+.af-entry a:hover{color:var(--te)}
+@media (max-width:760px){.af-entry{margin-top:22px;padding:12px 14px;font-size:14.5px}}

@@ -1,0 +1,34 @@
+/* 图片生成 API 能力分类页：沿用 video-hub.css 的 vh- 类名（能力表、版本对比、价格表、卡片），这里只补图片卡片的样式。 */
+.ih-wall{grid-template-columns:repeat(2,1fr)}
+.ih-wall .vh-wall-i{aspect-ratio:1/1;background:var(--card2)}
+.ih-wall .vh-wall-i img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.ih-clips{align-items:start}
+.ih-img{display:flex;flex-direction:column}
+.ih-img img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;background:var(--card2)}
+.ih-gal{align-items:stretch}
+.ih-gal .ih-img img{aspect-ratio:4/3;max-height:none;height:auto;object-position:center top}
+.ih-gal .ih-img figcaption,.ih-clips .ih-img figcaption{flex:1;display:flex;flex-direction:column}
+.ih-img .vh-clip-ft{margin-top:auto;padding-top:10px}
+@media (max-width:640px){
+  .ih-wall{gap:10px}
+  .ih-img img{max-height:340px}
+}
+
+/* 厂商条：8 个徽标在 1200px 容器里排成一行（视频页的徽标尺寸不动）；窄屏仍然自动换行 */
+.ih-strip .vh-strip-i{gap:8px}
+.ih-strip .vh-v{gap:6px;padding:5px 12px 5px 6px;font-size:13px;white-space:nowrap}
+.ih-strip .vh-vl{width:24px;height:24px}
+.ih-strip .vh-vl img{width:16px;height:16px}
+
+/* 过程演示：多轮编辑、透明素材、图层拆分、动图。画面完整显示（contain），不裁切 */
+.ih-demo-g{margin-top:44px}
+.ih-demo-g h3{font-size:21px;margin:0 0 6px}
+.ih-demo-g>p{margin:0 0 18px;color:var(--muted);font-size:14.5px}
+.ih-demos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.ih-demo{display:flex;flex-direction:column}
+.ih-demo-m{position:relative;width:100%;max-height:460px;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ih-demo-m video,.ih-demo-m img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}
+.ih-demo figcaption{flex:1;display:flex;flex-direction:column}
+.ih-demo .vh-clip-ft{margin-top:auto;padding-top:10px}
+@media (max-width:1100px){.ih-demos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.ih-demos{grid-template-columns:1fr}.ih-demo-m{max-height:420px}}

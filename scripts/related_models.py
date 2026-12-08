@@ -98,9 +98,17 @@ VIDEO_HUB = {
 }
 
 
-def hub_item(lang):
-    name, go = VIDEO_HUB[lang]
-    return f'<li><a href="/{lang}/video-api"><b>{name}</b><span>{go} →</span></a></li>'
+# 图片类页面的相关推荐末尾同样多一张卡片，指向「图片生成 API」能力分类页 /<lang>/image-api（scripts/image_hub_page.py 生成）。
+IMAGE_HUB = {
+    "zh": ("图片生成 API", "查看专题"), "en": ("Image generation API", "View guide"),
+    "ja": ("画像生成API", "ガイドを見る"), "ko": ("이미지 생성 API", "가이드 보기"),
+    "es": ("API de generación de imágenes", "Ver guía"), "de": ("Bildgenerierungs-API", "Anleitung ansehen"),
+}
+
+
+def hub_item(lang, kind="video"):
+    name, go = (VIDEO_HUB if kind == "video" else IMAGE_HUB)[lang]
+    return f'<li><a href="/{lang}/{kind}-api"><b>{name}</b><span>{go} →</span></a></li>'
 
 
 SEC_TOKEN = re.compile(r"^[a-z]+-(?:section|wrap)$")
@@ -130,8 +138,8 @@ def block(lang, slug, sec_cls="", wrap_cls=""):
     items = "".join(
         f'<li><a href="/{lang}/models/{target}"><b>{name} API</b><span>{c["go"]} →</span></a></li>'
         for _, target, name in picks)
-    if kind == "video":
-        items += hub_item(lang)
+    if kind in ("video", "image"):
+        items += hub_item(lang, kind)
     # rel-inner 包住标题、说明和列表：这样说明文字不会是容器的直接子元素，深色页的 ".o-wrap>p" 之类规则碰不到它
     inner = (f'<div class="rel-inner"><h2 id="related-title">{c["h2"]}</h2>'
              f'<p>{c["lead"].format(kind=c["kind"][kind])}</p><ul class="rel-list">{items}</ul></div>')
@@ -174,17 +182,18 @@ def apply(path, lang):
 
 
 def add_video_hub(path, lang):
-    """ja/ko/es/de：在已有相关推荐块的卡片列表末尾补上视频能力页入口（只处理视频页，重复运行不变）。"""
-    if category(path.stem) != "video":
+    """ja/ko/es/de：在已有相关推荐块的卡片列表末尾补上视频 / 图片能力页入口（只处理视频页和图片页，重复运行不变）。"""
+    kind = category(path.stem)
+    if kind not in ("video", "image"):
         return "skipped"
     text = path.read_text(encoding="utf-8")
     m = re.search(re.escape(START) + r".*?" + re.escape(END), text, flags=re.S)
     if not m:
         return "no-block"
-    blk = re.sub(r'<li><a href="/%s/video-api">.*?</li>' % lang, "", m.group(0), flags=re.S)
+    blk = re.sub(r'<li><a href="/%s/(?:video|image)-api">.*?</li>' % lang, "", m.group(0), flags=re.S)
     if blk.count("</ul>") != 1:
         return "no-anchor"
-    blk = blk.replace("</ul>", hub_item(lang) + "</ul>")
+    blk = blk.replace("</ul>", hub_item(lang, kind) + "</ul>")
     new = text[:m.start()] + blk + text[m.end():]
     if new == text:
         return "unchanged"

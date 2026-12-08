@@ -11,6 +11,8 @@
 - [Console](https://anyaigc.ai/console): Create API keys and manage usage.
 - [Video generation API guide](https://www.anyaigc.ai/en/video-api): Compares Seedance, Kling, Vidu, Wan, HappyHorse, Hailuo, Muse and Grok Imagine video models by capability (text-to-video, image-to-video, first/last frame, multi-reference, video editing, native audio), with official example clips, the latest two versions of each vendor and starting prices.
 - [Chinese video generation API guide](https://www.anyaigc.ai/zh/video-api): Chinese-language version of the video model comparison.
+- [Image generation API guide](https://www.anyaigc.ai/en/image-api): Compares GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine Image, Midjourney, Muse Image and Vidu image models by capability (text-to-image, image editing, multi-reference, inpainting, text rendering, 2K/4K output), with official example images, the latest two versions of each vendor and starting prices.
+- [Chinese image generation API guide](https://www.anyaigc.ai/zh/image-api): Chinese-language version of the image model comparison.
 - [Pricing and model marketplace](https://anyaigc.ai/pricing): Current model availability and prices.
 - [Registration](https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9): Create an AnyAIGC account.
 - [Sitemap](https://www.anyaigc.ai/sitemap.xml): Complete list of public, localized pages.

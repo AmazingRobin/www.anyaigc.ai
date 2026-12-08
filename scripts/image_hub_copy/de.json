@@ -1,0 +1,1057 @@
+{
+ "html_lang": "de",
+ "title": "Bildgenerierungs-API: GPT Image, Nano Banana, Seedream – AnyAIGC",
+ "desc": "Text-zu-Bild, Bild-zu-Bild, Inpainting: GPT Image, Nano Banana, Seedream, Qwen Image und Midjourney mit einem Schlüssel. Mit Beispielen und Rechnung im Konto.",
+ "keywords": "Bildgenerierungs-API,KI-Bild-API,Text-zu-Bild API,Bild-zu-Bild API,Bildmodelle API Vergleich,GPT Image API,Nano Banana API,Seedream API,Qwen Image API,Midjourney API,Grok Imagine API,Bild-API für Unternehmen,Bild-API Rechnung,image generation API,AI image API,AnyAIGC",
+ "og_alt": "AnyAIGC Bildgenerierungs-API nach Fähigkeiten: Text-zu-Bild, Bild-zu-Bild, Mehrfachreferenz, Inpainting, Textdarstellung",
+ "og": {
+  "kicker": "Bildgenerierungs-API",
+  "title": [
+   "Bildmodell nach Bedarf wählen",
+   "Ein Schlüssel für alle Modelle"
+  ],
+  "sub": "GPT Image · Nano Banana · Seedream · Qwen Image · Grok Imagine · Midjourney",
+  "tags": [
+   "Text-zu-Bild",
+   "Bild-zu-Bild",
+   "Mehrfachreferenz",
+   "Inpainting"
+  ]
+ },
+ "crumb_home": "Startseite",
+ "crumb_here": "Bildgenerierungs-API",
+ "nav": [
+  [
+   "Auswahlhilfe",
+   "#pick"
+  ],
+  [
+   "Fähigkeiten",
+   "#matrix"
+  ],
+  [
+   "Letzte Versionen",
+   "#versions"
+  ],
+  [
+   "Preise",
+   "#pricing"
+  ],
+  [
+   "Unternehmen",
+   "#enterprise"
+  ],
+  [
+   "FAQ",
+   "#faq"
+  ]
+ ],
+ "hero_tag": "Auswahlhilfe Bild-API",
+ "h1_a": "Bildgenerierungs-API,",
+ "h1_b": " ein Schlüssel für GPT Image, Nano Banana, Seedream und weitere Bildmodelle",
+ "lead": "Mit einem API-Schlüssel von AnyAIGC rufen Sie {n} Bildmodelle aus den Serien GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine, Midjourney, Muse und Vidu auf. Sie decken <b>Text-zu-Bild, Bild-zu-Bild, Mehrfachreferenz, Inpainting und Textdarstellung</b> ab. Wählen Sie das Modell passend zum gewünschten Bild, sehen Sie sich die Beispielbilder an und klicken Sie bei Ihrem Favoriten auf „Jetzt nutzen“.",
+ "hero_btn2": "Modell nach Bedarf wählen",
+ "stat_models": "Bildmodelle",
+ "stat_vendors": "Herstellerserien",
+ "stat_caps": "Fähigkeiten im Vergleich",
+ "stat_clips": "Beispielbilder",
+ "stat_key_b": "1",
+ "stat_key": "Schlüssel für alle",
+ "matrix_tag": "Fähigkeitenvergleich",
+ "matrix_h2": "Welche Fähigkeiten welches Modell unterstützt",
+ "matrix_sub": "Auf einen Blick: Welches Modell kann, was Sie brauchen. Fahren Sie mit der Maus über ein ✓, um die Details zu sehen. Ein Klick auf den Modellnamen zeigt Preise und Aufrufbeispiele.",
+ "col_model": "Modell",
+ "col_res": "Max. Auflösung",
+ "col_ratio": "Seitenverhältnis",
+ "col_vendor": "Hersteller / Serie",
+ "col_from": "Preis ab",
+ "lg_yes": "Offiziell unterstützt",
+ "lg_no": "Nicht unterstützt (offiziell nicht angegeben)",
+ "lg_note": "Die Fähigkeiten stammen aus den offiziellen Herstellerangaben und können sich mit Updates ändern. Welche Schnittstellen und Parameter AnyAIGC tatsächlich bereitstellt, steht auf den jeweiligen Modellseiten und in der Dokumentation.",
+ "role_latest": "Neueste",
+ "role_prev": "Vorgänger",
+ "caps": [
+  [
+   "t2i",
+   "Text-zu-Bild",
+   "Text-zu-Bild: Bilder allein aus einer Beschreibung",
+   "Sie geben einen Prompt ein und erhalten direkt ein Bild. Praktisch, solange noch kein Material vorliegt und Sie zuerst die Bildwirkung sehen wollen.",
+   "Entwürfe für Poster und Cover, Szenenbilder für den Onlinehandel, Illustrationen und Konzeptbilder, Grafiken für Social Media."
+  ],
+  [
+   "i2i",
+   "Bild-zu-Bild",
+   "Bild-zu-Bild: Ein Bild per Textanweisung bearbeiten",
+   "Sie geben ein Bild vor und beschreiben per Text, was sich ändern soll: Stil wechseln, Hintergrund austauschen, Teilbereiche anpassen. Das Motiv bestimmt das Originalbild, deshalb lässt sich das Ergebnis besser steuern als mit reinem Text.",
+   "Hintergrund von Produktbildern tauschen, Porträts in einen anderen Stil überführen, alte Bilder auffrischen, aus einem Bild mehrere Versionen erzeugen."
+  ],
+  [
+   "multi_reference",
+   "Mehrfachreferenz",
+   "Mehrfachreferenz: Motiv und Stil über mehrere Bilder festlegen",
+   "Sie übergeben mehrere Referenzbilder, damit Personen, Produkte und Stil im neuen Bild konsistent bleiben, oder verschmelzen mehrere Bilder zu einem.",
+   "Bildserien mit gleichbleibenden Figuren, Werbematerial in einheitlicher Markenoptik, Produktkombinationen, Gruppenbilder aus mehreren Personen."
+  ],
+  [
+   "inpaint",
+   "Inpainting",
+   "Inpainting: Nur einen Teil des Bildes ändern",
+   "Mit einer Maske oder Auswahl legen Sie fest, welcher Bereich sich ändert; der Rest bleibt unverändert. Manche Modelle können das Bild außerdem über den Rand hinaus erweitern.",
+   "Störende Objekte entfernen, Produkte austauschen, Textbereiche ändern, ein Hochformat zum Querformat erweitern."
+  ],
+  [
+   "text_render",
+   "Textdarstellung",
+   "Textdarstellung: Lesbarer Text direkt im Bild",
+   "Titel, Slogans und Verpackungstexte entstehen direkt im Bild, ein nachträgliches Setzen ist nicht nötig.",
+   "Postertitel, Produktverpackungen, Infografiken, Social-Media-Bilder mit Text."
+  ],
+  [
+   "hires",
+   "2K-/4K-Ausgabe",
+   "2K-/4K-Ausgabe: Direkt hochaufgelöste Bilder",
+   "Laut offiziellen Angaben wird 2K- oder 4K-Ausgabe unterstützt, passend für Druck und große Displays.",
+   "Poster für den Druck, Hauptbilder für Produktseiten, Großbilddisplays, Material, das noch zugeschnitten wird."
+  ],
+  [
+   "multi_output",
+   "Mehrere Bilder",
+   "Mehrere Bilder: Mehrere Ergebnisse pro Anfrage",
+   "Eine Anfrage liefert mehrere Bilder, oder es entsteht eine zusammenhängende Serie in der angegebenen Anzahl.",
+   "Mehrere Entwürfe auf einmal vergleichen, Illustrationsserien, Storyboards und Bildgeschichten."
+  ],
+  [
+   "grounding",
+   "Websuche",
+   "Websuche: Vor dem Erzeugen aktuelle Informationen abrufen",
+   "Vor der Generierung kann eine Suche aufgerufen werden, damit Personen, Ereignisse und Daten im Bild der Realität näherkommen.",
+   "Bilder zu Nachrichten und aktuellen Themen, Infografiken mit Echtzeitdaten, Szenen mit realen Wahrzeichen und Produkten."
+  ],
+  [
+   "vary_upscale",
+   "Varianten, Upscaling",
+   "Varianten und Upscaling: Vorhandene Bilder weiterentwickeln",
+   "Von einem erzeugten Bild lassen sich schwächere oder stärkere Varianten erzeugen, es lässt sich neu generieren oder auf eine höhere Auflösung hochskalieren.",
+   "Ein gelungenes Bild feinjustieren, mehrere ähnliche Versionen im Batch erzeugen, das finale Bild vor der Auslieferung hochskalieren."
+  ]
+ ],
+ "capsec_tag": "Auswahl nach Fähigkeit",
+ "capsec_h2": "Welche Modelle es für welche Fähigkeit gibt",
+ "capsec_sub": "Welche Modelle eine Fähigkeit beherrschen und wie weit die Unterstützung jeweils reicht, sehen Sie hier in einem Block. Vorhandene Beispielbilder stehen direkt darunter.",
+ "scenes_lbl": "Geeignet für: ",
+ "src_label": "Quelle",
+ "detail_none": "Offiziell als unterstützt angegeben",
+ "clip_prompt": "Prompt: ",
+ "clip_source": "Quellseite ↗",
+ "ver_tag": "Letzte zwei Versionen",
+ "ver_h2": "Was die letzten zwei Versionen jedes Herstellers unterscheidet",
+ "ver_sub": "Was die neue Version gegenüber der Vorgängerversion bietet und wie weit die Spezifikationen auseinanderliegen, lesen Sie hier vor der Wahl einer Version. Für die kommerzielle Nutzung gelten die offiziellen Bedingungen des jeweiligen Herstellers.",
+ "diff_lbl": "Gegenüber der Vorversion: ",
+ "strengths_lbl": "Stärken laut Hersteller",
+ "scen_lbl": "Einsatzszenarien laut Hersteller",
+ "src_from": "Quelle: ",
+ "checked_lbl": "Angaben geprüft am: ",
+ "price_tag": "Preise",
+ "price_h2": "Niedrigste Preise je Modell",
+ "price_sub": "Unten stehen die <b>niedrigsten Preise</b> der einzelnen Modelle. Die Abrechnungseinheit richtet sich nach dem Modell (pro Bild, pro Aufruf oder pro Token), alle Preise sind in US-Dollar angegeben, und Auflösung und Qualität beeinflussen den Preis. Die vollständige Preistabelle zeigt ein Klick auf den Modellnamen.",
+ "price_note": "Die Einheit hängt vom Modell ab, alle Preise sind in US-Dollar angegeben. Die Preise stammen von den jeweiligen Modellseiten, aktuelle Preise finden Sie im <a href=\"{pricing}\">Modellkatalog</a>.",
+ "price_btn2": "Im Modellkatalog ansehen",
+ "cta_h2": "Modell gewählt? Mit einem Schlüssel die ersten Bilder erzeugen",
+ "cta_p": "Neue Konten erhalten <b>5 Mio. Gratis-Tokens</b> zum Testen: erst die Ergebnisse prüfen, dann Guthaben aufladen. Teams können sich an den Support wenden.",
+ "cta_hub": "Alle Modellguides",
+ "foot_brand": "AnyAIGC ist ein unabhängiger API-Anbieter: ein API-Schlüssel für über 300 Modelle, OpenAI-kompatible Schnittstelle, Rechnungen selbst in der Konsole ausstellen.",
+ "disclaimer": "© 2026 AnyAIGC. Die genannten Modellnamen und Marken gehören ihren jeweiligen Inhabern. Die Beispielbilder stammen aus offiziellen Herstellerunterlagen, sind mit Quelle gekennzeichnet und urheberrechtlich Eigentum der jeweiligen Hersteller. AnyAIGC ist ein unabhängiger API-Anbieter und steht in keiner Verbindung zu den genannten Herstellern.",
+ "foot_cols": [
+  [
+   "Produkt",
+   [
+    [
+     "Alle Modellguides",
+     "/{lang}/models/"
+    ],
+    [
+     "Modellkatalog",
+     "{pricing}"
+    ],
+    [
+     "API-Doku",
+     "{docs}"
+    ],
+    [
+     "Unternehmenszugang",
+     "/{lang}/enterprise"
+    ]
+   ]
+  ],
+  [
+   "Auf dieser Seite",
+   [
+    [
+     "Fähigkeitenvergleich",
+     "#matrix"
+    ],
+    [
+     "Letzte zwei Versionen",
+     "#versions"
+    ],
+    [
+     "Preise",
+     "#pricing"
+    ],
+    [
+     "FAQ",
+     "#faq"
+    ]
+   ]
+  ],
+  [
+   "Konto und Rechtliches",
+   [
+    [
+     "Registrieren",
+     "{reg}"
+    ],
+    [
+     "Konsole",
+     "{console}"
+    ],
+    [
+     "Datenschutzerklärung",
+     "{privacy}"
+    ],
+    [
+     "Nutzungsbedingungen",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "faq_tag": "FAQ",
+ "faq_h2": "Häufige Fragen zur Bildgenerierungs-API",
+ "faq": [
+  [
+   "Was unterscheidet Text-zu-Bild, Bild-zu-Bild und Mehrfachreferenz?",
+   "Text-zu-Bild erzeugt ein Bild allein aus einer Beschreibung. Bei Bild-zu-Bild bearbeiten Sie ein Bild per Textanweisung, Motiv und Bildaufbau lassen sich so besser steuern. Bei der Mehrfachreferenz halten mehrere Referenzbilder Personen, Produkte und Stil konsistent, oder mehrere Bilder werden verschmolzen. Welches Modell welche Varianten unterstützt, zeigt der <a href=\"#matrix\">Fähigkeitenvergleich</a> oben."
+  ],
+  [
+   "Was bedeutet „—“ im Fähigkeitenvergleich?",
+   "„—“ heißt nicht unterstützt: Steht eine Fähigkeit nicht ausdrücklich in den offiziellen Herstellerangaben, behandeln wir sie als nicht unterstützt. „✓“ bedeutet, dass die offiziellen Angaben die Unterstützung ausdrücklich nennen. Fähigkeiten ändern sich mit den Updates der Hersteller, maßgeblich ist die offizielle Dokumentation."
+  ],
+  [
+   "Ist die Bildschnittstelle synchron oder asynchron? Wie erhalte ich das Bild?",
+   "Bei den meisten Modellen liefert die Anfrage direkt eine Bild-URL oder Base64-Daten zurück. Modelle wie Midjourney, bei denen Sie einzelne Aktionen übermitteln, geben zuerst eine Task-ID zurück, mit der Sie das Ergebnis abfragen. Anfragefelder und Rückgabeformat unterscheiden sich je Modell, maßgeblich sind die jeweilige Modellseite und die <a href=\"{docs}\" target=\"_blank\" rel=\"noopener\">API-Dokumentation</a>."
+  ],
+  [
+   "Wie werden Bilder abgerechnet?",
+   "Die Abrechnungseinheit ist je Modell verschieden: manche rechnen pro Bild ab, andere pro Aufruf oder pro Aktion, GPT Image pro Token. Auch innerhalb eines Modells gibt es Preisstufen nach Auflösung und Qualität. Die Preistabelle nennt nur den niedrigsten Preis, vollständige und aktuelle Preise finden Sie im <a href=\"{pricing}\">Modellkatalog</a>."
+  ],
+  [
+   "Hat AnyAIGC die Beispielbilder auf dieser Seite erzeugt?",
+   "Nein. Die Beispielbilder stammen aus offiziellen Herstellerunterlagen und von den Modellseiten. Unter jedem Bild stehen das erzeugende Modell und die Quellseite, das Urheberrecht liegt beim jeweiligen Hersteller."
+  ],
+  [
+   "Warum werden pro Hersteller nur zwei Versionen verglichen?",
+   "Bei den auf AnyAIGC verfügbaren Modellen vergleichen wir je Hersteller die neueste Version mit der Vorgängerversion. Hersteller mit nur einer Version (etwa Midjourney und Muse) stehen einzeln. Unterschiede zwischen den Versionen nennen wir nur, wenn die offiziellen Angaben sie ausdrücklich beschreiben."
+  ]
+ ],
+ "wall_lbl": "Beispielbilder",
+ "wall_note": "Offizielle Beispiele der Hersteller, Urheberrecht beim jeweiligen Hersteller.",
+ "strip_lbl": "Verfügbar",
+ "pick_tag": "Auswahl nach Bedarf",
+ "pick_h2": "Welche Art Bild möchten Sie erzeugen?",
+ "pick_sub": "Wählen Sie die passende Bildart und klicken Sie neben dem Modell auf „Jetzt nutzen“. Im Modellkatalog sehen Sie den Preis und können direkt loslegen.",
+ "pick_more": "Zum Vergleich →",
+ "picks": [
+  [
+   "t2i",
+   "Nur Text, direkt zum Bild",
+   "Mit einem Prompt ein Bild erzeugen, gut geeignet, um Ideen und Bildrichtung zuerst zu testen."
+  ],
+  [
+   "i2i",
+   "Ein Bild ist da, Stil oder Elemente sollen sich ändern",
+   "Per Textanweisung bearbeiten, das Motiv bestimmt das Originalbild."
+  ],
+  [
+   "multi_reference",
+   "Personen und Produkte sollen konsistent bleiben",
+   "Mehrere Referenzbilder halten Figuren, Produkte und Stil fest, oder verschmelzen mehrere Bilder."
+  ],
+  [
+   "inpaint",
+   "Nur einen Teil des Bildes ändern",
+   "Den Bereich per Maske festlegen, der Rest bleibt unverändert. Manche Modelle erweitern das Bild auch."
+  ],
+  [
+   "text_render",
+   "Klarer Text im Bild",
+   "Titel, Slogans und Verpackungstexte entstehen direkt im Bild, ohne Nachbearbeitung."
+  ],
+  [
+   "hires",
+   "Hohe Auflösung für Druck oder große Displays",
+   "Modelle, die laut offiziellen Angaben 2K- oder 4K-Ausgabe unterstützen."
+  ]
+ ],
+ "gal_tag": "Ergebnisse im Überblick",
+ "gal_h2": "Erst die Ergebnisse ansehen: Beispielbilder der Hersteller",
+ "gal_sub": "Beispielbilder aus offiziellen Herstellerunterlagen und von den Modellseiten, jeweils mit dem Modell, das sie erzeugt hat. Gefällt Ihnen ein Ergebnis, klicken Sie auf „Jetzt nutzen“.",
+ "gal_all": "Alle",
+ "use_label": "Jetzt nutzen",
+ "col_use": "Nutzung",
+ "clip_cr": "Offizielles Beispiel · © Hersteller",
+ "cap_h2_suffix": ": API-Modelle im Vergleich",
+ "family": {
+  "gpt": {
+   "name": "GPT Image",
+   "vendor": "OpenAI"
+  },
+  "nano": {
+   "name": "Nano Banana",
+   "vendor": "Google"
+  },
+  "seedream": {
+   "name": "Seedream",
+   "vendor": "ByteDance"
+  },
+  "qwen": {
+   "name": "Qwen Image",
+   "vendor": "Alibaba Cloud"
+  },
+  "grok": {
+   "name": "Grok Imagine Image",
+   "vendor": "xAI"
+  },
+  "midjourney": {
+   "name": "Midjourney",
+   "vendor": "Midjourney"
+  },
+  "muse": {
+   "name": "Muse Image",
+   "vendor": "Meta"
+  },
+  "vidu": {
+   "name": "Vidu Q2 Image",
+   "vendor": "Shengshu"
+  }
+ },
+ "units": {
+  "img": "Bild",
+  "mtok": "Mio. Ausgabe-Tokens",
+  "call": "Aufruf",
+  "unit": "Abrechnungseinheit"
+ },
+ "col_n": "Max. Bilder pro Anfrage",
+ "demo_tag": "Prozess-Demos",
+ "demo_h2": "Den Ablauf ansehen: mehrstufige Bearbeitung, transparentes Material, Ebenentrennung",
+ "demo_sub": "Offizielle Demos der Hersteller, die den Ablauf zeigen: wie ein Bild Runde für Runde weiterbearbeitet wird, wie transparentes Material in einem Schritt entsteht und wie sich ein Bild in Ebenen zerlegen lässt. Gefällt Ihnen ein Ansatz, klicken Sie auf „Jetzt nutzen“.",
+ "demo_groups": {
+  "edit": [
+   "Mehrstufige Bearbeitung und Vorher-Nachher-Vergleich",
+   "Dasselbe Bild wird in mehreren Runden nacheinander bearbeitet, sodass Sie sehen, was jede Runde ändert; dazu gibt es Vorher-Nachher-Vergleiche."
+  ],
+  "alpha": [
+   "Transparentes Material",
+   "Bilder direkt mit transparentem Hintergrund erzeugen, ohne sie freistellen zu müssen, etwa für Poster, Sticker und Designentwürfe."
+  ],
+  "layers": [
+   "Ebenentrennung und interaktive Bearbeitung",
+   "Ein Bild in mehrere Ebenen zerlegen, eine Ebene auswählen und ersetzen oder ändern."
+  ],
+  "anim": [
+   "GIF-Animationen und Bild-für-Bild-Animationen",
+   "Jedes Einzelbild einer Bewegung wird erzeugt und zu einer GIF- oder Bild-für-Bild-Animation zusammengesetzt."
+  ]
+ },
+ "models": {
+  "gpt-image-2.6-sunburst": {
+   "rel": "Am 4. November 2026 mit Images 2.6 veröffentlicht; Sunburst setzt auf Details und Präzision, Flare auf Geschwindigkeit",
+   "diff": "Bilder entstehen 50 % schneller als zuvor. Die Bildmarkierung (die zu ändernde Stelle direkt im Bild markieren) ist jetzt in der API verfügbar, neu ist ein Komplexitätsparameter, der steuert, wie viel Planung vor der Bilderzeugung stattfindet. Der Export von GIF-Animationen und SVG-Vektorgrafiken erschien zusammen mit 2.6.",
+   "str": [
+    "Sunburst: Bei Qualitätsstufe mittel oder hoch ist die Bildqualität höher, und mehrstufige Bearbeitungen bleiben konsistenter",
+    "Flare: Bei niedriger Qualitätsstufe dauert ein Bild im besten Fall etwa 6 Sekunden",
+    "Flare: Verbesserter Bildaufbau bei professionellen Visuals wie Postern und Produktbildern",
+    "Bei mehrstufigen Bearbeitungen bleiben Figuren, Produkte und Markendetails konsistent"
+   ],
+   "scn": [
+    "Aufgaben mit hohen Anforderungen an Details und Präzision",
+    "Mehrstufige Bearbeitung mit gleichbleibenden Figuren, Produkten und Marken",
+    "Poster, Produktbilder und andere professionelle Visuals",
+    "GIF-Animationen für Maskottchen, Figuren und Produktpräsentationen"
+   ]
+  },
+  "gpt-image-2.6-flare": {
+   "rel": "Am 4. November 2026 mit Images 2.6 veröffentlicht, setzt auf Geschwindigkeit",
+   "diff": "Bilder entstehen 50 % schneller als zuvor. Die Bildmarkierung (die zu ändernde Stelle direkt im Bild markieren) ist jetzt in der API verfügbar, neu ist ein Komplexitätsparameter, der steuert, wie viel Planung vor der Bilderzeugung stattfindet. Der Export von GIF-Animationen und SVG-Vektorgrafiken erschien zusammen mit 2.6.",
+   "str": [
+    "Bei niedriger Qualitätsstufe dauert ein Bild im besten Fall etwa 6 Sekunden",
+    "Verbesserter Bildaufbau bei professionellen Visuals wie Postern und Produktbildern",
+    "Bei mehrstufigen Bearbeitungen bleiben Figuren, Produkte und Markendetails konsistent"
+   ],
+   "scn": [
+    "Poster",
+    "Produktbilder und andere professionelle Visuals",
+    "GIF-Animationen für Maskottchen, Figuren und Produktpräsentationen"
+   ]
+  },
+  "gpt-image-2.5-sunburst": {
+   "rel": "Am 8. September 2026 mit Images 2.5 veröffentlicht; Sunburst setzt auf Präzision, Flare ist die Standardwahl für die meisten Anwendungen",
+   "str": [
+    "Sunburst: Höhere Genauigkeit für feine kreative Arbeit, bei längerer Generierungszeit",
+    "Sunburst: Für hochwertige visuelle Workflows, die bei mehreren Bearbeitungen feine Kontrolle brauchen",
+    "Flare: Höhere Qualität als GPT-Image-2 bei 50 % geringerer Latenz",
+    "Flare: Bewältigt komplexere Layouts, auch mit transparentem Hintergrund",
+    "Beim Bearbeiten ändert sich nur der angegebene Teil, alle übrigen Details bleiben unverändert"
+   ],
+   "scn": [
+    "Sofort produktionsreifes Material für Marketingkampagnen",
+    "Retuschierte Produktbilder",
+    "Inhalte für Creator und Social Media",
+    "Visuelle Suche",
+    "Schnelles Bild-Prototyping und Generierung in großen Mengen"
+   ]
+  },
+  "gpt-image-2.5-flare": {
+   "rel": "Am 8. September 2026 mit Images 2.5 veröffentlicht, die Standardwahl für die meisten Anwendungen",
+   "str": [
+    "Höhere Qualität als GPT-Image-2 bei 50 % geringerer Latenz",
+    "Bewältigt komplexere Layouts, auch mit transparentem Hintergrund",
+    "Beim Bearbeiten ändert sich nur der angegebene Teil, alle übrigen Details bleiben unverändert",
+    "Beim Bearbeiten sind bis zu 16 Referenzbilder möglich"
+   ],
+   "scn": [
+    "Inhalte für Creator und Social Media",
+    "Visuelle Suche",
+    "Schnelles Bild-Prototyping",
+    "Generierung in großen Mengen"
+   ]
+  },
+  "gpt-image-2": {
+   "rel": "Am 21. April 2026 mit ChatGPT Images 2.0 veröffentlicht",
+   "str": [
+    "Unterstützt Text-zu-Bild, Bildbearbeitung und Inpainting mit Maske",
+    "Beim Bearbeiten sind bis zu 16 Referenzbilder möglich",
+    "Breite und Höhe frei wählbar, bis zu 3840×2160 (über 2560×1440 experimentell)",
+    "Bis zu 10 Bilder pro Anfrage"
+   ]
+  },
+  "grok-imagine-image-2.0": {
+   "rel": "xAI hat am 7. August 2026 angekündigt, dass Imagine Image 2.0 auf grok.com/imagine sowie in den iOS- und Android-Apps offiziell verfügbar ist",
+   "diff": "Der Qualitätsparameter (low, medium, auto) wird nur von 2.0 unterstützt. Beim Bearbeiten sind bis zu 5 Quellbilder als Eingabe möglich, dazu kommen die Seitenverhältnisse 21:9 und 5:2. Kleine Schrift wird klar gesetzt, und vorhandene Inhalte bleiben beim Bearbeiten erhalten.",
+   "str": [
+    "Auch kleine Schrift wird klar gesetzt, Text und Layout werden wie von einem Designer geplant",
+    "Beim Bearbeiten ändert sich nur, was Sie im Prompt angeben, der Rest bleibt unverändert",
+    "Bei mehrfachem Generieren und Bearbeiten bleiben Ihre vorgegebenen Inhalte erhalten",
+    "Bis zu 5 Quellbilder pro Bearbeitung, ohne manuelles Zusammensetzen"
+   ],
+   "scn": [
+    "Informationsreiche Poster, Infografiken und mehrteilige Layouts",
+    "Fotobearbeitung, Produktbilder, Farbvarianten von Produkten und Bilder für den Onlinehandel",
+    "Berufliche Profilbilder, Icons, Spielegrafiken und Figurenentwürfe",
+    "Von der Skizze zum Produktbild, vom Produktbild zur Szene"
+   ]
+  },
+  "grok-imagine-image": {
+   "str": [
+    "Text-Prompt direkt zum Bild, Ausgabe in 1K oder 2K",
+    "Bis zu 10 Bilder pro Anfrage"
+   ],
+   "scn": []
+  },
+  "midjourney": {
+   "rel": "V8.2 wurde am 24. Juli 2026 zur Standardversion, mit Schwerpunkt auf Ästhetik, Bildqualität und Personalisierung.",
+   "str": [
+    "Bilder aus Text-Prompts, jede Anfrage liefert eine Gruppe von 4 Bildern",
+    "Upscaling gibt es als Subtle oder Creative, Varianten als Subtle oder Strong",
+    "Unterstützt Inpainting und das Erweitern der Bildfläche nach außen",
+    "Text, der im Bild erscheinen soll, setzen Sie in englische doppelte Anführungszeichen; bei Standard-Lateinbuchstaben und kürzeren Wörtern oder Sätzen gelingt das besser"
+   ],
+   "scn": [
+    "4 Kandidaten auf einmal erhalten, auswählen und dann hochskalieren oder variieren",
+    "Das fertige Bild nach der Generierung mit Subtle oder Creative hochskalieren",
+    "Inpainting: nur den gewählten Bereich des Bildes ändern",
+    "Das Bild nach außen erweitern und über das Original hinaus fortsetzen"
+   ]
+  },
+  "muse-image": {
+   "rel": "Am 7. Juli 2026 von den Meta Superintelligence Labs veröffentlicht.",
+   "str": [
+    "Setzt Textanweisungen originalgetreu in Bilder um",
+    "Beim Bearbeiten ändert sich nur, was Sie verlangen, und über mehrere Änderungsrunden bleibt alles konsistent",
+    "Kann Personen, Gegenstände, Kleidung, Stil und Szenen aus mehreren Referenzbildern in einem Bild kombinieren",
+    "Vor dem Erzeugen lassen sich Such- und Code-Werkzeuge aufrufen, und nach dem Erzeugen korrigiert sich das Modell selbst"
+   ],
+   "scn": [
+    "Alte Fotos restaurieren, Dunst entfernen, Farben ändern, Text auf Schildern ändern",
+    "Einen Raum in einem vorgegebenen Stil umgestalten und im Chatverlauf bestimmte Lampen und Schränke einsetzen",
+    "Erst Informationen recherchieren, dann eine Wissens-Infografik erzeugen",
+    "Per Code scanbare QR-Codes erzeugen und auf einem Poster anordnen"
+   ]
+  },
+  "nano-banana-2.1": {
+   "rel": "Am 6. Oktober 2026 veröffentlicht, basiert auf Gemini 3.6 Flash.",
+   "diff": "Basiert auf Gemini 3.6 Flash (Nano Banana 2 basiert auf Gemini 3 Flash). Detailtreue, Prompt-Befolgung und Detailreichtum sind verbessert.",
+   "str": [
+    "Neue Generation des Bildmodells, mit verbesserter Detailtreue und Prompt-Befolgung",
+    "Geeignet für Bilderstellung und Bearbeitung mit professioneller Präzision und Kontrolle, mit schnellen Iterationen über mehrere Runden",
+    "Unterstützt Bearbeitung mit mehreren Referenzbildern sowie Masken- und Pinsel-Bearbeitung",
+    "Nutzt das Weltwissen von Gemini, von komplexen Infografiken bis zu historisch stimmigen Szenen"
+   ],
+   "scn": [
+    "Klarer Text in Postern und komplexen Diagrammen",
+    "Lokalisierte Textdarstellung in mehreren Sprachen",
+    "Infografiken"
+   ]
+  },
+  "nano-banana-2": {
+   "rel": "Am 26. Februar 2026 veröffentlicht, offizieller Modellname Gemini 3.1 Flash Image, basiert auf Gemini 3 Flash.",
+   "str": [
+    "Ziel ist es, Weltwissen, Qualität und Reasoning von Nano Banana Pro mit der Geschwindigkeit von Flash zu verbinden",
+    "Im selben Workflow bleibt die Ähnlichkeit von bis zu 5 Figuren und die Originaltreue von bis zu 14 Objekten erhalten",
+    "Auflösungen von 512px bis 4K, mit mehreren Seitenverhältnissen zur Auswahl",
+    "Kann aktuelle Informationen und Bilder aus der Websuche nutzen, um konkrete Objekte genauer darzustellen"
+   ],
+   "scn": [
+    "Marketingmaterial und Gestaltung mit Text, etwa Grußkarten",
+    "Notizen in Diagramme, Datenvisualisierungen und Infografiken verwandeln",
+    "Storyboards und erzählerische Bildserien"
+   ]
+  },
+  "nano-banana-pro": {
+   "rel": "Am 20. November 2025 veröffentlicht, offizieller Modellname Gemini 3 Pro Image, basiert auf Gemini 3 Pro.",
+   "str": [
+    "Gut lesbarer Text im Bild, mit Unterstützung für mehrere Sprachen und lokalisierte Übersetzung",
+    "Verschmilzt bis zu 14 Bilder und hält dabei bis zu 5 Personen konsistent",
+    "Bietet Auflösungen in 2K und 4K",
+    "Kann mit der Google-Suche verbunden werden, um Infografiken mit aktuellen Informationen zu erzeugen"
+   ],
+   "scn": [
+    "Prototypen, Daten-Infografiken, handschriftliche Notizen in Diagramme verwandeln",
+    "Poster und Mockups mit Text",
+    "Lokalisierung mehrsprachiger Inhalte"
+   ]
+  },
+  "qwen-image-3.0": {
+   "rel": "Die Standardversion von 3.0 ist die schnellere Variante von 3.0 Pro; die maximale Bildanzahl pro Anfrage und die Auflösung entsprechen denen von Pro. Auf der Auswahlseite von Alibaba Cloud wird 3.0 Pro als empfohlenes Modell für Text-zu-Bild und Bildbearbeitung geführt.",
+   "diff": "Empfohlen sind Prompts von höchstens 4500 Tokens, bei der Serie 2.0 sind es maximal 1300 Tokens, alles darüber wird abgeschnitten. 3.0 Pro beherrscht komplexe Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen, kann Text bis hinunter zu 10 Pixeln präzise darstellen und unterstützt mehrsprachige Schriften sowie fotografische Detailtreue.",
+   "str": [
+    "Die Standardversion verbindet Qualität und Geschwindigkeit, die Pro-Version ist die Flaggschiff-Qualität mit intelligenter Prompt-Umformulierung",
+    "Text-zu-Bild und Bildbearbeitung nutzen dasselbe Modell",
+    "Pro ist stark in der Textdarstellung, erzeugt chinesische und englische Schrift passend zum Material des Objekts und eignet sich auch für komplexe Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen",
+    "Beim Bearbeiten sind bis zu 3 Bilder als Eingabe möglich, pro Anfrage bis zu 6 Bilder, negative Prompts werden unterstützt"
+   ],
+   "scn": [
+    "Text-zu-Bild und Bearbeitung, wenn es schneller gehen soll",
+    "Komplexe Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen",
+    "Mehrsprachige Textposter",
+    "Bearbeitung mit mehreren verschmolzenen Referenzbildern"
+   ]
+  },
+  "qwen-image-3.0-pro": {
+   "rel": "Auf der Auswahlseite von Alibaba Cloud als empfohlenes Modell für Text-zu-Bild und Bildbearbeitung geführt",
+   "diff": "Empfohlen sind Prompts von höchstens 4500 Tokens, bei der Serie 2.0 sind es maximal 1300 Tokens, alles darüber wird abgeschnitten. Beherrscht komplexe Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen, kann Text bis hinunter zu 10 Pixeln präzise darstellen und unterstützt mehrsprachige Schriften sowie fotografische Detailtreue.",
+   "str": [
+    "Flaggschiff-Qualität, mit intelligenter Prompt-Umformulierung",
+    "Stark in der Textdarstellung, erzeugt chinesische und englische Schrift passend zum Material des Objekts",
+    "Stark bei komplexen Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen, mit mehrsprachigen Schriften und fotografischer Detailtreue",
+    "Bis zu 6 Bilder pro Anfrage, beim Bearbeiten bis zu 3 Eingabebilder, negative Prompts werden unterstützt"
+   ],
+   "scn": [
+    "Komplexe Layouts wie Zeitungen, Storyboards, Speisekarten und Prüfungsbögen",
+    "Mehrsprachige Textposter",
+    "Bearbeitung mit mehreren verschmolzenen Referenzbildern"
+   ]
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "rel": "Beschleunigte Version, die Qualität und Antwortgeschwindigkeit verbindet. Das 2026-03-03 im Modellnamen ist die Snapshot-Kennung.",
+   "str": [
+    "Beschleunigte Version der Qwen-Bildgenerierung und -bearbeitung, die Qualität und Antwortgeschwindigkeit verbindet",
+    "Stark bei komplexer Textdarstellung, mit mehrzeiligem Satz und Text in Absatzlänge",
+    "Beim Bearbeiten lässt sich Text im Bild ändern, Objekte hinzufügen, entfernen und verschieben, Posen ändern, Stile übertragen und Details verbessern",
+    "Beim Bearbeiten sind bis zu 3 Bilder als Eingabe möglich"
+   ],
+   "scn": [
+    "Textposter und komplexe Layouts mit Text und Bild",
+    "Bildbearbeitung und Verschmelzung mehrerer Bilder"
+   ]
+  },
+  "z-image-turbo": {
+   "rel": "Leichtes, schnelles Text-zu-Bild-Modell",
+   "str": [
+    "Schnell und leicht, nur Text-zu-Bild, ohne Bearbeitungsfunktion",
+    "Unterstützt die Darstellung von chinesischem und englischem Text",
+    "Flexible Auflösung von 512×512 bis 2048×2048",
+    "Pro Aufruf immer genau 1 Bild"
+   ],
+   "scn": [
+    "Fotorealistische Porträts",
+    "Produktbilder",
+    "Text-zu-Bild, wenn Geschwindigkeit und Kosten zählen"
+   ]
+  },
+  "seedream-5.5": {
+   "rel": "Multimodales Bildgenerierungsmodell, das Kreativität und präzise Ausführung betont",
+   "diff": "Die Konsistenz bei mehrstufiger Bearbeitung ist verbessert, Bilder mit transparentem RGBA-Hintergrund sind in mehr Szenarien und mit größerem Eingabebereich möglich, die Ebenentrennung ist feiner, und Rich-Text-OCR wird zusätzlich unterstützt. Bei der Ebenentrennung steigt das Limit von 1 Basisbild plus 16 Ebenen bei 5.0 Pro auf 1 Basisbild plus 99 Ebenen.",
+   "str": [
+    "Bei mehrstufiger Bearbeitung sind präzise lokale Änderungen möglich, nicht bearbeitete Bereiche bleiben pixelgenau unverändert",
+    "Unterstützt von Haus aus transparente und halbtransparente Hintergründe und kann RGBA-Bilder direkt erzeugen",
+    "Die Ebenentrennung liefert bis zu 1 Basisbild und 99 Ebenen",
+    "Für regelmäßige Textebenen kann ein Rich-Text-OCR-Ergebnis zurückgegeben werden, für Zierschrift und Handschrift nicht"
+   ],
+   "scn": [
+    "Fortlaufende Bildbearbeitung über viele Runden",
+    "Material und Sticker mit transparentem Hintergrund",
+    "Ein Bild in Ebenen zerlegen und neu anordnen",
+    "Bilder aus den Bereichen Interieur, Porträt, Benutzeroberfläche, Stillleben und Fotostil"
+   ]
+  },
+  "seedream-5.0-pro": {
+   "rel": "Multimodales Bildgenerierungsmodell mit fortgeschrittener Reasoning-Fähigkeit, das Inhalte effizient erstellt",
+   "str": [
+    "Mit fortgeschrittenem Reasoning, erzeugt auch textreiche Bilder",
+    "Reagiert auf räumliche Markierungen und Skizzenvorgaben",
+    "Unterstützt Ebenentrennung mit bis zu 1 Basisbild und 16 Ebenen mit Alphakanal",
+    "Unterstützt von Haus aus Prompts und Text im Bild in über zehn gängigen Sprachen"
+   ],
+   "scn": [
+    "Infografiken und Poster für Bildung und Fachbereiche",
+    "Gestaltung eines Hero-Bereichs für Webseiten nach einer Handskizze",
+    "Lokale Bildänderungen mit Markierungen",
+    "Mehrsprachige Poster und Speisekarten übersetzen"
+   ]
+  },
+  "seedream-5.0-lite": {
+   "rel": "Einheitliches multimodales Bildgenerierungsmodell mit tiefem Denken und Websuche",
+   "str": [
+    "Mit tiefem Denken und Websuche, kann aktuelle Nachrichten und Trendthemen ins Bild setzen",
+    "Verstehen, Schlussfolgern und Generieren umfassend verbessert",
+    "Beherrscht viele Stile und Layouts, die Details folgen den Anweisungen"
+   ],
+   "scn": [
+    "Bilder zu aktuellen Nachrichten und Trendthemen",
+    "Poster mit Titel und Textblöcken"
+   ]
+  },
+  "seedream-4.5": {
+   "rel": "Durch eine insgesamt größere Modellskala umfassend verbessert",
+   "str": [
+    "Erkennt bei der Bearbeitung mit mehreren Bildern das Motiv zuverlässig",
+    "Bewahrt die Details der Referenzbilder streng",
+    "Weiter verbesserte Typografie und dichte Textdarstellung",
+    "Prompt-Befolgung, Ausrichtung und Ästhetik sind gegenüber Seedream 4.0 deutlich besser (interne Bewertung des Herstellers)"
+   ],
+   "scn": [
+    "Poster und Markenvisuals",
+    "Ausstellungsposter, Hochzeitseinladungen, Parfüm-Produktseiten, Launch-Visuals für Hautpflege"
+   ]
+  },
+  "vidu-image-q2": {
+   "rel": "Am 1. Dezember 2025 kamen mit viduq2 Text-zu-Bild, Referenz-zu-Bild und Bildbearbeitung hinzu.",
+   "str": [
+    "Ein Modell unterstützt Text-zu-Bild, Bildbearbeitung und Referenz-zu-Bild",
+    "Bis zu 7 Referenzbilder, das Ergebnis orientiert sich am Motiv der Referenzbilder",
+    "Auflösung wählbar zwischen 1080p, 2K und 4K, Standard ist 1080p",
+    "Unterstützt 8 Seitenverhältnisse oder folgt dem Seitenverhältnis des ersten Eingabebildes"
+   ],
+   "scn": [
+    "Mit bis zu 7 Referenzbildern Ergebnisse um dasselbe Motiv herum erzeugen",
+    "Nur mit einem Prompt direkt von Text zu Bild",
+    "Ausgabe in 2K oder 4K für große Bilder",
+    "Bilder in Querformat, Hochformat, Ultrabreit und weiteren Seitenverhältnissen"
+   ]
+  }
+ },
+ "details": {
+  "gpt-image-2.6-sunburst|t2i": "Bilder aus Text-Prompts erzeugen, Ausgabe auch als GIF-Animation und SVG-Vektorgrafik möglich",
+  "gpt-image-2.6-sunburst|i2i": "Bei mehrstufigen Bearbeitungen bleiben Figuren, Produkte und Markendetails konsistent, auch die zu ändernde Stelle lässt sich im Bild markieren",
+  "gpt-image-2.6-sunburst|inpaint": "PNG-Maske mit transparenten Bereichen hochladen, nur die transparenten Stellen werden neu gezeichnet; auch das Erweitern von Bildern wird unterstützt",
+  "gpt-image-2.6-sunburst|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "gpt-image-2.6-flare|t2i": "Bilder aus Text-Prompts erzeugen, Ausgabe auch als GIF-Animation und SVG-Vektorgrafik möglich",
+  "gpt-image-2.6-flare|i2i": "Bei mehrstufigen Bearbeitungen bleiben Figuren, Produkte und Markendetails konsistent, auch die zu ändernde Stelle lässt sich im Bild markieren",
+  "gpt-image-2.6-flare|inpaint": "PNG-Maske mit transparenten Bereichen hochladen, nur die transparenten Stellen werden neu gezeichnet; auch das Erweitern von Bildern wird unterstützt",
+  "gpt-image-2.6-flare|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "gpt-image-2.5-sunburst|t2i": "Bilder aus Text-Prompts erzeugen",
+  "gpt-image-2.5-sunburst|i2i": "Beim Bearbeiten ändert sich nur der angegebene Teil, alle übrigen Details bleiben unverändert",
+  "gpt-image-2.5-sunburst|multi_reference": "Beim Bearbeiten bis zu 16 Referenzbilder, jedes unter 50 MB",
+  "gpt-image-2.5-sunburst|inpaint": "PNG-Maske mit transparenten Bereichen hochladen, nur die transparenten Stellen werden neu gezeichnet; auch das Erweitern von Bildern wird unterstützt",
+  "gpt-image-2.5-sunburst|hires": "Breite und Höhe frei wählbar, bis zu 3840×2160, über 2560×1440 experimentell",
+  "gpt-image-2.5-sunburst|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "gpt-image-2.5-flare|t2i": "Bilder aus Text-Prompts erzeugen",
+  "gpt-image-2.5-flare|i2i": "Beim Bearbeiten ändert sich nur der angegebene Teil, alle übrigen Details bleiben unverändert",
+  "gpt-image-2.5-flare|multi_reference": "Beim Bearbeiten bis zu 16 Referenzbilder, jedes unter 50 MB",
+  "gpt-image-2.5-flare|inpaint": "PNG-Maske mit transparenten Bereichen hochladen, nur die transparenten Stellen werden neu gezeichnet; auch das Erweitern von Bildern wird unterstützt",
+  "gpt-image-2.5-flare|hires": "Breite und Höhe frei wählbar, bis zu 3840×2160, über 2560×1440 experimentell",
+  "gpt-image-2.5-flare|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "gpt-image-2|t2i": "Bilder aus Text-Prompts erzeugen",
+  "gpt-image-2|i2i": "Ein oder mehrere Bilder hochladen und per Textanweisung bearbeiten",
+  "gpt-image-2|multi_reference": "Beim Bearbeiten bis zu 16 Referenzbilder, jedes unter 50 MB",
+  "gpt-image-2|inpaint": "PNG-Maske mit transparenten Bereichen hochladen, nur die transparenten Stellen werden neu gezeichnet; auch das Erweitern von Bildern wird unterstützt",
+  "gpt-image-2|hires": "Breite und Höhe frei wählbar, bis zu 3840×2160, über 2560×1440 experimentell",
+  "gpt-image-2|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "gpt-image-2.6-sunburst|multi_reference": "Beim Bearbeiten lassen sich ein oder mehrere Bilder als Referenz einfügen, um ein neues Bild zu erzeugen",
+  "gpt-image-2.6-sunburst|hires": "Breite und Höhe frei wählbar, bis zu 3840×2160 (Gesamtpixel 655.360 bis 8.294.400)",
+  "gpt-image-2.6-sunburst|text_render": "Eine höhere Komplexitätsstufe (complexity) eignet sich besser für textlastige Motive und komplexe Layouts",
+  "gpt-image-2.6-flare|multi_reference": "Beim Bearbeiten lassen sich ein oder mehrere Bilder als Referenz einfügen, um ein neues Bild zu erzeugen",
+  "gpt-image-2.6-flare|hires": "Breite und Höhe frei wählbar, bis zu 3840×2160 (Gesamtpixel 655.360 bis 8.294.400)",
+  "gpt-image-2.6-flare|text_render": "Eine höhere Komplexitätsstufe (complexity) eignet sich besser für textlastige Motive und komplexe Layouts",
+  "gpt-image-2.5-sunburst|text_render": "Die Textdarstellung ist deutlich besser als zuvor, bei Position und Schärfe des Textes bleibt die Genauigkeit begrenzt",
+  "gpt-image-2.5-flare|text_render": "Die Textdarstellung ist deutlich besser als zuvor, bei Position und Schärfe des Textes bleibt die Genauigkeit begrenzt",
+  "gpt-image-2|text_render": "Die Textdarstellung ist deutlich besser als zuvor, bei Position und Schärfe des Textes bleibt die Genauigkeit begrenzt",
+  "grok-imagine-image-2.0|t2i": "Text-Prompt direkt zum Bild, Seitenverhältnis, Auflösung und Qualität sind einstellbar",
+  "grok-imagine-image-2.0|i2i": "Ein Bild plus Textanweisung eingeben, um Stil und Inhalt zu ändern; auch am vorherigen Ergebnis lässt sich direkt weiterarbeiten",
+  "grok-imagine-image-2.0|multi_reference": "Bis zu 5 Quellbilder pro Bearbeitung, das Ausgabe-Seitenverhältnis folgt standardmäßig dem ersten Bild",
+  "grok-imagine-image-2.0|text_render": "Auch kleine Schrift wird klar gesetzt, geeignet für informationsreiche Poster und Bild-Text-Layouts",
+  "grok-imagine-image-2.0|hires": "Bis zu 2K, ohne Angabe standardmäßig 1K",
+  "grok-imagine-image-2.0|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "grok-imagine-image|t2i": "Text-Prompt direkt zum Bild, Ausgabe in 1K oder 2K",
+  "grok-imagine-image|hires": "Bis zu 2K (2048x2048)",
+  "grok-imagine-image|multi_output": "Bis zu 10 Bilder pro Anfrage",
+  "midjourney|t2i": "Bilder aus Text-Prompts, jede Anfrage liefert eine Gruppe von 4 Bildern",
+  "midjourney|inpaint": "Nur einen gewählten Bildbereich ändern oder die Bildfläche nach außen erweitern",
+  "midjourney|text_render": "Text, der im Bild erscheinen soll, in englische doppelte Anführungszeichen setzen; bei Standard-Lateinbuchstaben und kürzeren Wörtern oder Sätzen gelingt das besser",
+  "midjourney|multi_output": "Jede Anfrage liefert eine Gruppe von 4 Bildern",
+  "midjourney|vary_upscale": "Upscaling gibt es als Subtle oder Creative, Varianten als Subtle oder Strong",
+  "muse-image|t2i": "Setzt Textanweisungen originalgetreu in Bilder um",
+  "muse-image|i2i": "Zu einem Bild eine Textanweisung geben, nur der verlangte Teil ändert sich; Restaurieren, Dunst entfernen, Farben und Text im Bild ändern sind möglich, und im Chat lässt sich über mehrere Runden weiter anpassen",
+  "muse-image|multi_reference": "Kombiniert Personen, Gegenstände, Kleidung, Stil und Szenen aus mehreren Referenzbildern in einem Bild, im Prompt dürfen Text und Bilder abwechselnd stehen",
+  "muse-image|grounding": "Vor dem Erzeugen kann das Web durchsucht werden, um das Bild mit realen Fakten, aktuellen Informationen und visuellen Referenzen zu stützen, bei Prompts zu Tagesgeschehen und Wissen genauer",
+  "nano-banana-2.1|t2i": "Bilder direkt aus Text-Prompts erzeugen",
+  "nano-banana-2.1|i2i": "Geeignet für Bilderstellung und Bearbeitung mit professioneller Präzision und Kontrolle, mit schnellen Iterationen über mehrere Runden",
+  "nano-banana-2.1|multi_reference": "Unterstützt Bearbeitung mit mehreren Referenzbildern",
+  "nano-banana-2.1|inpaint": "Unterstützt Masken- und Pinsel-Bearbeitung",
+  "nano-banana-2.1|text_render": "Erzeugt klaren Text für Poster und komplexe Diagramme, mit lokalisierter Textdarstellung in mehreren Sprachen",
+  "nano-banana-2|t2i": "Bilder direkt aus einer Textbeschreibung erzeugen",
+  "nano-banana-2|i2i": "Geeignet für Bilderstellung und Bearbeitung mit professioneller Präzision und Kontrolle, mit schnellen Iterationen über mehrere Runden",
+  "nano-banana-2|multi_reference": "Bis zu 14 Referenzbilder (im High-Fidelity-Modus bis zu 6); im selben Workflow bleibt die Ähnlichkeit von bis zu 5 Figuren und die Originaltreue von bis zu 14 Objekten erhalten",
+  "nano-banana-2|text_render": "Erzeugt genauen, gut lesbaren Text und kann Text im Bild übersetzen und lokalisieren",
+  "nano-banana-2|hires": "Auflösung von 512px bis 4K, Seitenverhältnis wählbar",
+  "nano-banana-2|grounding": "Kann aktuelle Informationen und Bilder aus der Websuche nutzen, um konkrete Objekte genauer darzustellen",
+  "nano-banana-pro|t2i": "Bildgenerierungs- und Bearbeitungsmodell auf Basis von Gemini 3 Pro",
+  "nano-banana-pro|i2i": "Jeder Teil eines Bildes lässt sich auswählen und ändern, außerdem Kamerawinkel, Fokus, Farbgebung und Licht anpassen",
+  "nano-banana-pro|multi_reference": "Verschmilzt bis zu 14 Bilder und hält dabei bis zu 5 Personen konsistent und ähnlich",
+  "nano-banana-pro|text_render": "Erzeugt gut lesbaren mehrsprachigen Text im Bild, von kurzen Slogans bis zu langen Absätzen",
+  "nano-banana-pro|hires": "Bietet Auflösungen in 2K und 4K und mehrere Seitenverhältnisse",
+  "nano-banana-pro|grounding": "Kann mit der Google-Suche verbunden werden, um Infografiken mit aktuellen Informationen wie Wetter und Sport zu erzeugen",
+  "nano-banana-2.1|hires": "Qualität und Realismus bei 1K-, 2K- und 4K-Ausgabe verbessert, Standard ist 1K",
+  "nano-banana-2|inpaint": "Den zu ändernden Teil per Text festlegen, der übrige Inhalt bleibt unverändert (semantische Maske)",
+  "nano-banana-pro|inpaint": "Ein bestimmter Bildteil lässt sich auswählen, lokal bearbeiten und verfeinern",
+  "qwen-image-3.0|t2i": "Text-zu-Bild der Standardversion, verbindet Qualität und Geschwindigkeit, nutzt dasselbe Modell wie die Bearbeitung",
+  "qwen-image-3.0|i2i": "Bild plus Textanweisung eingeben und bearbeiten, negative Prompts werden unterstützt",
+  "qwen-image-3.0|multi_reference": "Beim Bearbeiten bis zu 3 Eingabebilder",
+  "qwen-image-3.0|text_render": "Kann chinesischen und englischen Text im Bild erzeugen, lange Texte wie ganze klassische Gedichte oder lange Absätze lassen sich schwer Zeichen für Zeichen wiedergeben",
+  "qwen-image-3.0|hires": "Gesamtpixelzahl bis zu 2048×2048 (2K)",
+  "qwen-image-3.0|multi_output": "1 bis 6 Bilder pro Anfrage, standardmäßig 1",
+  "qwen-image-3.0-pro|t2i": "Text-zu-Bild und Bearbeitung nutzen dasselbe Modell, auf der Auswahlseite von Alibaba Cloud für Text-zu-Bild empfohlen",
+  "qwen-image-3.0-pro|i2i": "Dasselbe Modell kann sowohl Text-zu-Bild als auch Bilder per Anweisung bearbeiten, negative Prompts werden unterstützt",
+  "qwen-image-3.0-pro|multi_reference": "Beim Bearbeiten 1 bis 3 Eingabebilder, mehrere Referenzbilder werden verschmolzen",
+  "qwen-image-3.0-pro|text_render": "Stark darin, chinesische und englische Schrift passend zum Material des Objekts zu erzeugen, lange Texte lassen sich schwer Zeichen für Zeichen wiedergeben",
+  "qwen-image-3.0-pro|hires": "Bis zu 2048×2048 (2K)",
+  "qwen-image-3.0-pro|multi_output": "1 bis 6 Bilder pro Anfrage, standardmäßig 1",
+  "qwen-image-2.0-2026-03-03|t2i": "Beschleunigtes Text-zu-Bild, gehört zur selben Serie wie die Bearbeitung",
+  "qwen-image-2.0-2026-03-03|i2i": "Kann Text im Bild ändern, Objekte hinzufügen, entfernen und verschieben, Posen ändern, Stile übertragen und Details verbessern",
+  "qwen-image-2.0-2026-03-03|multi_reference": "Beim Bearbeiten 1 bis 3 Eingabebilder",
+  "qwen-image-2.0-2026-03-03|text_render": "Stark bei komplexer Textdarstellung, mit mehrzeiligem Satz und Text in Absatzlänge, lange Texte lassen sich schwer Zeichen für Zeichen wiedergeben",
+  "qwen-image-2.0-2026-03-03|hires": "Gesamtpixelzahl bis zu 2048×2048 (2K), das ist auch der Standard",
+  "qwen-image-2.0-2026-03-03|multi_output": "1 bis 6 Bilder wählbar",
+  "z-image-turbo|t2i": "Leichtes, schnelles Text-zu-Bild mit flexibler Auflösung",
+  "z-image-turbo|text_render": "Unterstützt die Darstellung von chinesischem und englischem Text",
+  "z-image-turbo|hires": "Bis zu 2048×2048 (2K), empfohlen sind 1024×1024 bis 1536×1536",
+  "seedream-5.5|t2i": "Bild direkt aus einer Textbeschreibung, jeweils 1 Bild",
+  "seedream-5.5|i2i": "Einzelbild bearbeiten, bei fortlaufender Bearbeitung über mehrere Runden bleiben Motivmerkmale, Bildaufbau und nicht bearbeitete Bereiche konsistenter",
+  "seedream-5.5|multi_reference": "Bis zu 10 Referenzbilder",
+  "seedream-5.5|inpaint": "Unterstützt interaktive Bearbeitung, der Aufruf ist derselbe wie bei 5.0 Pro",
+  "seedream-5.5|hires": "Auflösungsstufen 1K / 1.5K / 2K, Standard 2K; bei benutzerdefinierter Breite und Höhe höchstens 8.294.400 Pixel gesamt",
+  "seedream-5.0-pro|t2i": "Bild direkt aus einer Textbeschreibung, jeweils 1 Bild",
+  "seedream-5.0-pro|i2i": "Einzelbild bearbeiten, Änderungen nach Markierungen und Skizzenvorgaben",
+  "seedream-5.0-pro|multi_reference": "Bis zu 10 Referenzbilder",
+  "seedream-5.0-pro|inpaint": "Position per Rahmen, Punkt und Pfeil festlegen und einen Bildbereich präzise erzeugen oder ändern",
+  "seedream-5.0-pro|text_render": "Erzeugt textreiche Bilder, etwa Infografiken für Bildung und Fachbereiche; unterstützt von Haus aus Text im Bild in über zehn Sprachen",
+  "seedream-5.0-pro|hires": "Auflösungsstufen 1K / 1.5K / 2K, Standard 2K",
+  "seedream-5.0-lite|t2i": "Bild direkt aus einer Textbeschreibung",
+  "seedream-5.0-lite|i2i": "Unterstützt die Bearbeitung einzelner Bilder",
+  "seedream-5.0-lite|grounding": "Mit Websuche, kann aktuelle Nachrichten und Trendthemen ins Bild setzen",
+  "seedream-4.5|t2i": "Bild direkt aus einer Textbeschreibung",
+  "seedream-4.5|i2i": "Beim Bearbeiten bleiben Gesicht, Licht und Farbton der Referenzbilder erhalten",
+  "seedream-4.5|multi_reference": "Bei mehreren Eingabebildern wird das Zielmotiv erkannt und festgehalten",
+  "seedream-4.5|text_render": "Hervorragende Typografie, auch kleine Schrift bleibt gut lesbar, geeignet für Poster und Markenvisuals",
+  "vidu-image-q2|t2i": "Ohne Referenzbild entsteht das Bild allein aus dem Text-Prompt",
+  "vidu-image-q2|i2i": "Unterstützt Bildbearbeitung",
+  "vidu-image-q2|multi_reference": "Bis zu 7 Referenzbilder, das Ergebnis orientiert sich am Motiv der Referenzbilder",
+  "vidu-image-q2|hires": "Auflösung wählbar zwischen 1080p, 2K und 4K, Standard ist 1080p"
+ },
+ "specs": {
+  "gpt-image-2.6-sunburst": {
+   "res": "Bis zu 3840×2160 (Gesamtpixel 655.360 bis 8.294.400)",
+   "ratio": "Beliebige Breite und Höhe, jeweils ein Vielfaches von 16, Verhältnis zwischen 1:3 und 3:1",
+   "n": "Bis zu 10 Bilder"
+  },
+  "gpt-image-2.6-flare": {
+   "res": "Bis zu 3840×2160 (Gesamtpixel 655.360 bis 8.294.400)",
+   "ratio": "Beliebige Breite und Höhe, jeweils ein Vielfaches von 16, Verhältnis zwischen 1:3 und 3:1",
+   "n": "Bis zu 10 Bilder"
+  },
+  "gpt-image-2.5-sunburst": {
+   "res": "Bis zu 3840×2160 (über 2560×1440 experimentell)",
+   "ratio": "Beliebige Breite und Höhe, jeweils ein Vielfaches von 16, Verhältnis zwischen 1:3 und 3:1",
+   "n": "Bis zu 10 Bilder"
+  },
+  "gpt-image-2.5-flare": {
+   "res": "Bis zu 3840×2160 (über 2560×1440 experimentell)",
+   "ratio": "Beliebige Breite und Höhe, jeweils ein Vielfaches von 16, Verhältnis zwischen 1:3 und 3:1",
+   "n": "Bis zu 10 Bilder"
+  },
+  "gpt-image-2": {
+   "res": "Bis zu 3840×2160 (über 2560×1440 experimentell)",
+   "ratio": "Beliebige Breite und Höhe, jeweils ein Vielfaches von 16, Verhältnis zwischen 1:3 und 3:1",
+   "n": "Bis zu 10 Bilder"
+  },
+  "grok-imagine-image-2.0": {
+   "res": "Bis zu 2K (1K / 2K)",
+   "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 2:1, 1:2, 19.5:9, 9:19.5, 20:9, 9:20, 21:9, 5:2, automatisch (das Modell wählt anhand des Prompts)",
+   "n": "Bis zu 10 Bilder"
+  },
+  "grok-imagine-image": {
+   "res": "Bis zu 2K (1K / 2K)",
+   "n": "Bis zu 10 Bilder"
+  },
+  "midjourney": {
+   "res": "Standardausgabe bei 1:1: 1024 x 1024, mit Subtle oder Creative auf 2048 x 2048 hochskaliert",
+   "ratio": "Bis zu 14:1 (extreme Verhältnisse sind experimentell, das Ergebnis ist nicht vorhersagbar)",
+   "n": "Je Anfrage eine Gruppe von 4 Bildern"
+  },
+  "nano-banana-2": {
+   "res": "Bis zu 4K (512px bis 4K)",
+   "ratio": "1:1, 2:3 / 3:2, 3:4 / 4:3, 4:5 / 5:4, 9:16 / 16:9, 21:9, außerdem 1:4 / 4:1, 1:8 / 8:1"
+  },
+  "nano-banana-pro": {
+   "res": "Bis zu 4K (2K / 4K)",
+   "ratio": "1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9, außerdem 1:4, 4:1, 1:8, 8:1"
+  },
+  "nano-banana-2.1": {
+   "res": "Bis zu 4K (1K / 2K / 4K, Standard 1K)"
+  },
+  "qwen-image-3.0": {
+   "res": "Bis zu 2K (2048×2048, Gesamtpixelzahl 512×512 bis 2048×2048)",
+   "ratio": "Von 1:8 bis 8:1, ohne Größenangabe empfiehlt das Modell eine Größe anhand des Prompts",
+   "n": "Bis zu 6 Bilder"
+  },
+  "qwen-image-3.0-pro": {
+   "res": "Bis zu 2K (2048×2048, Gesamtpixelzahl 512×512 bis 2048×2048)",
+   "ratio": "Von 1:8 bis 8:1, ohne Größenangabe empfiehlt das Modell eine Größe anhand des Prompts",
+   "n": "Bis zu 6 Bilder"
+  },
+  "qwen-image-2.0-2026-03-03": {
+   "res": "Bis zu 2K (2048×2048, Standard 2048×2048)",
+   "ratio": "Empfohlen: 16:9, 9:16, 1:1, 4:3, 3:4",
+   "n": "Bis zu 6 Bilder"
+  },
+  "z-image-turbo": {
+   "res": "Bis zu 2K (2048×2048, empfohlen 1024×1024 bis 1536×1536)",
+   "n": "Immer 1 Bild"
+  },
+  "seedream-5.5": {
+   "res": "Stufen bis 2K (1K / 1.5K / 2K, Standard 2K); bei benutzerdefinierter Breite und Höhe höchstens 8.294.400 Pixel gesamt",
+   "ratio": "Von 1:16 bis 16:1",
+   "n": "1 Bild pro Anfrage (bei der Ebenentrennung bis zu 100 Bilder)"
+  },
+  "seedream-5.0-pro": {
+   "res": "Stufen bis 2K (1K / 1.5K / 2K, Standard 2K)",
+   "ratio": "Von 1:16 bis 16:1",
+   "n": "1 Bild pro Anfrage (bei der Ebenentrennung bis zu 17 Bilder)"
+  },
+  "vidu-image-q2": {
+   "res": "Bis zu 4K (1080p / 2K / 4K)",
+   "ratio": "16:9, 9:16, 1:1, 3:4, 4:3, 21:9, 2:3, 3:2 (Standard 16:9), oder dem ersten Eingabebild folgend"
+  }
+ },
+ "clips": {
+  "chinese-comic": {
+   "cap": "Comicseite mit chinesischen Dialogen, Poster und Chatverlauf"
+  },
+  "typography-poster": {
+   "cap": "Typografie-Poster in japanischer, arabischer, koreanischer und weiteren Schriften"
+  },
+  "cantor-infographic": {
+   "cap": "Lehr-Infografik zu Cantors Diagonalargument"
+  },
+  "aliens-cafe": {
+   "cap": "Zwei Außerirdische trinken in einem Straßencafé, realistische Szene"
+  },
+  "i26-knight-2": {
+   "cap": "Mehrstufige Bearbeitung, Runde 2: Der Hintergrund wird zu einem Schloss im Nebel, die Figur bleibt gleich"
+  },
+  "i26-knight-3": {
+   "cap": "Mehrstufige Bearbeitung, Runde 3: Die Rüstung wechselt zu Rot und Gold, Pose und Szene bleiben erhalten"
+  },
+  "i26-owl": {
+   "cap": "GIF-Animation einer Eule nach einer Handskizze (Titelbild)"
+  },
+  "stag-day-night-edit": {
+   "cap": "„Mach daraus Tag“: Bearbeitung mit einem Satz, die den Sonnenuntergang in Tageslicht verwandelt"
+  },
+  "multi-character-composite": {
+   "cap": "14 Figuren-Referenzbilder zu einer Sofa-Szene zusammengesetzt"
+  },
+  "sketch-to-car": {
+   "cap": "Aus einer Strichzeichnung mit Papierfächer-Textur wird ein dreidimensionales Origami-Auto"
+  },
+  "indie-film-posters": {
+   "cap": "Eine Reihe von Postern für ein Indie-Filmfestival an einer Hauswand in Los Angeles"
+  },
+  "5.0-pro-0-0-0": {
+   "cap": "Dichte Informationsdarstellung",
+   "prompt": "Eine Infografik, die die sechs großen Teekategorien erklärt. In der Bildmitte ein Aromarad-Diagramm aus feinen Aquarellverläufen. Um das Aromarad herum liegen Teeblätter in der Draufsicht, die verschiedene Oxidationsgrade zeigen. Verbindungslinien … (Auszug)"
+  },
+  "5.0-pro-0-1-0": {
+   "cap": "Dichte Informationsdarstellung",
+   "prompt": "Technische Zeichnung eines futuristischen Sportwagens im Blueprint-Stil. Strichzeichnungen des Sportwagens von vorn, von der Seite und von hinten, Entwürfe zerlegter Teile, Montagezeichnungen, Konstruktionszeichnungen der zerlegten Teile; mit vielen Linien und Maßangaben, um jeweils … (Auszug)"
+  },
+  "5.0-pro-0-3-0": {
+   "cap": "Dichte Informationsdarstellung",
+   "prompt": "Bildungs-Infografik im Hochformat 9:16, Thema: „Was ist Montessori-Pädagogik?“, gestaltet für Eltern, Stil warm, freundlich, professionell und leicht verständlich. Sanfte Farbpalette: warmes Elfenbeinweiß, helles Holz, Grau … (Auszug)"
+  },
+  "5.0-pro-0-4-0": {
+   "cap": "Dichte Informationsdarstellung",
+   "prompt": "Erzeuge ein 4x4-Filmstoryboard mit 16 einzelnen Panels, jedes mit klarem schwarzem Rahmen, von links nach rechts und von oben nach unten angeordnet, mit einer kleinen Nummer 1–16 oben links in jedem Feld … (Auszug)"
+  },
+  "5.0-lite-0-0-1": {
+   "cap": "Präzise kreative Kontrolle",
+   "prompt": "Die beiden sitzen in der Szene aus Bild vier und trinken Kaffee, zwei Personen an einem Tisch, im Gespräch und lachend, Knetfiguren-Stil, wie eine Werbung für ein Café"
+  },
+  "5.0-lite-0-3-1": {
+   "cap": "Präzise kreative Kontrolle",
+   "prompt": "Mache mit den Blumen aus Bild 1–6 ein Blumengesteck, die Anzahl der Blumen ist frei, andere Blätter dürfen zur Ergänzung hinzukommen. Stecke alle Blumen in die Vase aus Bild 7 und stelle die Vase auf den Tisch aus Bild 8"
+  },
+  "5.0-lite-0-7-0": {
+   "cap": "Präzise kreative Kontrolle",
+   "prompt": "Füge an der Stelle des grünen Rechtecks einen rosa Cartoon-Hasen-Sticker mit Sternen in den Augen hinzu; in die beiden roten Kreise jeweils einen rosa Cartoon-Herz-Sticker, in der gleichen Größe wie die roten Kreise; die beiden grünen Kurven werden weiß … (Auszug)"
+  },
+  "5.0-lite-1-0-0": {
+   "cap": "Aktuelle Themen per Websuche erfassen",
+   "prompt": "Suche das Wetter, die Temperatur und die Uhrzeit der folgenden Orte am 4. Februar 2026: 1. Peking, 2. New York, 3. Tokio, 4. Sydney, 5. Madrid, High-Concept-Kompositfotografie … (Auszug)"
+  },
+  "4.5-0-1-0": {
+   "cap": "Das Originalbild bleibt erhalten",
+   "prompt": "3D-Rendering, Miniaturwelt. Nachtszene, dunkelblauer Nachthimmel, Mondlicht fällt auf das Gras. Aus den Fenstern der Jurte scheint warmes orangefarbenes Licht."
+  },
+  "4.5-0-2-0": {
+   "cap": "Das Originalbild bleibt erhalten",
+   "prompt": "Übersetze das Englisch im Bild ins Chinesische, verwende für das Chinesische eine Handschrift, alles andere bleibt unverändert."
+  },
+  "4.5-0-3-0": {
+   "cap": "Das Originalbild bleibt erhalten",
+   "prompt": "Behalte die Pose des Models und die fließende Form des flüssigen Kleides bei. Ändere das Material des Kleides von silbernem Metall zu völlig klarem Wasser. Durch den flüssigen Wasserstrom sind die Details der Haut des Models zu sehen. Licht und Schatten wechseln von Reflexion zu Brechung."
+  },
+  "4.5-1-0-0": {
+   "cap": "Typografie für Poster und Logo-Gestaltung",
+   "prompt": "Minimalistisches Kunstausstellungs-Poster, cremeweißer Hintergrund, rechts der Mitte eine schwarze Linienskizze eines Porträts. Oben links der Titel „A/W ART FAIR“ in einer Serifenschrift. Unten links in drei Zeilen kleinster Schrift Laufzeit, Ort … (Auszug)"
+  },
+  "4.0-0-0-1": {
+   "cap": "Mehrere Bilder kombinieren, schneller kreativ arbeiten",
+   "prompt": "Gib dieses Bild als 360-Grad-Ansicht von oben, von unten und von hinten aus, ohne Aussehen und Outfit des Mädchens zu verändern."
+  },
+  "4.0-0-2-0": {
+   "cap": "Mehrere Bilder kombinieren, schneller kreativ arbeiten",
+   "prompt": "Erzeuge nach dem Stil des Referenzbildes eine Reihe von Bildern, die verschiedene Sportarten zeigen, für eine Werbeserie in einheitlichem Stil. Achte darauf, dass die überlagerten Schatten derselben Person im Hintergrund erhalten bleiben"
+  },
+  "4.0-0-4-1": {
+   "cap": "Mehrere Bilder kombinieren, schneller kreativ arbeiten",
+   "prompt": "6 Manga-Bilder im japanischen Stil, die Szene spielt in dieser Villa. Erstes Bild: Der Herr der Katze betritt das Zimmer und trägt ein riesiges, luxuriöses Katzenbett, stolz im Gesicht. Die Katze sitzt daneben und schaut neugierig zu. Zweites … (Auszug)"
+  },
+  "4.0-1-0-0": {
+   "cap": "Bearbeitung per Anweisung, was Sie sagen, bekommen Sie",
+   "prompt": "Entferne den Jungen aus diesem Bild"
+  },
+  "5.5-h-edit": {
+   "cap": "Endergebnis nach mehrstufiger Bearbeitung: In einem rosa Miniaturzimmer platziert eine Hand eine Oktopus-Figur."
+  },
+  "5.5-h-rgba": {
+   "cap": "Beispiel für transparentes Material: Ein Sticker eines rennenden Mädchens mit weißem Rand, an einem Maschendrahtzaun hängend, im Hintergrund blauer Himmel mit weißen Wolken."
+  },
+  "5.5-h-layer": {
+   "cap": "Beispiel für transparentes Material: Tiere, Bäume und kleine Objekte, verstreut auf einem Schachbrett-Hintergrund."
+  },
+  "5.5-h-type": {
+   "cap": "Siebdruck-Poster PRINT PLAY! mit großem grünem Titel, rundherum mehrere kleine Textzeilen."
+  },
+  "qwen-image-3-layout": {
+   "cap": "Offizielles Beispiel zu komplexen Layouts von Qwen Image 3.0: eine Beispielwand aus mehrteiligen Comics, Tafelbildern und Infografiken"
+  },
+  "qwen-image-3-whale": {
+   "cap": "Offizielles Beispiel von Qwen Image 3.0: lange Wissensgrafik zum Walhai (dichtes chinesisches Textlayout)"
+  },
+  "hero-26": {
+   "cap": "Klassische chinesische Tuschemalerei: Wasserfall und Figur im langen Gewand"
+  },
+  "hero-32": {
+   "cap": "Mangaseite mit einem Mädchen unter Kirschblüten in der Abenddämmerung, mit japanischen Dialogen"
+  },
+  "hero-33": {
+   "cap": "Titelbildschirm eines Retro-Pixel-RPGs"
+  },
+  "hero-37": {
+   "cap": "Retro-Reiseplakat der italienischen Riviera, Titel und kleine Schrift klar"
+  },
+  "poster-state-tech": {
+   "cap": "Retro-Football-Poster, handgeschriebener Titel und Kleingedrucktes der Eintrittskarte gut lesbar"
+  },
+  "fog-after": {
+   "cap": "Bildbearbeitung: Der Nebel lichtet sich und gibt das Tal darunter frei, Auto, Wegweiser und Bildaufbau bleiben unverändert",
+   "prompt": "Edit this to clear up the fog and reveal the beautiful valley below."
+  },
+  "room-japandi": {
+   "cap": "Mehrstufige Bearbeitung: Das Wohnzimmer wird im Japandi-Stil (japanisch-nordisch) umgestaltet"
+  },
+  "picnic": {
+   "cap": "Katzen-und-Hunde-Picknick, aus zwei Haustierfotos zusammengesetzt"
+  },
+  "sd55-edit-room": {
+   "cap": "Mehrstufige Bearbeitung: Im selben Arbeitszimmer werden Runde für Runde Regal, Teppich und Wandfarbe getauscht, am Ende steht eine Oktopus-Figur im Raum"
+  },
+  "sd55-edit-dream": {
+   "cap": "Mehrstufige Bearbeitung: Auf einem Poster mit dreidimensionaler Schrift werden Figur, Requisiten und Text Runde für Runde ausgetauscht"
+  },
+  "sd55-edit-still": {
+   "cap": "Mehrstufige Bearbeitung: Auf einem leeren Tisch kommen Runde für Runde Schmetterling, Pflaumen, Teetasse und Blumen hinzu, bis ein Stillleben entsteht"
+  },
+  "sd55-edit-portrait": {
+   "cap": "Mehrstufige Bearbeitung: Dasselbe Porträt bekommt Runde für Runde neue Frisuren, dazu Schmetterlinge, Sonnenbrille und Haftnotizen"
+  },
+  "sd55-edit-vase": {
+   "cap": "Mehrstufige Bearbeitung: Auf eine Vase werden Runde für Runde Blütenzweige, rote Früchte, eine Inschrift und eine Katze gemalt, bis ein traditionelles chinesisches Gemälde entsteht"
+  },
+  "sd55-alpha-runner": {
+   "cap": "Transparentes Material: Ein Satz erzeugt ein rennendes Mädchen mit transparentem Hintergrund, das dann auf verschiedene Hintergründe wie Tafel und Mappe gesetzt wird",
+   "prompt": "Erzeuge eine Reihe von Bewegungsbildern eines Mädchens, das nach rechts rennt, jedes Bild als eigene Ebene mit transparentem Hintergrund."
+  },
+  "sd55-alpha-stickers": {
+   "cap": "Transparentes Material: Eine ganze Reihe Sticker-Elemente wird auf einmal erzeugt, alles außer den Elementen ist transparent, und anschließend zu einer Szene zusammengesetzt",
+   "prompt": "Erzeuge eine Reihe von Sticker-Elementen aus verschiedenen Meeresmotiven und Cartoon-Kätzchen; außer den Elementen soll alles transparent sein (Alphakanal)."
+  },
+  "sd55-alpha-flamingo": {
+   "cap": "Transparentes Material: Ein Flamingo mit transparentem Hintergrund, direkt nutzbar für Dekofiguren, Lesezeichen und Anhänger"
+  },
+  "sd55-alpha-characters": {
+   "cap": "Transparentes Material: Comicfiguren mit transparentem Hintergrund, eingesetzt in Straßenszenen, auf Werbetafeln und in andere Bilder"
+  },
+  "sd50pro-layers": {
+   "cap": "Ebenentrennung: Ein Magazincover wird in mehrere Ebenen zerlegt; eine Ebene wird ausgewählt und der Papagei durch einen Pfau ersetzt"
+  },
+  "grok2-precise-edit": {
+   "cap": "Präzise Bearbeitung: Im Raumbild wird ein Bereich eingekreist und mit einem Satz bearbeitet. Schritt für Schritt wird der Stuhl vergrößert, ein Hund ergänzt und das Bild an der Wand ausgetauscht"
+  },
+  "muse-flipbook": {
+   "cap": "Bild-für-Bild-Animation: Zwei Figuren im selben Dojo schlagen zu und weichen aus; die Einzelbilder werden nacheinander erzeugt und zu einer Animation zusammengesetzt"
+  },
+  "gpt26-owl-gif": {
+   "cap": "GIF-Animation einer Eule, erzeugt aus einer Handskizze"
+  },
+  "gpt26-gif-montage": {
+   "cap": "GIF-Animation: Die dreidimensionale Bonbon-Schrift „IMAGES 2.6“ als Animation"
+  },
+  "muse-before-after": {
+   "cap": "Vorher-Nachher-Vergleich: das erste Originalbild und die letzte Fassung, nachdem das Wohnzimmer im Japandi-Stil (japanisch-nordisch) umgestaltet wurde",
+   "prompt": "Great. Can you make a before-after picture of my first image and the last one?"
+  }
+ }
+}
