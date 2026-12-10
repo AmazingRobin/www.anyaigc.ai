@@ -7,7 +7,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nano_banana_data import SITE, DATE, SLUGS, MODEL_SLUGS, USD, cny_min, CNY  # noqa: E402
+from nano_banana_data import SITE, DATE, SLUGS, MODEL_SLUGS, USD, cny_min, CNY, ZH_ONLY  # noqa: E402
+
+NEW_DATE = '2026-12-10'   # Nano Banana 3（只有中文页）的上线日期，写进 sitemap lastmod
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NL = '\n'
@@ -18,7 +20,11 @@ LOGO = f'<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focu
 # slug -> (中文名, 中文简介, 中文标签, 中文价格, 英文名, 英文简介, 英文标签, 英文价格, 厂商标注)
 CARDS = {
     'nano-banana': ('Nano Banana API（全系总览）', '', [], '', 'Nano Banana API (overview)', '', [], '', ''),
-    'nano-banana-2.1': ('Nano Banana 2.1 API', 'Google 最新的 Nano Banana 升级版，画质和文字渲染更好，支持 4K 与超宽比例。', ['最新', '4K', '14 种比例'],
+    # Nano Banana 3 只有中文页：英文栏留空，hub('en') 不会用到
+    'nano-banana-3': ('Nano Banana 3 API', 'Google 新一代 Nano Banana，只改选中的物体，原生透明背景、图层拆分，最高 8K 出图。', ['最新', '透明背景', '8K'],
+                      f'<strong>{cny_min("nano-banana-3")}</strong> / 张起',
+                      '', '', [], '', 'gemini-nano-banana-3'),
+    'nano-banana-2.1': ('Nano Banana 2.1 API', 'Google 的 Nano Banana 升级版，画质和文字渲染更好，支持 4K 与超宽比例。', ['最新', '4K', '14 种比例'],
                         f'<strong>{cny_min("nano-banana-2.1")}</strong> / 张起',
                         'Nano Banana 2.1 API', "Google's latest Nano Banana update with better image quality, text rendering and 4K output.", ['Latest', '4K', '14 aspect ratios'],
                         f'From <strong>${USD["nano-banana-2.1"]}</strong> / image', 'gemini-nano-banana-2.1'),
@@ -32,6 +38,7 @@ CARDS = {
                       f'From <strong>${USD["nano-banana-2"]}</strong> / image', 'gemini-3.1-flash-image'),
 }
 ORDER = ['nano-banana-2.1', 'nano-banana-pro', 'nano-banana-2']
+ORDER_ZH = ['nano-banana-3'] + ORDER   # 中文页多一个只有中文版的 Nano Banana 3，放在最前面
 CAT = {'zh': ('Nano Banana 系列', '全系总览与价格对比', '查看专题 →'), 'en': ('Nano Banana models', 'overview and price comparison', 'View guide →')}
 
 
@@ -63,7 +70,7 @@ def hub(lang):
     s = io.open(p, encoding='utf-8').read()
     o = s
     name, more, _ = CAT[lang]
-    cards = ''.join(card(lang, x) for x in ORDER)
+    cards = ''.join(card(lang, x) for x in (ORDER_ZH if lang == 'zh' else ORDER))
     if '<!-- Nano Banana -->' in s:
         s = re.sub(r'(<!-- Nano Banana -->\n      <ul class="af-models">\n).*?(      </ul>\n      <!-- /Nano Banana -->)',
                    lambda m: m.group(1) + cards + m.group(2), s, flags=re.S)
@@ -81,7 +88,7 @@ def hub(lang):
         if n.get('@type') == 'ItemList':
             items = n['itemListElement']
             have = {x['url'] for x in items}
-            for x in SLUGS:
+            for x in SLUGS + ([z for z in ZH_ONLY] if lang == 'zh' else []):
                 u = f'{SITE}/{lang}/models/{x}'
                 if u not in have:
                     items.append({'@type': 'ListItem', 'position': len(items) + 1,
@@ -110,6 +117,19 @@ def sitemap():
     if add:
         s = s.replace('</urlset>', add + '</urlset>')
         s = re.sub(r'(<loc>https://www\.anyaigc\.ai/(?:zh|en)/models/</loc>\s*<lastmod>)[^<]+', lambda m: m.group(1) + DATE, s)
+        io.open(p, 'w', encoding='utf-8', newline=NL).write(s)
+    # 只有中文页的型号：hreflang 只声明 zh-CN，x-default 指向自己；专题首页（中文）的 lastmod 更新为上线日
+    add_zh = ''
+    for slug in ZH_ONLY:
+        u = f'{SITE}/zh/models/{slug}'
+        if f'<loc>{u}</loc>' in s:
+            continue
+        add_zh += (f'  <url>{NL}    <loc>{u}</loc>{NL}    <lastmod>{NEW_DATE}</lastmod>{NL}'
+                   f'    <xhtml:link rel="alternate" hreflang="zh-CN" href="{u}"/>{NL}'
+                   f'    <xhtml:link rel="alternate" hreflang="x-default" href="{u}"/>{NL}  </url>{NL}')
+    if add_zh:
+        s = s.replace('</urlset>', add_zh + '</urlset>')
+        s = re.sub(r'(<loc>https://www\.anyaigc\.ai/zh/models/</loc>\s*<lastmod>)[^<]+', lambda m: m.group(1) + NEW_DATE, s)
         io.open(p, 'w', encoding='utf-8', newline=NL).write(s)
     return s != o
 

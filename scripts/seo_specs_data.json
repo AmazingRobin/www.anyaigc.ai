@@ -1686,6 +1686,23 @@
   "compare_en": "OpenAI says GPT-Image-2.5 Flare produces higher-quality images at 50% lower latency than GPT-Image-2."
  },
  {
+  "slug": "nano-banana-3",
+  "source": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3",
+  "facts_zh": [
+   "Google 官方文档中 Nano Banana 3 的模型代码是 gemini-nano-banana-3，官方名称为 Gemini Nano Banana 3，2026 年 12 月 8 日发布，是 Gemini API 上的正式版（付费层，没有免费层），目前没有公布停用日期。",
+   "官方列出的新能力包括原生透明背景（RGBA PNG）、图层拆分（一次返回 3 到 6 张整画幅 PNG）、对象分割、SVG 分层和物体级的精准编辑；输出分辨率为 1K、2K、4K 和 8K，默认 1K。",
+   "输入支持文本、图片和视频，输出为图片和文本；输入上限 131,072 Token，输出上限 65,536 Token。"
+  ],
+  "facts_en": [
+   "In Google's docs the model code for Nano Banana 3 is gemini-nano-banana-3 (official name Gemini Nano Banana 3). It launched on December 8, 2026 as a generally available model on the paid tier, with no free tier and no shutdown date announced.",
+   "Google lists native transparent backgrounds (RGBA PNG), layer decomposition (3 to 6 full-canvas PNG layers per request), object segmentation, SVG layering and object-level precise editing; output is 1K, 2K, 4K or 8K, with 1K as the default.",
+   "It takes text, image and video input and returns image and text output, with a 131,072-token input limit and a 65,536-token output limit."
+  ],
+  "compare_slug": "nano-banana-2.1",
+  "compare_zh": "Google 的建议是：新项目需要原生透明背景、图层拆分或对象分割时用 Nano Banana 3；nano-banana-2.1 继续可用，官方没有公布停用日期，只支持 1K、2K、4K 三档输出。",
+  "compare_en": "Google advises using Nano Banana 3 for new projects that need native alpha transparency, layer decomposition or object segmentation; nano-banana-2.1 remains available with no shutdown date announced and outputs 1K, 2K and 4K only."
+ },
+ {
   "slug": "nano-banana-2.1",
   "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1",
   "facts_zh": [

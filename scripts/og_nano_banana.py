@@ -15,7 +15,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nano_banana_data import SLUGS, USD, CNY, cny_min  # noqa: E402
+from nano_banana_data import SLUGS, USD, CNY, cny_min, ZH_ONLY  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, '.playwright-mcp', 'og', 'nano-banana')
@@ -28,6 +28,10 @@ LANGATTR = {'zh': 'zh-CN', 'en': 'en', 'ja': 'ja', 'ko': 'ko', 'es': 'es', 'de':
 
 # slug -> (标题, {语言: 卖点}, {语言: 标签}, 右侧图片)
 DATA = {
+    # Nano Banana 3 只有中文页（nano_banana_data.ZH_ONLY）：只写 zh，用 --only=nano-banana-3 --langs=zh 出图
+    'nano-banana-3': ('Nano Banana 3', {'zh': f'只改选中的物体，1K 每张 {cny_min("nano-banana-3")}'},
+                      {'zh': ['透明背景', '8K 出图', '对公 · 专票']},
+                      ('nb3-edit-frog', 'nb3-layers-hat')),
     'nano-banana': ('Nano Banana API', {'zh': f'Google 全系图像模型，按张 {cny_min("nano-banana-2.1")} 起', 'en': f'Every Nano Banana model, from ${USD["nano-banana-2.1"]} / image'},
                     {'zh': ['2.1 · 2 · Pro', '4K 出图', '对公 · 专票'], 'en': ['2.1 · 2 · Pro', '4K output', 'Self-service invoices']},
                     ('desert-poster-design', 'neon-portrait')),
@@ -155,13 +159,16 @@ def main():
         if lang not in LANGATTR:
             raise ValueError(f'Unknown language: {lang}')
     shoot = any(a.startswith('--langs=') for a in sys.argv[1:])
-    slugs = [s for s in SLUGS if only is None or s in only]
+    pool = SLUGS + (ZH_ONLY if only else [])   # 只有中文页的型号必须用 --only 点名才出图，默认全量不碰它
+    slugs = [s for s in pool if only is None or s in only]
     if only and len(slugs) != len(only):
         raise ValueError('Unknown slug in --only: ' + ','.join(set(only) - set(slugs)))
     os.makedirs(OUT, exist_ok=True)
     jobs = []
     for slug in slugs:
         for lang in langs:
+            if slug in ZH_ONLY and lang != 'zh':
+                continue
             name = f'{slug}-{lang}'
             path = os.path.join(OUT, name + '.html')
             io.open(path, 'w', encoding='utf-8').write(render(slug, lang, fit=shoot))

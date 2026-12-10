@@ -37,7 +37,7 @@ CAP_KEYS = ['t2i', 'i2i', 'multi_reference', 'inpaint', 'text_render', 'hires', 
 # 价格表的计价单位键（文字在各语言文案的 units 里）：img 张、mtok 百万输出 Token、call 次（一次操作）、unit 计费单位。
 UNIT_KEY = {
     'gpt-image-2.6-sunburst': 'mtok', 'gpt-image-2.6-flare': 'mtok', 'gpt-image-2.5-sunburst': 'mtok', 'gpt-image-2.5-flare': 'mtok', 'gpt-image-2': 'mtok',
-    'nano-banana-2.1': 'img', 'nano-banana-2': 'img', 'nano-banana-pro': 'img',
+    'nano-banana-3': 'img', 'nano-banana-2.1': 'img', 'nano-banana-2': 'img', 'nano-banana-pro': 'img',
     'seedream-5.5': 'img', 'seedream-5.0-pro': 'img', 'seedream-5.0-lite': 'img', 'seedream-4.5': 'img',
     'qwen-image-3.0': 'img', 'qwen-image-3.0-pro': 'img', 'qwen-image-2.0-2026-03-03': 'img', 'qwen-image-max': 'call', 'z-image-turbo': 'call',
     'wan2.7-image-pro': 'img',
@@ -105,7 +105,7 @@ def available():
 USE_KW = {
     'gpt-image-2.6-sunburst': 'gpt-image-2.6-sunburst', 'gpt-image-2.6-flare': 'gpt-image-2.6-flare', 'gpt-image-2.5-sunburst': 'gpt-image-2.5-sunburst',
     'gpt-image-2.5-flare': 'gpt-image-2.5-flare', 'gpt-image-2': 'gpt-image-2',
-    'nano-banana-2.1': 'gemini-nano-banana-2.1', 'nano-banana-2': 'gemini-3.1-flash-image', 'nano-banana-pro': 'gemini-3-pro-image',
+    'nano-banana-3': 'gemini-nano-banana-3', 'nano-banana-2.1': 'gemini-nano-banana-2.1', 'nano-banana-2': 'gemini-3.1-flash-image', 'nano-banana-pro': 'gemini-3-pro-image',
     'seedream-5.5': 'doubao-seedream-5-5', 'seedream-5.0-pro': 'doubao-seedream-5-0-pro', 'seedream-5.0-lite': 'doubao-seedream-5-0-260128',
     'seedream-4.5': 'doubao-seedream-4-5',
     'qwen-image-3.0': 'qwen-image-3.0', 'qwen-image-3.0-pro': 'qwen-image-3.0-pro', 'qwen-image-2.0-2026-03-03': 'qwen-image-2.0',
@@ -743,7 +743,24 @@ def update_sitemap():
     print('sitemap.xml 已登记：', ', '.join(avail))
 
 
+def copy_ready(lang):
+    """文案里是否有所有已收录型号的 models / specs 条目。新增型号后其他语言的文案还没翻译时，这个语言先跳过，已有页面保持不变（不覆盖、不改 sitemap）。"""
+    c = json.load(io.open(os.path.join(COPY_DIR, lang + '.json'), encoding='utf-8'))
+    # 直接读 data.json：load_data 会按「中文专题页存在」过滤型号，新型号的专题页还没建好时检查不到缺文案
+    d = json.load(io.open(os.path.join(COPY_DIR, 'data.json'), encoding='utf-8'))
+    slugs = [m['site_slug'] for f in d['families'] for m in f['models']]
+    missing = [s for s in slugs if s not in c.get('models', {})]
+    if missing:
+        print(f'{lang}: 文案里没有 {", ".join(missing)}，跳过（先翻译），页面保持不变')
+        return False
+    return True
+
+
 if __name__ == '__main__':
-    for lang in available():
+    ready = [lang for lang in available() if copy_ready(lang)]
+    for lang in ready:
         build(lang)
-    update_sitemap()
+    if len(ready) == len(available()):
+        update_sitemap()
+    else:
+        print('有语言被跳过：sitemap.xml 保持不变（翻译补齐后重新运行）')

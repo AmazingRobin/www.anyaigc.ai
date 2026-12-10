@@ -1,0 +1,41 @@
+{
+ "_note": "Nano Banana 3 专题页首屏右侧的三个视频（大、小、小）。评审记录：drafts/nano-banana-3/anim/judges.json（两位评审独立选出同一组）。start/end 是原件里的秒数；crop 是 [x, y, w, h]（原件像素），null 表示不裁；fade 是首尾淡入淡出的秒数，0 表示不做（原片本身首尾一致）。改完后运行 python scripts/nano_banana_demos.py --hero，再重新生成页面。 nb3-hero-b 的 start 取 3.72：原片 3.7 秒处有硬切，窗口必须从切点之后开始，否则循环淡入淡出会把这个硬切转到首尾衔接处。",
+ "slots": [
+  {
+   "name": "nb3-hero-main",
+   "id": "01-hero-key-visual",
+   "start": 0.6,
+   "end": 8.6,
+   "crop": null,
+   "width": 1080,
+   "fps": 24,
+   "crf": 28,
+   "fade": 0.5,
+   "alt": "Nano Banana 3 官方首屏视频：沙漠桌面上凭空出现红色花瓶和兰花，点心碗里的内容依次被替换，挂着的织物被换成别的图案，其余画面保持不变"
+  },
+  {
+   "name": "nb3-hero-a",
+   "id": "06-svg-adaptive-lighting",
+   "start": 1,
+   "end": 7,
+   "crop": null,
+   "width": 480,
+   "fps": 20,
+   "crf": 30,
+   "fade": 0,
+   "alt": "Nano Banana 3 官方演示（自适应光照）：蓝色房间里选中落地灯并拖动，灯光、墙面光影和地面反射随之移动，扶手椅、边桌和窗户保持不动"
+  },
+  {
+   "name": "nb3-hero-b",
+   "id": "02-film-cutdown-loop",
+   "start": 3.72,
+   "end": 8.24,
+   "crop": null,
+   "width": 480,
+   "fps": 20,
+   "crf": 30,
+   "fade": 0.5,
+   "alt": "Nano Banana 3 官方宣传片片段：一幅画完的水彩仙人掌画被拆成一叠半透明的图层"
+  }
+ ]
+}

@@ -19,21 +19,30 @@ GALLERY_SRC = 'https://deepmind.google/models/gemini-image/'
 # 页面顺序（总览页在前）
 SLUGS = ['nano-banana', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']
 MODEL_SLUGS = SLUGS[1:]
+# 只有中文页的型号（用户 2026-12-10：先审中文页，再做多语言）。不在 SLUGS 里，所以 en 页、总览页的对比表和 nano_banana_pages.py 的整体重写都不碰它；
+# 单独生成：python scripts/nano_banana_pages.py nano-banana-3。做完多语言后把它并进 SLUGS / MODEL_SLUGS，并从这里去掉。
+ZH_ONLY = ['nano-banana-3']
+S3 = 'nano-banana-3'
 
 # 中文页：人民币按张价格（元 / 张），按分辨率分档
 CNY = {
     'nano-banana-2.1': [('1K', '0.08'), ('2K', '0.12'), ('4K', '0.28')],
     'nano-banana-2':   [('1K / 2K', '0.10'), ('4K', '0.19')],
     'nano-banana-pro': [('1K / 2K', '0.22'), ('4K', '0.39')],
+    # Nano Banana 3（2026-12-10 用户确认）：1K / 2K / 4K 和 2.1 同价，8K 每张 ¥0.45（用户指定，模型广场最低价 $0.0673 × 6.7 ≈ ¥0.45）
+    'nano-banana-3':   [('1K', '0.08'), ('2K', '0.12'), ('4K', '0.28'), ('8K', '0.45')],
 }
 # 英文页：模型广场最低价（美元 / 张，不分档；2K / 4K 实时价格以模型广场为准）
-USD = {'nano-banana-2.1': '0.0128', 'nano-banana-2': '0.0164', 'nano-banana-pro': '0.0328'}
+USD = {'nano-banana-2.1': '0.0128', 'nano-banana-2': '0.0164', 'nano-banana-pro': '0.0328',
+       'nano-banana-3': '0.0133'}  # Nano Banana 3：模型广场最低价（Discounted-Banana-1，1K，2026-12-10 读取）；暂无英文页，先备着
 
 # Google 官方 Standard 价（美元 / 张），来自 ai.google.dev 定价页
 OFFICIAL = {
     'nano-banana-2.1': {'1K': '0.0336', '2K': '0.0504', '4K': '0.113'},
     'nano-banana-2':   {'1K': '0.067', '2K': '0.101', '4K': '0.151'},
     'nano-banana-pro': {'1K': '0.134', '2K': '0.134', '4K': '0.24'},
+    # ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3（2026-12-10 读取）：1K 1,120 / 2K 1,680 / 4K 3,780 / 8K 11,340 个输出图像 Token，每百万 $30
+    'nano-banana-3':   {'1K': '0.0336', '2K': '0.0504', '4K': '0.113', '8K': '0.3402'},
 }
 
 MODELS = {
@@ -41,6 +50,8 @@ MODELS = {
                             ratios=14, refs=(10, 4, 0), released='2026-10-06'),
     'nano-banana-2':   dict(name='Nano Banana 2', ids=['gemini-3.1-flash-image', 'gemini-3.1-flash-image-preview'], google='Gemini 3.1 Flash Image',
                             ratios=14, refs=(10, 4, 0), released='2026-02-26', ga='2026-05-28'),
+    'nano-banana-3':   dict(name='Nano Banana 3', ids=['gemini-nano-banana-3'], google='Gemini Nano Banana 3',
+                            ratios=14, refs=(10, 4, 0), released='2026-12-08'),
     'nano-banana-pro': dict(name='Nano Banana Pro', ids=['gemini-3-pro-image', 'gemini-3-pro-image-preview'], google='Gemini 3 Pro Image',
                             ratios=10, refs=(6, 5, 3), released='2025-11-20', ga='2026-05-28'),
 }
@@ -70,6 +81,16 @@ IMG = {
     'spinning-red-dress':        (1200, 675, '动态瞬间', '旋转的红色刺绣长裙与动态模糊', 'Motion moment', 'A spinning red embroidered dress with motion blur'),
     'stag-day-night-edit':       (1200, 675, '一句话改图', '“改成白天”：把日落改成白天光线', 'One-line edit', '"Change to daytime" applied to a sunset scene'),
     'woodchuck-text':            (1200, 675, '文字渲染', '用木头拼出整句英文绕口令', 'Text rendering', 'A full tongue twister spelled out in wood'),
+    # ---- Nano Banana 3：Google DeepMind / Google 博客 / Gemini API 文档（文档图为 CC BY 4.0，页面署名）----
+    'nb3-edit-frog':             (1200, 675, '只改选中的部分', '用点选、涂画或提示词选中画面里的一个元素，只改这一处，其余保持不变', 'Edit just the part you want', 'Pick one element with a tap, scribble or prompt and edit only that, the rest stays intact'),
+    'nb3-brand-vinyl':           (1200, 675, '指定色值与字体', '用十六进制色值和字体风格描述，按品牌规范改色改字', 'Colors and fonts on brand', 'Set colors with hex codes and describe font styles to restyle an image on brand'),
+    'nb3-resolution-peacock':    (1200, 675, '高分辨率细节', '孔雀羽毛微距，官方展示 2K、4K、8K 出图的清晰度', 'Production-ready resolution', 'A peacock feather macro, shown by Google at 2K, 4K and 8K'),
+    'nb3-knowledge-pencil':      (1200, 675, '真实世界知识', '水杯里的铅笔与光线折射', 'Real-world knowledge', 'A pencil in a glass of water showing light refraction'),
+    'nb3-transparent-stickers':  (1200, 494, '透明背景贴纸', '直接输出透明背景的贴纸、图标和素材', 'Transparent-background stickers', 'Stickers, icons and assets generated on transparent backgrounds'),
+    'nb3-layers-hat':            (1200, 675, '把一张图拆成图层', '拆成背景、单个元素和文字，每一层都可以移动、删除或导出', 'Split any image into layers', 'Background, individual elements and text, each movable, removable or exportable'),
+    'nb3-doc-compass':           (1320, 706, '改透明素材的材质', '先生成透明背景的罗盘图标，再把黄铜改成氧化铜绿，轮廓和透明通道保持不变', 'Edit a transparent PNG', 'A brass compass icon edited into verdigris copper with the silhouette and alpha channel preserved'),
+    'nb3-doc-layers-kyoto':      (1568, 501, '海报拆成 4 层', '京都旅游海报拆成背景、鸟居、猫和标题文字 4 个整画幅图层', 'A poster in 4 layers', 'A Kyoto travel poster split into background, torii gate, cat and title layers'),
+    'nb3-doc-espresso':          (1400, 591, '抠出单个物体', '从厨房照片里只提取红色咖啡机，输出透明背景 PNG', 'Extract a single object', 'Only the red espresso machine pulled out of a kitchen photo as a transparent PNG'),
 }
 
 

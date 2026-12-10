@@ -3,7 +3,7 @@ import html
 import json
 import re
 
-from nano_banana_data import DATE, VER, SITE, REG, PRICING, SUPPORT, IMG, GALLERY_SRC
+from nano_banana_data import DATE, VER, SITE, REG, PRICING, SUPPORT, IMG, GALLERY_SRC, ZH_ONLY
 
 NL = '\n'
 
@@ -12,7 +12,7 @@ L = {
                market='模型广场', price='价格', ent='企业接入', docs='API 文档', login='登录',
                signup='免费注册', get_key='获取 API Key', see_price='查看价格', view_market='在模型广场查看',
                skip='跳到主要内容', nav='主导航', crumbs='面包屑', facts='核心信息', copy='复制', copied='已复制',
-               code='代码示例', sales='联系企业客服', trial='先注册试用', signup_any='免费注册 AnyAIGC', read_docs='阅读 API 文档',
+               code='代码示例', pause='暂停动画', play='播放动画', sales='联系企业客服', trial='先注册试用', signup_any='免费注册 AnyAIGC', read_docs='阅读 API 文档',
                all_hub='全部模型专题', more='更多', series_all='Nano Banana 全系总览', in_other='Nano Banana API in English',
                credit='示例图来自 Google DeepMind 的 Nano Banana 模型页，由 Nano Banana 系列模型生成，版权归 Google 所有。',
                credit_link='查看来源', home_label='AnyAIGC 首页',
@@ -28,7 +28,7 @@ L = {
                market='Model catalog', price='Pricing', ent='Enterprise', docs='API docs', login='Log in',
                signup='Sign up free', get_key='Get an API key', see_price='See pricing', view_market='View in the model catalog',
                skip='Skip to main content', nav='Main', crumbs='Breadcrumb', facts='Key facts', copy='Copy', copied='Copied',
-               code='Code examples', sales='Talk to sales', trial='Start with a free account', signup_any='Sign up for AnyAIGC',
+               code='Code examples', pause='Pause animation', play='Play animation', sales='Talk to sales', trial='Start with a free account', signup_any='Sign up for AnyAIGC',
                read_docs='Read the API docs', all_hub='All model guides', more='More', series_all='Nano Banana overview',
                in_other='Nano Banana API 中文版',
                credit="Sample images are from Google DeepMind's Nano Banana model pages, generated with Nano Banana models. Images © Google.",
@@ -71,7 +71,18 @@ def img(name, lang, cls='', eager=False, sizes=None):
     return f'<img{c} src="/assets/models/nano-banana/{name}.webp" width="{w}" height="{h}" alt="{html.escape(alt, quote=True)}"{load} decoding="async"{sz}>'
 
 
+CREDIT = None  # 运行时由 nano_banana_pages.page() 按页面设置：None 用默认署名，否则是整段 HTML
+
+
+def is_wide(name):
+    """Nano Banana 3 的示例图里有文档截图、贴纸这类非 16:9 的图，要完整显示不裁切（旧型号的图保持原样）"""
+    w, h = IMG[name][:2]
+    return name.startswith('nb3-') and abs(w / h - 16 / 9) > 0.05
+
+
 def credit(lang):
+    if CREDIT:
+        return f'<p class="nb-credit">{CREDIT}</p>'
     t = L[lang]
     return f'<p class="nb-credit">{t["credit"]} <a href="{GALLERY_SRC}" target="_blank" rel="noopener">{t["credit_link"]} ↗</a></p>'
 
@@ -112,6 +123,12 @@ def head(lang, slug, c):
     me, zh, en = url(lang, slug), url('zh', slug), url('en', slug)
     og_img = f'{SITE}/assets/og/{slug}-{lang}.png'
     t = L[lang]
+    zh_only = slug in ZH_ONLY
+    alt_links = (f'<link rel="alternate" hreflang="zh-CN" href="{zh}">{NL}'
+                 + ('' if zh_only else f'<link rel="alternate" hreflang="en" href="{en}">{NL}')
+                 + f'<link rel="alternate" hreflang="x-default" href="{zh if zh_only else en}">')
+    og_alt_tag = '' if zh_only else f'<meta property="og:locale:alternate" content="{t["og_alt"]}">{NL}'
+    extra_css = c.get('extra_css', '')
     crumbs = [(t['home'], f'{SITE}/'), (t['hub'], f'{SITE}/{lang}/models/')]
     if slug != 'nano-banana':
         crumbs.append(('Nano Banana', url(lang, 'nano-banana')))
@@ -149,15 +166,12 @@ def head(lang, slug, c):
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#121317">
 <link rel="canonical" href="{me}">
-<link rel="alternate" hreflang="zh-CN" href="{zh}">
-<link rel="alternate" hreflang="en" href="{en}">
-<link rel="alternate" hreflang="x-default" href="{en}">
+{alt_links}
 <link rel="icon" href="/favicon.ico">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AnyAIGC">
 <meta property="og:locale" content="{t['og']}">
-<meta property="og:locale:alternate" content="{t['og_alt']}">
-<meta property="og:url" content="{me}">
+{og_alt_tag}<meta property="og:url" content="{me}">
 <meta property="og:title" content="{e(c['title'])}">
 <meta property="og:description" content="{e(c['og_desc'])}">
 <meta property="og:image" content="{og_img}">
@@ -168,9 +182,9 @@ def head(lang, slug, c):
 <meta name="twitter:title" content="{e(c['title'])}">
 <meta name="twitter:description" content="{e(c['og_desc'])}">
 <meta name="twitter:image" content="{og_img}">
-<link rel="stylesheet" href="/assets/models/scrollbar.css?v=20261024b">
-<link rel="stylesheet" href="/assets/models/nano-banana.css?v={VER}">
-<script type="application/ld+json">
+<link rel="stylesheet" href="/assets/models/scrollbar.css?v={c.get('sb_ver', '20261024b')}">
+<link rel="stylesheet" href="/assets/models/nano-banana.css?v={c.get('ver', VER)}">
+{extra_css}<script type="application/ld+json">
 {ld}
 </script>
 </head>
@@ -180,6 +194,7 @@ def head(lang, slug, c):
 def nav(lang, slug):
     t = L[lang]
     o = t['other']
+    other_li = '' if slug in ZH_ONLY else (f'      <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]["lang"]}" lang="{L[o]["lang"]}">{t["other_name"]}</a></li>{NL}')
     return f'''<body>
 <a class="o-skip" href="#main">{t['skip']}</a>
 
@@ -197,8 +212,7 @@ def nav(lang, slug):
       </ul>
     </nav>
     <ul class="o-nav-right">
-      <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]['lang']}" lang="{L[o]['lang']}">{t['other_name']}</a></li>
-      <li class="nb-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{t['login']}</a></li>
+{other_li}      <li class="nb-hide-sm"><a class="o-pill" href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">{t['login']}</a></li>
       <li><a class="o-btn o-btn-dark nb-nav-cta" href="{REG}">{t['signup']}</a></li>
     </ul>
   </div>
@@ -206,6 +220,22 @@ def nav(lang, slug):
 
 <main id="main">
 '''
+
+
+def hero_video_collage(lang, vids):
+    """首屏右侧：一大两小三个静音循环视频（官方演示，已裁成 16:9）+ 暂停按钮。vids = [(文件名, 说明), ...] 共 3 个。
+    视频的 src 由 nano-banana-3.js 设置（首屏在视口内，页面一加载就会开始载入），没有 JS 时显示封面图。"""
+    t = L[lang]
+    icon_pause = '<svg class="i-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>'
+    icon_play = '<svg class="i-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
+    btn = (f'<button type="button" class="nb-hero-toggle" data-state="playing" data-label-pause="{t["pause"]}" data-label-play="{t["play"]}" '
+           f'aria-label="{t["pause"]}">{icon_pause}{icon_play}</button>')
+    (n1, a1), (n2, a2), (n3, a3) = vids
+    return (f'<div class="nb-collage">{NL}'
+            f'          <figure class="nb-main">{demo(n1, a1, "nb-hero-vid")}{btn}</figure>{NL}'
+            f'          <figure>{demo(n2, a2, "nb-hero-vid")}</figure>{NL}'
+            f'          <figure>{demo(n3, a3, "nb-hero-vid")}</figure>{NL}'
+            f'        </div>')
 
 
 def hero(lang, slug, c):
@@ -217,6 +247,14 @@ def hero(lang, slug, c):
     facts = ''.join(f'<li>{k} <strong>{v}</strong></li>' for k, v in c['facts'])
     notice = f'        <p class="o-notice" role="note">{c["notice"]}</p>{NL}' if c.get('notice') else ''
     a, b, d = c['hero_imgs']
+    if c.get('hero_videos'):
+        collage = hero_video_collage(lang, c['hero_videos'])
+    else:
+        collage = (f'<div class="nb-collage">{NL}'
+                   f'          <figure class="nb-main">{img(a, lang, eager=True, sizes="(max-width: 900px) 100vw, 600px")}</figure>{NL}'
+                   f'          <figure>{img(b, lang, eager=True, sizes="(max-width: 900px) 50vw, 300px")}</figure>{NL}'
+                   f'          <figure>{img(d, lang, sizes="(max-width: 900px) 50vw, 300px")}</figure>{NL}'
+                   f'        </div>')
     return f'''  <!-- Hero -->
   <section class="nb-hero" aria-labelledby="hero-title">
     <div class="nb-hero-glow" aria-hidden="true"></div>
@@ -238,11 +276,7 @@ def hero(lang, slug, c):
 {notice}        <ul class="o-facts" aria-label="{t['facts']}">{facts}</ul>
       </div>
       <div class="nb-hero-media">
-        <div class="nb-collage">
-          <figure class="nb-main">{img(a, lang, eager=True, sizes="(max-width: 900px) 100vw, 600px")}</figure>
-          <figure>{img(b, lang, eager=True, sizes="(max-width: 900px) 50vw, 300px")}</figure>
-          <figure>{img(d, lang, sizes="(max-width: 900px) 50vw, 300px")}</figure>
-        </div>
+        {collage}
         {credit(lang)}
       </div>
     </div>
@@ -282,10 +316,41 @@ def models(c):
     return section('models', c['models_h2'], f'      <ul class="nb-models">{NL}{lis}      </ul>{NL}', c.get('models_lead', ''))
 
 
+def demo(name, alt, cls=''):
+    """官方演示视频：src 先不设，data-src 由 nano-banana-3.js 在滚动到附近时才设置；封面是同名 webp。"""
+    return (f'<video class="nb-demo{" " + cls if cls else ""}" data-src="/assets/models/nano-banana/{name}.mp4" poster="/assets/models/nano-banana/{name}.webp" '
+            f'muted loop playsinline preload="none" aria-label="{html.escape(alt, quote=True)}"></video>')
+
+
+def feature_item(lang, f):
+    """f = (标题, 说明, 图片名) 或 (标题, 说明, 图片名, 选项)；选项 dict：video=演示视频名，doc=True（文档截图，完整显示不裁切）"""
+    h, p, n = f[:3]
+    o = f[3] if len(f) > 3 else {}
+    if o.get('video'):
+        inner = demo(o['video'], f'{h}：{p}')
+    else:
+        inner = img(n, lang, sizes="(max-width: 900px) 100vw, 560px")
+    cls = ' class="nb-doc"' if (o.get('doc') or (not o.get('video') and is_wide(n))) else ''
+    return (f'        <li class="nb-feature o-reveal"><figure{cls}>{inner}</figure>'
+            f'<div><h3>{h}</h3><p>{p}</p></div></li>{NL}')
+
+
 def features(lang, c):
-    lis = ''.join(f'        <li class="nb-feature o-reveal"><figure>{img(n, lang, sizes="(max-width: 900px) 100vw, 400px")}</figure>'
-                  f'<div><h3>{h}</h3><p>{p}</p></div></li>{NL}' for h, p, n in c['features'])
+    lis = ''.join(feature_item(lang, f) for f in c['features'])
     return section('features', c['features_h2'], f'      <ul class="nb-features">{NL}{lis}      </ul>{NL}', c.get('features_lead', ''))
+
+
+def demos(c):
+    """c['demos'] = [(文件名, 标题, 说明, 提示词或 None)]；文件名对应 assets/models/nano-banana/<名>.mp4 与同名 .webp 封面"""
+    if not c.get('demos'):
+        return ''
+    figs = []
+    for name, title, desc, prompt, wide in c['demos']:
+        pr = f'<span class="nb-demo-prompt"><b>提示词</b>{html.escape(prompt)}</span>' if prompt else ''
+        figs.append(f'        <figure class="nb-demo-card{" nb-wide" if wide else ""} o-reveal">{demo(name, f"{title}：{desc}")}'
+                    f'<figcaption><b>{title}</b>{desc}{pr}</figcaption></figure>')
+    inner = f'      <div class="nb-demos">{NL}' + NL.join(figs) + f'{NL}      </div>{NL}      {credit("zh")}{NL}'
+    return section('demos', c['demos_h2'], inner, c.get('demos_lead', ''), band=True)
 
 
 def table(caption, head_cells, groups, cls=''):
@@ -335,7 +400,8 @@ def gallery(lang, c):
     for n in c['gallery']:
         w, h, zt, zd, et, ed = IMG[n]
         tt, dd = (zt, zd) if lang == 'zh' else (et, ed)
-        figs.append(f'        <figure class="o-reveal">{img(n, lang, sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 400px")}<figcaption><b>{tt}</b>{dd}</figcaption></figure>')
+        fcls = 'o-reveal nb-doc' if is_wide(n) else 'o-reveal'
+        figs.append(f'        <figure class="{fcls}">{img(n, lang, sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 400px")}<figcaption><b>{tt}</b>{dd}</figcaption></figure>')
     inner = (f'      <div class="nb-gallery">{NL}' + NL.join(figs) + f'{NL}      </div>{NL}      {credit(lang)}{NL}')
     return section('gallery', c['gallery_h2'], inner, c['gallery_lead'])
 
@@ -396,6 +462,7 @@ def final(lang, slug, c):
     t = L[lang]
     o = t['other']
     series = '' if slug == 'nano-banana' else f'        <li><a class="o-pill" href="/{lang}/models/nano-banana">{t["series_all"]}</a></li>{NL}'
+    other_li = '' if slug in ZH_ONLY else f'        <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]["lang"]}" lang="{L[o]["lang"]}">{t["in_other"]}</a></li>{NL}'
     return f'''  <!-- 结尾 CTA -->
   <section class="o-final" aria-labelledby="final-title">
     <div class="o-wrap">
@@ -409,8 +476,7 @@ def final(lang, slug, c):
       <ul class="o-related" aria-label="{t['more']}">
         <li><a class="o-pill" href="/{lang}/models/">{t['all_hub']}</a></li>
 {series}        <li><a class="o-pill" href="{PRICING}">{t['market']}</a></li>
-        <li><a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]['lang']}" lang="{L[o]['lang']}">{t['in_other']}</a></li>
-      </ul>
+{other_li}      </ul>
     </div>
   </section>
 </main>
@@ -418,9 +484,10 @@ def final(lang, slug, c):
 '''
 
 
-def footer(lang, slug, docs_url):
+def footer(lang, slug, docs_url, extra_js=''):
     t = L[lang]
     o = t['other']
+    other_a = '' if slug in ZH_ONLY else f'      <a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]["lang"]}" lang="{L[o]["lang"]}">{t["other_name"]}</a>{NL}'
     a, b, cc = t['foot']
     k = t['foot_links']
     return f'''<footer class="o-foot">
@@ -458,12 +525,11 @@ def footer(lang, slug, docs_url):
     </div>
     <div class="o-foot-bottom">
       <p>{logo(16)}<span>{t['legal']}</span></p>
-      <a class="o-pill" href="/{o}/models/{slug}" hreflang="{L[o]['lang']}" lang="{L[o]['lang']}">{t['other_name']}</a>
-    </div>
+{other_a}    </div>
   </div>
 </footer>
 
 <script src="/assets/models/nano-banana.js?v={VER}" defer></script>
-</body>
+{extra_js}</body>
 </html>
 '''

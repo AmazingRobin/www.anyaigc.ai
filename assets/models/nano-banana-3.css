@@ -1,0 +1,51 @@
+/*
+ * Nano Banana 3 专题页补充样式（只加在 nano-banana.css 之上，页面里在它后面引入）。
+ * 1) 非 16:9 的示例图（官方文档截图、贴纸）完整显示，不裁切：.nb-doc
+ * 2) 官方演示动画：.nb-demo（视频）和「编辑过程演示」版块 .nb-demos
+ * 视频的 src 由 nano-banana-3.js 在滚动到附近时才设置，没有 JS 时显示封面图。
+ */
+
+/* ---------- 完整显示的示例图 ---------- */
+.nb-feature figure.nb-doc,
+.nb-gallery figure.nb-doc{background:#f4f6f9}
+.nb-feature figure.nb-doc{display:grid;place-items:center}
+.nb-feature figure.nb-doc img{width:100%;height:100%;object-fit:contain}
+.nb-gallery figure.nb-doc img{aspect-ratio:16/9;object-fit:contain;background:#f4f6f9}
+.nb-gallery figure.nb-doc figcaption{background:var(--nb-card-2)}
+.nb-gallery figure.nb-doc:hover img{transform:none}
+
+/* ---------- 演示视频 ---------- */
+.nb-demo{display:block;width:100%;height:100%;object-fit:cover;background:var(--nb-card-3)}
+.nb-feature figure .nb-demo{aspect-ratio:16/9}
+.nb-feature figure.nb-doc .nb-demo{object-fit:contain;background:#f4f6f9}
+
+/* ---------- 编辑过程演示版块 ---------- */
+.nb-demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.nb-demo-card{margin:0;overflow:hidden;border-radius:24px;background:var(--nb-card-2)}
+.nb-demo-card .nb-demo{height:auto;aspect-ratio:16/9;object-fit:contain;background:#0e0f12}
+.nb-demo-card.nb-wide{grid-column:1/-1}
+.nb-demo-card.nb-wide .nb-demo{aspect-ratio:1920/812}
+.nb-demo-card figcaption{padding:14px 18px 18px;font-size:13.5px;line-height:20px;color:var(--nb-muted)}
+.nb-demo-card figcaption b{display:block;margin-bottom:2px;color:#fff;font-weight:500;font-size:15px}
+.nb-demo-prompt{display:block;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--nb-card-3);font-size:12.5px;line-height:19px;color:var(--nb-ink-2);overflow-wrap:anywhere}
+.nb-demo-prompt b{display:inline;margin:0 8px 0 0;font-size:12px;font-weight:500;color:var(--nb-yellow)}
+.nb-demos+.nb-credit{margin-top:16px}
+
+@media (max-width:900px){
+  .nb-demos{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .nb-demo-card{border-radius:18px}
+}
+
+/* ---------- 首屏右侧：三个静音循环视频（一大两小）+ 暂停按钮 ---------- */
+.nb-collage figure{position:relative}
+.nb-collage video{display:block;width:100%;height:100%;object-fit:cover;background:var(--nb-card-3)}
+.nb-hero-toggle{position:absolute;right:12px;bottom:12px;z-index:2;display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:rgba(14,15,18,.62);color:#fff;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,border-color .2s}
+html.no-js .nb-hero-toggle{display:none}
+.nb-hero-toggle:hover{background:rgba(14,15,18,.82);border-color:rgba(255,255,255,.5)}
+.nb-hero-toggle svg{grid-area:1/1}
+.nb-hero-toggle[data-state="playing"] .i-play,.nb-hero-toggle[data-state="paused"] .i-pause{display:none}
+@media (max-width:640px){
+  .nb-hero-toggle{right:8px;bottom:8px}
+}

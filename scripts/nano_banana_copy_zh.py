@@ -460,4 +460,7 @@ def model_page(slug):
 
 
 def build(slug):
+    if slug == 'nano-banana-3':   # 只有中文页，文案在 nano_banana_copy_zh3.py
+        import nano_banana_copy_zh3
+        return nano_banana_copy_zh3.build()
     return hub() if slug == 'nano-banana' else model_page(slug)

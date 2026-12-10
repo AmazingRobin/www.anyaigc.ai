@@ -7,8 +7,10 @@ import io
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ONLY = {a for a in sys.argv[1:] if not a.startswith('-')}   # 可选：只处理这些专题（slug），例如 python scripts/trust.py nano-banana-3
 NL = chr(10)
 SUPPORT = 'https://anyaigc.ai/customersupport?aff=oOK7&channel=c_wpduopc9'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
@@ -102,6 +104,8 @@ def main():
         d = os.path.join(ROOT, lang, 'models')
         for f in sorted(os.listdir(d)):
             if not f.endswith('.html') or f == 'index.html':
+                continue
+            if ONLY and f[:-5] not in ONLY:
                 continue
             p = os.path.join(d, f)
             s = io.open(p, encoding='utf-8').read()

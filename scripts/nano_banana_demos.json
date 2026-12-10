@@ -1,0 +1,29 @@
+{
+ "feature_video": {
+  "edit": "nb3-demo-edit",
+  "layers": "nb3-demo-layers"
+ },
+ "demos": [
+  [
+   "nb3-demo-precision",
+   "多轮编辑，一次只改一处",
+   "Google 官方演示（左边 Nano Banana 2.1，右边 Nano Banana 3）：连续几轮依次换背景画、外套花纹和坐墩图案。官方说明，调整单个元素时，其余画面保持一致。",
+   null,
+   true
+  ],
+  [
+   "nb3-demo-poster-edit",
+   "选中一行字，只改这一行",
+   "Gemini 应用里的编辑界面（Google 说明图片库和编辑器由 Nano Banana 3 提供支持）：选中海报上的地点那一行，输入 NEW YORK，只有这一行文字变化，标题、日期和配图保持不变。",
+   null,
+   false
+  ],
+  [
+   "nb3-demo-brand",
+   "指定字体与颜色",
+   "同一张唱片封套，只换标题字体，或只换封套颜色，手、背景和唱片架都不变。由官方预先生成的结果依次拼成，仅作示意。",
+   null,
+   false
+  ]
+ ]
+}

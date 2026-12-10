@@ -7,11 +7,12 @@ the vendor's own pages belong there. The section reuses each family's own
 markup (mm-/o-/gt-/vd-/mi- classes), sits right before the FAQ, and is
 replaced in place on rerun. Prices are read from the page's own table.
 
-Usage: PYTHONIOENCODING=utf-8 python scripts/seo_unique_specs.py
+Usage: PYTHONIOENCODING=utf-8 python scripts/seo_unique_specs.py [slug ...]   （不带参数处理全部）
 """
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -154,8 +155,11 @@ def apply(path, lang, rec):
 
 def main():
     records = json.loads(DATA.read_text(encoding="utf-8"))
+    only = {a for a in sys.argv[1:] if not a.startswith("-")}   # 可选：只处理这些专题（slug）
     counts = {}
     for rec in records:
+        if only and rec["slug"] not in only:
+            continue
         for lang in ("zh", "en"):
             path = ROOT / lang / "models" / f"{rec['slug']}.html"
             result = apply(path, lang, rec) if path.is_file() else "missing"

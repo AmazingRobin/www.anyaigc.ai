@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-07",
+ "checked_on": "2026-12-10",
  "families": [
   {
    "key": "gpt",
@@ -431,12 +431,146 @@
   },
   {
    "key": "nano",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-10",
    "models": [
+    {
+     "name": "Nano Banana 3",
+     "site_slug": "nano-banana-3",
+     "role": "latest",
+     "official_release_note": "Google DeepMind 官方模型卡标注发布日期 2026-12-08（Published 8 December 2026），卡片正文写 Published: December 2026。模型卡写明 Nano Banana 3 改编自 Gemini 3.6 Flash（adapted from Gemini 3.6 Flash）。Google 官方博客同日（Dec 08, 2026）发布「Nano Banana 3 brings precise creative control to your images」。Gemini API 模型页标为 Stable，最近更新 2026 年 12 月，仅付费档可用。",
+     "max_resolution": "8K（1K / 2K / 4K / 8K，默认 1K；16:9 的 8K 输出为 10880x6120，按像素面积换算，约等于 8192x8192）",
+     "aspect_ratios": "官方画幅表列出 14 种：1:1、1:4、1:8、2:3、3:2、3:4、4:1、4:3、4:5、5:4、8:1、9:16、16:9、21:9",
+     "max_output_n": "",
+     "max_input_images": "14（官方写明最多 14 张参考图，其中最多 10 个物体高保真参考、最多 4 个角色一致性参考）",
+     "caps": {
+      "t2i": {
+       "state": "yes",
+       "detail": "官方列为图片生成和编辑模型，可用文字提示词直接生成图片，默认带视觉思考，思考档位可选 minimal、medium、high（默认 medium）",
+       "quote": "Gemini Nano Banana 3 (gemini-nano-banana-3) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
+       "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+      },
+      "i2i": {
+       "state": "yes",
+       "detail": "官方模型卡写明适合创建和编辑图片，强调专业级精度与控制，并可多轮快速迭代；官方发布文章称能识别画面里的单个物体，只改一处而其余画面保持不变",
+       "quote": "creation and editing of images with professional levels of precision and control and multiple, quick iterations",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-3/",
+       "quote_extra": [
+        {
+         "quote": "Pick out any object in an image and edit it while the rest of the scene stays intact.",
+         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+       ]
+      },
+      "multi_reference": {
+       "state": "yes",
+       "detail": "最多 14 张参考图，其中最多 10 张物体参考保持高保真、最多 4 张角色参考保持一致；官方发布文章还写明可用多张参考图让一组图片沿用同一套风格",
+       "quote": "Nano Banana models allow you to mix up to 14 reference images.",
+       "source_url": "https://aistudio.google.com/docs/image-generation",
+       "quote_extra": [
+        {
+         "quote": "gemini-nano-banana-3, gemini-nano-banana-2.1, and gemini-3.1-flash-image support character resemblance of up to 4 characters and the fidelity of up to 10 objects in a single workflow.",
+         "source_url": "https://aistudio.google.com/docs/image-generation"
+        },
+        {
+         "quote": "Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system.",
+         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+       ]
+      },
+      "inpaint": {
+       "state": "yes",
+       "detail": "支持用二值 PNG 蒙版限定修改范围，只改蒙版白色区域，其余像素保持不变；官方发布文章还写明可按提示词识别并单独编辑某个物体",
+       "quote": "Hard mask-based editing: Constrain edits to white pixels of a binary PNG mask while keeping unmasked pixels preserved on Gemini Nano Banana 3.",
+       "source_url": "https://aistudio.google.com/docs/image-generation",
+       "quote_extra": [
+        {
+         "quote": "This lets users target and edit a single object while keeping the rest of the scene completely untouched.",
+         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+       ]
+      },
+      "text_render": {
+       "state": "yes",
+       "detail": "可为海报和复杂图表生成清晰文字，支持多种语言的本地化文字渲染，也能翻译图中已有的文字",
+       "quote": "generation of clear text for posters and intricate diagrams",
+       "source_url": "https://deepmind.google/models/model-cards/nano-banana-3/",
+       "quote_extra": [
+        {
+         "quote": "Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals.",
+         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+       ]
+      },
+      "hires": {
+       "state": "yes",
+       "detail": "支持 1K（默认）、2K、4K、8K 四档输出，另有 14 种画幅；8K 是 Nano Banana 3 新增的档位",
+       "quote": "1K (default), 2K, 4K, and 8K output resolutions",
+       "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+       "quote_extra": [
+        {
+         "quote": "Gemini Nano Banana 3 adds 8K resolution output.",
+         "source_url": "https://aistudio.google.com/docs/image-generation"
+        }
+       ]
+      },
+      "multi_output": {
+       "state": "unknown",
+       "detail": "",
+       "quote": "",
+       "source_url": ""
+      },
+      "grounding": {
+       "state": "yes",
+       "detail": "可连接 Google 网页搜索和图片搜索，用实时信息和真实图片更准确地画出具体对象；搜索到的真人照片不能用作生成参考",
+       "quote": "Gemini Nano Banana 3, Gemini Nano Banana 2.1, and Gemini 3.1 Flash Image add Google Image Search grounding alongside Web Search.",
+       "source_url": "https://aistudio.google.com/docs/image-generation",
+       "quote_extra": [
+        {
+         "quote": "Grounding with Google Web and Image Search",
+         "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+        },
+        {
+         "quote": "Grounding with Google Search on gemini-nano-banana-3, gemini-nano-banana-2.1, and gemini-3.1-flash-image doesn't support using real-world images of people from web search.",
+         "source_url": "https://aistudio.google.com/docs/image-generation"
+        }
+       ]
+      },
+      "vary_upscale": {
+       "state": "yes",
+       "detail": "可把已有的 1 到 14 张图（或上一轮生成的图）直接放大到 2K、4K 或 8K，构图和画幅保持不变；8K 放大要求输入图至少是 2K 档",
+       "quote": "Direct upsampling: Upscale 1 to 14 images (or images from a prior turn) to 2K, 4K, or 8K on Gemini Nano Banana 3 while preserving composition and aspect ratio.",
+       "source_url": "https://aistudio.google.com/docs/image-generation"
+      }
+     },
+     "strengths_official": [
+      "官方称能识别画面里的单个物体并单独编辑，其余部分保持不变，多轮修改时画面保持一致",
+      "官方称可直接生成带 alpha 通道的透明背景 PNG，也能从已有图片里抠出主体",
+      "官方称可把一张图拆成 3 到 6 个全画布 PNG 图层，并支持可编辑文字的分层 SVG 输出",
+      "官方称输出最高 8K，已有图片可直接放大到 2K、4K 或 8K",
+      "官方称可用色号改色、按字体名改字体，并用多张参考图让一组图片沿用同一套风格"
+     ],
+     "scenarios": [
+      "贴纸、图标和游戏素材等透明背景素材",
+      "海报换标题、图中文字翻译等带文字设计的修改",
+      "按色号和字体名统一品牌视觉的物料",
+      "产品图和角色在多个场景、多轮编辑中保持一致",
+      "把平面图拆成图层再重新合成，或导出可编辑的矢量文件"
+     ],
+     "diff_vs_previous": "官方图片生成文档写明，原生透明背景、图层拆分、对象分割、可编辑分层 SVG、直接放大、硬蒙版编辑（hard mask-based editing）和 8K 输出只在 Nano Banana 3 上提供（官方 cookbook 写明这些能力二代 Nano Banana 不支持，2.1 最高 4K）。两者的模型卡都写明基于 Gemini 3.6 Flash；1:4 / 4:1 / 1:8 / 8:1 画幅、最多 14 张参考图（10 个物体 + 4 个角色）、Google 搜索联网、minimal / medium / high 三档思考，2.1 也有。",
+     "sources": [
+      "https://deepmind.google/models/model-cards/nano-banana-3/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "https://aistudio.google.com/docs/image-generation",
+      "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb"
+     ],
+     "clips": []
+    },
     {
      "name": "Nano Banana 2.1",
      "site_slug": "nano-banana-2.1",
-     "role": "latest",
+     "role": "previous",
      "official_release_note": "Google DeepMind 官方模型卡页面标注发布日期 2026-10-06（Published 6 October 2026），卡片正文写 Published: October 2026。模型卡写明 Nano Banana 2.1 基于 Gemini 3.6 Flash。",
      "max_resolution": "4K（1K / 2K / 4K，默认 1K）",
      "aspect_ratios": "",
@@ -518,7 +652,7 @@
     {
      "name": "Nano Banana 2",
      "site_slug": "nano-banana-2",
-     "role": "previous",
+     "role": "extra",
      "official_release_note": "Google 官方博客发布日期 2026-02-26，页面写「Nano Banana 2 is rolling out today across Google products」。官方定位：「Introducing Nano Banana 2 (Gemini 3.1 Flash Image), our latest state-of-the-art image model.」发布时在 Gemini API 中为预览版（页面写「Available in preview with the Gemini API」）。官方模型卡写明它基于 Gemini 3 Flash。",
      "max_resolution": "4K（官方写明分辨率从 512px 到 4K）",
      "aspect_ratios": "官方 cookbook 的画幅表列出 1:1、2:3 / 3:2、3:4 / 4:3、4:5 / 5:4、9:16 / 16:9、21:9，以及 1:4 / 4:1 和 1:8 / 8:1（后两组只有 Nano Banana 2 和 Pro 支持）",
@@ -698,7 +832,8 @@
     "cookbook 里还有 Nano-Banana 2 Lite（gemini-3.1-flash-lite-image，deepmind 模型卡写 Gemini 3.1 Flash-Lite Image，更新于 2026-06-30），专题页没有这个型号，是否上架待用户确认。cookbook 还写 NB2 支持视频转图片输入和图像检索联网（image grounding），页面上可作为补充卖点，但未列入 9 个能力键。",
     "cookbook 属于 Google 官方 GitHub 组织（google-gemini）的示例代码仓库，不是产品文档页；若用户认为不算官方出处，NB2 的 multi_reference 与 aspect_ratios 以及 2.1 的 t2i 需要改依据或降为 unknown（2.1 的 t2i 可改用模型卡「Nano Banana 2.1 can comprehend input … including text and images. Image and text output is generated in the response.」）。",
     "模型卡的评测表有 Elo 分数对比 2.1、NB2 和 Pro，不要写进页面，避免变成排名。",
-    "2026-12-07 按用户要求把 Nano Banana 2.1 的 2K / 4K、Nano Banana 2 和 Pro 的局部重绘改为 yes：2.1 出处是 aistudio.google.com 的 2.1 型号页，NB2 出处是 Gemini API 的 Nano Banana 图像生成文档（语义蒙版，不是像素蒙版），Pro 出处是 blog.google 发布页「localized editing」。"
+    "2026-12-07 按用户要求把 Nano Banana 2.1 的 2K / 4K、Nano Banana 2 和 Pro 的局部重绘改为 yes：2.1 出处是 aistudio.google.com 的 2.1 型号页，NB2 出处是 Gemini API 的 Nano Banana 图像生成文档（语义蒙版，不是像素蒙版），Pro 出处是 blog.google 发布页「localized editing」。",
+    "2026-12-10 加入 Nano Banana 3（gemini-nano-banana-3）：role 排序改为 NB3 = latest、2.1 = previous、2 和 Pro = extra（2 原来是 previous，现在只进总表和价格表，不进「最近两个版本」）。官方状态：stable（Stable: gemini-nano-banana-3，https://aistudio.google.com/docs/models/gemini-nano-banana-3）。2.1 官方仍可用、没有公布停用日期（ai.google.dev/gemini-api/docs/changelog：gemini-nano-banana-2.1 remains available with no announced shutdown date）。multi_output（一次最多出几张图）官方没写，保持 unknown。NB3 的新能力（原生透明背景、图层拆分、对象分割、硬蒙版编辑、分层 SVG）页面没有单独的能力列，写在版本卡片的特点和场景里；是否新增能力列待用户确认。官方博客说 4K / 8K 是放大选项，API 文档把 4K / 8K 列为 imageSize 生成档位并按张标价，两种说法并存，页面按 API 文档写。"
    ]
   },
   {

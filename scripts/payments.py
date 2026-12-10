@@ -4,8 +4,10 @@ import io
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ONLY = {a for a in sys.argv[1:] if not a.startswith('-')}   # 可选：只处理这些专题（slug），例如 python scripts/payments.py nano-banana-3
 NL = chr(10)
 METHODS = {'zh': ['微信支付', '支付宝', 'USDT', '信用卡', '对公转账'],
            'en': ['WeChat Pay', 'Alipay', 'USDT', 'Credit card']}   # 非中文页面不写对公转账（2026-11-17）
@@ -49,6 +51,8 @@ def main():
         d = os.path.join(ROOT, lang, 'models')
         for f in sorted(os.listdir(d)):
             if not f.endswith('.html') or f == 'index.html':
+                continue
+            if ONLY and f[:-5] not in ONLY:
                 continue
             p = os.path.join(d, f)
             s = io.open(p, encoding='utf-8').read()

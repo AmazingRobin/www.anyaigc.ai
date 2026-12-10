@@ -12,6 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.anyaigc.ai'
 LANGS = {'zh': 'zh-CN', 'en': 'en', 'ja': 'ja', 'ko': 'ko', 'es': 'es', 'de': 'de'}
 CORE = ('zh', 'en')                 # 每个专题都必须有的语言
+# 暂时只有中文页的专题（用户先审中文，之后再做英文和新语言）。不算「中英不对称」错误，但每次运行都会警告提醒；
+# 这些页面的 hreflang 只声明 zh-CN，x-default 指向自己。做完英文页后必须从这里删掉（同时从 scripts/nano_banana_data.py 的 ZH_ONLY 去掉）。
+ZH_ONLY_PENDING = {'nano-banana-3'}
 NEW_LANGS = ('ja', 'ko', 'es', 'de')  # 按系列分批新增：页面存在才检查，存在就必须被 zh/en 页声明为 hreflang
 # 标题显示宽度上限、description 范围：日韩按显示宽度（全角计 2），西德按字符数
 TITLE_MAX = {'zh': 64, 'en': 65, 'ja': 64, 'ko': 64, 'es': 65, 'de': 65}
@@ -274,6 +277,8 @@ def check(lang, slug):
     present = [l for l in LANGS if os.path.isfile(os.path.join(ROOT, l, 'models', slug + '.html'))]
     want = {LANGS[l]: page_url(l, slug) for l in present}
     want['x-default'] = page_url('en', slug)
+    if slug in ZH_ONLY_PENDING and present == ['zh']:
+        want['x-default'] = page_url('zh', slug)
     if lang in NEW_LANGS:
         want = {LANGS[l]: page_url(l, slug) for l in LANGS}      # 新语言页：六种语言全部声明
         want['x-default'] = page_url('en', slug)
@@ -345,6 +350,9 @@ def main():
         d = os.path.join(ROOT, lang, 'models')
         slugs[lang] = sorted(f[:-5] for f in os.listdir(d) if f.endswith('.html')) if os.path.isdir(d) else []
     for s in set(slugs['zh']) ^ set(slugs['en']):
+        if s in ZH_ONLY_PENDING and s in slugs['zh'] and s not in slugs['en']:
+            warns.append(f'[zh/models/{s}.html] 暂时只有中文版，英文版和 ja/ko/es/de 等用户审完中文页再做（做完从 ZH_ONLY_PENDING 删掉）')
+            continue
         errors.append(f'中英文不对称：{s}.html 只存在于一种语言')
     for lang in NEW_LANGS:
         for s in set(slugs[lang]) - set(slugs['en']):

@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -14701,7 +14701,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/image-api</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/image-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/image-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/image-api"/>
@@ -14830,5 +14830,11 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/chat-api"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/chat-api"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/chat-api"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/models/nano-banana-3</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/nano-banana-3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/zh/models/nano-banana-3"/>
   </url>
 </urlset>

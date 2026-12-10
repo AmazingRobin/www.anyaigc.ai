@@ -20,9 +20,9 @@ LANGS = ('zh', 'en', 'ja', 'ko', 'es', 'de')
 GIFT_USD = Decimal('0.5')
 GIFT_CNY = Decimal('3.35')  # 0.5 × 6.7
 
-NANO = ['nano-banana', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']
+NANO = ['nano-banana', 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']   # nano-banana-3 暂时只有中文页，main() 会跳过不存在的文件
 GPT = list(GD.SLUGS)
-NANO_NAMES = {'nano-banana-2.1': 'Nano Banana 2.1', 'nano-banana-2': 'Nano Banana 2', 'nano-banana-pro': 'Nano Banana Pro'}
+NANO_NAMES = {'nano-banana-3': 'Nano Banana 3', 'nano-banana-2.1': 'Nano Banana 2.1', 'nano-banana-2': 'Nano Banana 2', 'nano-banana-pro': 'Nano Banana Pro'}
 
 T = {
     'zh': dict(
@@ -213,6 +213,8 @@ def main():
     for lang in LANGS:
         for slug in NANO + GPT:
             p = os.path.join(ROOT, lang, 'models', slug + '.html')
+            if not os.path.isfile(p):   # 只有中文页的型号（nano-banana-3）在其他语言没有页面
+                continue
             if apply(p, lang, slug):
                 done.append(f'{lang}/{slug}')
     print(f'updated {len(done)} pages')
