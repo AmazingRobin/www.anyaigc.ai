@@ -1,0 +1,707 @@
+{
+ "market_fetched_at": "2026-12-09 10:34:19",
+ "rmb_rate": 6.7,
+ "models": {
+  "claude-fable-5-2": {
+   "market_name": "claude-fable-5-2",
+   "ai_input": 1.9765,
+   "src": "market",
+   "official": {
+    "amount": 8,
+    "currency": "USD",
+    "usd": 8,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档。官方写明 Claude 4.6 及之后的模型（Haiku 5.5 除外）整个 1M 上下文都按标准价计费。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.2471
+  },
+  "claude-opus-5-5": {
+   "market_name": "claude-opus-5-5",
+   "ai_input": 0.4941,
+   "src": "market",
+   "official": {
+    "amount": 4,
+    "currency": "USD",
+    "usd": 4,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档，1M 上下文按标准价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1235
+  },
+  "claude-sonnet-5-5": {
+   "market_name": "claude-sonnet-5-5",
+   "ai_input": 0.2471,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档，1M 上下文按标准价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1235
+  },
+  "claude-haiku-5-5": {
+   "market_name": "claude-haiku-5-5",
+   "ai_input": 0.0247,
+   "src": "market",
+   "official": {
+    "amount": 0.1,
+    "currency": "USD",
+    "usd": 0.1,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "按单次请求的提示长度分档：提示不超过 100,000 tokens 时输入 $0.10，超过 100,000 tokens 时输入 $0.50（输出 $0.50 / $2.50）。input_per_m 取第一档。提示长度包含缓存读写 tokens。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.247
+  },
+  "claude-fable-5-1": {
+   "market_name": "claude-fable-5-1",
+   "ai_input": 2.4706,
+   "src": "market",
+   "official": {
+    "amount": 10,
+    "currency": "USD",
+    "usd": 10,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档，1M 上下文按标准价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.2471
+  },
+  "claude-opus-5": {
+   "market_name": "claude-opus-5",
+   "ai_input": 0.6177,
+   "src": "market",
+   "official": {
+    "amount": 5,
+    "currency": "USD",
+    "usd": 5,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档，1M 上下文按标准价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1235
+  },
+  "claude-sonnet-5": {
+   "market_name": "claude-sonnet-5",
+   "ai_input": 0.2471,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "tier_note": "无按输入长度分档，1M 上下文按标准价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1235
+  },
+  "gpt-6.2-astra": {
+   "market_name": "gpt-6.2-astra",
+   "ai_input": 0.4118,
+   "src": "market",
+   "official": {
+    "amount": 8,
+    "currency": "USD",
+    "usd": 8,
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的请求，输入和缓存价翻倍、输出 1.5 倍，整个请求都按此计。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0515
+  },
+  "gpt-6.2-sol": {
+   "market_name": "gpt-6.2-sol",
+   "ai_input": 0.103,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的请求，输入和缓存价翻倍、输出 1.5 倍。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0515
+  },
+  "gpt-6.1-terra": {
+   "market_name": "gpt-6.1-terra",
+   "ai_input": 0.0515,
+   "src": "market",
+   "official": {
+    "amount": 1,
+    "currency": "USD",
+    "usd": 1,
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的请求，输入和缓存价 2 倍、输出 1.5 倍，整个请求都按此计。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0515
+  },
+  "gpt-6-luna": {
+   "market_name": null,
+   "ai_input": 0.0135,
+   "src": "page",
+   "official": {
+    "amount": 0.1,
+    "currency": "USD",
+    "usd": 0.1,
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的请求，输入和缓存价 2 倍、输出 1.5 倍，整个请求都按此计。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.13,
+   "discount_src": "model-page-title"
+  },
+  "gpt-6.1-sol": {
+   "market_name": "gpt-6.1-sol",
+   "ai_input": 0.103,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的 API 请求，输入和缓存价 2 倍、输出 1.5 倍。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0515
+  },
+  "gpt-6-astra": {
+   "market_name": "gpt-6-astra",
+   "ai_input": 0.5148,
+   "src": "market",
+   "official": {
+    "amount": 10,
+    "currency": "USD",
+    "usd": 10,
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "tier_note": "Standard、短上下文（输入不超过 272K tokens）。超过 272K 输入 tokens 的请求，输入和缓存价 2 倍、输出 1.5 倍。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0515
+  },
+  "gpt-5.5-pro": {
+   "market_name": "gpt-5.5-pro",
+   "ai_input": 24.7061,
+   "src": "market",
+   "official": {
+    "amount": 30,
+    "currency": "USD",
+    "usd": 30,
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
+    "tier_note": "Standard、输入不超过 272K tokens；定价页行名为 gpt-5.5-pro (<272K context length)。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.8235
+  },
+  "gemini-4-carbon": {
+   "market_name": "gemini-4-carbon",
+   "ai_input": 0.8042,
+   "src": "market",
+   "official": {
+    "amount": 4,
+    "currency": "USD",
+    "usd": 4,
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-carbon",
+    "tier_note": "Standard 付费档，页面没有按输入长度分档；免费档不可用。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.2011
+  },
+  "gemini-4-hydrogen": {
+   "market_name": "gemini-4-hydrogen",
+   "ai_input": 0.3016,
+   "src": "market",
+   "official": {
+    "amount": 1.5,
+    "currency": "USD",
+    "usd": 1.5,
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-hydrogen",
+    "tier_note": "Standard 付费档，页面没有按输入长度分档。免费档（Free of charge）也存在，但免费档不是付费价。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.2011
+  },
+  "gemini-3.8-flash": {
+   "market_name": null,
+   "ai_input": 0.1575,
+   "src": "page",
+   "official": {
+    "amount": 0.75,
+    "currency": "USD",
+    "usd": 0.75,
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash",
+    "tier_note": "Standard 付费档，没有按输入长度分档，但有按日期的两个价格：2026-12-31 前 $0.75，2027-01-01 起 $1.50。input_per_m 取查证当日（2026-12-09）正在生效的 $0.75。",
+    "checked_on": "2026-12-09",
+    "later": {
+     "date": "2027-01-01",
+     "amount": 1.5
+    }
+   },
+   "discount": 0.21,
+   "discount_src": "model-page-title"
+  },
+  "gemini-3.1-pro-preview": {
+   "market_name": "gemini-3.1-pro-preview",
+   "ai_input": 0.4021,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.1-pro-preview",
+    "tier_note": "按提示长度分档：提示不超过 200k tokens 时输入 $2.00，超过 200k tokens 时输入 $4.00（输出 $12.00 / $18.00）。input_per_m 取第一档。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.2011
+  },
+  "grok-4.7": {
+   "market_name": "grok-4.7",
+   "ai_input": 0.2059,
+   "src": "market",
+   "official": {
+    "amount": 2.0,
+    "currency": "USD",
+    "usd": 2.0,
+    "url": "https://docs.grok.com/developers/models",
+    "tier_note": "输入 < 200k prompt tokens；达到 200k 及以上整笔请求按 $4.00 计",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1029
+  },
+  "grok-4.6": {
+   "market_name": "grok-4.6",
+   "ai_input": 0.2059,
+   "src": "market",
+   "official": {
+    "amount": 2.0,
+    "currency": "USD",
+    "usd": 2.0,
+    "url": "https://docs.grok.com/developers/models",
+    "tier_note": "输入 < 200k prompt tokens；达到 200k 及以上整笔请求按 $4.00 计",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1029
+  },
+  "grok-4.5": {
+   "market_name": "grok-4.5",
+   "ai_input": 0.2059,
+   "src": "market",
+   "official": {
+    "amount": 2.0,
+    "currency": "USD",
+    "usd": 2.0,
+    "url": "https://docs.grok.com/developers/models",
+    "tier_note": "输入 < 200k prompt tokens；达到 200k 及以上整笔请求按 $4.00 计",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.1029
+  },
+  "grok-4.3": {
+   "market_name": "grok-4.3",
+   "ai_input": 0.1287,
+   "src": "market",
+   "official": {
+    "amount": 1.25,
+    "currency": "USD",
+    "usd": 1.25,
+    "url": "https://docs.grok.com/developers/models",
+    "tier_note": "输入 < 200k prompt tokens；达到 200k 及以上整笔请求按 $2.50 计",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.103
+  },
+  "grok-4-20-reasoning": {
+   "market_name": null,
+   "ai_input": 0.1241,
+   "src": "page",
+   "official": {
+    "amount": 1.25,
+    "currency": "USD",
+    "usd": 1.25,
+    "url": "https://docs.grok.com/developers/models",
+    "tier_note": "输入 < 200k prompt tokens；达到 200k 及以上整笔请求按 $2.50 计",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.0993
+  },
+  "deepseek-v4.1-flash": {
+   "market_name": "deepseek-v4.1-flash",
+   "ai_input": 0.1206,
+   "src": "market",
+   "official": {
+    "amount": 0.3,
+    "currency": "USD",
+    "usd": 0.3,
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "tier_note": "缓存未命中的输入价。闲时 $0.15，高峰 $0.3（input_per_m 填高峰价）。官方原文：Off-peak rates are half of the peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays. All other hours are off-peak, including weekends and Chinese public holidays in full. 没有按输入长度分档。",
+    "checked_on": "2026-12-09",
+    "idle": 0.15
+   },
+   "discount": 0.402
+  },
+  "deepseek-v4-pro": {
+   "market_name": "deepseek-v4-pro",
+   "ai_input": 0.5306,
+   "src": "market",
+   "official": {
+    "amount": 1.32,
+    "currency": "USD",
+    "usd": 1.32,
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "tier_note": "缓存未命中的输入价。闲时 $0.66，高峰 $1.32（input_per_m 填高峰价）。官方原文：Off-peak rates are half of the peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays. All other hours are off-peak, including weekends and Chinese public holidays in full. 没有按输入长度分档。",
+    "checked_on": "2026-12-09",
+    "idle": 0.66
+   },
+   "discount": 0.402
+  },
+  "qwen4-max": {
+   "market_name": "qwen4-max",
+   "ai_input": 1.05,
+   "src": "market",
+   "official": {
+    "amount": 1.5,
+    "currency": "USD",
+    "usd": 1.5,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单档：0<Token≤1M 输入 $1.5（非思考和思考模式同价），不按输入长度分档。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.7
+  },
+  "qwen3.8-max": {
+   "market_name": "qwen3.8-max",
+   "ai_input": 0.804,
+   "src": "market",
+   "official": {
+    "amount": 2,
+    "currency": "USD",
+    "usd": 2,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单档：0<Token≤1M 输入 $2（非思考和思考模式同价）。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "qwen3.8-flash": {
+   "market_name": "qwen3.8-flash",
+   "ai_input": 0.105,
+   "src": "market",
+   "official": {
+    "amount": 0.15,
+    "currency": "USD",
+    "usd": 0.15,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单档：0<Token≤1M 输入 $0.15（非思考和思考模式同价）。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.7
+  },
+  "qwen3.8-27b": {
+   "market_name": "qwen3.8-27b",
+   "ai_input": 0.525,
+   "src": "market",
+   "official": {
+    "amount": 0.5,
+    "currency": "USD",
+    "usd": 0.5,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单档：0<Token≤1M 输入 $0.5（非思考和思考模式同价）。这一行在价格页的「Text Generation-Qwen-Open Source Edition」下的 Qwen3.8 表里，不在 Qwen Max/Plus/Flash 三张表里。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.05
+  },
+  "qwen3.8-omni-flash": {
+   "market_name": "qwen3.8-omni-flash",
+   "ai_input": 0.105,
+   "src": "market",
+   "official": {
+    "amount": 0.15,
+    "currency": "USD",
+    "usd": 0.15,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单一输入价：表头只有「输入单价 / 缓存命中输入单价 / 输出单价」三列，没有按文本、图片、视频、音频分价，也没有按输入长度分档。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.7
+  },
+  "qwen3.7-max": {
+   "market_name": "qwen3.7-max",
+   "ai_input": 1.75,
+   "src": "market",
+   "official": {
+    "amount": 2.5,
+    "currency": "USD",
+    "usd": 2.5,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "单档：0<Token≤1M 输入 $2.5（非思考和思考模式同价）。价格页注明 qwen3.7-max 当前能力等同于 qwen3.7-max-2026-05-20。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.7
+  },
+  "qwen3.7-plus": {
+   "market_name": "qwen3.7-plus",
+   "ai_input": 0.42,
+   "src": "market",
+   "official": {
+    "amount": 0.4,
+    "currency": "USD",
+    "usd": 0.4,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "分两档：0<Token≤256K 输入 $0.4（取这一档）；256K<Token≤1M 输入 $1.2。输出价另分非思考模式和思考模式两列，两档都是同一个数（≤256K 为 $1.6，256K~1M 为 $4.8）。",
+    "checked_on": "2026-12-09",
+    "promo": {
+     "fold": 8
+    }
+   },
+   "discount": 1.05
+  },
+  "qwen3.6-plus": {
+   "market_name": "qwen3.6-plus",
+   "ai_input": 0.525,
+   "src": "market",
+   "official": {
+    "amount": 0.5,
+    "currency": "USD",
+    "usd": 0.5,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "tier_note": "分两档：0<Token≤256K 输入 $0.5（取这一档）；256K<Token≤1M 输入 $2。输出 ≤256K 为 $3，256K~1M 为 $6（非思考和思考模式两列同价）。",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.05
+  },
+  "kimi-k3.1-pro": {
+   "market_name": "kimi-k3.1-pro",
+   "ai_input": 0.804,
+   "src": "market",
+   "official": {
+    "amount": 2.0,
+    "currency": "USD",
+    "usd": 2.0,
+    "url": "https://platform.kimi.ai/docs/pricing/chat",
+    "tier_note": "页面只有一个「Base tokens」价，没有按输入长度分档；K3 系列均支持 1,048,576 tokens 上下文",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "kimi-k3": {
+   "market_name": "kimi-k3",
+   "ai_input": 1.206,
+   "src": "market",
+   "official": {
+    "amount": 3.0,
+    "currency": "USD",
+    "usd": 3.0,
+    "url": "https://platform.kimi.ai/docs/pricing/chat",
+    "tier_note": "页面只有一个「Base tokens」价，没有按输入长度分档；K3 系列均支持 1,048,576 tokens 上下文",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "glm-5.4": {
+   "market_name": "glm-5.4",
+   "ai_input": 2.156,
+   "src": "market",
+   "official": {
+    "amount": 1.4,
+    "currency": "USD",
+    "usd": 1.4,
+    "url": "https://docs.z.ai/guides/overview/pricing",
+    "tier_note": "页面「Latest Models」表只列一个价格，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.54
+  },
+  "glm-5.3": {
+   "market_name": "glm-5.3",
+   "ai_input": 0.5628,
+   "src": "market",
+   "official": {
+    "amount": 1.4,
+    "currency": "USD",
+    "usd": 1.4,
+    "url": "https://docs.z.ai/guides/overview/pricing",
+    "tier_note": "页面「Latest Models」表只列一个价格，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "glm-5.3-flash": {
+   "market_name": "glm-5.3-flash",
+   "ai_input": 0.0603,
+   "src": "market",
+   "official": {
+    "amount": 0.15,
+    "currency": "USD",
+    "usd": 0.15,
+    "url": "https://docs.z.ai/guides/overview/pricing",
+    "tier_note": "页面「Latest Models」表只列一个价格，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "glm-5.2": {
+   "market_name": "glm-5.2",
+   "ai_input": 0.5628,
+   "src": "market",
+   "official": {
+    "amount": 1.4,
+    "currency": "USD",
+    "usd": 1.4,
+    "url": "https://docs.z.ai/guides/overview/pricing",
+    "tier_note": "页面「Text Models」表只列一个价格，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "doubao-seed-2-1-pro": {
+   "market_name": "doubao-seed-2-1-pro-260915",
+   "ai_input": 0.945,
+   "src": "market",
+   "official": {
+    "amount": 6.0,
+    "currency": "CNY",
+    "usd": 0.895522,
+    "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+    "tier_note": "大语言模型 > 在线推理（常规），条件：输入长度 [0, 1024] K token（单档，无其他分档）；列：输入 非音频，元/M token",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.0552
+  },
+  "doubao-seed-2-1-turbo": {
+   "market_name": "doubao-seed-2-1-turbo-260628",
+   "ai_input": 0.4725,
+   "src": "market",
+   "official": {
+    "amount": 3.0,
+    "currency": "CNY",
+    "usd": 0.447761,
+    "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+    "tier_note": "大语言模型 > 在线推理（常规），条件：输入长度 [0, 256] K token（单档，无其他分档）；列：输入 非音频，元/M token",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.0552
+  },
+  "doubao-seed-2-0-lite": {
+   "market_name": "doubao-seed-2-0-lite-260428",
+   "ai_input": 0.0945,
+   "src": "market",
+   "official": {
+    "amount": 0.6,
+    "currency": "CNY",
+    "usd": 0.089552,
+    "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+    "tier_note": "大语言模型 > 在线推理（常规），第一档：输入长度 [0, 32] K token；列：输入 非音频，元/M token。其余档：(32, 128] 为 0.90，(128, 256] 为 1.80",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.0553
+  },
+  "doubao-seed-2-0-mini": {
+   "market_name": null,
+   "ai_input": 0.0304,
+   "src": "page",
+   "official": {
+    "amount": 0.2,
+    "currency": "CNY",
+    "usd": 0.029851,
+    "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+    "tier_note": "大语言模型 > 在线推理（常规），第一档：输入长度 [0, 32] K token；列：输入 非音频，元/M token。其余档：(32, 128] 为 0.40，(128, 256] 为 0.80",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 1.0184
+  },
+  "minimax-m3.1-flash": {
+   "market_name": "MiniMax-M3.1-Flash",
+   "ai_input": 0.0603,
+   "src": "market",
+   "official": {
+    "amount": 0.15,
+    "currency": "USD",
+    "usd": 0.15,
+    "url": "https://platform.minimax.io/docs/pricing/overview",
+    "tier_note": "按量计费 LLM 价格表主表，单价，无按输入长度分档，无划线价",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.402
+  },
+  "minimax-m3": {
+   "market_name": "MiniMax-M3",
+   "ai_input": 0.21,
+   "src": "market",
+   "official": {
+    "amount": 0.3,
+    "currency": "USD",
+    "usd": 0.3,
+    "url": "https://platform.minimax.io/docs/pricing/overview",
+    "tier_note": "按量计费 LLM 价格表，折叠区 Legacy Models > Standard 标签，输入 ≤ 512k input tokens；页面标注 Permanent 50% off，现价 $0.30，划线原价 $0.60。> 512k input tokens 档：现价 $0.60，划线原价 $1.20",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.7
+  },
+  "mimo-v2.6-pro": {
+   "market_name": "mimo-v2.6-pro",
+   "ai_input": 0.1749,
+   "src": "market",
+   "official": {
+    "amount": 0.435,
+    "currency": "USD",
+    "usd": 0.435,
+    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+    "tier_note": "页面「模型海外定价」的实时推理行只有一个价，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.4021
+  },
+  "mimo-v2.6-flash": {
+   "market_name": "mimo-v2.6-flash",
+   "ai_input": 0.0563,
+   "src": "market",
+   "official": {
+    "amount": 0.14,
+    "currency": "USD",
+    "usd": 0.14,
+    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+    "tier_note": "页面「模型海外定价」的实时推理行只有一个价，没有按输入长度分档",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.4021
+  },
+  "hy4": {
+   "market_name": "hy4",
+   "ai_input": 0.3353,
+   "src": "market",
+   "official": {
+    "amount": 0.834,
+    "currency": "USD",
+    "usd": 0.834,
+    "url": "https://www.tencentcloud.com/document/product/1300/78937",
+    "tier_note": "「条件（token）」列为 -，没有按输入长度分档；新加坡、广州地域标签价格相同，硅谷标签不列 Hy4",
+    "checked_on": "2026-12-09",
+    "promo": {
+     "fold": 5,
+     "until": "2026-12-31"
+    }
+   },
+   "discount": 0.402
+  },
+  "hy4-flash": {
+   "market_name": "hy4-flash",
+   "ai_input": 0.0588,
+   "src": "market",
+   "official": {
+    "amount": 0.07,
+    "currency": "USD",
+    "usd": 0.07,
+    "url": "https://www.tencentcloud.com/document/product/1300/78937",
+    "tier_note": "「条件（token）」列为 -，没有按输入长度分档；新加坡、广州地域标签价格相同，硅谷标签不列 Hy4",
+    "checked_on": "2026-12-09"
+   },
+   "discount": 0.84
+  }
+ }
+}

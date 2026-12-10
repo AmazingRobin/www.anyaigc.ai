@@ -159,6 +159,7 @@ def build(lang):
     foot_urls.insert(2, f'/{lang}/enterprise')   # 企业接入页（六种语言），home_copy/<lang>.json 的 foot.links 第 3 项
     foot_urls.insert(3, f'/{lang}/video-api')   # 视频生成 API 能力分类页（六种语言），foot.links 第 4 项
     foot_urls.insert(4, f'/{lang}/image-api')   # 图片生成 API 能力分类页（六种语言），foot.links 第 5 项
+    foot_urls.insert(5, f'/{lang}/chat-api')   # 对话大模型 API 能力分类页（六种语言），foot.links 第 6 项
     foot_links = ''.join(
         f'<a href="{u}"' + (' target="_blank" rel="noopener"' if u == DOCS else '') + f'>{e(t)}</a>' for t, u in zip(fl, foot_urls))
     other_langs = ''.join(f'<a href="{path(x)}" hreflang="{HL[x]}" lang="{HL[x]}">{NATIVE[x]}</a>' for x in LANGS if x != lang)

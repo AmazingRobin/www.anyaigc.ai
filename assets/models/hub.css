@@ -162,16 +162,25 @@ h3.af-section-head{padding-top:28px;border-top:1px solid var(--line);scroll-marg
   .af-model:hover,.af-btn:hover{transform:none}
 }
 
-/* 视频生成 API 能力页入口（scripts/video_entry_hub.py 维护） */
-.af-entry{display:flex;align-items:baseline;gap:10px;max-width:44em;margin:28px 0 0;padding:14px 18px;border:1px solid rgba(71,180,182,.35);border-left:3px solid var(--te);border-radius:12px;background:rgba(71,180,182,.07);color:var(--mu);font-size:15px;line-height:1.7}
-.af-entry-ic{flex:none;align-self:center;width:18px;height:18px;color:var(--te)}
-.af-entry a{color:var(--tx);font-weight:600;text-decoration:underline;text-decoration-color:rgba(71,180,182,.6);text-underline-offset:3px;transition:color .2s ease}
-.af-entry a:hover{color:var(--te)}
-@media (max-width:760px){.af-entry{margin-top:22px;padding:12px 14px;font-size:14.5px}}
-
-/* 图片生成 API 能力页入口（scripts/image_entry_hub.py 维护） */
-.af-entry{display:flex;align-items:baseline;gap:10px;max-width:44em;margin:28px 0 0;padding:14px 18px;border:1px solid rgba(71,180,182,.35);border-left:3px solid var(--te);border-radius:12px;background:rgba(71,180,182,.07);color:var(--mu);font-size:15px;line-height:1.7}
-.af-entry-ic{flex:none;align-self:center;width:18px;height:18px;color:var(--te)}
-.af-entry a{color:var(--tx);font-weight:600;text-decoration:underline;text-decoration-color:rgba(71,180,182,.6);text-underline-offset:3px;transition:color .2s ease}
-.af-entry a:hover{color:var(--te)}
-@media (max-width:760px){.af-entry{margin-top:22px;padding:12px 14px;font-size:14.5px}}
+/* 按能力对比选模型（scripts/hub_guides_entry.py 维护） */
+.af-guides{padding-bottom:0}
+.af-guides .af-section-head{margin-top:0}
+.af-guides-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 0;padding:0;list-style:none}
+.af-guide{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:border-color .25s ease,background-color .25s ease,transform .25s ease}
+.af-guide:hover{transform:translateY(-2px);border-color:var(--line2);border-top-color:var(--te);background:var(--s2)}
+.af-guide-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.af-guide-head>div{min-width:0}
+.af-guide-ic{flex:0 0 auto;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;color:var(--te);background:rgba(71,180,182,.12);box-shadow:0 0 0 1px rgba(71,180,182,.3)}
+.af-guide-ic svg{width:22px;height:22px}
+.af-guide h3{margin:0;font-size:18px;line-height:1.3;font-weight:650;overflow-wrap:break-word}
+.af-guide h3 a{color:var(--tx);text-decoration:none}
+.af-guide h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.af-guide h3 a:focus-visible{outline:none}
+.af-guide:has(h3 a:focus-visible){outline:2px solid var(--te);outline-offset:2px}
+.af-guide-sub{display:block;margin-top:3px;font:500 12px/1.5 var(--mono);color:var(--mu);overflow-wrap:anywhere}
+.af-guide .af-tags{margin:0 0 16px}
+.af-guide-cta{display:flex;align-items:baseline;gap:6px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;font-weight:600;color:var(--te)}
+.af-guide-arrow{display:inline-block;transition:transform .2s ease}
+.af-guide:hover .af-guide-arrow{transform:translateX(3px)}
+@media (max-width:980px){.af-guides-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.af-guide:hover,.af-guide:hover .af-guide-arrow{transform:none}}

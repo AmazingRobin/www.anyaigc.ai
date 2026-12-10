@@ -1,0 +1,1745 @@
+{
+ "html_lang": "es",
+ "title": "API de LLM: Claude, GPT, Gemini, DeepSeek con una clave | AnyAIGC",
+ "desc": "Compara las API de LLM por capacidad: Claude, GPT, Gemini, DeepSeek y más con una clave. Herramientas, razonamiento, contexto de 1M y facturas en autoservicio.",
+ "keywords": "API de LLM,API de modelos de lenguaje,API de chat con IA,API de modelos de IA,API de Claude,API de GPT,API de Gemini,API de Grok,API de DeepSeek,API de Kimi,API de Qwen,API de GLM,comparar APIs de LLM,precios de API de LLM,API de LLM para empresas,LLM API,chat API,Claude API,GPT API,Gemini API,DeepSeek API,Kimi API,Qwen API,AnyAIGC",
+ "og_alt": "AnyAIGC, API de LLM por capacidades: llamada a herramientas, razonamiento, contexto de 1 millón de tokens y programación",
+ "og": {
+  "kicker": "API de LLM",
+  "title": [
+   "Modelos de chat por capacidad",
+   "Una clave para llamarlos todos"
+  ],
+  "sub": "Claude · GPT · Gemini · Grok · DeepSeek · Qwen · Kimi",
+  "tags": [
+   "Llamada a herramientas",
+   "Razonamiento",
+   "Contexto de 1 millón",
+   "Programación"
+  ]
+ },
+ "crumb_home": "Inicio",
+ "crumb_here": "API de LLM",
+ "nav": [
+  [
+   "Elegir modelo",
+   "#pick"
+  ],
+  [
+   "Capacidades",
+   "#matrix"
+  ],
+  [
+   "Generaciones",
+   "#versions"
+  ],
+  [
+   "Precios",
+   "#pricing"
+  ],
+  [
+   "Empresas",
+   "#enterprise"
+  ],
+  [
+   "Preguntas frecuentes",
+   "#faq"
+  ]
+ ],
+ "hero_tag": "Cómo elegir una API de LLM",
+ "h1_a": "API de LLM, ",
+ "h1_b": "una clave para Claude, GPT, Gemini, DeepSeek y más modelos",
+ "lead": "Con una sola clave de AnyAIGC puedes llamar a {n} modelos de chat de las familias Claude, GPT, Gemini, Grok, DeepSeek, Qwen, Kimi, GLM, Doubao Seed, MiniMax, MiMo y Hunyuan Hy4. Cubren <b>llamada a herramientas, razonamiento, contexto de 1 millón de tokens, entrada de imágenes, audio y vídeo, y programación</b>. Elige el modelo según lo que necesites y, cuando des con el adecuado, pulsa «Usar».",
+ "hero_btn2": "Elegir modelo por necesidad",
+ "stat_models": "modelos de chat",
+ "stat_vendors": "familias de proveedores",
+ "stat_caps": "capacidades comparadas",
+ "stat_key_b": "1",
+ "stat_key": "clave para todos",
+ "matrix_tag": "Tabla de capacidades",
+ "matrix_h2": "Qué puede hacer cada modelo",
+ "matrix_sub": "Comprueba de un vistazo qué modelo hace lo que necesitas. Pasa el ratón sobre ✓ para ver los detalles y pulsa el nombre del modelo para ver el precio y ejemplos de llamada.",
+ "col_model": "Modelo",
+ "col_vendor": "Proveedor",
+ "lg_yes": "Compatible según la documentación oficial",
+ "lg_no": "No compatible (no consta en la documentación oficial)",
+ "lg_note": "La columna «Programación» marca los modelos que el proveedor presenta expresamente como modelos de programación o de programación con agentes. Los demás también pueden escribir código, pero el proveedor no los posiciona así. Las capacidades proceden de los materiales oficiales de cada proveedor y cambian cuando este los actualiza. Los endpoints y parámetros que AnyAIGC ofrece realmente son los que figuran en la guía de cada modelo y en la documentación de la API.",
+ "role_latest": "Última",
+ "role_prev": "Anterior",
+ "caps": [
+  [
+   "tools",
+   "Llamada a herramientas",
+   "Llamada a herramientas: el modelo usa tus funciones y API",
+   "Describes tus funciones y API al modelo y este decide cuándo llamarlas y con qué argumentos. Tu programa las ejecuta y le devuelve el resultado. Es la base de los agentes y de los flujos automatizados.",
+   "Bots de atención al cliente que consultan pedidos, modelos que operan sobre bases de datos y sistemas internos, tareas automatizadas de varios pasos."
+  ],
+  [
+   "structured",
+   "Salida estructurada",
+   "Salida estructurada: respuestas del modelo en formato JSON",
+   "Con el modo JSON o un esquema JSON (JSON Schema) restringes la salida, de modo que la respuesta se puede procesar directamente en tu programa sin limpiar el texto.",
+   "Extracción de información, relleno automático de formularios y tickets, datos para programas posteriores, etiquetado masivo."
+  ],
+  [
+   "reasoning",
+   "Razonamiento",
+   "Razonamiento: primero piensa y luego responde",
+   "El modelo dedica tiempo a razonar antes de dar la respuesta. En algunos modelos se puede activar o desactivar el razonamiento, o ajustar su profundidad. Mejora la precisión en problemas complejos, pero es más lento y más caro.",
+   "Problemas de matemáticas y lógica, problemas de código complejos, planificación de varios pasos, análisis que requieren verificación."
+  ],
+  [
+   "vision",
+   "Entrada de imágenes",
+   "Entrada de imágenes: el modelo puede ver",
+   "Si adjuntas imágenes a la conversación, el modelo puede leer fotos, gráficos y capturas de documentos.",
+   "Reconocimiento de facturas y comprobantes, preguntas sobre capturas de pantalla, comprensión de fotos de producto, interpretación de gráficos."
+  ],
+  [
+   "av",
+   "Entrada de audio/vídeo",
+   "Entrada de audio y vídeo: el modelo puede escuchar y ver",
+   "Además de texto e imágenes, puedes enviar audio o vídeo directamente, sin transcribirlo antes. Los modelos que solo aceptan imágenes no cuentan.",
+   "Resumen de grabaciones de reuniones, comprensión del contenido de vídeos, preguntas por voz, control de calidad de grabaciones de atención al cliente."
+  ],
+  [
+   "search",
+   "Búsqueda web",
+   "Búsqueda web: consulta información reciente antes de responder",
+   "La API incluye búsqueda web integrada: el modelo puede buscar primero y responder después, con información actual y sus fuentes.",
+   "Preguntas sobre noticias y mercados, consulta de competidores y precios, asistentes de investigación que necesitan datos actuales."
+  ],
+  [
+   "long_context",
+   "Contexto de 1 millón",
+   "Contexto de 1 millón de tokens: lee de una vez material muy largo",
+   "Los materiales oficiales indican una ventana de contexto de 1 millón de tokens, así que un libro entero, todo un repositorio de código o una conversación muy larga caben en una sola petición.",
+   "Preguntas sobre documentos largos, análisis de un repositorio de código completo, memoria en conversaciones largas, revisión masiva de contratos e informes."
+  ],
+  [
+   "cache",
+   "Caché de contexto",
+   "Caché de contexto: el prefijo repetido se factura a un precio menor",
+   "Cuando un prefijo de prompt queda en caché, las peticiones posteriores que lo reutilizan se facturan a un precio menor y responden más rápido. Compensa sobre todo con prompts de sistema largos o cuando preguntas varias veces sobre el mismo material.",
+   "Aplicaciones con prompts de sistema largos, preguntas repetidas sobre un mismo documento, bucles de agentes con varios turnos."
+  ],
+  [
+   "coding",
+   "Programación",
+   "Programación: modelos que el proveedor orienta a programar",
+   "Los materiales oficiales presentan expresamente el modelo como un modelo de programación o de programación con agentes, o destacan su capacidad para programar. Los demás modelos también pueden escribir código, pero el proveedor no los posiciona así.",
+   "Generación y autocompletado de código, revisión de código, herramientas de programación como Claude Code, agentes que corrigen errores."
+  ]
+ ],
+ "capsec_tag": "Elegir por capacidad",
+ "capsec_h2": "Qué modelos ofrece cada capacidad",
+ "capsec_sub": "Para cada capacidad, qué proveedores indican soporte en sus modelos más recientes y hasta qué punto, todo en un mismo lugar.",
+ "scenes_lbl": "Casos de uso: ",
+ "src_label": "Fuente",
+ "detail_none": "Compatible según la documentación oficial",
+ "ver_tag": "Las dos últimas generaciones",
+ "ver_h2": "En qué se diferencian las dos últimas generaciones de cada proveedor",
+ "ver_sub": "Una misma generación suele incluir varios niveles (insignia, equilibrado, ligero) y aquí se muestran juntos. Mira qué añade la generación nueva frente a la anterior antes de elegir modelo. También se listan los modelos que el proveedor marca como Legacy, que se pueden seguir llamando.",
+ "diff_lbl": "Frente a la versión anterior: ",
+ "strengths_lbl": "Puntos que destaca el proveedor",
+ "scen_lbl": "Casos que menciona el proveedor",
+ "src_from": "Fuente: ",
+ "checked_lbl": "Datos verificados el: ",
+ "price_tag": "Precios",
+ "price_h2": "Precio oficial, precio de AnyAIGC y ahorro de cada modelo",
+ "price_sub": "Solo se muestra el <b>precio de entrada</b> por millón de tokens (nivel base). El precio de AnyAIGC es el más bajo que figura ahora en el catálogo de modelos, y el ahorro es el porcentaje que supone frente al precio oficial de lista del proveedor. Para los precios de salida, de acierto de caché y los niveles según la longitud de entrada, pulsa el nombre del modelo y consulta la tabla completa en su guía.",
+ "price_note": "Los precios oficiales proceden de la página de precios de cada proveedor; pulsa un precio para abrir la fuente y comprobarlo. En los modelos con niveles según la longitud de entrada se toma el primer nivel. Doubao publica sus precios oficiales en CNY, así que el ahorro se calcula tras convertirlos a USD a 6.7 CNY por USD. DeepSeek tiene en su precio oficial una tarifa fuera de hora punta y otra en hora punta, y el ahorro se calcula sobre la de hora punta. Para MiniMax M3 se usa el precio que el proveedor cobra actualmente. El ahorro se calcula sobre el precio oficial de lista: las ofertas temporales del proveedor aparecen debajo de ese precio y no cuentan en el ahorro. Cuando el precio de AnyAIGC no es inferior al oficial, la columna de ahorro muestra «—». Los precios en tiempo real están en el <a href=\"{pricing}\">catálogo de modelos</a>.",
+ "price_btn2": "Ver en el catálogo de modelos",
+ "cta_h2": "Elige modelo y empieza a llamarlo con una sola clave",
+ "cta_p": "Las cuentas nuevas reciben <b>5 millones de tokens</b> de prueba para que veas los resultados antes de recargar. Los equipos pueden contactar con soporte.",
+ "cta_hub": "Todas las guías de modelos",
+ "foot_brand": "AnyAIGC es un proveedor de API independiente: una clave para más de 300 modelos, compatible con la interfaz de OpenAI, con facturas que puedes emitir tú mismo en la consola.",
+ "disclaimer": "© 2026 AnyAIGC. Los nombres de modelos y las marcas mencionados pertenecen a sus respectivos propietarios. Las descripciones de capacidades proceden de los materiales oficiales de cada proveedor, con la fuente indicada. AnyAIGC es un proveedor de API independiente y no tiene vinculación con los proveedores mencionados.",
+ "foot_cols": [
+  [
+   "Producto",
+   [
+    [
+     "Guías de modelos",
+     "/{lang}/models/"
+    ],
+    [
+     "Catálogo de modelos",
+     "{pricing}"
+    ],
+    [
+     "Documentación de la API",
+     "{docs}"
+    ],
+    [
+     "Empresas",
+     "/{lang}/enterprise"
+    ]
+   ]
+  ],
+  [
+   "Esta página",
+   [
+    [
+     "Capacidades",
+     "#matrix"
+    ],
+    [
+     "Endpoints",
+     "#endpoints"
+    ],
+    [
+     "Precios",
+     "#pricing"
+    ],
+    [
+     "Preguntas frecuentes",
+     "#faq"
+    ]
+   ]
+  ],
+  [
+   "Cuenta y legal",
+   [
+    [
+     "Regístrate",
+     "{reg}"
+    ],
+    [
+     "Consola",
+     "{console}"
+    ],
+    [
+     "Política de privacidad",
+     "{privacy}"
+    ],
+    [
+     "Términos del servicio",
+     "{terms}"
+    ]
+   ]
+  ]
+ ],
+ "faq_tag": "Preguntas frecuentes",
+ "faq_h2": "Preguntas frecuentes sobre la API de LLM",
+ "faq": [
+  [
+   "¿Cómo llamo con una sola clave a modelos de proveedores distintos?",
+   "Usa la misma clave y cambia <code>model</code> en la petición por el ID del modelo que quieras. La mayoría de los modelos usan el endpoint compatible con OpenAI; Claude y Gemini tienen además endpoints nativos. En la sección <a href=\"#endpoints\">Endpoints</a> de arriba verás cuál corresponde a cada modelo."
+  ],
+  [
+   "¿Qué significa «—» en la tabla de capacidades?",
+   "«—» significa que no es compatible: si la documentación oficial del proveedor no indica que admita esa capacidad, se considera no compatible. «✓» significa que los materiales oficiales indican que sí. Las capacidades cambian con las actualizaciones del proveedor, así que prevalece su documentación oficial."
+  ],
+  [
+   "¿Qué modelos sirven para programar?",
+   "En la tabla de capacidades, los modelos con ✓ en la columna «Programación» son los que el proveedor presenta expresamente como modelos de programación o de programación con agentes. También los ves directamente en <a href=\"#pick\">Elegir por necesidad</a>. Los modelos sin ✓ también pueden escribir código, pero el proveedor no los posiciona así."
+  ],
+  [
+   "¿Cómo se calcula el precio?",
+   "Los modelos de chat se cobran por token, con la entrada y la salida a precios distintos, y la entrada que acierta en caché sale más barata. La tabla de precios solo muestra el precio de entrada del nivel base y lo compara con el precio oficial de lista del proveedor. Los precios de salida, de contexto largo, los niveles según la longitud de entrada y la escritura en caché están en la guía de cada modelo. Los precios en tiempo real están en el <a href=\"{pricing}\">catálogo de modelos</a>."
+  ],
+  [
+   "¿Qué significa la etiqueta «Legacy» en un modelo?",
+   "Significa que el proveedor ha marcado oficialmente el modelo como Legacy (versión anterior). Normalmente se puede seguir llamando, pero el proveedor recomienda pasar a la nueva generación. Lo seguimos mostrando para que puedas comparar las versiones antiguas con las nuevas."
+  ],
+  [
+   "¿Por qué solo se comparan las dos últimas generaciones de cada proveedor?",
+   "AnyAIGC ofrece muchos modelos, así que de cada proveedor se comparan la generación más reciente y la anterior, y los distintos niveles de una misma generación se muestran juntos. Los modelos anteriores los encuentras en <a href=\"/{lang}/models/\">todas las guías de modelos</a>."
+  ]
+ ],
+ "strip_lbl": "Disponibles",
+ "pick_tag": "Elegir por necesidad",
+ "pick_h2": "¿Para qué quieres usar un modelo de chat?",
+ "pick_sub": "Elige una necesidad y verás los modelos más recientes de cada proveedor que indican oficialmente soporte para ella. Pulsa «Usar» para ver el precio en el catálogo de modelos y empezar a llamarlos.",
+ "pick_more": "Ver la comparativa completa →",
+ "use_label": "Usar",
+ "col_use": "Usar",
+ "cap_h2_suffix": " en la API: comparativa de modelos",
+ "family": {
+  "claude": {
+   "name": "Claude",
+   "vendor": "Anthropic"
+  },
+  "gpt": {
+   "name": "GPT",
+   "vendor": "OpenAI"
+  },
+  "gemini": {
+   "name": "Gemini",
+   "vendor": "Google"
+  },
+  "grok": {
+   "name": "Grok",
+   "vendor": "xAI"
+  },
+  "deepseek": {
+   "name": "DeepSeek",
+   "vendor": "DeepSeek"
+  },
+  "qwen": {
+   "name": "Qwen",
+   "vendor": "Alibaba Cloud"
+  },
+  "kimi": {
+   "name": "Kimi",
+   "vendor": "Moonshot AI"
+  },
+  "glm": {
+   "name": "GLM",
+   "vendor": "Zhipu AI"
+  },
+  "doubao": {
+   "name": "Doubao Seed",
+   "vendor": "ByteDance"
+  },
+  "minimax": {
+   "name": "MiniMax",
+   "vendor": "MiniMax"
+  },
+  "mimo": {
+   "name": "MiMo",
+   "vendor": "Xiaomi"
+  },
+  "hy4": {
+   "name": "Hy4",
+   "vendor": "Tencent"
+  }
+ },
+ "hero_code_title": "Python · OpenAI SDK",
+ "hero_code": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"https://anyaigc.ai/v1\",\n    api_key=os.environ[\"ANYAIGC_API_KEY\"],\n)\n\nresp = client.chat.completions.create(\n    model=\"⟦deepseek-v4.1-flash⟧\",\n    messages=[{\"role\": \"user\", \"content\": \"Explica en tres frases qué es un modelo MoE\"}],\n)\nprint(resp.choices[0].message.content)",
+ "hero_code_note": "Cambia <b>model</b> por el ID de cualquier modelo para usar el de otro proveedor. Claude y Gemini tienen además endpoints nativos (consulta «Endpoints» más abajo).",
+ "stat_long": "con contexto de 1 millón",
+ "picks": [
+  [
+   "coding",
+   "Programar y crear agentes de programación",
+   "Modelos que los materiales oficiales presentan expresamente como modelos de programación o de programación con agentes."
+  ],
+  [
+   "long_context",
+   "Leer de una vez material muy largo",
+   "Modelos cuyos materiales oficiales indican una ventana de contexto de 1 millón de tokens."
+  ],
+  [
+   "reasoning",
+   "Pensar bien antes de responder",
+   "Modelos cuyos materiales oficiales indican un modo de razonamiento."
+  ],
+  [
+   "vision",
+   "Ver imágenes y leer capturas de documentos",
+   "Modelos cuyos materiales oficiales indican entrada de imágenes."
+  ],
+  [
+   "av",
+   "Escuchar audio o ver vídeo",
+   "Modelos cuyos materiales oficiales indican entrada de audio o de vídeo. Los que solo aceptan imágenes no cuentan."
+  ],
+  [
+   "search",
+   "Responder con información reciente",
+   "Modelos cuyos materiales oficiales indican búsqueda web integrada en la API."
+  ]
+ ],
+ "role_legacy": "Legacy",
+ "ep_tag": "Endpoints",
+ "ep_h2": "Qué endpoint usa cada proveedor",
+ "ep_sub": "Una sola clave sirve para todos. La mayoría de los modelos usan el endpoint compatible con OpenAI; Claude y Gemini tienen además sus propios endpoints nativos.",
+ "ep_models": "Modelos: ",
+ "endpoints": [
+  [
+   "/v1/chat/completions",
+   "Endpoint compatible con OpenAI (Chat Completions)",
+   "Con el SDK oficial de OpenAI solo tienes que cambiar <code>base_url</code> por <code>https://anyaigc.ai/v1</code>; el resto del código no cambia.",
+   "Familia GPT (excepto gpt-5.5-pro), Gemini, Grok, DeepSeek, Qwen, Kimi, GLM, Doubao Seed, MiniMax, MiMo, Hunyuan Hy4 y otros"
+  ],
+  [
+   "/v1/messages",
+   "Endpoint Anthropic Messages",
+   "Es el formato nativo de Claude; herramientas como Claude Code pueden usarlo directamente.",
+   "Todos los modelos Claude; Grok 4.3 a 4.7 y Hunyuan Hy4 también lo admiten"
+  ],
+  [
+   "/v1/responses",
+   "Endpoint OpenAI Responses",
+   "La familia GPT lo admite además de Chat Completions. gpt-5.5-pro solo admite este endpoint: no admite Chat Completions ni streaming.",
+   "Familia GPT"
+  ],
+  [
+   "/v1beta/models/<modelo>:generateContent",
+   "Endpoint nativo de Gemini",
+   "Es el formato nativo de Gemini y no hace falta una cuenta de Google Cloud; también puedes usar el endpoint compatible con OpenAI de arriba.",
+   "Todos los modelos Gemini"
+  ]
+ ],
+ "cap_note": "Aquí solo se muestran los modelos más recientes que cada proveedor recomienda oficialmente ahora; los modelos Legacy y los anteriores están en la tabla de capacidades de arriba.",
+ "more_lbl": "Ver los {n} modelos restantes",
+ "gen_latest": "Última generación",
+ "gen_prev": "Generación anterior",
+ "col_ctx": "Ventana de contexto",
+ "col_out": "Salida máxima",
+ "col_in": "Tipos de entrada",
+ "col_official": "Precio oficial (entrada / 1M tokens)",
+ "col_ai_price": "Precio AnyAIGC (entrada / 1M tokens)",
+ "col_discount": "Ahorro",
+ "official_none": "—",
+ "disc_none": "—",
+ "disc_fmt": "Ahorra {n} %",
+ "official_idle": "Fuera de hora punta: {p}",
+ "official_later": "{p} a partir de {d}",
+ "official_promo": "Oficial: {n} % menos hasta {d}",
+ "official_promo_nodate": "Oferta temporal: {n} % menos",
+ "models": {
+  "claude-fable-5-2": {
+   "rel": "Publicado el 9 de noviembre de 2026, para razonamiento de alta dificultad y tareas de agentes de larga duración.",
+   "diff": "La velocidad de salida es hasta un 30 % mayor que la de Fable 5.1. Añade un modo rápido opcional que acelera la generación hasta unas 2.5 veces, con un precio más alto. Mejoran la programación, el razonamiento y la visión; la ventana de contexto, la salida máxima y el nivel de razonamiento predeterminado son los mismos que en la 5.1.",
+   "str": [
+    "Razonamiento adaptativo siempre activado, con cinco niveles de razonamiento ajustables",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+    "Modo rápido opcional que acelera la generación hasta unas 2.5 veces",
+    "Admite entrada de texto e imágenes; la salida es texto"
+   ],
+   "scn": [
+    "Sesiones de agente que duran varias horas",
+    "Investigación en profundidad de varios pasos",
+    "Convertir un análisis en un documento, una hoja de cálculo o una presentación terminados",
+    "Migraciones de software complejas y optimización de código"
+   ]
+  },
+  "claude-opus-5-5": {
+   "rel": "Publicado el 22 de septiembre de 2026. Pertenece a la serie Claude 5.5 y está pensado para la programación con agentes de larga duración y el trabajo del conocimiento.",
+   "diff": "En la mayoría de las tareas rinde a un nivel similar al de Fable 5.1 y su salida es más de un 30 % más rápida que la de Opus 5. La fecha de corte de conocimiento fiable pasa de mayo a junio de 2026. El razonamiento queda siempre activado, sin posibilidad de desactivarlo, y ya no se puede forzar el uso de una herramienta concreta.",
+   "str": [
+    "Pensado para la programación con agentes de larga duración y el trabajo del conocimiento",
+    "Para la mayoría de los casos se recomienda empezar por este modelo",
+    "Razonamiento adaptativo siempre activado; el nivel de razonamiento predeterminado es medio",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Agentes de programación autónomos que trabajan durante horas seguidas",
+    "Refactorizaciones de código a gran escala",
+    "Ingeniería de sistemas complejos",
+    "Flujos de trabajo centrados en la visión y uso del ordenador"
+   ]
+  },
+  "claude-sonnet-5-5": {
+   "rel": "Publicado el 28 de septiembre de 2026. Pertenece a la serie Claude 5.5 y está pensado para la programación diaria, los agentes y las cargas de trabajo empresariales.",
+   "diff": "Frente a Sonnet 5, su salida es más de un 30 % más rápida y la fecha de corte de conocimiento fiable pasa de enero a junio de 2026. Ya no se puede forzar el uso de una herramienta concreta.",
+   "str": [
+    "Equilibra velocidad e inteligencia; en la comparación de latencia entre modelos figura como «rápido»",
+    "Pensado para la programación diaria, los agentes y las cargas de trabajo empresariales",
+    "Razonamiento adaptativo activado por defecto, con nivel de razonamiento ajustable",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Generación de código y corrección de errores del día a día",
+    "Análisis de datos",
+    "Creación de contenido: documentos, presentaciones y hojas de cálculo",
+    "Comprensión visual y llamadas a herramientas por parte de agentes"
+   ]
+  },
+  "claude-haiku-5-5": {
+   "rel": "Publicado el 7 de octubre de 2026, para tareas de alta concurrencia y sensibles al coste.",
+   "diff": "Frente a Haiku 4.5, la ventana de contexto pasa de 200K tokens a 1 millón de tokens y la salida máxima de 64K tokens a 128K tokens; es la primera vez que un modelo de nivel Haiku ofrece un nivel de razonamiento ajustable. Usa un tokenizador nuevo, con el que el mismo texto cuenta aproximadamente un 30 % más de tokens.",
+   "str": [
+    "Pensado para tareas de alta concurrencia y sensibles a la latencia",
+    "Razonamiento adaptativo activado por defecto, con nivel de razonamiento ajustable",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Clasificación, enrutamiento y extracción de información",
+    "Tareas repetitivas como resúmenes, compresión de contexto y consultas a bases de datos",
+    "Tareas de subagentes dentro de sistemas multiagente",
+    "Escenarios sensibles a la velocidad, como la atención al cliente en tiempo real y el manejo del navegador"
+   ]
+  },
+  "claude-fable-5-1": {
+   "rel": "Publicado el 1 de septiembre de 2026. Anthropic ya lo marca como modelo de generación anterior (Legacy); sigue disponible para llamadas y se recomienda migrar a Fable 5.2.",
+   "str": [
+    "Pensado para programación, trabajo del conocimiento y tareas de larga duración",
+    "Razonamiento adaptativo siempre activado; el nivel de razonamiento predeterminado es alto",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Programación",
+    "Trabajo del conocimiento",
+    "Resolución de problemas de larga duración",
+    "Investigación científica"
+   ]
+  },
+  "claude-opus-5": {
+   "rel": "Publicado el 24 de julio de 2026. Anthropic ya lo marca como modelo de generación anterior (Legacy); sigue disponible para llamadas y se recomienda migrar a Opus 5.5.",
+   "str": [
+    "Rendimiento cercano al de Fable 5",
+    "Razonamiento adaptativo activado por defecto; el nivel de razonamiento predeterminado es alto",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Tareas de ingeniería de software",
+    "Trabajo del conocimiento"
+   ]
+  },
+  "claude-sonnet-5": {
+   "rel": "Publicado el 30 de junio de 2026. Anthropic ya lo marca como modelo de generación anterior (Legacy); sigue disponible para llamadas y se recomienda migrar a Sonnet 5.5.",
+   "str": [
+    "Pensado para tareas de agentes: planifica, usa herramientas como el navegador y la terminal y funciona de forma autónoma",
+    "Rendimiento cercano al de Opus 4.8",
+    "Razonamiento adaptativo activado por defecto; el nivel de razonamiento predeterminado es alto",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición"
+   ],
+   "scn": [
+    "Tareas de agentes, que incluyen planificación, uso de herramientas y funcionamiento autónomo",
+    "Programación y trabajo del conocimiento"
+   ]
+  },
+  "deepseek-v4.1-flash": {
+   "rel": "Publicado el 10 de septiembre de 2026 y actualizado el 17 de octubre de 2026 a la versión 1017.",
+   "diff": "Añade entrada nativa de imágenes, que la generación anterior (V4 Pro) no admitía. Usa una nueva estructura MoE de 552B parámetros; DeepSeek indica que su caché KV necesita 1/4 de la HBM y 1/8 del SSD que necesitaba la generación anterior.",
+   "str": [
+    "El modelo más pequeño de la nueva familia de arquitectura, con comprensión de imágenes nativa",
+    "MoE de 552B parámetros, con 8B activos en la entrada y 16B en la salida",
+    "La versión 1017 acorta el tiempo de ejecución de las tareas y la longitud de la salida, y mejora a la vez el rendimiento y el coste",
+    "La API permite usar directamente búsqueda web, lectura de enlaces y entrada de archivos (PDF, Office, imágenes, etc.)"
+   ],
+   "scn": [
+    "Visión: describir imágenes, reconocer texto en capturas de pantalla y analizar gráficos",
+    "Preguntas con búsqueda web: busca en la web y responde con citas, o lee los enlaces del mensaje",
+    "Subir archivos PDF u Office y responder a partir de su contenido",
+    "Construir proyectos completos desde cero, como desarrollo de juegos o modelado 3D"
+   ]
+  },
+  "deepseek-v4-pro": {
+   "rel": "Versión preliminar publicada el 24 de abril de 2026; versión estable disponible desde el 13 de agosto de 2026.",
+   "str": [
+    "1.6T de parámetros totales y 49B activos",
+    "La versión estable refuerza las capacidades de agente y mejora de forma especialmente notable el rendimiento en producción",
+    "Adaptado y optimizado para productos de agentes como Claude Code, OpenClaw, OpenCode y CodeBuddy",
+    "Compatible de forma nativa con la Responses API de OpenAI y adaptado a Codex"
+   ],
+   "scn": [
+    "Programación con agentes (Agentic Coding)",
+    "Integración con herramientas de agentes como Claude Code, OpenCode y Codex",
+    "Generación de código y de documentos, como las diapositivas de contenido de una presentación",
+    "Tareas complejas de agente, para las que DeepSeek recomienda activar el razonamiento y ponerlo en el nivel más alto"
+   ]
+  },
+  "doubao-seed-2-1-pro": {
+   "rel": "Modelo Pro de la serie Seed 2.1. La versión 260628 se publicó en junio de 2026 y la 260915 en septiembre de 2026.",
+   "diff": "Seed 2.1 mejora de forma notable tanto en agentes de propósito general como en ingeniería de código. Pro se ha actualizado en tres frentes (entrega de proyectos de programación, ejecución de tareas de agentes de largo recorrido y comprensión multimodal) y comprende mejor los requisitos, planifica mejor a largo plazo y corrige con más constancia.",
+   "str": [
+    "La versión 260915 aborda tareas empresariales reales y complejas con mejor planificación autónoma, ejecución de cadenas largas y corrección dinámica",
+    "En la versión 260915, la ventana de contexto es de 1024K, la entrada máxima de 1024K y la salida máxima de 256K",
+    "Admite entrada de texto, imágenes y vídeo, con un procesamiento más preciso de la información visual compleja y del contenido de vídeo",
+    "La versión 260915 refuerza de forma integral la ejecución de agentes de largo recorrido, la investigación fiable y la comprensión multimodal"
+   ],
+   "scn": [
+    "Tareas de programación complejas y entrega de proyectos de ingeniería de varios pasos",
+    "Tareas de agentes que requieren ejecución de cadenas largas",
+    "Ofimática e investigación profesional: generar presentaciones PPT de clase, analizar tablas complejas y redactar informes sectoriales",
+    "Generar páginas interactivas directamente a partir de planos de vivienda, diseños y vídeos"
+   ]
+  },
+  "doubao-seed-2-1-turbo": {
+   "rel": "Modelo Turbo de la serie Seed 2.1, publicado en junio de 2026.",
+   "diff": "Seed 2.1 mejora de forma notable tanto en agentes de propósito general como en ingeniería de código. Turbo mejora en conjunto la programación, los agentes y las capacidades multimodales, con mejor planificación autónoma, ejecución de cadenas largas y corrección dinámica.",
+   "str": [
+    "Bajo coste y baja latencia con un conjunto completo de funciones, pensado para producción a gran escala",
+    "Según el proveedor, su rendimiento es comparable al de Doubao-Seed-2.1-pro",
+    "Mejor planificación autónoma, ejecución de cadenas largas y corrección dinámica",
+    "Ventana de contexto de 256K, entrada máxima de 256K y salida máxima de 256K"
+   ],
+   "scn": [
+    "Tareas de programación, agentes y comprensión multimodal que requieren atender de forma estable un gran volumen de llamadas en línea",
+    "Despliegues empresariales que priorizan el coste, el rendimiento (throughput) y las llamadas por lotes"
+   ]
+  },
+  "doubao-seed-2-0-lite": {
+   "rel": "Modelo omnimodal ligero para despliegues empresariales a gran escala; la versión 260428 se publicó en abril de 2026.",
+   "str": [
+    "Comprensión conjunta entre las cuatro modalidades: texto, imágenes, voz y vídeo",
+    "Integra análisis conjunto de audio e imagen, búsqueda temporal en vídeos largos y análisis de audio en todas sus dimensiones",
+    "La nueva versión de finales de abril mejora las capacidades de agente, programación y GUI",
+    "La versión 260428 es una versión de soporte a largo plazo (LTS), con al menos 1 año de ciclo de vida garantizado y fecha de retirada más temprana el 30 de abril de 2027"
+   ],
+   "scn": [
+    "Cargas de inferencia omnimodal de gran volumen",
+    "Comprensión sincronizada de audio y vídeo y búsqueda temporal en vídeos largos",
+    "Operación de GUI en bucle cerrado",
+    "Comprensión y reconstrucción de gráficos complejos"
+   ]
+  },
+  "doubao-seed-2-0-mini": {
+   "rel": "Modelo omnimodal ligero y equilibrado; la versión 260428 se publicó en abril de 2026.",
+   "str": [
+    "Comprensión de las cuatro modalidades (texto, imágenes, voz y vídeo) y razonamiento entre modalidades",
+    "Cadena de razonamiento simplificada, con razonamientos más cortos y mayor eficiencia de tokens, para mejorar la velocidad de respuesta y la estabilidad",
+    "Procesamiento reforzado de varios idiomas, incluidos los de menor difusión",
+    "La versión 260428 es una versión de soporte a largo plazo (LTS), con al menos 1 año de ciclo de vida garantizado y fecha de retirada más temprana el 30 de abril de 2027"
+   ],
+   "scn": [
+    "Análisis multimodal ligero de uso general",
+    "Razonamiento entre modalidades con audio, vídeo e imágenes"
+   ]
+  },
+  "gemini-4-carbon": {
+   "rel": "Lanzamiento oficial el 10 de noviembre de 2026, para programación continua con agentes, trabajo del conocimiento multimodal, razonamiento científico y ciberdefensa.",
+   "diff": "La entrada, el razonamiento y la salida comparten una única ventana de 1.048.576 tokens (la serie Gemini 3 tenía por separado 1M de entrada y 64K de salida); con decodificación larga, una sola respuesta puede superar los 64K y llegar hasta 1M de tokens. La caché solo admite caché implícita y ya no la explícita; con el precio oficial de Google, los aciertos de caché cuestan un 95 % menos (hasta un 90 % en la serie Gemini 3).",
+   "str": [
+    "En los problemas difíciles gasta más tokens de razonamiento para explorar hipótesis, verificar resultados y revisar casos límite; el nivel de razonamiento permite equilibrar calidad, latencia y coste",
+    "Entrada, razonamiento y salida comparten una ventana de 1.048.576 tokens; la decodificación larga permite que una sola respuesta llegue hasta 1M de tokens (menos la entrada)",
+    "Al procesar PDF, tablas y presentaciones densos, hace menos afirmaciones sin respaldo y respeta estrictamente el formato de salida",
+    "En bases de código complejas localiza la causa raíz y comprueba las correcciones con pruebas"
+   ],
+   "scn": [
+    "Análisis de causa raíz complejo, diseño de arquitectura y demostraciones científicas",
+    "Síntesis de material multimodal denso, como PDF, tablas y presentaciones",
+    "Tareas de ingeniería con varios agentes que colaboran y tareas en segundo plano de larga duración",
+    "Ciberdefensa, detección y corrección de vulnerabilidades"
+   ]
+  },
+  "gemini-4-hydrogen": {
+   "rel": "Lanzamiento oficial el 12 de noviembre de 2026; equilibra velocidad y eficiencia y está pensado para la programación diaria y los flujos de trabajo con agentes.",
+   "diff": "Google afirma que reduce más de 5 veces el contenido inventado respecto a Gemini 3.8 Flash. Añade el nivel de razonamiento xhigh y el nivel predeterminado pasa de medium a high. Entrada, razonamiento y salida comparten una ventana de 1.048.576 tokens, la decodificación larga permite llegar hasta 1M de tokens de salida y la caché solo admite caché implícita, no explícita.",
+   "str": [
+    "Equilibra velocidad y eficiencia; adecuado para ejecutar con rapidez todo tipo de flujos de trabajo con agentes",
+    "Las llamadas a herramientas de lectura y búsqueda pueden lanzarse en paralelo y por lotes, y se adapta mejor cuando una llamada falla",
+    "Cuatro niveles de razonamiento: low, medium, high (predeterminado) y xhigh, para equilibrar latencia y coste",
+    "Lee y sintetiza tablas, gráficos, PDF densos, imágenes, audio y vídeo; al analizar vídeo puede examinar fotogramas concretos"
+   ],
+   "scn": [
+    "Aplicaciones web interactivas y cambios de código del día a día",
+    "Pipelines de procesamiento de documentos multimodales",
+    "Tareas de subagentes en paralelo",
+    "Programación y depuración iterativas a nivel de repositorio"
+   ]
+  },
+  "gemini-3.8-flash": {
+   "rel": "Lanzamiento oficial el 2 de septiembre de 2026. Google ya lo considera un modelo Flash de la generación anterior y recomienda actualizar a Gemini 4 Hydrogen.",
+   "str": [
+    "Pensado para ingeniería de software de largo recorrido: tareas de programación del mundo real, refactorizaciones complejas de varios archivos y ejecución determinista de herramientas",
+    "En escenarios de agente autónomo planifica en varios pasos y orquesta herramientas, con menos bucles fallidos y menos errores",
+    "Niveles de razonamiento ajustables: low, medium (predeterminado) y high; bajarlo en tareas cotidianas reduce el consumo de tokens",
+    "Mantiene la velocidad y la eficiencia de costes de la serie Flash; las tareas largas y complejas consumen más tokens"
+   ],
+   "scn": [
+    "Pipelines de respuesta a incidentes, chat en tiempo real, borradores de texto y análisis rápido de datos (nivel de razonamiento bajo)",
+    "Código complejo y tareas de agentes (medium, el valor predeterminado)",
+    "Razonamiento profundo, matemáticas y tareas difíciles de varios pasos (high)",
+    "Flujos de trabajo empresariales complejos y pipelines de datos a gran escala"
+   ]
+  },
+  "gemini-3.1-pro-preview": {
+   "rel": "Publicado el 19 de febrero de 2026; sigue en versión preliminar (Preview).",
+   "str": [
+    "Frente a la serie Gemini 3 Pro, razona mejor, usa los tokens con más eficiencia y da respuestas mejor fundamentadas y coherentes con los hechos",
+    "Optimizado en comportamiento y facilidad de uso para ingeniería de software",
+    "Pensado para flujos de trabajo con agentes que necesitan llamar a herramientas con precisión y completar con fiabilidad ejecuciones de varios pasos",
+    "Límite de entrada de 1.048.576 tokens y límite de salida de 65.536 tokens"
+   ],
+   "scn": [
+    "Tareas de agentes y programación avanzada",
+    "Comprensión de contexto largo o multimodal",
+    "Desarrollo de algoritmos",
+    "Agentes que combinan bash y herramientas personalizadas"
+   ]
+  },
+  "glm-5.4": {
+   "rel": "Publicado el 23 de noviembre de 2026; primer modelo insignia con arquitectura Loop Transformer.",
+   "diff": "Frente a GLM-5.3 añade comprensión visual: la entrada admite vídeo, imágenes, texto y archivos (GLM-5.3 solo admite texto). En las conversaciones de varios turnos conserva por defecto el razonamiento del historial. Es el primero con arquitectura Loop Transformer. La ventana de contexto y la salida máxima son las mismas que en GLM-5.3.",
+   "str": [
+    "Primer modelo insignia con arquitectura Loop Transformer",
+    "La entrada admite vídeo, imágenes, texto y archivos; la salida es texto",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens",
+    "Amplía la programación a la producción de vídeo, el desarrollo de juegos, el modelado 3D y el diseño mecánico"
+   ],
+   "scn": [
+    "Generar y editar vídeo con código",
+    "Crear juegos completos",
+    "Modelado 3D y diseño mecánico, por ejemplo construir con FreeCAD el modelo de un brazo robótico de seis ejes"
+   ]
+  },
+  "glm-5.3": {
+   "rel": "Publicado el 18 de agosto de 2026; usa el mismo modelo base que GLM-5.2, con un posentrenamiento que refuerza la programación.",
+   "str": [
+    "Usa el mismo modelo base que GLM-5.2; toda la mejora procede del posentrenamiento",
+    "Mejora un 50 % respecto a GLM-5.2 en el benchmark interno Z.ai Code Bench de Zhipu AI",
+    "Razonamiento siempre activado, con tres niveles: bajo, alto y máximo",
+    "Solo admite entrada de texto; ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens"
+   ],
+   "scn": [
+    "Ingeniería de software compleja",
+    "Operaciones en la terminal",
+    "Tareas de agentes de largo recorrido",
+    "Detección de vulnerabilidades y análisis de seguridad"
+   ]
+  },
+  "glm-5.3-flash": {
+   "rel": "Publicado el 26 de agosto de 2026; primer modelo multimodal nativo de la serie GLM-5.",
+   "str": [
+    "La entrada admite vídeo, imágenes, texto y archivos; la salida es texto",
+    "320B de parámetros totales y 18B activos, con atención híbrida dispersa y lineal",
+    "Frente a GLM-5.3, el cálculo de atención se reduce 3.01 veces y la caché KV 4.44 veces",
+    "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens"
+   ],
+   "scn": [
+    "Reconstruir una aplicación frontend a partir de capturas de pantalla, diseños de varias páginas o grabaciones de pantalla",
+    "Generar documentos ofimáticos como PPTX, PDF, DOCX y XLSX y renderizarlos para comprobar la maquetación",
+    "Investigación financiera, modelos de valoración e informes de análisis",
+    "Comprensión y edición de vídeo"
+   ]
+  },
+  "glm-5.2": {
+   "rel": "Publicado el 16 de junio de 2026; modelo insignia para tareas de largo recorrido.",
+   "str": [
+    "Pensado para tareas de largo recorrido; su contexto de 1 millón de tokens permite alojar el contexto de ingeniería de un proyecto entero",
+    "Entrenado de forma específica durante varios meses para escenarios de agentes de programación de largo recorrido",
+    "Zhipu AI publica una puntuación de 81.0 en Terminal-Bench 2.1 (GLM-5.1: 62.0) y de 62.1 en SWE-bench Pro (GLM-5.1: 58.4)",
+    "Compatible con MCP, para conectar herramientas y fuentes de datos externas"
+   ],
+   "scn": [
+    "Asumir una base de código a nivel de proyecto: entender todo el proyecto y producir diagramas de arquitectura y una lista de deuda técnica",
+    "Refactorizaciones de largo recorrido, de varios pasos y que abarcan varios archivos",
+    "Desarrollo de clientes Android y depuración en dispositivos reales",
+    "Migrar aplicaciones web a mini programas de WeChat"
+   ]
+  },
+  "gpt-6.2-astra": {
+   "rel": "Disponible en la API desde el 17 de noviembre de 2026, lanzado junto con GPT-6.2 Sol.",
+   "diff": "En Agents’ Last Exam, la evaluación de trabajo profesional de varios pasos publicada por OpenAI, obtiene 5.2 puntos más que GPT-6 Astra.",
+   "str": [
+    "Pensado para los proyectos más difíciles, de principio a fin",
+    "Puede crear y modificar software, operar ordenadores y manejar documentos",
+    "Las presentaciones, hojas de cálculo y documentos que genera se ajustan mejor a las convenciones del sector y a las plantillas proporcionadas",
+    "En la Responses API hay disponible una versión beta multiagente para delegar tareas en subagentes"
+   ],
+   "scn": [
+    "Desarrollo de software y modificación de bases de código existentes",
+    "Trabajo de frontend, como sitios web, juegos y diseño 3D",
+    "Documentos, hojas de cálculo y presentaciones profesionales en áreas como derecho, ventas, finanzas y contabilidad",
+    "Operaciones precisas con el ordenador en herramientas de CAD y simulación"
+   ]
+  },
+  "gpt-6.2-sol": {
+   "rel": "Disponible en la API desde el 17 de noviembre de 2026, lanzado junto con GPT-6.2 Astra.",
+   "diff": "OpenAI afirma que es más inteligente y eficiente que GPT-6.1 Sol; en la evaluación interna GDPval v2 de OpenAI obtiene 5.3 puntos más.",
+   "str": [
+    "Pensado para el trabajo cotidiano, con equilibrio entre rendimiento y coste",
+    "En FrontierCode 2.0 de Cognition queda a menos de 0.5 puntos de GPT-6.2 Astra (ambos en Max)",
+    "En la Responses API puede usar herramientas como la búsqueda web y el uso del ordenador, y también la versión beta multiagente para delegar subtareas"
+   ],
+   "scn": [
+    "Programación y flujos de trabajo con agentes",
+    "Modelo predeterminado para tareas técnicas y no técnicas",
+    "Impulsar agentes a gran escala",
+    "Gestiones del día a día, como elegir una guardería o planificar las comidas"
+   ]
+  },
+  "gpt-6.1-terra": {
+   "rel": "Disponible en la API desde el 26 de octubre de 2026; es un modelo rápido y eficiente centrado en el razonamiento visual, el uso del ordenador y la escritura.",
+   "diff": "Frente a GPT-5.6 Terra mejora de forma clara en ingeniería de software: con un nivel de razonamiento bajo, la tasa de error baja del 53.6 % al 16.7 %; en Terminal-Bench 4.0 con el nivel de razonamiento máximo resuelve el 50.3 % de las tareas, frente al 21.5 % publicado para GPT-5.6 Terra.",
+   "str": [
+    "Razonamiento visual: asocia fotos de producto con entradas de catálogo e interpreta planos técnicos",
+    "Uso del ordenador con precisión: reconoce interfaces de aplicaciones y ejecuta acciones",
+    "Escritura más clara y natural, para redactar y revisar textos",
+    "Completa tareas más de tres veces más rápido que GPT-6 Astra y GPT-6.1 Sol (datos publicados por OpenAI)"
+   ],
+   "scn": [
+    "Asociar fotos de producto con entradas de catálogo",
+    "Interpretar planos técnicos",
+    "Ejecutar acciones en la interfaz de una aplicación, por ejemplo rellenar formularios",
+    "Automatización por lotes de alta frecuencia, por ejemplo leer las facturas recibidas y registrarlas en el software financiero"
+   ]
+  },
+  "gpt-6-luna": {
+   "rel": "Disponible en la API desde el 22 de septiembre de 2026, lanzado junto con GPT-6 Sol.",
+   "diff": "Con un nivel de razonamiento alto en AutomationBench, supera a GPT-5.6 Luna en 5.4 puntos porcentuales.",
+   "str": [
+    "Modelo eficiente para tareas concretas de gran volumen",
+    "Método de entrenamiento similar al de Astra",
+    "Obtiene un 66.6 % en DeepSWE v1.1 con el nivel de razonamiento máximo"
+   ],
+   "scn": [
+    "Tareas concretas de gran volumen",
+    "Procesamiento rápido y eficiente a escala en el trabajo diario"
+   ]
+  },
+  "gpt-6.1-sol": {
+   "rel": "Disponible en la API desde el 29 de septiembre de 2026; es la versión mejorada de GPT-6 Sol y su sucesor es GPT-6.2 Sol.",
+   "str": [
+    "En programación con agentes, uso del ordenador y trabajo profesional se acerca a GPT-6 Astra",
+    "Iguala a GPT-6 Astra en DeepSWE v1.1",
+    "Con un nivel de razonamiento bajo, la proporción de respuestas con errores factuales baja del 11.4 % al 7.7 % respecto a GPT-6 Sol",
+    "Con el nivel de razonamiento máximo, en el conjunto offline de OSWorld 2.0 supera a GPT-6 Sol en 7 puntos porcentuales"
+   ],
+   "scn": [
+    "Programación y depuración complejas",
+    "Manejo del ordenador",
+    "Comprensión de documentos y ejecución de procesos de negocio de varios pasos",
+    "Flujos de trabajo científicos, como análisis de datos y simulación"
+   ]
+  },
+  "gpt-6-astra": {
+   "rel": "Disponible en la API desde el 3 de septiembre de 2026; su sucesor es GPT-6.2 Astra.",
+   "str": [
+    "Pensado para razonamiento complejo, programación, uso del ordenador, investigación y redacción de documentos",
+    "Ofrece un modo rápido de hasta 2 veces la velocidad del modo estándar, con un precio más alto",
+    "Disponible a través de la API de OpenAI, Microsoft Azure y AWS Bedrock",
+    "Cuando una comprobación de seguridad pausa una tarea, la tarea en la Responses API también se detiene"
+   ],
+   "scn": [
+    "Programación compleja",
+    "Tareas de ordenador como rellenar formularios en línea, actualizar fichas de clientes en un CRM u organizar el calendario",
+    "Investigar en línea y redactar resúmenes en el correo o en un editor de documentos",
+    "Generar documentos, hojas de cálculo y presentaciones"
+   ]
+  },
+  "gpt-5.5-pro": {
+   "rel": "Disponible en la API el 24 de abril de 2026; es la versión Pro de GPT-5.5.",
+   "str": [
+    "Dedica más cómputo a razonar a fondo y da respuestas más precisas",
+    "Pensado para problemas más difíciles y con mayores exigencias de precisión",
+    "Los primeros probadores consideran que, frente a GPT-5.4 Pro, sus respuestas son más completas, mejor estructuradas y más precisas, sobre todo en negocios, derecho, educación y ciencia de datos",
+    "Solo admite la Responses API y no admite streaming; la Batch API también está disponible. Algunas peticiones pueden tardar varios minutos, así que conviene usar el modo en segundo plano para evitar timeouts"
+   ],
+   "scn": [
+    "Problemas más difíciles que exigen alta precisión",
+    "Negocios, derecho, educación y ciencia de datos"
+   ]
+  },
+  "grok-4.7": {
+   "rel": "Lanzado en la API de xAI el 21 de septiembre de 2026, para programación, tareas de agentes y trabajo del conocimiento.",
+   "diff": "Se basa en un modelo base nuevo y más grande que el de la 4.6, con un entrenamiento por refuerzo más largo y tareas más difíciles, centrado en problemas que llevan horas resolver. Está adaptado de forma nativa al entorno (harness) de Grok Bot, lo que mejora las tareas de conversación y el trabajo del conocimiento general. La ventana de contexto y los niveles de razonamiento son los mismos que en la 4.6.",
+   "str": [
+    "En tareas difíciles puede trabajar durante más tiempo y revisa y verifica sus propios resultados con más cuidado",
+    "Gestiona mejor los contextos más largos",
+    "Es más hábil creando documentos y presentaciones"
+   ],
+   "scn": [
+    "Programación y tareas de agentes",
+    "Trabajo del conocimiento, como redactar documentos y preparar presentaciones"
+   ]
+  },
+  "grok-4.6": {
+   "rel": "Lanzado en la API de xAI el 12 de agosto de 2026. Sobre la base de la 4.5, mejora sobre todo los agentes de larga duración y el trabajo más complejo de interacción y visión.",
+   "str": [
+    "Mantiene tareas complejas a lo largo de varios pasos",
+    "Convierte ideas de producto amplias en una primera versión que funciona",
+    "Las primeras versiones de proyectos visuales y de interacción son más sólidas que en la 4.5",
+    "El nivel de razonamiento puede ser low, medium, high o xhigh"
+   ],
+   "scn": [
+    "Investigar temas y analizar información",
+    "Trabajo que abarca varias bases de código",
+    "Convertir una idea en una aplicación o un resultado de trabajo completos"
+   ]
+  },
+  "grok-4.5": {
+   "rel": "Lanzado en la API de xAI el 8 de julio de 2026, para programación, tareas de agentes y trabajo del conocimiento.",
+   "str": [
+    "Modelo de programación para software con agentes, ingeniería y flujos de trabajo",
+    "Sus datos de entrenamiento abarcan programación, ciencia, ingeniería y matemáticas",
+    "Se sirve a la velocidad de un modelo rápido, con 80 TPS nominales",
+    "Puede crear documentos de PowerPoint y Word"
+   ],
+   "scn": [
+    "Desarrollo de aplicaciones de principio a fin, del prompt a la publicación",
+    "Tareas de ingeniería en Rust, C/C++ y otros lenguajes",
+    "Crear documentos de PowerPoint y Word"
+   ]
+  },
+  "grok-4.3": {
+   "rel": "En su aviso oficial de retirada (15 de mayo de 2026), xAI lo indica como modelo sustituto de grok-4-1-fast, grok-4-fast, grok-4-0709, grok-3 y otros modelos antiguos; cuando se retiren, las peticiones se redirigirán a él.",
+   "str": [
+    "Rápido y fiable",
+    "Destaca en la llamada a herramientas y en seguir instrucciones",
+    "Ventana de contexto de 1 millón de tokens",
+    "El nivel de razonamiento puede ponerse en none para que no razone"
+   ],
+   "scn": [
+    "Con prompts sencillos, si pesan más la latencia y el coste, conviene poner el nivel de razonamiento en none",
+    "En tareas que exigen pensar a fondo, conviene subir el nivel de razonamiento a medium o high"
+   ]
+  },
+  "grok-4-20-reasoning": {
+   "rel": "Grok 4.20 se lanzó el 10 de marzo de 2026; este es su modelo de razonamiento.",
+   "str": [
+    "Alto rendimiento y rapidez",
+    "Destaca en la llamada a herramientas de agentes",
+    "Sigue los prompts al pie de la letra",
+    "Ventana de contexto de 1 millón de tokens"
+   ]
+  },
+  "hy4": {
+   "rel": "Publicado el 4 de noviembre de 2026; modelo de mezcla de expertos con 770B de parámetros en total y 49B activos por token.",
+   "diff": "Frente a Hy4 preview, la escala del preentrenamiento y del posentrenamiento es mayor, y por primera vez admite comprensión visual y uso del ordenador; mejora de forma notable en seguimiento de instrucciones, comprensión de contexto largo, tareas de largo recorrido e investigación en profundidad. En las pruebas propias de Tencent, la tasa de alucinaciones baja del 15.76 % al 5.45 % y los errores especulativos del 23.1 % al 5.6 %.",
+   "str": [
+    "Admite entrada de imágenes: entiende los detalles de una imagen e interpreta gráficos complejos",
+    "Admite uso del ordenador (Computer Use), con tareas entre aplicaciones en la línea de comandos y en interfaces gráficas",
+    "En desarrollo frontend está optimizado para interacciones de interfaz complejas, lógica de negocio y gestión de estado; en desarrollo de juegos se adapta a Unreal Engine, Unity y Godot y se extiende a juegos multijugador",
+    "Pesos del modelo abiertos"
+   ],
+   "scn": [
+    "Ingeniería de software de largo recorrido y tareas de agentes",
+    "Desarrollo frontend y de juegos",
+    "Investigación financiera y manejo de documentos de oficina, con edición colaborativa en tiempo real de Word, Excel y PowerPoint junto con personas",
+    "Investigación científica y razonamiento matemático"
+   ]
+  },
+  "hy4-flash": {
+   "rel": "Publicado el 16 de noviembre de 2026, pensado para tareas cotidianas; solo se activan 12B de parámetros por token.",
+   "str": [
+    "Admite de forma nativa entrada de texto e imagen, con pesos abiertos; los parámetros totales incluyen 64B de parámetros Engram",
+    "Su caché KV equivale a aproximadamente 1/24 de la de Hy3 y 1/6 de la de Hy4, y la velocidad de decodificación supera los 150 tokens por segundo",
+    "Con aprendizaje por refuerzo, los tokens de salida de extremo a extremo se reducen un 50 % de media",
+    "En la evaluación WorkBuddy, frente a Hy4 el tiempo medio por tarea baja un 70 %, el resultado en tareas cotidianas es prácticamente igual y en programación de largo recorrido baja ligeramente; para tareas complejas como la ingeniería de software de largo recorrido, la recomendación oficial sigue siendo Hy4"
+   ],
+   "scn": [
+    "Procesamiento de documentos y creación de presentaciones",
+    "Demos sencillas de frontend",
+    "Uso del ordenador (Computer Use)",
+    "Trabajo de oficina cotidiano y flujos de trabajo de agentes"
+   ]
+  },
+  "kimi-k3.1-pro": {
+   "rel": "Primer modelo de la nueva serie K3.1, con ventana de contexto de 1 millón de tokens",
+   "diff": "K3.1 Pro es una versión de posentrenamiento de K3 con mucha más computación de posentrenamiento; mejoran sobre todo la programación, la creación 3D, la investigación financiera y los agentes de largo recorrido. En el benchmark interno oficial Kimi Code Bench 3.0 Long-horizon, K3.1 Pro obtiene un 61.2 % y K3 un 55.95 %.",
+   "str": [
+    "Mejoras claras en programación, creación 3D, investigación financiera y agentes de largo recorrido",
+    "Optimizado para casos que exigen mucha precisión factual, como la investigación financiera",
+    "Admite visión de forma nativa: acepta imágenes y vídeo como entrada",
+    "El razonamiento está siempre activado y el nivel de razonamiento tiene tres opciones: bajo, alto y máximo"
+   ],
+   "scn": [
+    "Corregir problemas en repositorios de código reales o montar un proyecto completo desde cero",
+    "Hacer juegos con Unity, Unreal Engine y Godot, o modelado 3D con scripts de programas como Blender y CAD",
+    "Investigación financiera, análisis de datos contables y modelado en hojas de cálculo",
+    "Tareas de agentes de largo recorrido que requieren ejecución en varios pasos y llamada a herramientas"
+   ]
+  },
+  "kimi-k3": {
+   "rel": "Modelo de 2.8T de parámetros con visión nativa, disponible en la API de la plataforma de Kimi desde julio de 2026",
+   "str": [
+    "2.8T de parámetros, comprensión visual nativa y ventana de contexto de 1 millón de tokens",
+    "Programación de largo recorrido: completa tareas de ingeniería prolongadas con poca intervención humana",
+    "Combina capturas de pantalla y feedback visual para mejorar el desarrollo de juegos, el frontend y el trabajo con CAD",
+    "El razonamiento está siempre activado y el nivel de razonamiento tiene tres opciones: bajo, alto y máximo"
+   ],
+   "scn": [
+    "Entender y modificar grandes repositorios de código y completar tareas de ingeniería prolongadas con herramientas de terminal",
+    "Mejorar el desarrollo de juegos, el frontend y el CAD con capturas de pantalla y feedback visual",
+    "Trabajo del conocimiento de principio a fin, por ejemplo investigar, analizar y generar un panel interactivo (dashboard)",
+    "Diseño de movimiento, animación y edición de vídeo"
+   ]
+  },
+  "mimo-v2.6-pro": {
+   "rel": "Publicado el 22 de septiembre de 2026; modelo insignia de la serie MiMo-V2.6.",
+   "diff": "La generación anterior, mimo-v2.5-pro, solo admitía entrada de texto; desde mimo-v2.6-pro hay comprensión multimodal, con entrada de texto, imagen, audio y vídeo. La generación anterior dejó de estar disponible el 21 de octubre de 2026.",
+   "str": [
+    "Modelo de razonamiento insignia, omnimodal y a escala de billones de parámetros",
+    "Combina razonamiento espacial 3D, percepción multimodal y uso del ordenador (CUA)",
+    "Tras el entrenamiento con aprendizaje por refuerzo, DeepSWE v1.1 (evaluación de ingeniería de software de largo recorrido) pasa de 58.4 a 72.6 (comparación antes y después del entrenamiento)",
+    "Los pesos del modelo y el informe técnico son de código abierto"
+   ],
+   "scn": [
+    "Proyectos complejos y tareas de largo recorrido",
+    "Ciberseguridad e investigación científica, como el cribado en diseño de materiales y las demostraciones formales de matemáticas en Lean 4",
+    "Construcción de mundos interactivos: generación de juegos 3D, modelado en Blender",
+    "Manejo de software de oficina y productividad para buscar información, editar y procesar datos"
+   ]
+  },
+  "mimo-v2.6-flash": {
+   "rel": "Publicado el 22 de septiembre de 2026; modelo eficiente de la serie MiMo-V2.6.",
+   "diff": "Si no se fija un límite de salida, la longitud de salida predeterminada pasa de 32.768 tokens en la generación anterior mimo-v2.5 a 131.072 tokens. La generación anterior dejó de estar disponible el 21 de octubre de 2026.",
+   "str": [
+    "Modelo de razonamiento eficiente, omnimodal, muy inteligente y de bajo coste",
+    "Tras el entrenamiento con aprendizaje por refuerzo, DeepSWE v1.1 (evaluación de ingeniería de software de largo recorrido) pasa de 48.8 a 65.7 (comparación antes y después del entrenamiento)",
+    "Los pesos del modelo y el informe técnico son de código abierto"
+   ],
+   "scn": [
+    "Llamadas frecuentes en el trabajo de oficina profesional",
+    "Tareas a gran escala"
+   ]
+  },
+  "minimax-m3.1-flash": {
+   "rel": "Nueva generación de modelos Flash publicada el 19 de octubre de 2026, concebida como modelo eficiente para el trabajo diario.",
+   "diff": "La profundidad de razonamiento se puede ajustar entre cinco niveles: low, medium, high, xhigh y max; MiniMax M3 no permite ajustarla.",
+   "str": [
+    "Velocidad de salida de más de 200 tokens por segundo, con una mediana (P50) estable de más de 170 tokens por segundo",
+    "El coste de uso global en tareas de agentes es un 70 % menor que el de su generación anterior",
+    "Obtiene un 73.7 % en DeepSWE v1.1, 61.7 en OSWorld V2 y un 82 % en CyberGym",
+    "Admite de forma nativa entrada de texto, imagen y vídeo, con una ventana de contexto de 1.000.000 de tokens"
+   ],
+   "scn": [
+    "Flujos de trabajo empresariales entre sistemas SaaS, que abarcan ventas, marketing, operaciones, atención al cliente, finanzas y recursos humanos",
+    "Desarrollo de software: entiende el código por sí solo, desarrolla funciones, corrige problemas y los valida con pruebas",
+    "Uso del ordenador y ejecución de tareas entre aplicaciones",
+    "Ciberseguridad: auditoría de código, parcheo de vulnerabilidades, pruebas de penetración, análisis de malware e ingeniería inversa"
+   ]
+  },
+  "minimax-m3": {
+   "rel": "Publicado el 1 de junio de 2026, para razonamiento de agentes, uso de herramientas, programación, entrada de conversación multimodal y tareas de contexto largo.",
+   "str": [
+    "Multimodal de forma nativa, con un contexto de hasta 1.000.000 de tokens y un mínimo garantizado de 512K tokens",
+    "Usa la arquitectura de atención dispersa propia MiniMax Sparse Attention (MSA)",
+    "Capaz de descomponer tareas por sí solo, llamar a herramientas y razonar en varios pasos",
+    "Obtiene 83.5 en BrowseComp"
+   ],
+   "scn": [
+    "Tareas de agentes de largo recorrido",
+    "Programación de largo recorrido",
+    "Comprensión de vídeos largos",
+    "Asistentes de programación con IA y flujos de trabajo automatizados"
+   ]
+  },
+  "qwen3.8-max": {
+   "rel": "Publicado el 3 de agosto de 2026; disponible a través de la API de Alibaba Cloud Model Studio",
+   "str": [
+    "Arquitectura MoE dispersa con 2.4T de parámetros en total y 95B activos",
+    "Ventana de contexto de hasta 1 millón de tokens",
+    "Mejora en programación, ofimática, investigación científica y tareas de larga duración, y puede trabajar de forma autónoma durante mucho tiempo",
+    "Comprensión visual nativa: puede procesar documentos de cien páginas, series completas y emisiones en directo de hasta 100 horas"
+   ],
+   "scn": [
+    "Diseño de aplicaciones",
+    "Revisión de documentos legales",
+    "Investigación financiera",
+    "Reconstruir un proyecto web de frontend completo a partir de una captura de pantalla de la interfaz"
+   ]
+  },
+  "qwen3.8-flash": {
+   "rel": "Disponible el 26 de agosto de 2026 en el despliegue internacional de Alibaba Cloud Model Studio; modelo multimodal con contexto nativo de 1 millón de tokens",
+   "str": [
+    "Admite de forma nativa un contexto de 1 millón de tokens: procesa de una vez documentos largos, repositorios de código enteros y conversaciones complejas",
+    "Equilibra razonamiento, generación y velocidad de respuesta",
+    "Comprende imágenes y vídeos largos",
+    "La guía de selección de modelos de Alibaba Cloud Model Studio lo propone como opción que prioriza el coste; conviene comprobar antes de usarlo que el resultado cumple lo que necesitas"
+   ],
+   "scn": [
+    "Programación asistida y corrección autónoma de código",
+    "Flujos de trabajo de agentes",
+    "Manejo de aplicaciones de escritorio",
+    "Análisis de gráficos y vídeos largos"
+   ]
+  },
+  "qwen3.8-27b": {
+   "rel": "Disponible el 17 de agosto de 2026 en el despliegue internacional de Alibaba Cloud Model Studio; modelo de pesos abiertos de la serie Qwen3.8",
+   "diff": "Frente a 3.6-27B, mejoran de forma notable la programación y las tareas de oficina tanto en texto como en visión, y completa de principio a fin las tareas complejas con más fiabilidad.",
+   "str": [
+    "Modelo visión-lenguaje denso de 27B de parámetros; los pesos abiertos usan la licencia Apache-2.0",
+    "El modo de razonamiento está activado por defecto y se puede desactivar por petición; la profundidad de razonamiento es ajustable",
+    "Comprensión nativa de imágenes y vídeo, desde gráficos STEM y documentos hasta vídeos de horas de duración",
+    "Mayor capacidad para planificar por sí solo y gestionar el feedback del entorno"
+   ],
+   "scn": [
+    "Tareas complejas de varios pasos",
+    "Programación y trabajo de oficina en escenarios de texto y visión",
+    "Comprensión de gráficos y documentos STEM",
+    "Comprensión de vídeos largos de horas de duración"
+   ]
+  },
+  "qwen3.8-omni-flash": {
+   "rel": "Disponible en Alibaba Cloud Model Studio desde el 17 de septiembre de 2026; orientado a la comprensión de audio y vídeo y al análisis de contenido",
+   "str": [
+    "Entrada omnimodal: acepta texto, imagen, audio y vídeo, y la salida es texto",
+    "Contexto de hasta 1 millón de tokens",
+    "Admite entrada de audio espacial",
+    "La entrada de audio admite 113 idiomas y dialectos"
+   ],
+   "scn": [
+    "Análisis de contenido de audio y vídeo",
+    "Actas de reuniones",
+    "Generación de subtítulos",
+    "Análisis multimodal"
+   ]
+  },
+  "qwen3.7-max": {
+   "rel": "Publicado el 21 de mayo de 2026; modelo de código cerrado pensado para la era de los agentes",
+   "str": [
+    "Puede actuar como agente de programación, desde prototipos de frontend hasta proyectos complejos con muchos archivos",
+    "En una demostración oficial realizó una optimización de kernel totalmente autónoma de 35 horas, con más de 1.000 llamadas a herramientas",
+    "Sirve de asistente de ofimática y productividad mediante integración MCP y orquestación multiagente",
+    "Rinde de forma coherente en distintos entornos de agentes como Claude Code, OpenClaw y Qwen Code"
+   ],
+   "scn": [
+    "De prototipos de frontend a ingeniería de software compleja",
+    "Automatización de oficina y de flujos de trabajo (MCP y orquestación multiagente)",
+    "Tareas de agentes de ejecución autónoma prolongada"
+   ]
+  },
+  "qwen3.7-plus": {
+   "rel": "Disponible en Alibaba Cloud Model Studio desde el 1 de junio de 2026; la guía de selección de modelos lo propone como opción predeterminada que equilibra capacidad y coste",
+   "str": [
+    "Mejora global en visión-lenguaje, y conserva las capacidades de agente para programación, llamada a herramientas y flujos de oficina",
+    "Percibe escenas reales, lee la pantalla y maneja interfaces gráficas",
+    "Genera código a partir de referencias visuales y opera de principio a fin dentro de aplicaciones móviles",
+    "Modelo de la serie Qwen3.7 con muy buena relación calidad-precio"
+   ],
+   "scn": [
+    "Lectura de pantalla y manejo de interfaces gráficas",
+    "Generación de código a partir de referencias visuales",
+    "Operación de principio a fin en aplicaciones móviles",
+    "Programación, llamada a herramientas y flujos de oficina"
+   ]
+  },
+  "qwen3.6-plus": {
+   "rel": "Disponible en Alibaba Cloud Model Studio desde el 1 de abril de 2026; serie Plus de visión-lenguaje nativo",
+   "str": [
+    "Modelo visión-lenguaje nativo, con entrada de imágenes y vídeo",
+    "Mejoras notables en programación: programación con agentes, frontend y Vibe coding",
+    "Mejores capacidades multimodales: reconocimiento de objetos generales, OCR y localización de objetos"
+   ],
+   "scn": [
+    "Programación con agentes",
+    "Desarrollo frontend",
+    "Vibe coding",
+    "OCR y localización de objetos"
+   ]
+  },
+  "qwen4-max": {
+   "rel": "Disponible en Alibaba Cloud Model Studio desde el 16 de noviembre de 2026; nuevo modelo multimodal insignia de la serie Qwen4",
+   "str": [
+    "Integra generación de texto, comprensión de imágenes y vídeo y razonamiento profundo, con ventana de contexto de 1 millón de tokens",
+    "Arquitectura nueva de la serie Qwen4, con 2.4T de parámetros en total y 71B activos por token",
+    "Según la descripción oficial, sirve para desarrollo de programación, ofimática, diseño frontend y tareas complejas de agentes",
+    "Compatible con las interfaces OpenAI Chat Completions, Responses y Anthropic Messages"
+   ],
+   "scn": [
+    "Desarrollo de programación y diseño frontend",
+    "Documentos de oficina y tratamiento de material de consulta",
+    "Tareas complejas de agentes",
+    "Análisis profesional como investigación financiera y due diligence legal"
+   ],
+   "diff": "Según el fabricante, la capacidad global mejora de forma notable frente a Qwen3.8 Max; usa una arquitectura nueva, el modelo Base activa por token unos 25 % menos de parámetros que el Base de Qwen3.8 Max y los precios de la API bajan en general, con una bajada especialmente grande en el precio de acierto de caché."
+  }
+ },
+ "details": {
+  "claude-fable-5-2|tools": "Admite llamadas a herramientas y uso del ordenador, pero no permite forzar el uso de una herramienta concreta",
+  "claude-fable-5-2|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-fable-5-2|reasoning": "Razonamiento adaptativo siempre activado, sin posibilidad de desactivarlo, con cinco niveles de razonamiento ajustables",
+  "claude-fable-5-2|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-fable-5-2|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-fable-5-2|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-fable-5-2|cache": "Admite caché de prompts: cuando un prefijo de prompt repetido acierta en la caché, se factura a un precio menor",
+  "claude-fable-5-2|coding": "Mejora la programación respecto a Fable 5.1; los casos oficiales incluyen la migración de software y la optimización del rendimiento",
+  "claude-opus-5-5|tools": "Admite llamadas a herramientas y uso del ordenador, pero no permite forzar el uso de una herramienta concreta",
+  "claude-opus-5-5|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-opus-5-5|reasoning": "Razonamiento adaptativo siempre activado, sin posibilidad de desactivarlo; el nivel de razonamiento predeterminado es medio",
+  "claude-opus-5-5|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-opus-5-5|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-opus-5-5|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-opus-5-5|cache": "Admite caché de prompts; el prompt más corto que se puede almacenar en caché es de 512 tokens",
+  "claude-opus-5-5|coding": "Pensado para la programación con agentes de larga duración y el trabajo del conocimiento; sus usos incluyen agentes de programación autónomos y refactorizaciones de código a gran escala",
+  "claude-sonnet-5-5|tools": "Admite llamadas a herramientas y encaja bien en los escenarios de agentes que las usan; no permite forzar el uso de una herramienta concreta",
+  "claude-sonnet-5-5|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-sonnet-5-5|reasoning": "Razonamiento adaptativo activado por defecto, con nivel de razonamiento ajustable",
+  "claude-sonnet-5-5|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-sonnet-5-5|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-sonnet-5-5|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-sonnet-5-5|cache": "Admite caché de prompts; el prompt más corto que se puede almacenar en caché es de 512 tokens",
+  "claude-sonnet-5-5|coding": "Pensado para la programación diaria, los agentes y las cargas de trabajo empresariales; un uso típico es la generación de código",
+  "claude-haiku-5-5|tools": "Admite llamadas a herramientas; un uso típico son las tareas de subagentes dentro de sistemas multiagente",
+  "claude-haiku-5-5|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-haiku-5-5|reasoning": "Razonamiento adaptativo activado por defecto, con nivel de razonamiento ajustable",
+  "claude-haiku-5-5|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-haiku-5-5|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-haiku-5-5|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición; si el prompt supera los 100.000 tokens, se factura a un precio más alto",
+  "claude-haiku-5-5|cache": "Admite caché de prompts; el prompt más corto que se puede almacenar en caché es de 512 tokens",
+  "claude-fable-5-1|tools": "Admite llamadas a herramientas y uso del ordenador, pero no permite forzar el uso de una herramienta concreta",
+  "claude-fable-5-1|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-fable-5-1|reasoning": "Razonamiento adaptativo siempre activado; el nivel de razonamiento predeterminado es alto",
+  "claude-fable-5-1|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-fable-5-1|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-fable-5-1|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-fable-5-1|cache": "Admite caché de prompts: cuando un prefijo de prompt repetido acierta en la caché, se factura a un precio menor",
+  "claude-fable-5-1|coding": "Pensado para programación, trabajo del conocimiento y tareas de larga duración",
+  "claude-opus-5|tools": "Admite llamadas a herramientas; entre una llamada y otra, el modelo puede escribir explicaciones en texto",
+  "claude-opus-5|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-opus-5|reasoning": "Razonamiento adaptativo activado por defecto; el nivel de razonamiento predeterminado es alto y se puede ajustar",
+  "claude-opus-5|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-opus-5|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-opus-5|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-opus-5|cache": "Admite caché de prompts; el prompt más corto que se puede almacenar en caché es de 512 tokens",
+  "claude-opus-5|coding": "Orientado sobre todo a tareas de ingeniería de software, con resultados oficiales publicados en evaluaciones de programación",
+  "claude-sonnet-5|tools": "Admite llamadas a herramientas: planifica, usa herramientas como el navegador y la terminal y funciona de forma autónoma",
+  "claude-sonnet-5|structured": "La salida se ajusta a un JSON Schema, así que la respuesta se puede analizar directamente; además, valida de forma estricta los nombres y los parámetros de las herramientas",
+  "claude-sonnet-5|reasoning": "Razonamiento adaptativo activado por defecto; el nivel de razonamiento predeterminado es alto y se puede ajustar, y también se puede desactivar el razonamiento",
+  "claude-sonnet-5|vision": "Admite imágenes como entrada y devuelve texto; una sola petición puede incluir hasta 600 imágenes o páginas de PDF",
+  "claude-sonnet-5|search": "Incluye una herramienta de búsqueda web integrada, y las respuestas pueden llevar citas de las fuentes",
+  "claude-sonnet-5|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens por petición",
+  "claude-sonnet-5|cache": "Admite caché de prompts; el prompt más corto que se puede almacenar en caché es de 1.024 tokens",
+  "claude-sonnet-5|coding": "Mejora notablemente la programación respecto a la generación anterior, Sonnet 4.6",
+  "deepseek-v4.1-flash|tools": "Admite llamadas a funciones, tanto en modo de razonamiento como sin él",
+  "deepseek-v4.1-flash|structured": "Admite el modo de salida JSON, que devuelve una cadena JSON válida; en el prompt hay que mencionar JSON e incluir un ejemplo del formato",
+  "deepseek-v4.1-flash|reasoning": "El modo de razonamiento está activado por defecto y se puede desactivar; el nivel de razonamiento tiene tres opciones, low, high y max, y por defecto es high",
+  "deepseek-v4.1-flash|vision": "Admite imágenes como entrada (JPEG, PNG, GIF y WebP): puede describir imágenes, leer el texto de capturas de pantalla y analizar gráficos",
+  "deepseek-v4.1-flash|search": "La API incluye dos herramientas del lado del servidor, búsqueda web y lectura de enlaces; el modelo decide por sí mismo si necesita buscar en la web y responde con citas",
+  "deepseek-v4.1-flash|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 384K tokens",
+  "deepseek-v4.1-flash|cache": "La caché de contexto en disco está activada por defecto y no requiere cambios en el código; los prefijos de petición repetidos se facturan al precio reducido de acierto de caché",
+  "deepseek-v4.1-flash|coding": "La versión 1017 mejora sobre todo la capacidad de construir proyectos completos desde cero, como el desarrollo de juegos y el modelado 3D, y está optimizada para plataformas como DeepSeek Harness, Tencent CodeBuddy y WorkBuddy",
+  "deepseek-v4-pro|tools": "Admite llamadas a funciones, tanto en modo de razonamiento como sin él",
+  "deepseek-v4-pro|structured": "Admite el modo de salida JSON, que devuelve una cadena JSON válida",
+  "deepseek-v4-pro|reasoning": "Admite modo con razonamiento y modo sin razonamiento; el nivel de razonamiento tiene tres opciones: low, high y max",
+  "deepseek-v4-pro|search": "En la Responses API se puede usar la herramienta de búsqueda web del lado del servidor: la API ejecuta la búsqueda y añade los resultados al contexto",
+  "deepseek-v4-pro|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 384K tokens",
+  "deepseek-v4-pro|cache": "La caché de contexto en disco está activada por defecto y no requiere cambios en el código; los prefijos de petición repetidos se facturan al precio reducido de acierto de caché",
+  "deepseek-v4-pro|coding": "Se destaca la programación con agentes (Agentic Coding); el personal interno de DeepSeek ya usa DeepSeek-V4 para programar con agentes",
+  "doubao-seed-2-1-pro|tools": "Admite llamadas a funciones y se puede conectar a bases de conocimiento y herramientas MCP",
+  "doubao-seed-2-1-pro|structured": "Puede devolver la salida en formato JSON y también restringir los campos con una estructura JSON; por ahora está en fase beta",
+  "doubao-seed-2-1-pro|reasoning": "El razonamiento está activado por defecto, se puede desactivar y también se puede ajustar su nivel",
+  "doubao-seed-2-1-pro|search": "Volcano Engine Ark ofrece herramientas de búsqueda web (Doubao Search y un complemento de contenido web) que obtienen información pública en tiempo real de la web",
+  "doubao-seed-2-1-pro|cache": "Admite caché implícita (aciertos automáticos) y caché explícita (caché de prefijos y caché de sesión); la entrada que acierta en la caché se factura al precio de caché",
+  "doubao-seed-2-1-pro|vision": "Admite imágenes y vídeo como entrada y devuelve texto",
+  "doubao-seed-2-1-pro|av": "Admite vídeo como entrada; los tipos de entrada son texto, imágenes y vídeo",
+  "doubao-seed-2-1-pro|long_context": "La versión 260915 tiene una ventana de contexto de 1024K tokens y una salida máxima de 256K tokens; la versión 260628 tiene una ventana de contexto de 256K tokens",
+  "doubao-seed-2-1-pro|coding": "Modelo insignia de nueva generación creado para la era de la programación y los agentes; mejora la entrega de proyectos de programación",
+  "doubao-seed-2-1-turbo|tools": "Admite llamadas a funciones y se puede conectar a bases de conocimiento y herramientas MCP",
+  "doubao-seed-2-1-turbo|structured": "Puede devolver la salida en formato JSON y también restringir los campos con una estructura JSON; por ahora está en fase beta",
+  "doubao-seed-2-1-turbo|reasoning": "El razonamiento está activado por defecto, se puede desactivar y también se puede ajustar su nivel",
+  "doubao-seed-2-1-turbo|search": "Volcano Engine Ark ofrece herramientas de búsqueda web (Doubao Search y un complemento de contenido web) que obtienen información pública en tiempo real de la web",
+  "doubao-seed-2-1-turbo|cache": "Admite caché implícita (aciertos automáticos) y caché explícita (caché de prefijos y caché de sesión); la entrada que acierta en la caché se factura al precio de caché",
+  "doubao-seed-2-1-turbo|vision": "Admite imágenes y vídeo como entrada y devuelve texto",
+  "doubao-seed-2-1-turbo|av": "Admite vídeo como entrada; los tipos de entrada son texto, imágenes y vídeo",
+  "doubao-seed-2-1-turbo|coding": "Adecuado para tareas de programación, agentes y comprensión multimodal con un gran volumen de llamadas en línea",
+  "doubao-seed-2-0-lite|tools": "Admite llamadas a funciones y se puede conectar a bases de conocimiento y herramientas MCP",
+  "doubao-seed-2-0-lite|structured": "Puede devolver la salida en formato JSON y también restringir los campos con una estructura JSON; por ahora está en fase beta",
+  "doubao-seed-2-0-lite|reasoning": "El razonamiento está activado por defecto, se puede desactivar y también se puede ajustar su nivel",
+  "doubao-seed-2-0-lite|search": "Volcano Engine Ark ofrece herramientas de búsqueda web (Doubao Search y un complemento de contenido web) que obtienen información pública en tiempo real de la web",
+  "doubao-seed-2-0-lite|cache": "Admite caché implícita (aciertos automáticos) y caché explícita (caché de prefijos y caché de sesión); la entrada que acierta en la caché se factura al precio de caché",
+  "doubao-seed-2-0-lite|vision": "Admite imágenes, vídeo y audio como entrada y devuelve texto",
+  "doubao-seed-2-0-lite|av": "Admite voz y vídeo como entrada y permite una comprensión conjunta de audio e imagen",
+  "doubao-seed-2-0-lite|coding": "Integra capacidades de desarrollo de código; la nueva versión de finales de abril mejoró la programación",
+  "doubao-seed-2-0-mini|tools": "Admite llamadas a funciones y se puede conectar a bases de conocimiento y herramientas MCP",
+  "doubao-seed-2-0-mini|structured": "Puede devolver la salida en formato JSON y también restringir los campos con una estructura JSON; por ahora está en fase beta",
+  "doubao-seed-2-0-mini|reasoning": "El razonamiento está activado por defecto, se puede desactivar y también se puede ajustar su nivel",
+  "doubao-seed-2-0-mini|search": "Volcano Engine Ark ofrece herramientas de búsqueda web (Doubao Search y un complemento de contenido web) que obtienen información pública en tiempo real de la web",
+  "doubao-seed-2-0-mini|cache": "Admite caché implícita (aciertos automáticos) y caché explícita (caché de prefijos y caché de sesión); la entrada que acierta en la caché se factura al precio de caché",
+  "doubao-seed-2-0-mini|vision": "Admite imágenes, vídeo y audio como entrada y devuelve texto",
+  "doubao-seed-2-0-mini|av": "Admite voz y vídeo como entrada y puede hacer razonamiento intermodal",
+  "gemini-4-carbon|tools": "Admite llamadas a funciones y se puede combinar con herramientas integradas como la ejecución de código, el uso del ordenador y Google Search",
+  "gemini-4-carbon|structured": "Admite salida estructurada: devuelve el resultado en el formato indicado",
+  "gemini-4-carbon|reasoning": "Nivel de razonamiento ajustable: low, medium y high, con medium por defecto; en problemas difíciles gasta más tokens de razonamiento para verificar varias veces",
+  "gemini-4-carbon|vision": "Admite imágenes como entrada, además de PDF y documentos de Office",
+  "gemini-4-carbon|av": "Admite audio y vídeo como entrada y devuelve texto",
+  "gemini-4-carbon|search": "La API incluye la herramienta integrada de Google Search, con la que se puede buscar en la web",
+  "gemini-4-carbon|long_context": "Ventana de contexto de 1.048.576 tokens, compartida entre entrada, razonamiento y salida; la decodificación larga permite que una sola respuesta llegue hasta 1.048.576 tokens de salida (menos la entrada)",
+  "gemini-4-carbon|cache": "Solo admite caché implícita, no explícita; los prompts de 4.096 tokens o más se almacenan en caché automáticamente y, con el precio oficial de Google, los aciertos de caché cuestan un 95 % menos",
+  "gemini-4-carbon|coding": "Uno de sus usos principales es la ingeniería de software compleja, adecuada para la depuración en profundidad y las tareas de programación con flujos largos",
+  "gemini-4-hydrogen|tools": "Admite llamadas a funciones y se puede combinar con herramientas integradas como la ejecución de código, el uso del ordenador y Google Search; las llamadas de lectura y búsqueda se pueden lanzar en paralelo y por lotes",
+  "gemini-4-hydrogen|structured": "Admite salida estructurada: devuelve el resultado en el formato indicado",
+  "gemini-4-hydrogen|reasoning": "Cuatro niveles de razonamiento: low, medium, high (predeterminado) y xhigh; no admite minimal y, si se envía, devuelve un error",
+  "gemini-4-hydrogen|vision": "Admite imágenes como entrada, además de PDF y documentos de Office; puede leer tablas, gráficos y documentos densos",
+  "gemini-4-hydrogen|av": "Admite audio y vídeo como entrada y devuelve texto; la comprensión de vídeo permite examinar los detalles de fotogramas concretos",
+  "gemini-4-hydrogen|search": "La API incluye la herramienta integrada de Google Search, con la que se puede buscar en la web",
+  "gemini-4-hydrogen|long_context": "Ventana de contexto de 1.048.576 tokens, compartida entre entrada, razonamiento y salida; la decodificación larga permite llegar hasta 1.048.576 tokens de salida (menos la entrada) y requiere ejecución en segundo plano o continuación desde el cliente",
+  "gemini-4-hydrogen|cache": "Solo admite caché implícita, no explícita; los prompts de 4.096 tokens o más se almacenan en caché automáticamente y, con el precio oficial de Google, los aciertos de caché cuestan un 95 % menos",
+  "gemini-4-hydrogen|coding": "Pensado para la programación diaria y los flujos de trabajo con agentes, con equilibrio entre velocidad y eficiencia",
+  "gemini-3.8-flash|tools": "Admite llamadas a funciones, que se pueden combinar con las herramientas integradas en una misma petición; pensado para la planificación en varios pasos y la orquestación de herramientas",
+  "gemini-3.8-flash|structured": "Admite salida estructurada; combinarla con las herramientas integradas es por ahora una función en vista previa",
+  "gemini-3.8-flash|reasoning": "Nivel de razonamiento ajustable: low, medium (predeterminado) y high; no admite minimal y, si se envía, devuelve un error",
+  "gemini-3.8-flash|vision": "Admite imágenes y PDF como entrada",
+  "gemini-3.8-flash|av": "Admite audio y vídeo como entrada y devuelve texto",
+  "gemini-3.8-flash|search": "La API incluye la herramienta integrada de Google Search, con la que se puede buscar en la web",
+  "gemini-3.8-flash|long_context": "Límite de entrada de 1.048.576 tokens y límite de salida de 65.536 tokens, que se calculan por separado y no se comparten",
+  "gemini-3.8-flash|cache": "La caché implícita está activada por defecto y, con el precio oficial de Google, los aciertos cuestan aproximadamente un 90 % menos; también se puede crear una caché explícita",
+  "gemini-3.8-flash|coding": "Su uso principal es la ingeniería de software de largo plazo, incluidas refactorizaciones complejas de varios archivos",
+  "gemini-3.1-pro-preview|tools": "Admite llamadas a funciones; pensado para flujos de trabajo con agentes que necesitan llamar a las herramientas con precisión y completar de forma fiable ejecuciones de varios pasos",
+  "gemini-3.1-pro-preview|structured": "Admite salida estructurada, que se puede combinar con las llamadas a funciones",
+  "gemini-3.1-pro-preview|reasoning": "El razonamiento dinámico está activado por defecto y ajusta la cantidad de razonamiento según la complejidad de la petición; también se puede regular con el nivel de razonamiento: low, medium y high, con high por defecto",
+  "gemini-3.1-pro-preview|vision": "Admite imágenes y PDF como entrada",
+  "gemini-3.1-pro-preview|av": "Admite audio y vídeo como entrada y devuelve texto",
+  "gemini-3.1-pro-preview|search": "La API incluye la herramienta integrada de Google Search, con la que se puede buscar en la web",
+  "gemini-3.1-pro-preview|long_context": "Límite de entrada de 1.048.576 tokens y límite de salida de 65.536 tokens, que se calculan por separado y no se comparten",
+  "gemini-3.1-pro-preview|cache": "Admite caché de contexto y, con el precio oficial de Google, los aciertos cuestan aproximadamente un 90 % menos en las modalidades estándar y prioritaria; también se puede crear una caché explícita",
+  "gemini-3.1-pro-preview|coding": "Optimizado para la ingeniería de software y pensado para flujos de trabajo con agentes que necesitan llamar a las herramientas con precisión",
+  "glm-5.4|tools": "Admite llamadas a funciones, se puede conectar a diversas herramientas externas y también devuelve en streaming los parámetros de las llamadas a herramientas.",
+  "glm-5.4|structured": "Admite el modo de salida JSON, y el contenido devuelto se puede conectar directamente con los sistemas de negocio.",
+  "glm-5.4|reasoning": "El razonamiento está siempre activado y no se puede desactivar; el nivel se elige entre tres opciones (bajo, alto y máximo) y por defecto es el máximo.",
+  "glm-5.4|vision": "Admite imágenes como entrada de forma nativa: se pueden enviar como URL o en Base64, y se pueden incluir varias imágenes a la vez.",
+  "glm-5.4|av": "Admite vídeo como entrada, que se puede incluir en la conversación junto con imágenes y archivos.",
+  "glm-5.4|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens.",
+  "glm-5.4|cache": "Admite caché de contexto; la entrada que acierta en la caché se factura a un precio menor.",
+  "glm-5.4|coding": "La programación es el eje de esta generación, bajo el lema de la «programación ampliada»: lleva la escritura de código a la producción de vídeo, el desarrollo de juegos, el modelado 3D y el diseño mecánico.",
+  "glm-5.3|tools": "Admite llamadas a funciones y se puede conectar a diversas herramientas externas.",
+  "glm-5.3|structured": "Admite el modo de salida JSON, y el contenido devuelto se puede conectar directamente con los sistemas de negocio.",
+  "glm-5.3|reasoning": "El razonamiento está siempre activado y no se puede desactivar; el nivel se elige entre tres opciones (bajo, alto y máximo) y por defecto es el máximo.",
+  "glm-5.3|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens.",
+  "glm-5.3|cache": "Admite caché de contexto; la entrada que acierta en la caché se factura a un precio menor.",
+  "glm-5.3|coding": "La programación es un punto clave de esta generación: en el benchmark interno Z.ai Code Bench de Zhipu AI mejora un 50 % respecto a GLM-5.2.",
+  "glm-5.3-flash|tools": "Admite llamadas a funciones y se puede conectar a diversas herramientas externas; según el proveedor, el modelo puede descomponer objetivos por sí mismo, llamar a herramientas y revisar su propia salida.",
+  "glm-5.3-flash|structured": "Admite el modo de salida JSON, y el contenido devuelto se puede conectar directamente con los sistemas de negocio.",
+  "glm-5.3-flash|reasoning": "El razonamiento está siempre activado y no se puede desactivar; el nivel se elige entre tres opciones (bajo, alto y máximo) y por defecto es el máximo.",
+  "glm-5.3-flash|vision": "Multimodal nativo: admite imágenes como entrada, como URL o en Base64, y varias imágenes en una misma petición.",
+  "glm-5.3-flash|av": "Admite vídeo como entrada, que se puede incluir en la conversación junto con imágenes y archivos.",
+  "glm-5.3-flash|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens, con una arquitectura que combina atención dispersa y atención lineal.",
+  "glm-5.3-flash|cache": "Admite caché de contexto; la entrada que acierta en la caché se factura a un precio menor.",
+  "glm-5.3-flash|coding": "Lleva la visión al ciclo de programación: el modelo observa la interfaz y los resultados renderizados, y prueba y mejora su propio código de forma continua.",
+  "glm-5.2|tools": "Admite llamadas a funciones, se puede conectar a diversas herramientas externas y, además, a herramientas y fuentes de datos externas mediante MCP.",
+  "glm-5.2|structured": "Admite salidas estructuradas como JSON, lo que facilita la integración con otros sistemas.",
+  "glm-5.2|reasoning": "Ofrece varios modos de razonamiento, que se pueden activar o desactivar; cuando están activados, el modelo decide por sí mismo si razonar.",
+  "glm-5.2|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens; puede manejar el contexto de ingeniería a nivel de proyecto.",
+  "glm-5.2|cache": "Admite caché de contexto; la entrada que acierta en la caché se factura a un precio menor.",
+  "glm-5.2|coding": "Se entrenó específicamente durante varios meses para escenarios de agentes de programación de largo recorrido, con cobertura de implementaciones a gran escala, investigación automatizada y optimización del rendimiento.",
+  "gpt-6.2-astra|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, intérprete de código, uso del ordenador y MCP; las llamadas a herramientas deben hacerse por la Responses API",
+  "gpt-6.2-astra|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6.2-astra|reasoning": "El nivel de razonamiento es ajustable y no se puede desactivar",
+  "gpt-6.2-astra|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-6.2-astra|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6.2-astra|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6.2-astra|cache": "La entrada que acierta en la caché se factura al 5 % del precio de entrada normal",
+  "gpt-6.2-astra|coding": "Adecuado para tareas difíciles de razonamiento y programación",
+  "gpt-6.2-sol|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, intérprete de código, uso del ordenador y MCP; las llamadas a herramientas deben hacerse por la Responses API",
+  "gpt-6.2-sol|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6.2-sol|reasoning": "El nivel de razonamiento es ajustable y no se puede desactivar",
+  "gpt-6.2-sol|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-6.2-sol|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6.2-sol|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6.2-sol|cache": "La entrada que acierta en la caché se factura al 5 % del precio de entrada normal",
+  "gpt-6.2-sol|coding": "Adecuado para la programación diaria y los flujos de trabajo con agentes",
+  "gpt-6.1-terra|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, uso del ordenador y MCP; las llamadas a herramientas deben hacerse por la Responses API",
+  "gpt-6.1-terra|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6.1-terra|reasoning": "Nivel de razonamiento con seis opciones: none, low, medium (predeterminado), high, xhigh y max; none equivale a no razonar",
+  "gpt-6.1-terra|vision": "Admite imágenes como entrada, por ejemplo para asociar fotos de productos con entradas de un catálogo o para interpretar planos técnicos",
+  "gpt-6.1-terra|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6.1-terra|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6.1-terra|cache": "La entrada que acierta en la caché se factura al 5 % del precio de entrada normal",
+  "gpt-6.1-terra|coding": "Mejora notablemente en ingeniería de software respecto a GPT-5.6 Terra; para las tareas de programación más complejas, OpenAI recomienda usar GPT-6.1 Sol o GPT-6 Astra",
+  "gpt-6-luna|tools": "Admite llamadas a funciones y herramientas integradas; se recomienda la Responses API, y en Chat Completions solo se pueden llamar funciones con el razonamiento desactivado",
+  "gpt-6-luna|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6-luna|reasoning": "Nivel de razonamiento con seis opciones: none, low, medium (predeterminado), high, xhigh y max",
+  "gpt-6-luna|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-6-luna|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6-luna|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6-luna|cache": "La entrada que acierta en la caché se factura al 10 % del precio de entrada normal",
+  "gpt-6-luna|coding": "También ofrece un buen rendimiento en programación: en DeepSWE v1.1, con el nivel de razonamiento más alto, obtiene un 66.6 % (dato publicado por OpenAI)",
+  "gpt-6.1-sol|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, intérprete de código, uso del ordenador y MCP; las llamadas a herramientas deben hacerse por la Responses API",
+  "gpt-6.1-sol|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6.1-sol|reasoning": "Nivel de razonamiento con cinco opciones: low, medium (predeterminado), high, xhigh y max; el razonamiento no se puede desactivar",
+  "gpt-6.1-sol|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-6.1-sol|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6.1-sol|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6.1-sol|cache": "La entrada que acierta en la caché se factura al 5 % del precio de entrada normal",
+  "gpt-6.1-sol|coding": "Adecuado para programación compleja, uso del ordenador y trabajo profesional",
+  "gpt-6-astra|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, intérprete de código, uso del ordenador y MCP; las llamadas a herramientas deben hacerse por la Responses API",
+  "gpt-6-astra|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-6-astra|reasoning": "Nivel de razonamiento con cinco opciones: low, medium, high, xhigh y max; el razonamiento no se puede desactivar",
+  "gpt-6-astra|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-6-astra|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-6-astra|long_context": "Ventana de contexto de 1.050.000 tokens, entrada máxima de 922.000 y hasta 128.000 de salida por petición; en las peticiones con más de 272K tokens de entrada, el precio de entrada se duplica y el de salida se multiplica por 1.5",
+  "gpt-6-astra|cache": "La entrada que acierta en la caché se factura al 10 % del precio de entrada normal",
+  "gpt-6-astra|coding": "Modelo de razonamiento para programación compleja y trabajo profesional",
+  "gpt-5.5-pro|tools": "Admite llamadas a funciones y ofrece herramientas integradas como búsqueda web, búsqueda de archivos, intérprete de código y MCP; solo se puede llamar a través de la Responses API y no admite salida en streaming",
+  "gpt-5.5-pro|structured": "La salida se ajusta a un JSON Schema y el contenido devuelto se puede analizar directamente",
+  "gpt-5.5-pro|reasoning": "Nivel de razonamiento con tres opciones: medium, high (predeterminado) y xhigh; el razonamiento no se puede desactivar",
+  "gpt-5.5-pro|vision": "Admite imágenes como entrada y responde con texto",
+  "gpt-5.5-pro|search": "En la Responses API se puede usar la herramienta integrada de búsqueda web",
+  "gpt-5.5-pro|long_context": "Ventana de contexto de 1.050.000 tokens y hasta 128.000 de salida por petición",
+  "grok-4.7|tools": "Admite llamadas a funciones: el modelo puede llamar a las herramientas externas que definas.",
+  "grok-4.7|structured": "Admite salida estructurada; se puede usar un JSON Schema para restringir los campos devueltos.",
+  "grok-4.7|reasoning": "El nivel de razonamiento se puede elegir entre low, medium, high (predeterminado) y xhigh.",
+  "grok-4.7|vision": "Admite texto e imágenes como entrada y devuelve texto.",
+  "grok-4.7|search": "La API de xAI incluye búsqueda web integrada, además de herramientas de búsqueda en X y de ejecución de código.",
+  "grok-4.7|cache": "Admite caché de prompts; la entrada que acierta en la caché se factura a un precio menor.",
+  "grok-4.7|coding": "Modelo pensado para programación, tareas de agentes y trabajo del conocimiento.",
+  "grok-4.6|tools": "Admite llamadas a funciones: el modelo puede llamar a las herramientas externas que definas.",
+  "grok-4.6|structured": "Admite salida estructurada; se puede usar un JSON Schema para restringir los campos devueltos.",
+  "grok-4.6|reasoning": "El nivel de razonamiento se puede elegir entre low, medium, high (predeterminado) y xhigh.",
+  "grok-4.6|vision": "Admite texto e imágenes como entrada y devuelve texto.",
+  "grok-4.6|cache": "Admite caché de prompts; la entrada que acierta en la caché se factura a un precio menor.",
+  "grok-4.6|coding": "Modelo pensado para programación, tareas de agentes y trabajo del conocimiento.",
+  "grok-4.5|tools": "Admite llamadas a funciones: el modelo puede llamar a las herramientas externas que definas.",
+  "grok-4.5|structured": "Admite salida estructurada; se puede usar un JSON Schema para restringir los campos devueltos.",
+  "grok-4.5|reasoning": "El nivel de razonamiento es high por defecto y se puede elegir entre low, medium y high.",
+  "grok-4.5|vision": "Admite texto e imágenes como entrada y devuelve texto.",
+  "grok-4.5|cache": "Admite caché de prompts; la entrada que acierta en la caché se factura a un precio menor.",
+  "grok-4.5|coding": "Modelo de programación pensado para software con agentes, ingeniería y flujos de trabajo.",
+  "grok-4.3|tools": "Admite llamadas a funciones: el modelo puede llamar a las herramientas externas que definas.",
+  "grok-4.3|structured": "Admite salida estructurada; se puede usar un JSON Schema para restringir los campos devueltos.",
+  "grok-4.3|reasoning": "El nivel de razonamiento se puede elegir entre none (sin razonamiento), low (predeterminado), medium y high.",
+  "grok-4.3|vision": "Admite texto e imágenes como entrada y devuelve texto.",
+  "grok-4.3|long_context": "Ventana de contexto de 1 millón de tokens.",
+  "grok-4.3|cache": "Admite caché de prompts; la entrada que acierta en la caché se factura a un precio menor.",
+  "grok-4-20-reasoning|tools": "Admite llamadas a funciones: el modelo puede llamar a las herramientas externas que definas.",
+  "grok-4-20-reasoning|structured": "Admite salida estructurada; se puede usar un JSON Schema para restringir los campos devueltos.",
+  "grok-4-20-reasoning|reasoning": "Es la versión de razonamiento de Grok 4.20: razona antes de responder.",
+  "grok-4-20-reasoning|vision": "Admite texto e imágenes como entrada y devuelve texto.",
+  "grok-4-20-reasoning|long_context": "Ventana de contexto de 1 millón de tokens.",
+  "grok-4-20-reasoning|cache": "Admite caché de prompts; la entrada que acierta en la caché se factura a un precio menor.",
+  "hy4|tools": "Cuando el modelo lo considera necesario, devuelve una llamada a una función; tu programa la ejecuta y reenvía el resultado al modelo. El modo de llamada se puede fijar en automático, obligatorio o con una función concreta.",
+  "hy4|structured": "Permite que el modelo genere la salida según un JSON Schema indicado, lo que resulta útil para la extracción de información y la generación de datos estructurados.",
+  "hy4|reasoning": "El razonamiento está activado por defecto y se puede desactivar; el nivel de razonamiento puede ser alto, o se puede responder directamente sin razonar.",
+  "hy4|vision": "La versión estable de Hy4 admite por primera vez imágenes como entrada: puede describir imágenes, reconocer texto, interpretar gráficos y analizar capturas de pantalla; cada imagen no puede superar los 10 MB y una petición admite hasta 600 imágenes.",
+  "hy4|search": "La API de Tencent Cloud ofrece búsqueda web: al activarla, el modelo decide por sí mismo si buscar y qué buscar, y responde a partir de los resultados; se puede combinar con el razonamiento.",
+  "hy4|long_context": "Ventana de contexto de 1.048.576 tokens, entrada máxima de 960k tokens y salida máxima de 64k tokens.",
+  "hy4|cache": "La tarifa incluye un precio propio para los aciertos de caché: la entrada que acierta en la caché es más barata que la que no.",
+  "hy4|coding": "El proveedor incluye la ingeniería de software de largo recorrido entre las tareas adecuadas y ha optimizado específicamente el desarrollo de frontend y de juegos, con adaptación a Unreal Engine, Unity y Godot.",
+  "hy4-flash|tools": "Cuando el modelo lo considera necesario, devuelve una llamada a una función; tu programa la ejecuta y reenvía el resultado al modelo.",
+  "hy4-flash|structured": "Admite salida estructurada: devuelve el resultado con la estructura JSON indicada.",
+  "hy4-flash|reasoning": "El razonamiento está activado por defecto y se puede desactivar; el nivel de razonamiento puede ser alto, o se puede responder directamente sin razonar.",
+  "hy4-flash|vision": "Admite imágenes como entrada de forma nativa: puede describir imágenes, reconocer texto, interpretar gráficos y analizar capturas de pantalla; cada imagen no puede superar los 10 MB y una petición admite hasta 600 imágenes.",
+  "hy4-flash|long_context": "Ventana de contexto de 1.048.576 tokens, entrada máxima de 960k tokens y salida máxima de 64k tokens.",
+  "hy4-flash|cache": "Admite caché; la entrada que acierta en la caché es más barata que la que no.",
+  "kimi-k3.1-pro|tools": "Admite llamadas a funciones; el uso de herramientas se puede fijar en automático, obligatorio o desactivado, y las definiciones de herramientas también se pueden cargar de forma dinámica cuando se necesiten",
+  "kimi-k3.1-pro|structured": "Admite el modo JSON y también la salida estricta según un JSON Schema, con objetos anidados y arrays",
+  "kimi-k3.1-pro|reasoning": "El razonamiento está siempre activado y no se puede desactivar; el nivel de razonamiento tiene tres opciones (bajo, alto y máximo) y por defecto es el máximo",
+  "kimi-k3.1-pro|vision": "Admite imágenes como entrada, en base64 o subiendo antes el archivo y haciendo referencia a él; no admite enlaces públicos a imágenes",
+  "kimi-k3.1-pro|av": "Admite vídeo como entrada, subiendo antes el archivo y haciendo referencia a él; los tipos de entrada son texto, imágenes y vídeo",
+  "kimi-k3.1-pro|search": "Al añadir la herramienta de búsqueda web a la petición, el servidor decide si hace falta buscar y entrega los resultados al modelo para que responda; las búsquedas se facturan por llamada; la documentación oficial de Kimi avisa de que esta función se está actualizando y de que por ahora no recomienda usarla en flujos de producción",
+  "kimi-k3.1-pro|long_context": "Ventana de contexto de 1.048.576 tokens, aproximadamente 1 millón",
+  "kimi-k3.1-pro|cache": "Los prefijos de petición repetidos se almacenan en caché automáticamente, y la parte que acierta cuesta aproximadamente 1/10 de la que no; la duración de la caché puede ser de 5 minutos o de 1 hora",
+  "kimi-k3.1-pro|coding": "Mejora sobre todo la programación: desde corregir problemas en repositorios de código reales hasta construir proyectos completos desde cero, y también puede trabajar con motores de juegos como Unity, Unreal Engine y Godot",
+  "kimi-k3|tools": "Admite llamadas a funciones; el uso de herramientas se puede fijar en automático, obligatorio o desactivado, y las definiciones de herramientas también se pueden cargar de forma dinámica cuando se necesiten",
+  "kimi-k3|structured": "Admite el modo JSON y también la salida estricta según un JSON Schema, con objetos anidados y arrays",
+  "kimi-k3|reasoning": "El razonamiento está siempre activado y no se puede desactivar; el nivel de razonamiento tiene tres opciones (bajo, alto y máximo) y por defecto es el máximo",
+  "kimi-k3|vision": "Admite imágenes como entrada, en base64 o subiendo antes el archivo y haciendo referencia a él; no admite enlaces públicos a imágenes",
+  "kimi-k3|av": "Admite vídeo como entrada, subiendo antes el archivo y haciendo referencia a él; los tipos de entrada son texto, imágenes y vídeo",
+  "kimi-k3|search": "Puede llamar a la herramienta oficial de búsqueda web para obtener información en tiempo real; las búsquedas se facturan por llamada",
+  "kimi-k3|long_context": "Ventana de contexto de 1.048.576 tokens, aproximadamente 1 millón",
+  "kimi-k3|cache": "Los prefijos de petición repetidos se almacenan en caché automáticamente, y la parte que acierta se factura al precio reducido de acierto de caché; la duración de la caché puede ser de 5 minutos o de 1 hora",
+  "kimi-k3|coding": "Hace hincapié en la programación de largo recorrido: completa de forma continua tareas de ingeniería largas con poca intervención humana, entiende grandes repositorios de código y coordina el uso de herramientas de terminal",
+  "mimo-v2.6-pro|tools": "Admite llamadas a funciones; en el modo de razonamiento también puede llamar a herramientas en varias rondas, y el contenido del razonamiento se devuelve junto con las llamadas a herramientas.",
+  "mimo-v2.6-pro|structured": "Admite el modo de salida JSON; en el prompt hay que indicar con claridad los campos, la jerarquía y los tipos de datos que se devuelven.",
+  "mimo-v2.6-pro|reasoning": "El razonamiento está activado por defecto y se puede activar o desactivar según la complejidad de la tarea; con el razonamiento activado, los parámetros de muestreo son fijos y no se pueden personalizar.",
+  "mimo-v2.6-pro|vision": "Admite imágenes como entrada, como URL o codificadas en Base64, y es útil para describir o clasificar imágenes.",
+  "mimo-v2.6-pro|av": "Admite audio y vídeo como entrada, ambos como URL o codificados en Base64, y es útil para analizar audio o vídeo.",
+  "mimo-v2.6-pro|search": "Hay una herramienta oficial de búsqueda web que obtiene información pública en tiempo real, como noticias, productos o previsiones meteorológicas; se factura aparte según el número de llamadas.",
+  "mimo-v2.6-pro|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens.",
+  "mimo-v2.6-pro|cache": "Admite caché de contexto; la entrada cuyo prefijo de petición acierta en la caché se factura a un precio menor.",
+  "mimo-v2.6-pro|coding": "La programación es un eje de V2.6: lleva la programación guiada por lenguaje natural más allá de escribir código, hasta juegos 3D, modelado en Blender, páginas web de frontend y presentaciones PPT, entre otros.",
+  "mimo-v2.6-flash|tools": "Admite llamadas a funciones.",
+  "mimo-v2.6-flash|structured": "Admite el modo de salida JSON; en el prompt hay que indicar con claridad los campos, la jerarquía y los tipos de datos que se devuelven.",
+  "mimo-v2.6-flash|reasoning": "El razonamiento está activado por defecto y se puede activar o desactivar según la complejidad de la tarea; con el razonamiento activado, los parámetros de muestreo son fijos y no se pueden personalizar.",
+  "mimo-v2.6-flash|vision": "Admite imágenes como entrada, como URL o codificadas en Base64, y es útil para describir o clasificar imágenes.",
+  "mimo-v2.6-flash|av": "Admite audio y vídeo como entrada, ambos como URL o codificados en Base64, y es útil para analizar audio o vídeo.",
+  "mimo-v2.6-flash|search": "Hay una herramienta oficial de búsqueda web que obtiene información pública en tiempo real, como noticias, productos o previsiones meteorológicas; se factura aparte según el número de llamadas.",
+  "mimo-v2.6-flash|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 128K tokens.",
+  "mimo-v2.6-flash|cache": "Admite caché de contexto; la entrada cuyo prefijo de petición acierta en la caché se factura a un precio menor.",
+  "mimo-v2.6-flash|coding": "La programación es un eje de la serie V2.6: la puntuación de Flash en la evaluación de ingeniería de software de largo recorrido DeepSWE v1.1 sube de 48.8 a 65.7 (antes y después del entrenamiento); el propio Flash está pensado para llamadas de alta frecuencia en el trabajo de oficina profesional.",
+  "minimax-m3.1-flash|tools": "Admite llamadas a herramientas (llamadas a funciones) y es compatible con los formatos de llamada de OpenAI y de Anthropic",
+  "minimax-m3.1-flash|reasoning": "El nivel de razonamiento tiene cinco opciones, de menor a mayor: low, medium, high, xhigh y max; si no se indica, se usa por defecto el más alto, y el razonamiento no se puede desactivar",
+  "minimax-m3.1-flash|vision": "Admite imágenes JPEG, PNG, GIF y WEBP, que se pueden enviar mediante un enlace o en base64; hasta 10 MB por imagen y hasta 200 imágenes por petición (incluidos los turnos anteriores)",
+  "minimax-m3.1-flash|av": "Admite vídeo como entrada (MP4, AVI, MOV y MKV), de hasta 30 minutos de duración y hasta 20 vídeos por petición; por ahora no admite audio como entrada",
+  "minimax-m3.1-flash|long_context": "Ventana de contexto de 1.000.000 tokens",
+  "minimax-m3.1-flash|cache": "Caché automática: detecta por sí sola el contexto repetido, sin cambiar la forma de llamar a la API, y la entrada que acierta en la caché se factura a un precio menor",
+  "minimax-m3.1-flash|coding": "Presentado oficialmente como modelo de programación multimodal; obtiene un 73.7 % en DeepSWE v1.1",
+  "minimax-m3|tools": "Admite llamadas a herramientas (llamadas a funciones) y es compatible con los formatos de llamada de OpenAI y de Anthropic",
+  "minimax-m3|reasoning": "Admite modo de razonamiento, que se puede activar o desactivar según se necesite; no permite ajustar el nivel de razonamiento",
+  "minimax-m3|vision": "Admite imágenes JPEG, PNG, GIF y WEBP, que se pueden enviar mediante un enlace o en base64; hasta 10 MB por imagen y hasta 200 imágenes por petición (incluidos los turnos anteriores)",
+  "minimax-m3|av": "Admite vídeo como entrada (MP4, AVI, MOV y MKV), de hasta 30 minutos de duración y hasta 20 vídeos por petición; por ahora no admite audio como entrada",
+  "minimax-m3|long_context": "Ventana de contexto de hasta 1.000.000 tokens, con un mínimo garantizado de 512K tokens",
+  "minimax-m3|cache": "Caché totalmente automática, sin configuración",
+  "minimax-m3|coding": "Presentado oficialmente como modelo de programación multimodal",
+  "qwen3.8-max|tools": "Admite llamadas a funciones",
+  "qwen3.8-max|structured": "Admite dos formas de salida estructurada: objeto JSON y JSON Schema",
+  "qwen3.8-max|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.8-max|vision": "Comprensión de imágenes nativa; puede analizar documentos muy largos",
+  "qwen3.8-max|av": "Admite vídeo como entrada; los tipos de entrada son texto, imágenes y vídeo",
+  "qwen3.8-max|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web, que se usa en las interfaces Responses y Anthropic",
+  "qwen3.8-max|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 131.072 tokens por petición",
+  "qwen3.8-max|cache": "Admite caché de contexto implícita y explícita; la parte que acierta se factura a un precio menor",
+  "qwen3.8-max|coding": "En su lanzamiento se destacó la mejora de sus capacidades en programación y en escenarios de oficina",
+  "qwen3.8-flash|tools": "Admite llamadas a funciones",
+  "qwen3.8-flash|structured": "Admite dos formas de salida estructurada: objeto JSON y JSON Schema",
+  "qwen3.8-flash|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.8-flash|vision": "Admite imágenes como entrada y puede analizar gráficos y vídeos largos",
+  "qwen3.8-flash|av": "Admite vídeo como entrada; los tipos de entrada son texto, imágenes y vídeo",
+  "qwen3.8-flash|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web, que se usa en las interfaces Responses y Anthropic",
+  "qwen3.8-flash|long_context": "Admite de forma nativa un contexto de 1 millón de tokens y una salida máxima de 131.072 tokens por petición",
+  "qwen3.8-flash|cache": "Admite caché de contexto implícita y explícita; la parte que acierta se factura a un precio menor",
+  "qwen3.8-flash|coding": "Según la presentación oficial, está pensado para la asistencia a la programación y los flujos de trabajo con agentes, y también admite comprensión visual",
+  "qwen3.8-27b|tools": "Admite llamadas a funciones",
+  "qwen3.8-27b|structured": "Admite salida estructurada como objeto JSON",
+  "qwen3.8-27b|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.8-27b|vision": "Modelo nativo de visión y lenguaje; admite imágenes como entrada",
+  "qwen3.8-27b|av": "Admite vídeo como entrada y puede comprender vídeos largos, de horas de duración",
+  "qwen3.8-27b|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web, que se usa en las interfaces Responses y Anthropic",
+  "qwen3.8-27b|long_context": "La ventana de contexto en la API de Alibaba Cloud Model Studio es de 1 millón de tokens y la salida máxima por petición, de 131.072 tokens; los pesos abiertos admiten de forma nativa 262.144 tokens y se pueden ampliar hasta 1 millón de tokens",
+  "qwen3.8-27b|cache": "Admite caché de contexto; la parte que acierta se factura a un precio menor",
+  "qwen3.8-27b|coding": "Frente a 3.6-27B, mejora notablemente la programación y las capacidades de oficina tanto en texto como en visión",
+  "qwen3.8-omni-flash|tools": "Admite llamadas a funciones personalizadas",
+  "qwen3.8-omni-flash|structured": "Admite salida estructurada en JSON",
+  "qwen3.8-omni-flash|reasoning": "Admite modo de razonamiento, activado por defecto",
+  "qwen3.8-omni-flash|vision": "Admite imágenes como entrada",
+  "qwen3.8-omni-flash|av": "Admite texto, imágenes, audio y vídeo como entrada; el audio admite 113 idiomas y dialectos",
+  "qwen3.8-omni-flash|search": "Admite búsqueda web; la herramienta integrada se usa en la interfaz Responses",
+  "qwen3.8-omni-flash|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 131.072 tokens por petición",
+  "qwen3.8-omni-flash|cache": "Admite caché implícita, que se aplica automáticamente; la parte que acierta se factura a un precio menor",
+  "qwen3.7-max|tools": "Admite llamadas a funciones",
+  "qwen3.7-max|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.7-max|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web",
+  "qwen3.7-max|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 131.072 tokens por petición",
+  "qwen3.7-max|cache": "Admite caché de contexto implícita y explícita; la parte que acierta se factura a un precio menor",
+  "qwen3.7-max|coding": "Según la presentación oficial, puede actuar como agente de programación, desde prototipos de frontend hasta proyectos complejos de varios archivos",
+  "qwen3.7-plus|tools": "Admite llamadas a funciones",
+  "qwen3.7-plus|structured": "Admite dos formas de salida estructurada: objeto JSON y JSON Schema",
+  "qwen3.7-plus|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.7-plus|vision": "Admite imágenes como entrada; puede leer la pantalla, manejar interfaces gráficas y generar código a partir de referencias visuales",
+  "qwen3.7-plus|av": "Admite vídeo como entrada",
+  "qwen3.7-plus|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web",
+  "qwen3.7-plus|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 131.072 tokens por petición",
+  "qwen3.7-plus|cache": "Admite caché de contexto implícita y explícita; la parte que acierta se factura a un precio menor",
+  "qwen3.7-plus|coding": "Ofrece capacidades de agente para programación, llamadas a herramientas y flujos de trabajo de oficina",
+  "qwen3.6-plus|tools": "Admite llamadas a funciones",
+  "qwen3.6-plus|structured": "Admite salida estructurada en JSON, solo disponible en el modo sin razonamiento",
+  "qwen3.6-plus|reasoning": "El modo de razonamiento está activado por defecto y se puede cambiar al modo sin razonamiento",
+  "qwen3.6-plus|vision": "Modelo nativo de visión y lenguaje; admite imágenes como entrada",
+  "qwen3.6-plus|av": "Admite vídeo como entrada",
+  "qwen3.6-plus|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web",
+  "qwen3.6-plus|long_context": "Ventana de contexto de 1 millón de tokens y salida máxima de 65.536 tokens por petición",
+  "qwen3.6-plus|cache": "Admite caché de contexto explícita, que hay que activar en la petición; la parte que acierta se factura a un precio menor",
+  "qwen3.6-plus|coding": "Mejoran notablemente las capacidades de código, como la programación con agentes, la programación de frontend y el vibe coding",
+  "qwen4-max|tools": "Admite llamadas a funciones y también llamadas a herramientas en paralelo",
+  "qwen4-max|structured": "Admite dos formas de salida estructurada: objeto JSON y JSON Schema",
+  "qwen4-max|reasoning": "Modo de razonamiento híbrido, activado por defecto y que se puede cambiar al modo sin razonamiento; el nivel de razonamiento se puede elegir entre low, high y xhigh, con high por defecto",
+  "qwen4-max|vision": "Admite imágenes como entrada y también puede comprender vídeo",
+  "qwen4-max|av": "Admite vídeo como entrada; los tipos de entrada son texto, imágenes y vídeo, y la documentación oficial no menciona el audio como entrada",
+  "qwen4-max|search": "La API de Alibaba Cloud Model Studio ofrece una herramienta integrada de búsqueda web, que se usa en las interfaces Responses y Anthropic",
+  "qwen4-max|long_context": "Admite de forma nativa un contexto de 1 millón de tokens y una salida máxima de 131.072 tokens por petición, hasta 262.144 tokens en modo de razonamiento",
+  "qwen4-max|cache": "Admite caché de contexto implícita y explícita; la caché explícita puede tener una vigencia de 5 minutos o de 1 hora",
+  "qwen4-max|coding": "La documentación oficial incluye el desarrollo de software entre los casos de uso, junto con la oficina, el diseño de frontend y las tareas complejas de agentes"
+ },
+ "specs": {
+  "claude-fable-5-2": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-opus-5-5": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-sonnet-5-5": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-haiku-5-5": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-fable-5-1": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-opus-5": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "claude-sonnet-5": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "deepseek-v4.1-flash": {
+   "ctx": "1 millón de tokens",
+   "out": "384K tokens",
+   "inp": "Texto, imágenes"
+  },
+  "deepseek-v4-pro": {
+   "ctx": "1 millón de tokens",
+   "out": "384K tokens",
+   "inp": "Texto"
+  },
+  "doubao-seed-2-1-pro": {
+   "ctx": "Versión 260915: 1024K tokens; versión 260628: 256K tokens",
+   "out": "256K tokens (4K por defecto)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "doubao-seed-2-1-turbo": {
+   "ctx": "256K tokens",
+   "out": "256K tokens (4K por defecto)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "doubao-seed-2-0-lite": {
+   "ctx": "256K tokens",
+   "out": "128K tokens (4K por defecto)",
+   "inp": "Texto, imágenes, vídeo, audio"
+  },
+  "doubao-seed-2-0-mini": {
+   "ctx": "256K tokens",
+   "out": "128K tokens (4K por defecto)",
+   "inp": "Texto, imágenes, vídeo, audio"
+  },
+  "gemini-4-carbon": {
+   "ctx": "1.048.576 tokens (compartidos entre entrada, razonamiento y salida)",
+   "out": "65.536 tokens (salida síncrona por defecto); hasta 1.048.576 tokens (menos la entrada) con decodificación larga",
+   "inp": "Texto, imágenes, vídeo, audio, documentos (PDF, Office, OpenDocument)"
+  },
+  "gemini-4-hydrogen": {
+   "ctx": "1.048.576 tokens (compartidos entre entrada, razonamiento y salida)",
+   "out": "65.536 tokens (salida síncrona por defecto); hasta 1.048.576 tokens (menos la entrada) con decodificación larga",
+   "inp": "Texto, imágenes, vídeo, audio, documentos (PDF, Office, OpenDocument)"
+  },
+  "gemini-3.8-flash": {
+   "ctx": "Límite de entrada de 1.048.576 tokens (se calcula por separado de la salida)",
+   "out": "65.536 tokens",
+   "inp": "Texto, imágenes, vídeo, audio, PDF"
+  },
+  "gemini-3.1-pro-preview": {
+   "ctx": "Límite de entrada de 1.048.576 tokens (se calcula por separado de la salida)",
+   "out": "65.536 tokens",
+   "inp": "Texto, imágenes, vídeo, audio, PDF"
+  },
+  "glm-5.4": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes, vídeo, archivos"
+  },
+  "glm-5.3": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto"
+  },
+  "glm-5.3-flash": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes, vídeo, archivos"
+  },
+  "glm-5.2": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto"
+  },
+  "gpt-6.2-astra": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-6.2-sol": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-6.1-terra": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-6-luna": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-6.1-sol": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-6-astra": {
+   "ctx": "1.050.000 tokens (entrada máxima de 922.000 tokens)",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "gpt-5.5-pro": {
+   "ctx": "1.050.000 tokens",
+   "out": "128.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "grok-4.7": {
+   "ctx": "500.000 tokens",
+   "out": "Sin límite de salida de texto",
+   "inp": "Texto, imágenes"
+  },
+  "grok-4.6": {
+   "ctx": "500.000 tokens",
+   "out": "Sin límite de salida de texto",
+   "inp": "Texto, imágenes"
+  },
+  "grok-4.5": {
+   "ctx": "500.000 tokens",
+   "inp": "Texto, imágenes"
+  },
+  "grok-4.3": {
+   "ctx": "1 millón de tokens",
+   "inp": "Texto, imágenes"
+  },
+  "grok-4-20-reasoning": {
+   "ctx": "1 millón de tokens",
+   "inp": "Texto, imágenes"
+  },
+  "hy4": {
+   "ctx": "1.048.576 tokens",
+   "out": "64k tokens",
+   "inp": "Texto, imágenes"
+  },
+  "hy4-flash": {
+   "ctx": "1.048.576 tokens",
+   "out": "64k tokens",
+   "inp": "Texto, imágenes"
+  },
+  "kimi-k3.1-pro": {
+   "ctx": "1.048.576 tokens",
+   "out": "131.072 tokens por defecto; se puede ajustar hasta 1.048.576 tokens",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "kimi-k3": {
+   "ctx": "1.048.576 tokens",
+   "out": "131.072 tokens por defecto; se puede ajustar hasta 1.048.576 tokens",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "mimo-v2.6-pro": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes, audio, vídeo"
+  },
+  "mimo-v2.6-flash": {
+   "ctx": "1 millón de tokens",
+   "out": "128K tokens",
+   "inp": "Texto, imágenes, audio, vídeo"
+  },
+  "minimax-m3.1-flash": {
+   "ctx": "1.000.000 tokens",
+   "out": "Máximo de 524.288 tokens (512K), valor recomendado de 131.072 tokens (128K)",
+   "inp": "Texto, imágenes, vídeo (audio todavía no admitido)"
+  },
+  "minimax-m3": {
+   "ctx": "Hasta 1.000.000 tokens (garantizados al menos 512K tokens)",
+   "out": "Máximo de 524.288 tokens (512K), valor recomendado de 131.072 tokens (128K)",
+   "inp": "Texto, imágenes, vídeo (audio todavía no admitido)"
+  },
+  "qwen3.8-max": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (cadena de razonamiento máxima de 262.144 tokens)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "qwen3.8-flash": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (cadena de razonamiento máxima de 262.144 tokens)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "qwen3.8-27b": {
+   "ctx": "1 millón de tokens (API de Alibaba Cloud Model Studio); pesos abiertos: 262.144 tokens nativos, ampliables a 1 millón de tokens",
+   "out": "131.072 tokens (cadena de razonamiento máxima de 262.144 tokens)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "qwen3.8-omni-flash": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (entrada máxima de 991.808 tokens; 983.616 tokens en modo de razonamiento)",
+   "inp": "Texto, imágenes, audio, vídeo"
+  },
+  "qwen3.7-max": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (cadena de razonamiento máxima de 262.144 tokens)",
+   "inp": "Texto"
+  },
+  "qwen3.7-plus": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (cadena de razonamiento máxima de 262.144 tokens)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "qwen3.6-plus": {
+   "ctx": "1 millón de tokens",
+   "out": "65.536 tokens (cadena de razonamiento máxima de 81.920 tokens)",
+   "inp": "Texto, imágenes, vídeo"
+  },
+  "qwen4-max": {
+   "ctx": "1 millón de tokens",
+   "out": "131.072 tokens (hasta 262.144 tokens en modo de razonamiento)",
+   "inp": "Texto, imágenes, vídeo"
+  }
+ }
+}

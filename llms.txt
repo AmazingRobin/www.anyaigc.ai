@@ -13,6 +13,8 @@
 - [Chinese video generation API guide](https://www.anyaigc.ai/zh/video-api): Chinese-language version of the video model comparison.
 - [Image generation API guide](https://www.anyaigc.ai/en/image-api): Compares GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine Image, Midjourney, Muse Image and Vidu image models by capability (text-to-image, image editing, multi-reference, inpainting, text rendering, 2K/4K output), with official example images, the latest two versions of each vendor and starting prices.
 - [Chinese image generation API guide](https://www.anyaigc.ai/zh/image-api): Chinese-language version of the image model comparison.
+- [Chat model API guide](https://www.anyaigc.ai/en/chat-api): Compares Claude, GPT, Gemini, Grok, DeepSeek, Qwen, Kimi, GLM, Doubao Seed, MiniMax, MiMo and Hy4 chat models by capability (tool calling, structured output, reasoning, image and audio/video input, web search, 1M-token context, context caching, coding), with the latest two generations of each vendor and a table of official input prices against AnyAIGC prices.
+- [Chinese chat model API guide](https://www.anyaigc.ai/zh/chat-api): Chinese-language version of the chat model comparison.
 - [Pricing and model marketplace](https://anyaigc.ai/pricing): Current model availability and prices.
 - [Registration](https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9): Create an AnyAIGC account.
 - [Sitemap](https://www.anyaigc.ai/sitemap.xml): Complete list of public, localized pages.

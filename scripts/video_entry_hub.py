@@ -3,6 +3,10 @@
 #   2. 样式（.af-entry）写在 assets/models/hub.css，页面里的 hub.css 版本号改成 CSS_V
 # 重新渲染专题首页（batch.py render hub <lang> index）或重跑 hub_dark.py 后要重跑一次本脚本。
 # 用法：python scripts/video_entry_hub.py [--check]
+# 已停用（用户 2026-12-09 要求改版）：专题首页的能力页入口改成「按能力对比选模型」三张卡片，由 scripts/hub_guides_entry.py 统一生成。
+# 再运行本脚本会把旧的文字提示和样式写回专题首页，所以直接退出。
+import sys
+sys.exit('已停用：请运行 python scripts/hub_guides_entry.py')
 import io
 import re
 import sys

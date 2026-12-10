@@ -14,7 +14,7 @@ import check_topics as ct  # noqa: E402
 errors, warns = ct.errors, ct.warns
 SECTION = 'switch'
 DIRS = ('zh', 'en', 'ja', 'ko', 'es', 'de')
-SINGLES = ('enterprise', 'video-api', 'image-api')   # 独立单页：<lang>/<name>.html（video-api 是视频生成 API 能力分类页，scripts/video_hub_page.py）
+SINGLES = ('enterprise', 'video-api', 'image-api', 'chat-api')   # 独立单页：<lang>/<name>.html（video-api 是视频生成 API 能力分类页，scripts/video_hub_page.py）
 # 企业页专用：可见文字（含 FAQ）里不能出现这些说法（用户明确不写 SLA、7×24 客服、专属线路/分组、中转）
 SINGLE_BANNED = re.compile(r'(?<![A-Za-z])SLA(?![A-Za-z])|7\s*[×xX*]\s*24|24\s*小时|中转|专属线路|专属分组')
 
@@ -113,7 +113,7 @@ def check_page(lang, rel, urls, single=False):
     if 'Product' in types:
         errors.append(f'{tag} 迁移页不是商品页，JSON-LD 不要写 Product')
 
-    faq_visible = len(re.findall(r'<details(?![^>]*lang-menu)', s))
+    faq_visible = len(re.findall(r'<details(?![^>]*(?:lang-menu|ch-more))', s))   # 语言菜单和对话页「展开其余型号」的折叠不是 FAQ
     faq_ld = len(ct.faq_questions(s))
     if faq_visible != faq_ld:
         errors.append(f'{tag} 可见 FAQ {faq_visible} 条，JSON-LD FAQ {faq_ld} 条，必须一致')

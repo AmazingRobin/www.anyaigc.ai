@@ -1,0 +1,42 @@
+/* 对话大模型 API 能力分类页：沿用 video-hub.css 的 vh- 类名（能力表、版本对比、价格表），这里只补首屏代码块、接口卡片和同一代多档位的版本网格。 */
+.ch-code{min-width:0}
+.ch-code .e-code{margin:0}
+.ch-code .e-code pre{max-height:360px}
+.ch-strip .vh-strip-i{gap:6px}
+.ch-strip .vh-v{gap:5px;padding:4px 10px 4px 5px;font-size:12.5px;white-space:nowrap}
+.ch-strip .vh-vl{width:22px;height:22px}
+.ch-strip .vh-vl img{width:15px;height:15px}
+
+/* 接口怎么调 */
+.ch-eps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+.ch-ep{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ch-ep>code{display:block;font-size:13px;color:var(--teal);background:rgba(71,180,182,.1);border-radius:8px;padding:6px 10px;overflow-wrap:anywhere}
+.ch-ep h3{font-size:18px;margin:6px 0 0}
+.ch-ep p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.75}
+.ch-ep p code{font-size:12.5px;color:var(--text)}
+.ch-ep .ch-ep-m{margin-top:auto;padding-top:8px;font-size:13px;color:var(--muted2)}
+.ch-ep .ch-ep-m b{color:var(--text);font-weight:700}
+
+/* 同一代的多个档位：每行最多 3 张卡片 */
+.ch-gen{font-size:15px;font-weight:700;color:var(--muted);margin:26px 0 0}
+.ch-gen:first-of-type{margin-top:20px}
+.ch-vers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:12px}
+.ch-vers .vh-ver{padding:20px}
+.ch-vers .vh-lists{grid-template-columns:1fr}
+
+/* 折叠的其余型号 */
+.ch-more{margin-top:12px}
+.ch-more summary{cursor:pointer;color:var(--muted);font-size:13.5px;font-weight:700;padding:8px 2px}
+.ch-more summary:hover{color:var(--coral)}
+.ch-more .vh-models{margin-top:8px}
+
+@media (max-width:1100px){.ch-vers{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.ch-eps{grid-template-columns:1fr}.ch-vers{grid-template-columns:1fr}}
+
+/* 价格表：官方原价 / AnyAIGC 价 / 折扣 */
+.ch-price thead th:nth-child(n+3):nth-child(-n+5),.ch-price tbody td:nth-child(n+3):nth-child(-n+5){width:auto}
+.ch-price td.o{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ch-price td.o a.ch-off{color:var(--text);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.ch-price td.o a.ch-off:hover{color:var(--coral);text-decoration-color:var(--coral)}
+.ch-price td.o small{display:block;font-size:11.5px;color:var(--muted2);margin-top:2px}
+.ch-price td.d .ch-disc{font-weight:800;color:var(--yellow,#ffd166);font-variant-numeric:tabular-nums}

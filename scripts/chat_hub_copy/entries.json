@@ -1,0 +1,44 @@
+{
+ "zh": {
+  "related": [
+   "对话大模型 API",
+   "查看专题"
+  ],
+  "foot": "对话大模型 API"
+ },
+ "en": {
+  "related": [
+   "LLM API",
+   "View guide"
+  ],
+  "foot": "LLM API"
+ },
+ "ja": {
+  "related": [
+   "対話モデルAPI",
+   "ガイドを見る"
+  ],
+  "foot": "対話モデルAPI"
+ },
+ "ko": {
+  "related": [
+   "대화 모델 API",
+   "가이드 보기"
+  ],
+  "foot": "대화 모델 API"
+ },
+ "es": {
+  "related": [
+   "API de LLM",
+   "Ver guía"
+  ],
+  "foot": "API de LLM"
+ },
+ "de": {
+  "related": [
+   "LLM-API",
+   "Anleitung ansehen"
+  ],
+  "foot": "LLM-API"
+ }
+}

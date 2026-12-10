@@ -8,6 +8,7 @@ Run it again after regenerating any family:
 
     PYTHONIOENCODING=utf-8 python scripts/related_models.py
 """
+import json
 import re
 import zlib
 from pathlib import Path
@@ -106,9 +107,25 @@ IMAGE_HUB = {
 }
 
 
+# 对话类页面（kind = text）末尾同样多一张卡片，指向「对话大模型 API」能力分类页 /<lang>/chat-api（scripts/chat_hub_page.py 生成）。
+# 卡片名和按钮文字写在 scripts/chat_hub_copy/entries.json 的 related 里（和页面文案一起翻译、复核）；某个语言还没有就不加这张卡片。
+def _chat_hub():
+    p = ROOT / "scripts" / "chat_hub_copy" / "entries.json"
+    if not p.is_file():
+        return {}
+    return {lang: tuple(v["related"]) for lang, v in json.loads(p.read_text(encoding="utf-8")).items()}
+
+
+CHAT_HUB = _chat_hub()
+HUB_PAGE = {"video": "video-api", "image": "image-api", "text": "chat-api"}
+
+
 def hub_item(lang, kind="video"):
-    name, go = (VIDEO_HUB if kind == "video" else IMAGE_HUB)[lang]
-    return f'<li><a href="/{lang}/{kind}-api"><b>{name}</b><span>{go} →</span></a></li>'
+    table = {"video": VIDEO_HUB, "image": IMAGE_HUB, "text": CHAT_HUB}[kind]
+    if lang not in table:
+        return ""
+    name, go = table[lang]
+    return f'<li><a href="/{lang}/{HUB_PAGE[kind]}"><b>{name}</b><span>{go} →</span></a></li>'
 
 
 SEC_TOKEN = re.compile(r"^[a-z]+-(?:section|wrap)$")
@@ -138,7 +155,7 @@ def block(lang, slug, sec_cls="", wrap_cls=""):
     items = "".join(
         f'<li><a href="/{lang}/models/{target}"><b>{name} API</b><span>{c["go"]} →</span></a></li>'
         for _, target, name in picks)
-    if kind in ("video", "image"):
+    if kind in ("video", "image", "text"):
         items += hub_item(lang, kind)
     # rel-inner 包住标题、说明和列表：这样说明文字不会是容器的直接子元素，深色页的 ".o-wrap>p" 之类规则碰不到它
     inner = (f'<div class="rel-inner"><h2 id="related-title">{c["h2"]}</h2>'
@@ -182,15 +199,15 @@ def apply(path, lang):
 
 
 def add_video_hub(path, lang):
-    """ja/ko/es/de：在已有相关推荐块的卡片列表末尾补上视频 / 图片能力页入口（只处理视频页和图片页，重复运行不变）。"""
+    """ja/ko/es/de：在已有相关推荐块的卡片列表末尾补上视频 / 图片 / 对话能力页入口（只处理视频页和图片页，重复运行不变）。"""
     kind = category(path.stem)
-    if kind not in ("video", "image"):
+    if kind not in ("video", "image", "text"):
         return "skipped"
     text = path.read_text(encoding="utf-8")
     m = re.search(re.escape(START) + r".*?" + re.escape(END), text, flags=re.S)
     if not m:
         return "no-block"
-    blk = re.sub(r'<li><a href="/%s/(?:video|image)-api">.*?</li>' % lang, "", m.group(0), flags=re.S)
+    blk = re.sub(r'<li><a href="/%s/(?:video|image|chat)-api">.*?</li>' % lang, "", m.group(0), flags=re.S)
     if blk.count("</ul>") != 1:
         return "no-anchor"
     blk = blk.replace("</ul>", hub_item(lang, kind) + "</ul>")
