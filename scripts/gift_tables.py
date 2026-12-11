@@ -1,7 +1,7 @@
 # 给 Nano Banana 和 GPT Image 两个系列的专题页（zh / en / ja / ko / es / de，共 60 页）加「赠送额度能出多少张图」表。
 # 用法：python scripts/gift_tables.py（重复运行结果不变）。
 # 口径（用户 2026-11-26 确认）：新用户赠送 500 万 Token，约合 $0.5。张数 = 向下取整（$0.5 / 单张价）。
-#   - Nano Banana 中文页：按页面上的人民币单价，$0.5 折 ¥3.35（× 6.7）。其他语言页：1K 按页面上的最低美元价；模型广场没有分档美元价，2K / 4K 按人民币分档价的比例换算（2.1：1.5× / 3.5×；2 和 Pro：1K = 2K，4K 另算），页面注明是估算。
+#   - Nano Banana 中文页：按页面上的人民币分档单价，$0.5 折 ¥3.35（× 6.7）。其他语言页：每一档都按模型广场的分档美元价（nano_banana_data.USD_TIERS，2026-12-11 用户要求逐档计算）；总览页和 Nano Banana 3 页多一列 8K，其他型号的 8K 显示「–」。
 #   - GPT Image：按 Token 计费的型号只算图片输出 Token（和页面上「每张图大概多少钱」同一套 Token 数），不含输入；-c 版按张单价。
 # 插入位置：成本示例列表之后、价格版块的按钮之前，用 <!-- GIFT --> 包起来。
 # 重新生成 nano_banana_pages.py / gpt_image_pages.py 或重新翻译 ja/ko/es/de 之后，要重跑本脚本（和 trust.py 一样）。
@@ -20,7 +20,7 @@ LANGS = ('zh', 'en', 'ja', 'ko', 'es', 'de')
 GIFT_USD = Decimal('0.5')
 GIFT_CNY = Decimal('3.35')  # 0.5 × 6.7
 
-NANO = ['nano-banana', 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']   # nano-banana-3 暂时只有中文页，main() 会跳过不存在的文件
+NANO = ['nano-banana', 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']   # main() 会跳过不存在的文件
 GPT = list(GD.SLUGS)
 NANO_NAMES = {'nano-banana-3': 'Nano Banana 3', 'nano-banana-2.1': 'Nano Banana 2.1', 'nano-banana-2': 'Nano Banana 2', 'nano-banana-pro': 'Nano Banana Pro'}
 
@@ -43,7 +43,7 @@ T = {
         lead_gpt='New accounts get 5M free tokens, worth about $0.5. At the prices above, this is how many images each quality and size covers (rounded down).',
         cap='Images you can generate with the free credit', model='Model', quality='Quality',
         nano_cols=('Price from (1K)', 'Images'),
-        nano_note="The 1K count uses the from price above. 2K and 4K counts are estimates based on AnyAIGC's price ratio between resolutions. Live prices are in the model catalog.",
+        nano_note='Counts are calculated from the AnyAIGC price for each resolution. Live prices are in the model catalog.',
         tok='Counts cover image output tokens only. Prompt text and reference images add input tokens, so you will get slightly fewer.',
         c_split='The flat per-image {c} version costs {p1} at 1K (about {n1} images) and {p2} at 2K / 4K (about {n2} images).',
         c_same='The flat per-image {c} version costs {p1} at 1K / 2K / 4K (about {n1} images).',
@@ -55,7 +55,7 @@ T = {
         lead_gpt='新規アカウントには500万トークンが付与されます（約$0.5相当）。上記の料金で、品質とサイズごとに生成できる枚数は次のとおりです（小数点以下切り捨て）。',
         cap='無料枠で生成できる画像の枚数', model='モデル', quality='品質',
         nano_cols=('料金（1K、最低価格）', '枚数'),
-        nano_note='1Kの枚数は上記の最低価格で計算しています。2Kと4Kは解像度ごとの料金比で換算した目安です。最新の料金はモデル一覧で確認してください。',
+        nano_note='枚数は解像度ごとのAnyAIGCの料金で計算しています。最新の料金はモデル一覧で確認してください。',
         tok='枚数は画像出力トークンのみで計算しています。プロンプトや参照画像の入力トークンが加わるため、実際はやや少なくなります。',
         c_split='1枚あたり固定料金の {c} 版は、1K で {p1}（約{n1}枚）、2K / 4K で {p2}（約{n2}枚）です。',
         c_same='1枚あたり固定料金の {c} 版は、1K / 2K / 4K いずれも {p1}（約{n1}枚）です。',
@@ -67,7 +67,7 @@ T = {
         lead_gpt='신규 계정에는 토큰 500만 개가 제공되며 약 $0.5에 해당합니다. 위 가격 기준으로 품질과 크기별 생성 가능한 이미지 수는 다음과 같습니다(소수점 이하 버림).',
         cap='무료 크레딧으로 생성할 수 있는 이미지 수', model='모델', quality='품질',
         nano_cols=('가격 (1K, 최저)', '이미지 수'),
-        nano_note='1K 이미지 수는 위의 최저 가격 기준입니다. 2K와 4K는 해상도별 가격 비율로 환산한 추정치입니다. 실시간 가격은 모델 카탈로그에서 확인하세요.',
+        nano_note='이미지 수는 해상도별 AnyAIGC 가격으로 계산했습니다. 실시간 가격은 모델 카탈로그에서 확인하세요.',
         tok='이미지 출력 토큰만 계산한 수치입니다. 프롬프트와 참조 이미지의 입력 토큰이 추가되므로 실제 장수는 조금 더 적습니다.',
         c_split='장당 고정 요금인 {c} 버전은 1K가 {p1}(약 {n1}장), 2K / 4K가 {p2}(약 {n2}장)입니다.',
         c_same='장당 고정 요금인 {c} 버전은 1K / 2K / 4K 모두 {p1}(약 {n1}장)입니다.',
@@ -79,7 +79,7 @@ T = {
         lead_gpt='Las cuentas nuevas reciben 5M de tokens gratis, equivalentes a unos $0.5. Con los precios de arriba, esta es la cantidad de imágenes que cubre cada calidad y tamaño (redondeado hacia abajo).',
         cap='Imágenes que se pueden generar con el crédito gratis', model='Modelo', quality='Calidad',
         nano_cols=('Precio desde (1K)', 'Imágenes'),
-        nano_note='La cifra de 1K usa el precio inicial de arriba. Las de 2K y 4K son estimaciones según la proporción de precios entre resoluciones. Los precios en vivo están en el catálogo de modelos.',
+        nano_note='Las cifras se calculan con el precio de AnyAIGC de cada resolución. Los precios en vivo están en el catálogo de modelos.',
         tok='Las cifras solo cuentan los tokens de salida de la imagen. El texto del prompt y las imágenes de referencia añaden tokens de entrada, así que saldrán algunas menos.',
         c_split='La versión {c}, con precio fijo por imagen, cuesta {p1} en 1K (unas {n1} imágenes) y {p2} en 2K / 4K (unas {n2} imágenes).',
         c_same='La versión {c}, con precio fijo por imagen, cuesta {p1} en 1K / 2K / 4K (unas {n1} imágenes).',
@@ -91,7 +91,7 @@ T = {
         lead_gpt='Neue Konten erhalten 5 Mio. Gratis-Tokens, das entspricht etwa $0.5. Mit den obigen Preisen reicht das für folgende Bildanzahl pro Qualität und Größe (abgerundet).',
         cap='Mit dem Gratis-Guthaben erzeugbare Bilder', model='Modell', quality='Qualität',
         nano_cols=('Preis ab (1K)', 'Bilder'),
-        nano_note='Die 1K-Zahl nutzt den Einstiegspreis oben. Die Zahlen für 2K und 4K sind Schätzwerte nach dem Preisverhältnis zwischen den Auflösungen. Aktuelle Preise stehen im Modellkatalog.',
+        nano_note='Die Zahlen werden mit dem AnyAIGC-Preis der jeweiligen Auflösung berechnet. Aktuelle Preise stehen im Modellkatalog.',
         tok='Die Zahlen berücksichtigen nur die Bildausgabe-Tokens. Prompt-Text und Referenzbilder verbrauchen zusätzlich Eingabe-Tokens, daher sind es in der Praxis etwas weniger Bilder.',
         c_split='Die {c}-Version mit festem Preis pro Bild kostet bei 1K {p1} (etwa {n1} Bilder) und bei 2K / 4K {p2} (etwa {n2} Bilder).',
         c_same='Die {c}-Version mit festem Preis pro Bild kostet bei 1K / 2K / 4K {p1} (etwa {n1} Bilder).',
@@ -119,25 +119,22 @@ def row(label, cells):
 # ---------------------------------------------------------------- Nano Banana
 def nano_block(lang, slug):
     t = T[lang]
-    slugs = ['nano-banana-2.1', 'nano-banana-pro', 'nano-banana-2'] if slug == 'nano-banana' else [slug]
+    slugs = ['nano-banana-3', 'nano-banana-2.1', 'nano-banana-pro', 'nano-banana-2'] if slug == 'nano-banana' else [slug]
+    # 列：1K / 2K / 4K；总览页和 Nano Banana 3 页多一列 8K（只有 Nano Banana 3 有 8K，其他型号显示「–」）
+    cols = ['1K', '2K', '4K'] + (['8K'] if 'nano-banana-3' in slugs else [])
     rows = []
-    if lang == 'zh':
-        head = [t['model']] + list(t['nano_cols'])
-        for s in slugs:
+    for s in slugs:
+        if lang == 'zh':
             tiers = {}
             for res, p in ND.CNY[s]:
                 for r in res.split('/'):
                     tiers[r.strip()] = floor_div(GIFT_CNY, p)
-            rows.append(row(NANO_NAMES[s], [tiers['1K'], tiers['2K'], tiers['4K']]))
-        cap = f'Nano Banana {t["cap"]}'
-    else:
-        head = [t['model'], '1K', '2K', '4K']
-        for s in slugs:
-            # 1K = 页面上的最低美元价；2K / 4K 按人民币分档价相对 1K 的比例换算
-            cny = {r.strip(): Decimal(p) for res, p in ND.CNY[s] for r in res.split('/')}
-            tiers = [Decimal(ND.USD[s]) * cny[k] / cny['1K'] for k in ('1K', '2K', '4K')]
-            rows.append(row(NANO_NAMES[s], [floor_div(GIFT_USD, x) for x in tiers]))
-        cap = f'Nano Banana: {t["cap"]}'
+        else:
+            # 模型广场详情弹窗里最低价分组的分辨率档位价（nano_banana_data.USD_TIERS，2026-12-11 读取，用户要求按 $0.5 逐档计算）
+            tiers = {r: floor_div(GIFT_USD, p) for r, p in ND.USD_TIERS[s]}
+        rows.append(row(NANO_NAMES[s], [tiers.get(c, '–') for c in cols]))
+    head = [t['model']] + cols
+    cap = f'Nano Banana {t["cap"]}' if lang == 'zh' else f'Nano Banana: {t["cap"]}'
     inner = table(cap, head, rows)
     return t, inner, t['lead_nano'], t['nano_note'], 'nb-h3'
 
@@ -209,11 +206,16 @@ def apply(path, lang, slug):
 
 
 def main():
+    # 可选参数：slug 和 --lang=zh,en 用来限定范围，例如 python scripts/gift_tables.py nano-banana nano-banana-3 --lang=zh,en
+    only = {a for a in sys.argv[1:] if not a.startswith('-')}
+    langs = next((tuple(a.split('=', 1)[1].split(',')) for a in sys.argv[1:] if a.startswith('--lang=')), LANGS)
     done = []
-    for lang in LANGS:
+    for lang in langs:
         for slug in NANO + GPT:
+            if only and slug not in only:
+                continue
             p = os.path.join(ROOT, lang, 'models', slug + '.html')
-            if not os.path.isfile(p):   # 只有中文页的型号（nano-banana-3）在其他语言没有页面
+            if not os.path.isfile(p):   # 该语言还没有这个型号的页面
                 continue
             if apply(p, lang, slug):
                 done.append(f'{lang}/{slug}')

@@ -28,12 +28,11 @@ LANGATTR = {'zh': 'zh-CN', 'en': 'en', 'ja': 'ja', 'ko': 'ko', 'es': 'es', 'de':
 
 # slug -> (标题, {语言: 卖点}, {语言: 标签}, 右侧图片)
 DATA = {
-    # Nano Banana 3 只有中文页（nano_banana_data.ZH_ONLY）：只写 zh，用 --only=nano-banana-3 --langs=zh 出图
-    'nano-banana-3': ('Nano Banana 3', {'zh': f'只改选中的物体，1K 每张 {cny_min("nano-banana-3")}'},
-                      {'zh': ['透明背景', '8K 出图', '对公 · 专票']},
+    'nano-banana-3': ('Nano Banana 3', {'zh': f'只改选中的物体，1K 每张 {cny_min("nano-banana-3")}', 'en': f'Edits only the selected object, from ${USD["nano-banana-3"]} / image'},
+                      {'zh': ['透明背景', '8K 出图', '对公 · 专票'], 'en': ['Transparent PNG', '8K output', 'Self-service invoices']},
                       ('nb3-edit-frog', 'nb3-layers-hat')),
     'nano-banana': ('Nano Banana API', {'zh': f'Google 全系图像模型，按张 {cny_min("nano-banana-2.1")} 起', 'en': f'Every Nano Banana model, from ${USD["nano-banana-2.1"]} / image'},
-                    {'zh': ['2.1 · 2 · Pro', '4K 出图', '对公 · 专票'], 'en': ['2.1 · 2 · Pro', '4K output', 'Self-service invoices']},
+                    {'zh': ['3 · 2.1 · 2 · Pro', '8K 出图', '对公 · 专票'], 'en': ['3 · 2.1 · 2 · Pro', '8K output', 'Self-service invoices']},
                     ('desert-poster-design', 'neon-portrait')),
     'nano-banana-2.1': ('Nano Banana 2.1', {'zh': f'最新升级版，1K 每张 {cny_min("nano-banana-2.1")}', 'en': f'The latest update, from ${USD["nano-banana-2.1"]} / image'},
                         {'zh': ['4K 出图', '14 种比例', '并发不限'], 'en': ['4K output', '14 aspect ratios', 'Unlimited concurrency']},
@@ -53,6 +52,8 @@ def L(ja, ko, es, de):
 
 # 副标题，键为英文原文里的前缀（价格部分 "from $X / image" 统一换成各语言的句式，{p} 为 "$x"）
 SUB_I18N = {
+    'nano-banana-3': L('選んだ物体だけを編集、1枚 {p} から', '선택한 물체만 편집, 이미지당 {p}부터',
+                       'Edita solo el objeto elegido, desde {p} / imagen', 'Bearbeitet nur das gewählte Objekt, ab {p} / Bild'),
     'nano-banana': L('Nano Banana 全モデル、1枚 {p} から', 'Nano Banana 전 모델, 이미지당 {p}부터',
                      'Todos los modelos Nano Banana, desde {p} / imagen', 'Alle Nano Banana Modelle, ab {p} / Bild'),
     'nano-banana-2.1': L('最新アップデート、1枚 {p} から', '최신 업데이트, 이미지당 {p}부터',
@@ -63,8 +64,10 @@ SUB_I18N = {
                          'Gemini 3 Pro Image, desde {p} / imagen', 'Gemini 3 Pro Image, ab {p} / Bild'),
 }
 # 标签词表，键为英文图上的原文；缺词直接 KeyError，不回退英文
-KEEP = {'2.1 · 2 · Pro'}  # 型号名，各语言原样
+KEEP = {'3 · 2.1 · 2 · Pro'}  # 型号名，各语言原样
 TXT = {
+    'Transparent PNG': L('透過PNG', '투명 PNG', 'PNG transparente', 'Transparentes PNG'),
+    '8K output': L('8K 出力', '8K 출력', 'Salida en 8K', '8K-Ausgabe'),
     '4K output': L('4K 出力', '4K 출력', 'Salida en 4K', '4K-Ausgabe'),
     '14 aspect ratios': L('14 種類のアスペクト比', '14가지 화면 비율', '14 relaciones de aspecto', '14 Seitenverhältnisse'),
     'Flash speed': L('Flash の速度', 'Flash 속도', 'Velocidad Flash', 'Flash-Tempo'),
@@ -159,7 +162,7 @@ def main():
         if lang not in LANGATTR:
             raise ValueError(f'Unknown language: {lang}')
     shoot = any(a.startswith('--langs=') for a in sys.argv[1:])
-    pool = SLUGS + (ZH_ONLY if only else [])   # 只有中文页的型号必须用 --only 点名才出图，默认全量不碰它
+    pool = SLUGS + (ZH_ONLY if only else [])   # ZH_ONLY 现在是空列表；整体重出图会覆盖已有图，用 --only 点名更稳
     slugs = [s for s in pool if only is None or s in only]
     if only and len(slugs) != len(only):
         raise ValueError('Unknown slug in --only: ' + ','.join(set(only) - set(slugs)))

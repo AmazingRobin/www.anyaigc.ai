@@ -49,3 +49,13 @@ html.no-js .nb-hero-toggle{display:none}
 @media (max-width:640px){
   .nb-hero-toggle{right:8px;bottom:8px}
 }
+
+/* ---------- 标题与正文的间距（共用样式里这两处是 0） ---------- */
+/* 「为什么可以放心用」：副标题和信任清单之间 */
+#trust .o-lead+.trust-list{margin-top:32px}
+/* 「规格与选型」：H2 和第一段之间 */
+#spec-unique .o-h2{margin-bottom:20px}
+@media (max-width:640px){
+  #trust .o-lead+.trust-list{margin-top:24px}
+  #spec-unique .o-h2{margin-bottom:16px}
+}

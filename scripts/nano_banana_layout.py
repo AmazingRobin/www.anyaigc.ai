@@ -12,7 +12,7 @@ L = {
                market='模型广场', price='价格', ent='企业接入', docs='API 文档', login='登录',
                signup='免费注册', get_key='获取 API Key', see_price='查看价格', view_market='在模型广场查看',
                skip='跳到主要内容', nav='主导航', crumbs='面包屑', facts='核心信息', copy='复制', copied='已复制',
-               code='代码示例', pause='暂停动画', play='播放动画', sales='联系企业客服', trial='先注册试用', signup_any='免费注册 AnyAIGC', read_docs='阅读 API 文档',
+               code='代码示例', pause='暂停动画', play='播放动画', prompt='提示词', sales='联系企业客服', trial='先注册试用', signup_any='免费注册 AnyAIGC', read_docs='阅读 API 文档',
                all_hub='全部模型专题', more='更多', series_all='Nano Banana 全系总览', in_other='Nano Banana API in English',
                credit='示例图来自 Google DeepMind 的 Nano Banana 模型页，由 Nano Banana 系列模型生成，版权归 Google 所有。',
                credit_link='查看来源', home_label='AnyAIGC 首页',
@@ -28,7 +28,7 @@ L = {
                market='Model catalog', price='Pricing', ent='Enterprise', docs='API docs', login='Log in',
                signup='Sign up free', get_key='Get an API key', see_price='See pricing', view_market='View in the model catalog',
                skip='Skip to main content', nav='Main', crumbs='Breadcrumb', facts='Key facts', copy='Copy', copied='Copied',
-               code='Code examples', pause='Pause animation', play='Play animation', sales='Talk to sales', trial='Start with a free account', signup_any='Sign up for AnyAIGC',
+               code='Code examples', pause='Pause animation', play='Play animation', prompt='Prompt', sales='Talk to sales', trial='Start with a free account', signup_any='Sign up for AnyAIGC',
                read_docs='Read the API docs', all_hub='All model guides', more='More', series_all='Nano Banana overview',
                in_other='Nano Banana API 中文版',
                credit="Sample images are from Google DeepMind's Nano Banana model pages, generated with Nano Banana models. Images © Google.",
@@ -64,7 +64,8 @@ def text(h):
 
 def img(name, lang, cls='', eager=False, sizes=None):
     w, h, zt, zd, et, ed = IMG[name]
-    alt = f'{zt}：{zd}（Nano Banana 生成）' if lang == 'zh' else f'{et}: {ed} (generated with Nano Banana)'
+    nb = 'Nano Banana 3' if name.startswith('nb3-') else 'Nano Banana'
+    alt = f'{zt}：{zd}（{nb} 生成）' if lang == 'zh' else f'{et}: {ed} (generated with {nb})'
     load = ' fetchpriority="high"' if eager else ' loading="lazy"'
     sz = f' sizes="{sizes}"' if sizes else ''
     c = f' class="{cls}"' if cls else ''
@@ -228,7 +229,7 @@ def hero_video_collage(lang, vids):
     t = L[lang]
     icon_pause = '<svg class="i-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>'
     icon_play = '<svg class="i-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
-    btn = (f'<button type="button" class="nb-hero-toggle" data-state="playing" data-label-pause="{t["pause"]}" data-label-play="{t["play"]}" '
+    btn = (f'<button type="button" class="nb-hero-toggle" data-state="playing" data-pause-label="{t["pause"]}" data-play-label="{t["play"]}" '
            f'aria-label="{t["pause"]}">{icon_pause}{icon_play}</button>')
     (n1, a1), (n2, a2), (n3, a3) = vids
     return (f'<div class="nb-collage">{NL}'
@@ -327,9 +328,9 @@ def feature_item(lang, f):
     h, p, n = f[:3]
     o = f[3] if len(f) > 3 else {}
     if o.get('video'):
-        inner = demo(o['video'], f'{h}：{p}')
+        inner = demo(o['video'], f'{h}{"：" if lang == "zh" else ": "}{p}')
     else:
-        inner = img(n, lang, sizes="(max-width: 900px) 100vw, 560px")
+        inner = img(n, lang, sizes="(max-width: 900px) 100vw, " + ("560px" if n.startswith("nb3-") else "400px"))
     cls = ' class="nb-doc"' if (o.get('doc') or (not o.get('video') and is_wide(n))) else ''
     return (f'        <li class="nb-feature o-reveal"><figure{cls}>{inner}</figure>'
             f'<div><h3>{h}</h3><p>{p}</p></div></li>{NL}')
@@ -340,16 +341,17 @@ def features(lang, c):
     return section('features', c['features_h2'], f'      <ul class="nb-features">{NL}{lis}      </ul>{NL}', c.get('features_lead', ''))
 
 
-def demos(c):
+def demos(lang, c):
     """c['demos'] = [(文件名, 标题, 说明, 提示词或 None)]；文件名对应 assets/models/nano-banana/<名>.mp4 与同名 .webp 封面"""
     if not c.get('demos'):
         return ''
     figs = []
+    sep = '：' if lang == 'zh' else ': '
     for name, title, desc, prompt, wide in c['demos']:
-        pr = f'<span class="nb-demo-prompt"><b>提示词</b>{html.escape(prompt)}</span>' if prompt else ''
-        figs.append(f'        <figure class="nb-demo-card{" nb-wide" if wide else ""} o-reveal">{demo(name, f"{title}：{desc}")}'
+        pr = f'<span class="nb-demo-prompt"><b>{L[lang]["prompt"]}</b>{html.escape(prompt)}</span>' if prompt else ''
+        figs.append(f'        <figure class="nb-demo-card{" nb-wide" if wide else ""} o-reveal">{demo(name, f"{title}{sep}{desc}")}'
                     f'<figcaption><b>{title}</b>{desc}{pr}</figcaption></figure>')
-    inner = f'      <div class="nb-demos">{NL}' + NL.join(figs) + f'{NL}      </div>{NL}      {credit("zh")}{NL}'
+    inner = f'      <div class="nb-demos">{NL}' + NL.join(figs) + f'{NL}      </div>{NL}      {credit(lang)}{NL}'
     return section('demos', c['demos_h2'], inner, c.get('demos_lead', ''), band=True)
 
 

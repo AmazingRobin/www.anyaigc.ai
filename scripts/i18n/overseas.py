@@ -75,6 +75,8 @@ EXACT = {
     'Business <strong>Contracts · invoices</strong>': 'Business <strong>Self-service invoices</strong>',
     'Engineering teams and companies can buy through a standard business process, with support for finance, legal and engineering.':
         'Teams can top up, issue invoices themselves, and work with a dedicated support and technical contact.',
+    'E-commerce companies, design teams and content platforms can buy through a standard business process, with support for finance, legal and engineering.':
+        'Teams can top up, issue invoices themselves, and work with a dedicated support and technical contact.',
     'Buy through a standard business process, with support for finance, legal and engineering.':
         'Top up, issue invoices yourself, and work with a dedicated support and technical contact.',
     'Including China VAT invoices': 'Issue them yourself',

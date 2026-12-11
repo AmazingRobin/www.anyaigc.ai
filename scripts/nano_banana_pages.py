@@ -33,7 +33,7 @@ def page(lang, slug):
         out += G.features(lang, c)
         out += G.pricing(lang, c)
         out += G.compare(c)
-        out += G.demos(c)
+        out += G.demos(lang, c)
         out += G.gallery(lang, c)
     out += G.uses(c)
     out += G.quickstart(lang, c)
@@ -50,9 +50,12 @@ def main():
     G.ICON = re.sub(r'<title>.*?</title>', '', re.search(r'<svg[^>]*>(.*)</svg>', raw, re.S).group(1), flags=re.S)
     done = []
     only = [a for a in sys.argv[1:] if not a.startswith('-')]
+    langs = next((tuple(x.split('=', 1)[1].split(',')) for x in sys.argv[1:] if x.startswith('--lang=')), ('zh', 'en'))   # --lang=en：只写英文页，不碰已审查通过的中文页
+    if not only and '--all' not in sys.argv:
+        raise SystemExit('整体重写会覆盖 5 个型号的 zh / en 页，旧页上的后处理（海外口径、并发 FAQ、赠送额度表、版本号等）会丢。请带 slug，或确认要整体重写时加 --all。')
     if only:   # 指定型号：只生成它（只有中文页的型号只写 zh）
         for slug in only:
-            for lang in (('zh',) if slug in ZH_ONLY else ('zh', 'en')):
+            for lang in (('zh',) if slug in ZH_ONLY else langs):
                 p = os.path.join(ROOT, lang, 'models', slug + '.html')
                 out = page(lang, slug)   # 先生成再写文件：生成中途出错时不会把已有页面清空
                 io.open(p, 'w', encoding='utf-8', newline=NL).write(out)

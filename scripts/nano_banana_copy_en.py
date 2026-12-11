@@ -9,11 +9,11 @@ import nano_banana_layout as G
 
 NL = '\n'
 CONC = 'Unlimited concurrency'
-S21, S2, SP = 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro'
+S3, S21, S2, SP = 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro'
 
 
 def usd(slug):
-    """From price, e.g. $0.0128"""
+    """From price, e.g. $0.0133"""
     return '$' + USD[slug]
 
 
@@ -24,7 +24,8 @@ def off_save(slug):
 
 def official_str(slug):
     o = OFFICIAL[slug]
-    return f'${o["1K"]} / ${o["2K"]} / ${o["4K"]}'
+    base = f'${o["1K"]} / ${o["2K"]} / ${o["4K"]}'
+    return base + f' · 8K ${o["8K"]}' if '8K' in o else base
 
 
 def cost(n, slug):
@@ -34,8 +35,9 @@ def cost(n, slug):
 
 
 FAMILY = [
-    ('nano-banana', 'Overview', 'Nano Banana lineup', 'Compare prices and specs across 3 models'),
-    (S21, 'Latest', 'Nano Banana 2.1', f'Upgrade to Nano Banana 2 · from {usd(S21)} / image'),
+    ('nano-banana', 'Overview', 'Nano Banana lineup', 'Compare prices and specs across 4 models'),
+    (S3, 'Latest', 'Nano Banana 3', f'Transparent backgrounds, layers and 8K · from {usd(S3)} / image'),
+    (S21, '', 'Nano Banana 2.1', f'Upgrade to Nano Banana 2 · from {usd(S21)} / image'),
     (SP, 'Pro', 'Nano Banana Pro', f'4K detail and complex layouts · from {usd(SP)} / image'),
     (S2, '', 'Nano Banana 2', f'Gemini 3.1 Flash Image · from {usd(S2)} / image'),
 ]
@@ -52,7 +54,7 @@ LICENSE_FAQ = ('Can I use the images commercially? Are they watermarked?',
 
 def conc_faq(name):
     return ('Are there concurrency limits? Does it work from mainland China?',
-            f'AnyAIGC sets no concurrency limit on {name}, and every account gets this by default. The base URL is <code>https://anyaigc.ai</code>, which is tuned for networks in mainland China, so you usually do not need a proxy, a Google account, or an overseas credit card. The same key works for 300+ other models.')
+            f'AnyAIGC sets no concurrency limit on {name}, and every account gets this by default. The base URL is <code>https://anyaigc.ai</code>, which is tuned for networks in mainland China, so you usually do not need a proxy. The same key works for 300+ other models.')
 
 
 def price_str(slug):
@@ -216,20 +218,21 @@ def compare_table(cur=None):
     rows = [
         row('AnyAIGC model ID', ['<br>'.join(f'<code>{i}</code>' for i in MODELS[s]['ids']) for s in cols]),
         row('Google name', [MODELS[s]['google'] for s in cols]),
-        row('Positioning', ['Upgrade to Nano Banana 2 with better image quality, text and multi-turn consistency', 'Flash-speed workhorse image model', 'Reasoning-driven, pro-grade images for complex layouts and retouching']),
-        row('Output resolution', ['1K / 2K / 4K', '1K / 2K / 4K (Google also offers 512px)', '1K / 2K / 4K']),
-        row('Aspect ratios', ['14, including 1:4, 4:1, 1:8, 8:1', '14, including 1:4, 4:1, 1:8, 8:1', '10 (1:1 to 21:9)']),
-        row('Reference images (up to 14)', ['10 object + 4 character', '10 object + 4 character', '6 object + 5 character + 3 style']),
-        row('Google Search grounding', ['Web + image search', 'Web + image search', 'Web search']),
-        row('Thinking', ['Configurable', 'Configurable', 'On by default, cannot be turned off']),
+        row('Positioning', ['Precise single-object edits, native transparent backgrounds, layer decomposition and object segmentation', 'Upgrade to Nano Banana 2 with better image quality, text and multi-turn consistency', 'Flash-speed workhorse image model', 'Reasoning-driven, pro-grade images for complex layouts and retouching']),
+        row('Output resolution', ['1K / 2K / 4K / 8K', '1K / 2K / 4K', '1K / 2K / 4K (Google also offers 512px)', '1K / 2K / 4K']),
+        row('Aspect ratios', ['14, including 1:4, 4:1, 1:8, 8:1', '14, including 1:4, 4:1, 1:8, 8:1', '14, including 1:4, 4:1, 1:8, 8:1', '10 (1:1 to 21:9)']),
+        row('Reference images (up to 14)', ['10 object + 4 character', '10 object + 4 character', '10 object + 4 character', '6 object + 5 character + 3 style']),
+        row('Google Search grounding', ['Web + image search', 'Web + image search', 'Web + image search', 'Web search']),
+        row('Thinking', ['minimal / medium (default) / high', 'minimal / medium (default) / high', 'Configurable', 'On by default, cannot be turned off']),
         row('AnyAIGC price', [f'from <strong>{usd(s)}</strong> / image' for s in cols]),
-        row('Google list price', [f'1K ${OFFICIAL[s]["1K"]} · 2K ${OFFICIAL[s]["2K"]} · 4K ${OFFICIAL[s]["4K"]}' for s in cols]),
-        row('Release', ['GA on 2026-10-06', 'Preview 2026-02-26, GA 2026-05-28', 'Preview 2025-11-20, GA 2026-05-28']),
+        row('Google list price', [' · '.join(f'{r} ${v}' for r, v in OFFICIAL[s].items()) for s in cols]),
+        row('Release', ['GA on 2026-12-08', 'GA on 2026-10-06', 'Preview 2026-02-26, GA 2026-05-28', 'Preview 2025-11-20, GA 2026-05-28']),
     ]
-    return G.table('Nano Banana 2.1, Nano Banana 2 and Nano Banana Pro specs compared', head, [(None, rows)], cls='nb-compare')
+    return G.table('Nano Banana 3, Nano Banana 2.1, Nano Banana 2 and Nano Banana Pro specs compared', head, [(None, rows)], cls='nb-compare')
 
 
 COMPARE_NOTE = (f'Specs are from the Google <a href="{GOOGLE_DOC["en"]}" target="_blank" rel="noopener">Gemini API image generation docs</a> and model list (read 2026-10-25). '
+                f'Nano Banana 3 specs are from <a href="https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3" target="_blank" rel="noopener">Google\'s Nano Banana 3 model page</a> (read 2026-12-10). '
                 f'Request fields follow the <a href="{DOCS_21}" target="_blank" rel="noopener">AnyAIGC API docs</a>.')
 
 USES = [
@@ -245,7 +248,9 @@ USES = [
 # ---------------------------------------------------------------- overview page
 def hub():
     models = [
-        (f'/en/models/{S21}', 'Latest · Recommended', 'Nano Banana 2.1', 'gemini-nano-banana-2.1',
+        (f'/en/models/{S3}', 'Latest', 'Nano Banana 3', 'gemini-nano-banana-3',
+         "Google's December 2026 model. It edits only the object you pick, with native transparent backgrounds, layer decomposition, object segmentation and output up to 8K.", usd(S3), '/ image, from', False),
+        (f'/en/models/{S21}', 'Recommended', 'Nano Banana 2.1', 'gemini-nano-banana-2.1',
          "Google's October 2026 upgrade to Nano Banana 2, with better image quality, text rendering and multi-turn character consistency, plus 1:8 and 8:1 ultra-wide ratios.", usd(S21), '/ image, from', False),
         (f'/en/models/{SP}', 'Pro grade', 'Nano Banana Pro', 'gemini-3-pro-image',
          'A reasoning image model built on Gemini 3 Pro, suited to complex layouts, dense text, commercial retouching and scenes that need real-world knowledge.', usd(SP), '/ image, from', False),
@@ -253,7 +258,9 @@ def hub():
          'Gemini 3.1 Flash Image: fast and low cost. Google recommends 2.1 for new projects, and existing integrations keep working.', usd(S2), '/ image, from', False),
     ]
     choose = G.table('How to choose a Nano Banana model', [('If you need', False), ('Use', False), ('Why', False)], [(None, [
-        f'<th scope="row">New projects, everyday images, batch jobs</th><td><a href="/en/models/{S21}">Nano Banana 2.1</a></td><td>Lowest price in the lineup (from {usd(S21)} / image) and Google\'s main image model</td>',
+        f'<th scope="row">Transparent backgrounds, layers, or editing one object in a picture</th><td><a href="/en/models/{S3}">Nano Banana 3</a></td><td>Native alpha PNGs, 3 to 6 layers and object segmentation, with 1K / 2K / 4K priced like 2.1 on Google\'s list</td>',
+        f'<th scope="row">8K, very large images</th><td><a href="/en/models/{S3}">Nano Banana 3</a></td><td>The only 8K tier in the lineup (10880×6120 at 16:9)</td>',
+        f'<th scope="row">New projects, everyday images, batch jobs</th><td><a href="/en/models/{S21}">Nano Banana 2.1</a></td><td>Lowest 1K price in the lineup (from {usd(S21)} / image, level with Nano Banana 3) and Google\'s main image model</td>',
         f'<th scope="row">Posters, infographics, dense text layouts</th><td><a href="/en/models/{SP}">Nano Banana Pro</a></td><td>Stronger reasoning keeps complex layouts and text more reliable</td>',
         f'<th scope="row">4K images and print materials</th><td><a href="/en/models/{SP}">Nano Banana Pro</a> / <a href="/en/models/{S21}">2.1</a></td><td>Both output 4K; Pro has finer detail, 2.1 costs less (see 4K rates in the model catalog)</td>',
         f'<th scope="row">Ultra-wide banners and long images (1:8, 8:1)</th><td><a href="/en/models/{S21}">Nano Banana 2.1</a></td><td>2.1 fixes stitching issues at extreme ratios in 2K / 4K</td>',
@@ -261,11 +268,11 @@ def hub():
     ])])
     faqs = [
         ('How much does the Nano Banana API cost?',
-         f'Every Nano Banana model on AnyAIGC is billed per image: Nano Banana 2.1 from {usd(S21)}, Nano Banana 2 from {usd(S2)}, and Nano Banana Pro from {usd(SP)} per image. These are the lowest prices in the model catalog; live 2K and 4K prices are shown in the <a href="{PRICING}">model catalog</a>. You are billed per successful request.'),
-        ('What is the difference between Nano Banana 2.1, Nano Banana 2 and Nano Banana Pro?',
-         'Nano Banana 2.1 (gemini-nano-banana-2.1) is the upgrade to Nano Banana 2 that Google released on October 6, 2026, with better image quality, text rendering and multi-turn consistency. Nano Banana 2 (gemini-3.1-flash-image) is a Flash-class, high-throughput image model. Nano Banana Pro (gemini-3-pro-image) is built on Gemini 3 Pro with reasoning, for complex layouts and pro-grade retouching. All three output 1K, 2K and 4K.'),
+         f'Every Nano Banana model on AnyAIGC is billed per image: Nano Banana 3 from {usd(S3)}, Nano Banana 2.1 from {usd(S21)}, Nano Banana 2 from {usd(S2)}, and Nano Banana Pro from {usd(SP)} per image. These are the lowest prices in the model catalog; live 2K and 4K prices are shown in the <a href="{PRICING}">model catalog</a>. You are billed per successful request.'),
+        ('What is the difference between Nano Banana 3, 2.1, 2 and Pro?',
+         'Nano Banana 3 (gemini-nano-banana-3) is the model Google released on December 8, 2026, with native transparent backgrounds, layer decomposition and object segmentation, and output up to 8K. Nano Banana 2.1 (gemini-nano-banana-2.1) is the upgrade to Nano Banana 2 that Google released on October 6, 2026, with better image quality, text rendering and multi-turn consistency. Nano Banana 2 (gemini-3.1-flash-image) is a Flash-class, high-throughput image model. Nano Banana Pro (gemini-3-pro-image) is built on Gemini 3 Pro with reasoning, for complex layouts and pro-grade retouching. All four output 1K, 2K and 4K; only Nano Banana 3 adds 8K.'),
         ('What is Nano Banana, and how does it relate to Gemini?',
-         'Nano Banana is the nickname for Google Gemini image generation models. The original Nano Banana was Gemini 2.5 Flash Image, followed by Nano Banana Pro (Gemini 3 Pro Image), Nano Banana 2 (Gemini 3.1 Flash Image) and Nano Banana 2.1. All of them are called through the Gemini API generateContent endpoint.'),
+         'Nano Banana is the nickname for Google Gemini image generation models. The original Nano Banana was Gemini 2.5 Flash Image, followed by Nano Banana Pro (Gemini 3 Pro Image), Nano Banana 2 (Gemini 3.1 Flash Image), Nano Banana 2.1 and Nano Banana 3. All of them are called through the Gemini API generateContent endpoint.'),
         ('Which endpoints are supported? Can I edit images?',
          f'Both the native Gemini format <code>POST /v1beta/models/&lt;model&gt;:generateContent</code> and the OpenAI-compatible <code>/v1/chat/completions</code> are supported. For text to image, send a single text part. To edit or composite, put the instruction and the reference images (inlineData) in the same parts list, up to 14 reference images. See the <a href="{DOCS_21}">AnyAIGC API docs</a> for every field.'),
         conc_faq('every Nano Banana model'),
@@ -274,27 +281,27 @@ def hub():
     ]
     return dict(
         name='Nano Banana', docs=DOCS_21,
-        title='Nano Banana API Pricing & Access | 2.1, 2 and Pro - AnyAIGC',
-        desc=f'Nano Banana API for 2.1, 2 and Pro from {usd(S21)} per image. 4K output, multi-image editing, unlimited concurrency, bank transfer and VAT special invoices.',
-        og_desc=f'One key for every Google Nano Banana model: 2.1, 2 and Pro, from {usd(S21)} per image, 4K output, unlimited concurrency.',
-        og_alt='AnyAIGC Nano Banana API: 2.1, 2 and Pro',
-        keywords='Nano Banana API,Nano Banana API pricing,Nano Banana 2.1 API,Nano Banana Pro API,Nano Banana 2 API,gemini-nano-banana-2.1,gemini-3-pro-image,gemini-3.1-flash-image,Gemini image generation API,Nano Banana API key,Nano Banana API for business,AnyAIGC',
+        title='Nano Banana API Pricing & Access | 3, 2.1, 2, Pro - AnyAIGC',
+        desc=f'Nano Banana API for 3, 2.1, 2 and Pro from {usd(S21)} per image. 4K and 8K output, multi-image editing, unlimited concurrency, bank transfer and VAT special invoices.',
+        og_desc=f'One key for every Google Nano Banana model: 3, 2.1, 2 and Pro, from {usd(S21)} per image, up to 8K output, unlimited concurrency.',
+        og_alt='AnyAIGC Nano Banana API: 3, 2.1, 2 and Pro',
+        keywords='Nano Banana API,Nano Banana API pricing,Nano Banana 3 API,gemini-nano-banana-3,Nano Banana 2.1 API,Nano Banana Pro API,Nano Banana 2 API,gemini-nano-banana-2.1,gemini-3-pro-image,gemini-3.1-flash-image,Gemini image generation API,Nano Banana API key,Nano Banana API for business,AnyAIGC',
         crumb='Nano Banana', product='Nano Banana API (AnyAIGC)', sku='nano-banana', currency='USD',
-        product_desc='Access every Google Nano Banana image model through AnyAIGC: gemini-nano-banana-2.1, gemini-3.1-flash-image and gemini-3-pro-image, compatible with Gemini generateContent and /v1/chat/completions.',
-        offers=[(f'{MODELS[s]["name"]} (per image)', USD[s]) for s in (S21, S2, SP)],
-        eyebrow='Google · Nano Banana', h1='Nano Banana API<small>Nano Banana 2.1, 2 and Pro</small>',
+        product_desc='Access every Google Nano Banana image model through AnyAIGC: gemini-nano-banana-3, gemini-nano-banana-2.1, gemini-3.1-flash-image and gemini-3-pro-image, compatible with Gemini generateContent and /v1/chat/completions.',
+        offers=[(f'{MODELS[s]["name"]} (per image)', USD[s]) for s in (S3, S21, S2, SP)],
+        eyebrow='Google · Nano Banana', h1='Nano Banana API<small>Nano Banana 3, 2.1, 2 and Pro</small>',
         lead=f'One API key for every Google Nano Banana model, <strong>from {usd(S21)} per image</strong>.',
-        lead_sub='Text rendering, multi-image compositing, conversational editing and 4K output, all over the API. Flat per-image pricing instead of tokens, so costs are easy to plan.',
-        facts=[('From', f'{usd(S21)} / image'), ('Up to', '4K'), ('References', 'Up to 14'), ('Concurrency', 'Unlimited'), ('Enterprise', 'Contracts · invoices')],
+        lead_sub='Text rendering, multi-image compositing, conversational editing and 4K and 8K output, all over the API. Flat per-image pricing instead of tokens, so costs are easy to plan.',
+        facts=[('From', f'{usd(S21)} / image'), ('Up to', '8K'), ('References', 'Up to 14'), ('Concurrency', 'Unlimited'), ('Enterprise', 'Contracts · invoices')],
         hero_imgs=('golden-hour-portrait', 'neon-portrait', 'can-localization'),
         quote='Imagine it, then make it.<span>Photoreal, playful, precise or surreal: a single sentence is enough.</span>',
-        models_h2='The Nano Banana lineup', models_lead='All three models share the same API; just switch <code>model</code>. Open a card for pricing, specs and code samples.',
+        models_h2='The Nano Banana lineup', models_lead='All four models share the same API; just switch <code>model</code>. Open a card for pricing, specs and code samples.',
         models=models,
-        compare_h2='Nano Banana 2.1 vs 2 vs Pro', compare_lead='Resolution, aspect ratios, reference images and list prices in one table.', compare_table=compare_table(),
+        compare_h2='Nano Banana 3 vs 2.1 vs 2 vs Pro', compare_lead='Resolution, aspect ratios, reference images and list prices in one table.', compare_table=compare_table(),
         compare_note=COMPARE_NOTE,
         choose=choose,
         price_h2='Nano Banana API pricing', price_lead='Every model is billed per image. One API key and one balance cover the whole lineup.',
-        billing=BILLING, billing_label='Billing basics', price_tables=price_table([S21, SP, S2]), price_note=PRICE_NOTE,
+        billing=BILLING, billing_label='Billing basics', price_tables=price_table([S3, S21, SP, S2]), price_note=PRICE_NOTE,
         price_extra=f'      <h3 class="nb-h3 o-reveal">How to choose</h3>{NL}' + choose,
         costs_h3='Cost examples', costs_lead=COSTS_LEAD,
         costs=[('1,000 product shots', 'Nano Banana 2.1, ' + cost(1000, S21)[0], cost(1000, S21)[1], 'Everyday batch work'),
@@ -305,7 +312,7 @@ def hub():
                  'sketch-to-car', 'impossible-typography', 'spinning-red-dress'],
         uses_h2='Nano Banana API use cases', uses=USES,
         qs_h2='Get started with the Nano Banana API', steps=steps('gemini-nano-banana-2.1'), codes=codes('gemini-nano-banana-2.1'),
-        callout='To switch models, change only <code>MODEL</code>: <code>gemini-nano-banana-2.1</code>, <code>gemini-3.1-flash-image</code> or <code>gemini-3-pro-image</code>. Requests and responses are identical.',
+        callout='To switch models, change only <code>MODEL</code>: <code>gemini-nano-banana-3</code>, <code>gemini-nano-banana-2.1</code>, <code>gemini-3.1-flash-image</code> or <code>gemini-3-pro-image</code>. Requests and responses are identical. Do not switch models in the middle of a multi-turn edit: Nano Banana 3 histories are not compatible with earlier Gemini image models.',
         qs_note=QS_NOTE,
         family_h2='Nano Banana model pages', family_lead='Each model has its own page with full pricing and code samples.',
         faq_h2='Nano Banana API FAQ', faqs=faqs,
@@ -338,12 +345,14 @@ def model_page(slug):
              'Nano Banana 2.1 (Gemini Nano Banana 2.1, model ID gemini-nano-banana-2.1) is an image generation and editing model Google released on October 6, 2026, as the upgrade to Nano Banana 2 (Gemini 3.1 Flash Image). Google positions it as the main high-efficiency model in the Nano Banana line.'),
             ('How is Nano Banana 2.1 different from Nano Banana 2?',
              '2.1 improves image quality, text rendering and character consistency across multi-turn edits, and fixes stitching issues at extreme ratios such as 1:4, 4:1, 1:8 and 8:1 in 2K / 4K. It also costs less per image. 2.1 drops the 512px (0.5K) tier and supports 1K, 2K and 4K only. The API is identical, so migrating means changing <code>model</code> to <code>gemini-nano-banana-2.1</code>.'),
+            ('Should I use Nano Banana 2.1 or Nano Banana 3?',
+             f'Google advises using <a href="/en/models/{S3}">Nano Banana 3</a> for new projects that need native transparent backgrounds, layer decomposition or object segmentation. Nano Banana 2.1 remains available, with no shutdown date announced. Both are priced alike on Google\'s list for 1K, 2K and 4K, and only Nano Banana 3 adds 8K.'),
             ('Should I use Nano Banana 2.1 or Nano Banana Pro?',
              f'Pick 2.1 for everyday images, batch jobs and ultra-wide ratios; it costs less (from {usd(slug)} / image). Pick Pro (from {usd(SP)} / image) for complex layouts, dense text and commercial assets that need stronger reasoning and detail.'),
             ('Which resolutions and aspect ratios are supported?',
              f'<code>imageConfig.imageSize</code> accepts <code>1K</code>, <code>2K</code> or <code>4K</code> and defaults to 1K; 512 is not supported. <code>imageConfig.aspectRatio</code> supports 14 ratios: {", ".join(RATIOS_14)}. For example, 16:9 renders at 2752×1536 in 2K and 5504×3072 in 4K.'),
             ('How many reference images can I upload? Can I turn thinking on or off?',
-             'Up to 14 reference images per request: up to 10 object images and 4 character images. Thinking is controlled with <code>thinkingConfig.thinkingLevel</code>, which accepts <code>minimal</code> and <code>high</code>; thinkingBudget is not supported. You can also append <code>-thinking</code> or <code>-nothinking</code> to the model name.'),
+             'Up to 14 reference images per request: up to 10 object images and 4 character images. Thinking is controlled with <code>thinkingConfig.thinkingLevel</code>, which accepts <code>minimal</code>, <code>medium</code> (default) or <code>high</code>; thinkingBudget is not supported. You can also append <code>-thinking</code> or <code>-nothinking</code> to the model name.'),
             conc_faq(name),
             *COMMON_FAQ,
             LICENSE_FAQ,
@@ -356,15 +365,15 @@ def model_page(slug):
             keywords='Nano Banana 2.1 API,Nano Banana 2.1 API pricing,gemini-nano-banana-2.1,Nano Banana 2.1 API key,Nano Banana 2.1 4K,Nano Banana 2.1 vs Pro,Nano Banana 2.1 API for business,Nano Banana API for business,AnyAIGC',
             product_desc='Access Google Nano Banana 2.1 (gemini-nano-banana-2.1) image generation and editing through AnyAIGC, billed per image and compatible with Gemini generateContent.',
             eyebrow='Google · Nano Banana 2.1', h1='Nano Banana 2.1 API<small>gemini-nano-banana-2.1</small>',
-            lead=f"Google's newest Nano Banana upgrade, <strong>from {usd(slug)} per image</strong>.",
+            lead=f"The upgrade to Nano Banana 2, <strong>from {usd(slug)} per image</strong>.",
             lead_sub='Better image quality, text rendering and multi-turn character consistency than Nano Banana 2, with 1K, 2K and 4K output and 1:8 and 8:1 ultra-wide ratios.',
             facts=[('From', f'{usd(slug)} / image'), ('vs Google 1K', f'Save {off_save(slug)}%'), ('Output', 'Up to 4K'), ('Ratios', '14'), ('Concurrency', 'Unlimited'), ('Enterprise', 'Contracts · invoices')],
             hero_imgs=('foggy-orange-sedan', 'indie-film-posters', 'spinning-red-dress'),
             about_h2='What is Nano Banana 2.1',
             about_ps=['Nano Banana 2.1 is an image generation and editing model Google released on October 6, 2026. Its official name is Gemini Nano Banana 2.1, and it upgrades Nano Banana 2 (Gemini 3.1 Flash Image). It keeps Flash-class speed and cost while improving image quality, text rendering and character consistency in multi-turn conversations.',
-                      f'On AnyAIGC the model ID is <code>gemini-nano-banana-2.1</code>, billed per image from {usd(slug)}; live 2K and 4K prices are in the <a href="{PRICING}">model catalog</a>. You do not need a Google account or an overseas credit card, and it works directly from mainland China.'],
+                      f'On AnyAIGC the model ID is <code>gemini-nano-banana-2.1</code>, billed per image from {usd(slug)}; live 2K and 4K prices are in the <a href="{PRICING}">model catalog</a>.'],
             spec=[('Model ID', '<code>gemini-nano-banana-2.1</code>'), ('Output', '1K / 2K / 4K (default 1K)'), ('Aspect ratios', '14, including 1:4, 4:1, 1:8, 8:1'),
-                  ('References', 'Up to 14 (10 object + 4 character)'), ('Thinking', 'minimal / high'), ('Endpoints', 'generateContent · chat/completions')],
+                  ('References', 'Up to 14 (10 object + 4 character)'), ('Thinking', 'minimal / medium (default) / high'), ('Endpoints', 'generateContent · chat/completions')],
             features_h2='What Nano Banana 2.1 can do',
             features=[('Sharper text', 'Poster headlines, packaging copy, menus and infographic labels render cleanly, and you can set the type style and layout.', 'desert-poster-design'),
                       ('One-line edits', 'Upload an image and say what to change: lighting, background, removing an object. Everything else stays put, and you can keep refining over several turns.', 'stag-day-night-edit'),
@@ -485,4 +494,7 @@ def model_page(slug):
 
 
 def build(slug):
+    if slug == 'nano-banana-3':   # Nano Banana 3 的英文文案在 nano_banana_copy_en3.py（2026-12-10 中文页通过后补）
+        import nano_banana_copy_en3
+        return nano_banana_copy_en3.build()
     return hub() if slug == 'nano-banana' else model_page(slug)

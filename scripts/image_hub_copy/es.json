@@ -488,11 +488,29 @@
     "Generar con código un código QR escaneable y montarlo en un póster"
    ]
   },
+  "nano-banana-3": {
+   "rel": "Publicado el 8 de diciembre de 2026, desarrollado a partir de Gemini 3.6 Flash.",
+   "diff": "También se basa en Gemini 3.6 Flash; añade salida en 8K, fondo transparente nativo, separación de capas, segmentación de objetos, edición con máscara binaria, ampliación directa y salida en SVG por capas, capacidades que Nano Banana 2.1 no tiene.",
+   "str": [
+    "Reconoce objetos individuales dentro de la imagen y los edita por separado, sin tocar el resto; admite varias rondas de edición seguidas",
+    "Fondo transparente nativo: genera directamente PNG con canal alpha y también puede recortar el sujeto de una imagen que ya existe",
+    "Separación de capas: divide una imagen en entre 3 y 6 capas PNG del tamaño completo del lienzo, y también puede exportar un SVG por capas con texto editable",
+    "Salida de hasta 8K; las imágenes existentes se pueden ampliar directamente a 2K / 4K / 8K sin cambiar la composición",
+    "Puede conectarse a la búsqueda web y a la búsqueda de imágenes de Google; admite hasta 14 imágenes de referencia y niveles de pensamiento ajustables (minimal / medium / high)"
+   ],
+   "scn": [
+    "Material con fondo transparente, como pegatinas, iconos y recursos de juegos",
+    "Cambios en diseños con texto, como sustituir el título de un póster o traducir el texto de una imagen, manteniendo la maquetación",
+    "Materiales que unifican la identidad visual de una marca a partir de códigos de color y nombres de tipografía",
+    "Productos y personajes que se mantienen coherentes en varias escenas y a lo largo de varias rondas de edición",
+    "Separar una imagen plana en capas y volver a componerla, o exportar un archivo vectorial editable"
+   ]
+  },
   "nano-banana-2.1": {
    "rel": "Publicado el 6 de octubre de 2026, basado en Gemini 3.6 Flash.",
    "diff": "Se basa en Gemini 3.6 Flash (Nano Banana 2 se basa en Gemini 3 Flash); mejora la fidelidad de los detalles, el seguimiento del prompt y la riqueza de detalle.",
    "str": [
-    "Nueva generación del modelo de imágenes, con más fidelidad de detalle y mejor seguimiento del prompt",
+    "Modelo de generación de imágenes con más fidelidad de detalle y mejor seguimiento del prompt",
     "Para crear y editar imágenes que requieren precisión y control de nivel profesional, con iteraciones rápidas en varias rondas",
     "Admite edición con varias imágenes de referencia y edición con máscara o pincel",
     "Aprovecha el conocimiento del mundo real de Gemini, desde infografías complejas hasta escenas históricamente fieles"
@@ -715,6 +733,14 @@
   "muse-image|i2i": "Añade una instrucción de texto a la imagen y solo cambia lo que pides; puede restaurar, quitar la neblina, cambiar colores y cambiar el texto de la imagen, y permite seguir modificando en varias rondas dentro de una conversación",
   "muse-image|multi_reference": "Combina en una misma imagen personas, objetos, ropa, estilos y escenas de varias imágenes de referencia; en el prompt se puede alternar texto e imágenes",
   "muse-image|grounding": "Antes de generar puede buscar en la web y apoyar la imagen en hechos reales, información en tiempo real y referencias visuales, con más exactitud en prompts de actualidad y de conocimiento",
+  "nano-banana-3|t2i": "Genera imágenes directamente con prompts de texto; el nivel de pensamiento puede ser minimal, medium o high, y por defecto es medium",
+  "nano-banana-3|i2i": "Para crear y editar imágenes que requieren precisión y control de nivel profesional; permite cambiar solo un objeto de la imagen sin tocar el resto, y admite iteraciones rápidas en varias rondas",
+  "nano-banana-3|multi_reference": "Hasta 14 imágenes de referencia: hasta 10 de objetos, que se conservan con alta fidelidad, y hasta 4 de personajes, que se mantienen coherentes; también se pueden usar varias referencias para que un conjunto de imágenes siga un mismo estilo",
+  "nano-banana-3|inpaint": "Permite limitar la zona de edición con una máscara binaria: solo cambia el área blanca de la máscara y el resto de los píxeles permanece igual; también se puede indicar con texto qué objeto cambiar",
+  "nano-banana-3|text_render": "Genera texto nítido en pósteres y diagramas complejos, con renderizado de texto localizado en varios idiomas, y también puede traducir el texto que ya aparece en la imagen",
+  "nano-banana-3|hires": "Admite salidas de 1K (por defecto), 2K, 4K y 8K, y 14 proporciones a elegir",
+  "nano-banana-3|grounding": "Puede conectarse a la búsqueda web y a la búsqueda de imágenes de Google para dibujar con más exactitud objetos concretos a partir de información en tiempo real e imágenes reales; las fotos de personas reales encontradas en la búsqueda no se pueden usar como referencia de generación",
+  "nano-banana-3|vary_upscale": "Amplía directamente entre 1 y 14 imágenes ya existentes a 2K, 4K u 8K, sin cambiar la composición ni la proporción",
   "nano-banana-2.1|t2i": "Genera imágenes directamente con prompts de texto",
   "nano-banana-2.1|i2i": "Para crear y editar imágenes que requieren precisión y control de nivel profesional, con iteraciones rápidas en varias rondas",
   "nano-banana-2.1|multi_reference": "Admite edición con varias imágenes de referencia",
@@ -818,6 +844,10 @@
    "res": "Salida estándar 1:1 a 1024 x 1024; se amplía a 2048 x 2048 con Subtle o Creative",
    "ratio": "Proporción de hasta 14:1 (las proporciones extremas son experimentales y el resultado es impredecible)",
    "n": "Un conjunto de 4 por envío"
+  },
+  "nano-banana-3": {
+   "res": "Hasta 8K (1K / 2K / 4K / 8K, por defecto 1K)",
+   "ratio": "1:1, 2:3 / 3:2, 3:4 / 4:3, 4:5 / 5:4, 9:16 / 16:9, 21:9, y además 1:4 / 4:1, 1:8 / 8:1"
   },
   "nano-banana-2": {
    "res": "Hasta 4K (de 512 px a 4K)",

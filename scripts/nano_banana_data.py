@@ -1,10 +1,10 @@
 # Nano Banana 系列专题页的数据：模型、价格、官方参数、示例图。被 scripts/nano_banana_pages.py 引用。
 # 中文页价格（人民币 / 张）：用户提供（2026-10-25）
-# 英文页价格（美元 / 张）：AnyAIGC 模型广场最低价（https://anyaigc.ai/api/pricing，2026-10-25 读取，保留 4 位小数，与 GPT Image 系列一致）
+# 英文页价格（美元 / 张）：AnyAIGC 模型广场最低价（https://anyaigc.ai/pricing 详情弹窗，2026-12-11 读取，保留 4 位小数，与 GPT Image 系列一致）
 # 官方价与参数：ai.google.dev/gemini-api/docs/pricing、image-generation、models、deprecations（2026-10-25 读取）
 
 DATE = '2026-10-25'
-VER = '20261025'
+VER = '20261211'
 SITE = 'https://www.anyaigc.ai'
 REG = 'https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9'
 PRICING = 'https://anyaigc.ai/pricing?aff=oOK7&channel=c_wpduopc9'
@@ -16,12 +16,12 @@ GOOGLE_DOC = {'zh': 'https://ai.google.dev/gemini-api/docs/image-generation?hl=z
               'en': 'https://ai.google.dev/gemini-api/docs/image-generation'}
 GALLERY_SRC = 'https://deepmind.google/models/gemini-image/'
 
-# 页面顺序（总览页在前）
-SLUGS = ['nano-banana', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']
-MODEL_SLUGS = SLUGS[1:]
-# 只有中文页的型号（用户 2026-12-10：先审中文页，再做多语言）。不在 SLUGS 里，所以 en 页、总览页的对比表和 nano_banana_pages.py 的整体重写都不碰它；
-# 单独生成：python scripts/nano_banana_pages.py nano-banana-3。做完多语言后把它并进 SLUGS / MODEL_SLUGS，并从这里去掉。
-ZH_ONLY = ['nano-banana-3']
+# 页面顺序（总览页在前）。Nano Banana 3 在 2026-12-10 中文页通过审查后并进系列（en/ja/ko/es/de 同日补齐）。
+SLUGS = ['nano-banana', 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro']
+MODEL_SLUGS = SLUGS[1:]   # 对比表的列顺序：3、2.1、2、Pro
+# 历史上「只有中文页」的型号清单，现在为空（保留变量，layout / register / og 里的判断因此不再触发）。
+# 注意：不带参数运行 nano_banana_pages.py 会整体重写 5 个型号的 zh / en 页，旧页上的后处理（并发 FAQ、CSS 版本号等）会丢，只能单个 slug 生成。
+ZH_ONLY = []
 S3 = 'nano-banana-3'
 
 # 中文页：人民币按张价格（元 / 张），按分辨率分档
@@ -32,9 +32,19 @@ CNY = {
     # Nano Banana 3（2026-12-10 用户确认）：1K / 2K / 4K 和 2.1 同价，8K 每张 ¥0.45（用户指定，模型广场最低价 $0.0673 × 6.7 ≈ ¥0.45）
     'nano-banana-3':   [('1K', '0.08'), ('2K', '0.12'), ('4K', '0.28'), ('8K', '0.45')],
 }
-# 英文页：模型广场最低价（美元 / 张，不分档；2K / 4K 实时价格以模型广场为准）
-USD = {'nano-banana-2.1': '0.0128', 'nano-banana-2': '0.0164', 'nano-banana-pro': '0.0328',
-       'nano-banana-3': '0.0133'}  # Nano Banana 3：模型广场最低价（Discounted-Banana-1，1K，2026-12-10 读取）；暂无英文页，先备着
+# 英文页：模型广场最低价（美元 / 张，= 1K 档价格）。2026-12-11 用户要求把 2.1 / 2 / Pro 的旧值（0.0128 / 0.0164 / 0.0328）更新为模型广场现价。
+USD = {'nano-banana-2.1': '0.0133', 'nano-banana-2': '0.0170', 'nano-banana-pro': '0.0340',
+       'nano-banana-3': '0.0133'}
+# 分辨率档位美元价：模型广场详情弹窗里 Discounted-Banana-1（最低价分组）的「分辨率 / 价格」表，2026-12-11 用 Playwright 读取
+# （接口 /api/pricing 只有基础价）。NB3 英文页按档位写 1K / 2K / 4K / 8K（用户 2026-12-11 要求）；赠送额度表的各档张数也按这里算。
+USD_TIERS = {
+    'nano-banana-3':   [('1K', '0.0133'), ('2K', '0.0199'), ('4K', '0.0449'), ('8K', '0.0673')],
+    'nano-banana-2.1': [('1K', '0.0133'), ('2K', '0.0199'), ('4K', '0.0449')],
+    'nano-banana-2':   [('1K', '0.0170'), ('2K', '0.0255'), ('4K', '0.0383')],
+    'nano-banana-pro': [('1K', '0.0340'), ('2K', '0.0340'), ('4K', '0.0609')],
+}
+for _s, _t in USD_TIERS.items():
+    assert USD[_s] == _t[0][1], _s
 
 # Google 官方 Standard 价（美元 / 张），来自 ai.google.dev 定价页
 OFFICIAL = {

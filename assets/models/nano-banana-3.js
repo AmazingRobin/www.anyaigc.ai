@@ -26,7 +26,7 @@
     heroPaused = paused;
     if (!toggle) return;
     toggle.setAttribute('data-state', paused ? 'paused' : 'playing');
-    var label = toggle.getAttribute(paused ? 'data-label-play' : 'data-label-pause');
+    var label = toggle.getAttribute(paused ? 'data-play-label' : 'data-pause-label');
     if (label) toggle.setAttribute('aria-label', label);
   }
 

@@ -1,4 +1,4 @@
-# Nano Banana 3 专题页中文文案（只有中文页，用户 2026-12-10 要求先审中文再做多语言）。被 nano_banana_copy_zh.build 调用。
+# Nano Banana 3 专题页中文文案（中文页待审，用户 2026-12-10 要求先审中文，通过后再做多语言）。被 nano_banana_copy_zh.build 调用。
 # 事实来源：ai.google.dev（模型页、image-generation、pricing、changelog）、deepmind.google、blog.google、cloud.google.com，
 # 调研原文在 drafts/nano-banana-3/*.json（被 .gitignore 忽略）。AnyAIGC 侧：模型广场最低价与分辨率档位、docs.anyaigc.ai 通用 Gemini 图片接口页。
 # 价格（用户 2026-12-10 确认）：1K / 2K / 4K 与 Nano Banana 2.1 同价，8K 每张 ¥0.45。
@@ -137,11 +137,10 @@ def compare_table():
     rows = [
         row('AnyAIGC 模型名', ['<br>'.join(f'<code>{i}</code>' for i in MODELS[s]['ids']) for s in cols]),
         row('Google 官方名', [MODELS[s]['google'] for s in cols]),
-        row('定位', ['精准局部编辑，原生透明背景、图层拆分和物体分割', 'Flash 级速度的主力生图模型', '推理驱动的专业级生图，适合复杂排版和精修']),
+        row('定位', ['精准局部编辑，原生透明背景、图层拆分和物体分割', 'Nano Banana 2 的升级版，画质、文字和多轮一致性更好', '推理驱动的专业级生图，适合复杂排版和精修']),
         row('输出分辨率', ['1K / 2K / 4K / 8K', '1K / 2K / 4K', '1K / 2K / 4K']),
         row('宽高比', ['14 种，含 1:4、4:1、1:8、8:1', '14 种，含 1:4、4:1、1:8、8:1', '10 种（1:1 到 21:9）']),
         row('参考图（最多 14 张）', ['物体 10 张 + 角色 4 张', '物体 10 张 + 角色 4 张', '物体 6 张 + 角色 5 张 + 风格 3 张']),
-        row('透明背景、图层拆分、物体分割', ['支持', '官方建议需要这些能力时改用 Nano Banana 3', '官方未列出']),
         row('Google 搜索 grounding', ['网页 + 图片搜索', '网页 + 图片搜索', '网页搜索']),
         row('思考（Thinking）', ['minimal / medium（默认）/ high', 'minimal / medium（默认）/ high', '默认开启，不可关闭']),
         row('AnyAIGC 价格', [prices(s) for s in cols]),
@@ -193,22 +192,22 @@ def faqs():
          '透明背景只能输出 PNG，把 TRANSPARENT 和 image/jpeg 一起请求会返回 400；这个字段只在 v1beta 可用。也可以上传已有的透明 PNG，模型改材质、颜色、光线和风格时会保留 alpha 通道，'
          '或者直接从现有图片里把主体抠出来。官方提示半透明材质的边缘会偏软，透明背景图片被安全策略拦截的概率也更高。'),
         ('Nano Banana 3 能拆图层、输出可编辑的 SVG 吗？',
-         'Google 官方文档里，图层拆分一次请求返回 3 到 6 张整画幅的 PNG：第 0 层是补全后的不透明背景，其余是透明背景的前景元素，位置和比例与原图一致。这些图层是位图，不是矢量。'
+         'Google 官方文档里，图层拆分一次请求返回 3 到 6 张整画幅的 PNG：第 0 层是去掉前景并补全后的背景，其余是透明背景的前景元素，位置和比例与原图一致。这些图层是位图，不是矢量。'
          '需要可编辑的矢量时，把 <code>imageConfig.task</code> 设为 <code>SVG_LAYERING</code>，会返回文字可编辑、按元素编组的 SVG，另附一张合并后的 PNG 预览，只支持单轮请求。'
          '复杂的拆分可能要几分钟，请求超时建议设 300 秒以上。返回的图片张数和扣费以控制台的调用明细为准。'),
         ('可以只改图里的某一个物体吗？',
          '可以。用文字描述、在图上画框或涂画标记，让模型只改其中一个物体，其余画面保持不变；也可以把单个或多个物体输出成透明背景的 PNG。'
          '官方还支持用二值蒙版做硬性局部编辑（白色为可编辑区域），此时输出尺寸固定为底图尺寸，请求 4K 或 8K 会返回 400。物体相似、画面拥挤时，同时传一张带红框标记的图，能避免选错。'),
         ('Nano Banana 3 支持 8K 吗？支持哪些比例？',
-         '支持。<code>imageConfig.imageSize</code> 可选 <code>1K</code>（默认）、<code>2K</code>、<code>4K</code>、<code>8K</code>，K 要大写，官方没有列 512px 档位。8K 按像素面积定义，'
+         '支持。<code>imageConfig.imageSize</code> 可选 <code>1K</code>（默认）、<code>2K</code>、<code>4K</code>、<code>8K</code>，K 要大写。8K 按像素面积定义，'
          f'16:9 的 8K 输出是 10880×6120（约 6,660 万像素，面积等同 8192×8192）。<code>imageConfig.aspectRatio</code> 官方列了 14 种：{"、".join(RATIOS_14)}。'
          'Google 博客把原生输出写成 1K 和 2K、4K 和 8K 是放大选项，而 API 文档把 4K、8K 当作 imageSize 取值并按张定价，AnyAIGC 按 API 文档的档位计价。'
          '8K 文件很大，官方提到带透明通道的 8K PNG 可达 80 到 155 MB，请求超时建议设 300 秒以上。'),
         ('能上传几张参考图？思考档位怎么设？',
          '一次请求最多 14 张参考图：最多 10 张物体图和 4 张角色图，没有单独的风格参考位（Nano Banana Pro 才有 3 张风格参考）。思考档位用 <code>generationConfig.thinkingConfig.thinkingLevel</code> 设置，'
          '可选 MINIMAL、MEDIUM（默认）、HIGH：MINIMAL 延迟最低，但不会关闭思考；密集版式、多物体分割和复杂的图层拆分建议用 HIGH。'),
-        ('国内能直接调用吗？需要 Google 账号吗？',
-         'AnyAIGC 的接口地址是 <code>https://anyaigc.ai</code>，面向国内网络优化，通常无需额外代理，也不需要 Google 账号和海外信用卡；同一个 Key 还能调用平台上 300+ 其他模型。'),
+        ('国内能直接调用吗？',
+         'AnyAIGC 的接口地址是 <code>https://anyaigc.ai</code>，面向国内网络优化，通常无需额外代理，也不需要海外信用卡；同一个 Key 还能调用平台上 300+ 其他模型。'),
         *Z.COMMON_FAQ,
         ('生成的图片可以商用吗？有水印吗？',
          '图片的使用权和内容政策以 Google 官方条款为准。Google 会在 Nano Banana 3 生成的图片里加入不可见的 SynthID 数字水印，并附带 C2PA 内容凭证，画面上看不到水印。'
@@ -252,7 +251,7 @@ def build():
         about_h2='Nano Banana 3 是什么',
         about_ps=['Nano Banana 3 是 Google 在 2026 年 12 月 8 日发布的图像生成与编辑模型，官方名为 Gemini Nano Banana 3。这一代把重点放在精准编辑上：选中画面里的任意物体单独修改，其余部分保持不变；'
                   '同时新增原生透明背景、图层拆分和对象分割，输出分辨率最高到 8K。',
-                  f'在 AnyAIGC 上，模型名是 <code>{MID}</code>，按出图分辨率按张计费：{price_line}。1K、2K、4K 与 Nano Banana 2.1 同价，不需要 Google 账号和海外信用卡，国内网络可直接调用。'],
+                  f'在 AnyAIGC 上，模型名是 <code>{MID}</code>，按出图分辨率按张计费：{price_line}。1K、2K、4K 与 Nano Banana 2.1 同价，不需要海外信用卡，国内网络可直接调用。'],
         spec=[('模型名', f'<code>{MID}</code>'), ('输出分辨率', '1K / 2K / 4K / 8K（默认 1K）'), ('宽高比', '14 种，含 1:4、4:1、1:8、8:1'),
               ('参考图', '最多 14 张（物体 10 + 角色 4）'), ('思考', 'minimal / medium（默认）/ high'), ('新增能力', '透明背景 · 图层拆分 · 物体分割 · SVG 分层'),
               ('接口', 'generateContent · chat/completions')],
@@ -275,8 +274,8 @@ def build():
         codes=codes(), callout=CALLOUT, faqs=faqs(),
         final_h2='现在开始调用 Nano Banana 3', final_p=f'注册即送 500 万 Token 试用额度，1K 每张 ¥{f1}，透明背景、图层拆分、8K 一个 Key 都能用。',
         credit=CREDIT,
-        extra_css='<link rel="stylesheet" href="/assets/models/nano-banana-3.css?v=20261210">\n',
-        extra_js='<script src="/assets/models/nano-banana-3.js?v=20261210" defer></script>\n',
+        extra_css='<link rel="stylesheet" href="/assets/models/nano-banana-3.css?v=20261210b">\n',
+        extra_js='<script src="/assets/models/nano-banana-3.js?v=20261211" defer></script>\n',
     )
     hv = hero_videos()
     if hv:

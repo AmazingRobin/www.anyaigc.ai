@@ -7,8 +7,9 @@ NL = '\n'
 CONC = '并发不限'
 
 FAMILY = [
-    ('nano-banana', '总览', 'Nano Banana 全系', '3 个型号的价格与参数对比'),
-    ('nano-banana-2.1', '最新', 'Nano Banana 2.1', f'Nano Banana 2 的升级版 · 1K {cny_min("nano-banana-2.1")} / 张'),
+    ('nano-banana', '总览', 'Nano Banana 全系', '4 个型号的价格与参数对比'),
+    ('nano-banana-3', '最新', 'Nano Banana 3', f'透明背景、图层拆分、8K · 1K {cny_min("nano-banana-3")} / 张起'),
+    ('nano-banana-2.1', '', 'Nano Banana 2.1', f'Nano Banana 2 的升级版 · 1K {cny_min("nano-banana-2.1")} / 张'),
     ('nano-banana-pro', '专业', 'Nano Banana Pro', f'4K 精修与复杂排版 · 1K/2K {cny_min("nano-banana-pro")} / 张'),
     ('nano-banana-2', '', 'Nano Banana 2', f'Gemini 3.1 Flash Image · 1K/2K {cny_min("nano-banana-2")} / 张'),
 ]
@@ -25,7 +26,7 @@ LICENSE_FAQ = ('生成的图片可以商用吗？有水印吗？',
 
 def conc_faq(name):
     return ('并发有限制吗？国内能直接调用吗？',
-            f'AnyAIGC 对 {name} 不设并发限制，所有用户默认享有。接口地址是 <code>https://anyaigc.ai</code>，面向国内网络优化，通常无需额外代理，也不需要 Google 账号和海外信用卡；同一个 Key 还能调用平台上 300+ 其他模型。')
+            f'AnyAIGC 对 {name} 不设并发限制，所有用户默认享有。接口地址是 <code>https://anyaigc.ai</code>，面向国内网络优化，通常无需额外代理，也不需要海外信用卡；同一个 Key 还能调用平台上 300+ 其他模型。')
 
 
 def price_str(slug):
@@ -189,20 +190,21 @@ def compare_table(cur=None):
     rows = [
         row('AnyAIGC 模型名', ['<br>'.join(f'<code>{i}</code>' for i in MODELS[s]['ids']) for s in cols]),
         row('Google 官方名', [MODELS[s]['google'] for s in cols]),
-        row('定位', ['Nano Banana 2 的升级版，画质、文字和多轮一致性更好', 'Flash 级速度的主力生图模型', '推理驱动的专业级生图，适合复杂排版和精修']),
-        row('输出分辨率', ['1K / 2K / 4K', '1K / 2K / 4K（官方另有 512px）', '1K / 2K / 4K']),
-        row('宽高比', ['14 种，含 1:4、4:1、1:8、8:1', '14 种，含 1:4、4:1、1:8、8:1', '10 种（1:1 到 21:9）']),
-        row('参考图（最多 14 张）', ['物体 10 张 + 角色 4 张', '物体 10 张 + 角色 4 张', '物体 6 张 + 角色 5 张 + 风格 3 张']),
-        row('Google 搜索 grounding', ['网页 + 图片搜索', '网页 + 图片搜索', '网页搜索']),
-        row('思考（Thinking）', ['可配置', '可配置', '默认开启，不可关闭']),
+        row('定位', ['精准局部编辑，原生透明背景、图层拆分和物体分割', 'Nano Banana 2 的升级版，画质、文字和多轮一致性更好', 'Flash 级速度的主力生图模型', '推理驱动的专业级生图，适合复杂排版和精修']),
+        row('输出分辨率', ['1K / 2K / 4K / 8K', '1K / 2K / 4K', '1K / 2K / 4K（官方另有 512px）', '1K / 2K / 4K']),
+        row('宽高比', ['14 种，含 1:4、4:1、1:8、8:1', '14 种，含 1:4、4:1、1:8、8:1', '14 种，含 1:4、4:1、1:8、8:1', '10 种（1:1 到 21:9）']),
+        row('参考图（最多 14 张）', ['物体 10 张 + 角色 4 张', '物体 10 张 + 角色 4 张', '物体 10 张 + 角色 4 张', '物体 6 张 + 角色 5 张 + 风格 3 张']),
+        row('Google 搜索 grounding', ['网页 + 图片搜索', '网页 + 图片搜索', '网页 + 图片搜索', '网页搜索']),
+        row('思考（Thinking）', ['minimal / medium（默认）/ high', 'minimal / medium（默认）/ high', '可配置', '默认开启，不可关闭']),
         row('AnyAIGC 价格', ['<br>'.join(f'{r} <strong>¥{p}</strong>' for r, p in CNY[s]) for s in cols]),
-        row('Google 官方价', [f'1K {cny_of(OFFICIAL[s]["1K"])} · 2K {cny_of(OFFICIAL[s]["2K"])} · 4K {cny_of(OFFICIAL[s]["4K"])}' for s in cols]),
-        row('发布时间', ['2026-10-06 正式版', '2026-02-26 预览，2026-05-28 正式版', '2025-11-20 预览，2026-05-28 正式版']),
+        row('Google 官方价', [' · '.join(f'{r} {cny_of(v)}' for r, v in OFFICIAL[s].items()) for s in cols]),
+        row('发布时间', ['2026-12-08 正式版', '2026-10-06 正式版', '2026-02-26 预览，2026-05-28 正式版', '2025-11-20 预览，2026-05-28 正式版']),
     ]
-    return G.table('Nano Banana 2.1、Nano Banana 2 与 Nano Banana Pro 参数对比', head, [(None, rows)], cls='nb-compare')
+    return G.table('Nano Banana 3、Nano Banana 2.1、Nano Banana 2 与 Nano Banana Pro 参数对比', head, [(None, rows)], cls='nb-compare')
 
 
 COMPARE_NOTE = (f'参数引自 Google <a href="{GOOGLE_DOC["zh"]}" target="_blank" rel="noopener">Gemini API 图片生成文档</a>与模型列表（2026-10-25 读取）。'
+                f'Nano Banana 3 的参数引自 <a href="https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3" target="_blank" rel="noopener">Google 的 Nano Banana 3 模型页</a>（2026-12-10 读取）。'
                 f'调用字段以 <a href="{DOCS_21}" target="_blank" rel="noopener">AnyAIGC API 文档</a>为准。')
 
 USES = [
@@ -217,9 +219,11 @@ USES = [
 
 # ---------------------------------------------------------------- 总览页
 def hub():
-    s21, s2, sp = 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro'
+    s3, s21, s2, sp = 'nano-banana-3', 'nano-banana-2.1', 'nano-banana-2', 'nano-banana-pro'
     models = [
-        (f'/zh/models/{s21}', '最新 · 推荐', 'Nano Banana 2.1', 'gemini-nano-banana-2.1',
+        (f'/zh/models/{s3}', '最新', 'Nano Banana 3', 'gemini-nano-banana-3',
+         'Google 2026 年 12 月发布。只改选中的物体，原生透明背景、图层拆分和对象分割，最高 8K 出图。', cny_min(s3), '/ 张起（1K）', False),
+        (f'/zh/models/{s21}', '推荐', 'Nano Banana 2.1', 'gemini-nano-banana-2.1',
          'Google 2026 年 10 月发布的 Nano Banana 2 升级版。画质、文字渲染和多轮角色一致性都有提升，支持 1:8、8:1 超宽比例。', cny_min(s21), '/ 张起（1K）', False),
         (f'/zh/models/{sp}', '专业级', 'Nano Banana Pro', 'gemini-3-pro-image',
          '基于 Gemini 3 Pro 的推理型生图模型，适合复杂排版、密集文字、商业精修和需要真实世界知识的画面。', cny_min(sp), '/ 张起（1K/2K）', False),
@@ -227,6 +231,8 @@ def hub():
          'Gemini 3.1 Flash Image，速度快、成本低。Google 建议新项目改用 2.1，已有集成可以继续调用。', cny_min(s2), '/ 张起（1K/2K）', False),
     ]
     choose = G.table('Nano Banana 型号怎么选', [('需求', False), ('推荐型号', False), ('原因', False)], [(None, [
+        f'<th scope="row">透明背景、图层拆分，或只改画面里的某个物体</th><td><a href="/zh/models/{s3}">Nano Banana 3</a></td><td>原生透明背景、3 到 6 个图层、对象分割，1K、2K、4K 与 2.1 同价</td>',
+        f'<th scope="row">8K 超大幅面</th><td><a href="/zh/models/{s3}">Nano Banana 3</a></td><td>全系唯一的 8K 档位，16:9 输出 10880×6120，每张 ¥{CNY[s3][3][1]}</td>',
         f'<th scope="row">新项目、日常出图、批量生成</th><td><a href="/zh/models/{s21}">Nano Banana 2.1</a></td><td>全系单价最低（1K {cny_min(s21)} / 张），官方定位为主力生图模型</td>',
         f'<th scope="row">海报、信息图、密集文字排版</th><td><a href="/zh/models/{sp}">Nano Banana Pro</a></td><td>推理能力更强，复杂版式和文字更稳，2K 与 1K 同价</td>',
         f'<th scope="row">4K 高清大图、印刷物料</th><td><a href="/zh/models/{sp}">Nano Banana Pro</a> / <a href="/zh/models/{s21}">2.1</a></td><td>两者都支持 4K；Pro 细节更强，2.1 每张更便宜（¥{CNY[s21][2][1]}）</td>',
@@ -235,11 +241,11 @@ def hub():
     ])])
     faqs = [
         ('Nano Banana API 多少钱？',
-         f'AnyAIGC 上 Nano Banana 全系按张计费：Nano Banana 2.1 {price_str(s21)}；Nano Banana 2 {price_str(s2)}；Nano Banana Pro {price_str(sp)}。按成功提交计费，实时价格以模型广场为准。'),
-        ('Nano Banana 2.1、Nano Banana 2 和 Nano Banana Pro 有什么区别？',
-         'Nano Banana 2.1（gemini-nano-banana-2.1）是 Google 2026 年 10 月 6 日发布的 Nano Banana 2 升级版，画质、文字渲染和多轮一致性更好。Nano Banana 2（gemini-3.1-flash-image）是 Flash 级的高效生图模型。Nano Banana Pro（gemini-3-pro-image）基于 Gemini 3 Pro，带推理能力，适合复杂排版和专业级精修。三者都支持 1K、2K、4K 输出。'),
+         f'AnyAIGC 上 Nano Banana 全系按张计费：Nano Banana 3 {price_str(s3)}；Nano Banana 2.1 {price_str(s21)}；Nano Banana 2 {price_str(s2)}；Nano Banana Pro {price_str(sp)}。按成功提交计费，实时价格以模型广场为准。'),
+        ('Nano Banana 3、2.1、2 和 Pro 有什么区别？',
+         'Nano Banana 3（gemini-nano-banana-3）是 Google 2026 年 12 月 8 日发布的型号，原生支持透明背景、图层拆分和对象分割，输出最高 8K。Nano Banana 2.1（gemini-nano-banana-2.1）是 Google 2026 年 10 月 6 日发布的 Nano Banana 2 升级版，画质、文字渲染和多轮一致性更好。Nano Banana 2（gemini-3.1-flash-image）是 Flash 级的高效生图模型。Nano Banana Pro（gemini-3-pro-image）基于 Gemini 3 Pro，带推理能力，适合复杂排版和专业级精修。四个型号都支持 1K、2K、4K 输出，8K 只有 Nano Banana 3。'),
         ('Nano Banana 是哪个模型？和 Gemini 是什么关系？',
-         'Nano Banana 是 Google Gemini 图像生成模型的昵称。最早的 Nano Banana 是 Gemini 2.5 Flash Image，之后有 Nano Banana Pro（Gemini 3 Pro Image）、Nano Banana 2（Gemini 3.1 Flash Image）和 Nano Banana 2.1。它们都通过 Gemini API 的 generateContent 接口调用。'),
+         'Nano Banana 是 Google Gemini 图像生成模型的昵称。最早的 Nano Banana 是 Gemini 2.5 Flash Image，之后有 Nano Banana Pro（Gemini 3 Pro Image）、Nano Banana 2（Gemini 3.1 Flash Image）、Nano Banana 2.1 和 Nano Banana 3。它们都通过 Gemini API 的 generateContent 接口调用。'),
         ('支持哪些接口？可以改图吗？',
          f'支持 Gemini 原生格式 <code>POST /v1beta/models/&lt;模型名&gt;:generateContent</code>，也支持 OpenAI 兼容的 <code>/v1/chat/completions</code>。文生图只放一段文字；改图、多图合成时把一段文字和多张参考图（inlineData）放在同一个 parts 里，最多 14 张参考图。字段说明见 <a href="{DOCS_21}">AnyAIGC API 文档</a>。'),
         conc_faq('Nano Banana 全系'),
@@ -248,27 +254,27 @@ def hub():
     ]
     return dict(
         name='Nano Banana', docs=DOCS_21,
-        title='Nano Banana API 价格与接入｜2.1、2 与 Pro 全系 - AnyAIGC',
-        desc=f'Nano Banana API 全系：Nano Banana 2.1、Nano Banana 2、Nano Banana Pro，按张计费 {cny_min(s21)} 起，支持 4K 与多图编辑，并发不限，支持对公转账与增值税专票。',
-        og_desc=f'一个 Key 调用 Google Nano Banana 全系：2.1、2、Pro，按张 {cny_min(s21)} 起，4K 出图，并发不限。',
-        og_alt='AnyAIGC Nano Banana API：2.1、2 与 Pro 全系',
-        keywords='Nano Banana API,Nano Banana API 价格,Nano Banana 2.1 API,Nano Banana Pro API,Nano Banana 2 API,gemini-nano-banana-2.1,gemini-3-pro-image,gemini-3.1-flash-image,Gemini 图像生成 API,Nano Banana API key 国内,Nano Banana API 企业,Nano Banana API 发票,AnyAIGC',
+        title='Nano Banana API 价格与接入｜3、2.1、2 与 Pro 全系 - AnyAIGC',
+        desc=f'Nano Banana API 全系：Nano Banana 3、2.1、2、Pro，按张计费 {cny_min(s21)} 起，支持 4K、8K 与多图编辑，并发不限，支持对公转账与增值税专票。',
+        og_desc=f'一个 Key 调用 Google Nano Banana 全系：3、2.1、2、Pro，按张 {cny_min(s21)} 起，最高 8K 出图，并发不限。',
+        og_alt='AnyAIGC Nano Banana API：3、2.1、2 与 Pro 全系',
+        keywords='Nano Banana API,Nano Banana API 价格,Nano Banana 3 API,gemini-nano-banana-3,Nano Banana 2.1 API,Nano Banana Pro API,Nano Banana 2 API,gemini-nano-banana-2.1,gemini-3-pro-image,gemini-3.1-flash-image,Gemini 图像生成 API,Nano Banana API key 国内,Nano Banana API 企业,Nano Banana API 发票,AnyAIGC',
         crumb='Nano Banana', product='Nano Banana API（AnyAIGC）', sku='nano-banana', currency='CNY',
-        product_desc='通过 AnyAIGC 调用 Google Nano Banana 全系图像模型：gemini-nano-banana-2.1、gemini-3.1-flash-image、gemini-3-pro-image，兼容 Gemini generateContent 与 /v1/chat/completions。',
-        offers=[(f'{MODELS[s]["name"]} {r}（每张）', p) for s in (s21, s2, sp) for r, p in CNY[s]],
-        eyebrow='Google · Nano Banana 系列', h1='Nano Banana API<small>Nano Banana 2.1、2 与 Pro 全系</small>',
+        product_desc='通过 AnyAIGC 调用 Google Nano Banana 全系图像模型：gemini-nano-banana-3、gemini-nano-banana-2.1、gemini-3.1-flash-image、gemini-3-pro-image，兼容 Gemini generateContent 与 /v1/chat/completions。',
+        offers=[(f'{MODELS[s]["name"]} {r}（每张）', p) for s in (s3, s21, s2, sp) for r, p in CNY[s]],
+        eyebrow='Google · Nano Banana 系列', h1='Nano Banana API<small>Nano Banana 3、2.1、2 与 Pro 全系</small>',
         lead=f'一个 API Key 调用 Google 全部 Nano Banana 型号，<strong>按张 {cny_min(s21)} 起</strong>。',
-        lead_sub='文字渲染、多图合成、对话式改图和 4K 出图都能直接走 API。按分辨率固定单价，不按 Token 算，成本一眼算清。',
-        facts=[('起步价', f'{cny_min(s21)} / 张'), ('最高', '4K'), ('参考图', '最多 14 张'), ('并发', '不限'), ('企业', '对公 · 专票')],
+        lead_sub='文字渲染、多图合成、对话式改图，以及 4K、8K 出图都能直接走 API。按分辨率固定单价，不按 Token 算，成本一眼算清。',
+        facts=[('起步价', f'{cny_min(s21)} / 张'), ('最高', '8K'), ('参考图', '最多 14 张'), ('并发', '不限'), ('企业', '对公 · 专票')],
         hero_imgs=('golden-hour-portrait', 'neon-portrait', 'can-localization'),
         quote='想到什么，就画出来。<span>写实、俏皮、精细或天马行空，一句话描述就够了。</span>',
-        models_h2='Nano Banana 全系型号', models_lead='三个型号接口相同，只需切换 <code>model</code>。点卡片查看每个型号的价格、参数和代码示例。',
+        models_h2='Nano Banana 全系型号', models_lead='四个型号接口相同，只需切换 <code>model</code>。点卡片查看每个型号的价格、参数和代码示例。',
         models=models,
-        compare_h2='Nano Banana 2.1 vs 2 vs Pro 参数对比', compare_lead='分辨率、宽高比、参考图数量和官方价格放在一张表里。', compare_table=compare_table(),
+        compare_h2='Nano Banana 3 vs 2.1 vs 2 vs Pro 参数对比', compare_lead='分辨率、宽高比、参考图数量和官方价格放在一张表里。', compare_table=compare_table(),
         compare_note=COMPARE_NOTE,
         choose=choose,
         price_h2='Nano Banana API 价格', price_lead='全系按张计费，单价按出图分辨率分档。同一个 API Key、同一份余额调用全部型号。',
-        billing=BILLING, billing_label='计费要点', price_tables=price_table([s21, sp, s2]), price_note=PRICE_NOTE,
+        billing=BILLING, billing_label='计费要点', price_tables=price_table([s3, s21, sp, s2]), price_note=PRICE_NOTE,
         price_extra=f'      <h3 class="nb-h3 o-reveal">型号怎么选</h3>{NL}' + choose,
         costs_h3='成本示例', costs_lead='按上表单价直接相加，不含其他费用。',
         costs=[('1,000 张商品图', f'Nano Banana 2.1，1K，1,000 × ¥{CNY[s21][0][1]}', '¥80', '日常批量出图'),
@@ -279,7 +285,7 @@ def hub():
                  'sketch-to-car', 'impossible-typography', 'spinning-red-dress'],
         uses_h2='Nano Banana API 使用场景', uses=USES,
         qs_h2='快速接入 Nano Banana API', steps=steps('gemini-nano-banana-2.1'), codes=codes('gemini-nano-banana-2.1'),
-        callout='换型号只改 <code>MODEL</code>：<code>gemini-nano-banana-2.1</code>、<code>gemini-3.1-flash-image</code> 或 <code>gemini-3-pro-image</code>，请求和返回格式完全相同。',
+        callout='换型号只改 <code>MODEL</code>：<code>gemini-nano-banana-3</code>、<code>gemini-nano-banana-2.1</code>、<code>gemini-3.1-flash-image</code> 或 <code>gemini-3-pro-image</code>，请求和返回格式完全相同。同一段多轮编辑不要中途换型号，Nano Banana 3 的多轮历史不能和更早的 Gemini 图像模型混用。',
         qs_note=QS_NOTE,
         family_h2='Nano Banana 系列专题', family_lead='每个型号单独一页，含完整价格表和代码示例。',
         faq_h2='Nano Banana API 常见问题', faqs=faqs,
@@ -313,12 +319,14 @@ def model_page(slug):
              'Nano Banana 2.1（Gemini Nano Banana 2.1，模型名 gemini-nano-banana-2.1）是 Google 在 2026 年 10 月 6 日发布的图像生成与编辑模型，是 Nano Banana 2（Gemini 3.1 Flash Image）的升级版。Google 把它定位为 Nano Banana 系列的主力高效模型。'),
             ('Nano Banana 2.1 和 Nano Banana 2 有什么区别？',
              '2.1 在画质、文字渲染和多轮对话中的角色一致性上都有提升，修复了 1:4、4:1、1:8、8:1 等极端比例在 2K / 4K 下的拼接问题，单价也更低。2.1 不支持 512px（0.5K）档位，只支持 1K、2K、4K。接口完全相同，迁移只需把 <code>model</code> 换成 <code>gemini-nano-banana-2.1</code>。'),
+            ('Nano Banana 2.1 和 Nano Banana 3 怎么选？',
+             f'Google 的建议是：新项目需要原生透明背景、图层拆分或对象分割时，用 <a href="/zh/models/nano-banana-3">Nano Banana 3</a>；Nano Banana 2.1 继续可用，官方没有公布停用日期。两者 1K、2K、4K 的单价相同（1K {cny_min(slug)} / 张），Nano Banana 3 另有 8K 档位。'),
             ('Nano Banana 2.1 和 Nano Banana Pro 怎么选？',
              f'日常出图、批量生成和超宽比例选 2.1，单价更低（1K {cny_min(slug)} / 张）。版式复杂、文字密集、需要更强推理和细节的商业物料选 Pro（1K/2K {cny_min("nano-banana-pro")} / 张）。'),
             ('支持哪些分辨率和宽高比？',
              f'<code>imageConfig.imageSize</code> 支持 <code>1K</code>、<code>2K</code>、<code>4K</code>，默认 1K，不支持 512。<code>imageConfig.aspectRatio</code> 支持 {"、".join(RATIOS_14)} 共 14 种。例如 16:9 的 2K 输出是 2752×1536，4K 是 5504×3072。'),
             ('能上传几张参考图？可以开关思考吗？',
-             '一次请求最多 14 张参考图：最多 10 张物体图和 4 张角色图。思考用 <code>thinkingConfig.thinkingLevel</code> 控制，支持 <code>minimal</code> 和 <code>high</code>，不支持 thinkingBudget；也可以在模型名后加 <code>-thinking</code> 或 <code>-nothinking</code>。'),
+             '一次请求最多 14 张参考图：最多 10 张物体图和 4 张角色图。思考用 <code>thinkingConfig.thinkingLevel</code> 控制，支持 <code>minimal</code>、<code>medium</code>（默认）和 <code>high</code>，不支持 thinkingBudget；也可以在模型名后加 <code>-thinking</code> 或 <code>-nothinking</code>。'),
             conc_faq(name),
             *COMMON_FAQ,
             LICENSE_FAQ,
@@ -331,15 +339,15 @@ def model_page(slug):
             keywords='Nano Banana 2.1 API,Nano Banana 2.1 API 价格,gemini-nano-banana-2.1,Nano Banana 2.1 接入,Nano Banana 2.1 4K,Nano Banana 2.1 vs Pro,Nano Banana API key 国内,Nano Banana API 企业,Nano Banana API 发票,AnyAIGC',
             product_desc='通过 AnyAIGC 调用 Google Nano Banana 2.1（gemini-nano-banana-2.1）图像生成与编辑模型，按张计费，兼容 Gemini generateContent。',
             eyebrow='Google · Nano Banana 2.1', h1='Nano Banana 2.1 API<small>gemini-nano-banana-2.1</small>',
-            lead=f'Google 最新的 Nano Banana 升级版，<strong>1K 每张 {cny_min(slug)}</strong>。',
+            lead=f'Nano Banana 2 的升级版，<strong>1K 每张 {cny_min(slug)}</strong>。',
             lead_sub='画质、文字渲染和多轮角色一致性都比 Nano Banana 2 更好，支持 1K、2K、4K 输出和 1:8、8:1 超宽比例。',
             facts=[('1K', f'{cny_min(slug)} / 张'), ('2K', '¥0.12'), ('4K', '¥0.28'), ('比例', '14 种'), ('并发', '不限'), ('企业', '对公 · 专票')],
             hero_imgs=('foggy-orange-sedan', 'indie-film-posters', 'spinning-red-dress'),
             about_h2='Nano Banana 2.1 是什么',
             about_ps=['Nano Banana 2.1 是 Google 在 2026 年 10 月 6 日发布的图像生成与编辑模型，Google 官方名为 Gemini Nano Banana 2.1，是 Nano Banana 2（Gemini 3.1 Flash Image）的升级版。它保持 Flash 级的速度和成本，同时提升了画质、文字渲染和多轮对话里的角色一致性。',
-                      '在 AnyAIGC 上，模型名是 <code>gemini-nano-banana-2.1</code>，按出图分辨率按张计费：1K ¥0.08、2K ¥0.12、4K ¥0.28。不需要 Google 账号和海外信用卡，国内网络可直接调用。'],
+                      '在 AnyAIGC 上，模型名是 <code>gemini-nano-banana-2.1</code>，按出图分辨率按张计费：1K ¥0.08、2K ¥0.12、4K ¥0.28。不需要海外信用卡，国内网络可直接调用。'],
             spec=[('模型名', '<code>gemini-nano-banana-2.1</code>'), ('输出分辨率', '1K / 2K / 4K（默认 1K）'), ('宽高比', '14 种，含 1:4、4:1、1:8、8:1'),
-                  ('参考图', '最多 14 张（物体 10 + 角色 4）'), ('思考', 'minimal / high'), ('接口', 'generateContent · chat/completions')],
+                  ('参考图', '最多 14 张（物体 10 + 角色 4）'), ('思考', 'minimal / medium（默认）/ high'), ('接口', 'generateContent · chat/completions')],
             features_h2='Nano Banana 2.1 能做什么',
             features=[('文字渲染更准', '海报标题、包装文字、菜单和信息图里的文字更清晰，可以指定字体风格和排版。', 'desert-poster-design'),
                       ('一句话改图', '上传图片，用自然语言说要改什么：换光线、换背景、去掉物体，其余部分保持不变，还能多轮继续改。', 'stag-day-night-edit'),

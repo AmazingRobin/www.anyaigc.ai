@@ -45,6 +45,11 @@ def replace_title(page, old, new):
 
 def zh_saving(slug):
     """(percent, is_series_minimum) from the Chinese title, or None."""
+    if slug == "nano-banana-3":
+        # The Chinese 3.6 折 is based on the CNY 1K price (¥0.08); the English page compares the USD from price
+        # ($0.0133) with Google's 1K list price and states 60%. The two bases differ, so keep the English title
+        # as "From $0.0133" and the body's 60% as the only percentage on the page.
+        return None
     path = ROOT / "zh" / "models" / f"{slug}.html"
     if not path.is_file():
         return None
