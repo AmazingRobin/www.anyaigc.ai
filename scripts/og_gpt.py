@@ -16,6 +16,8 @@ BRAND = 'AnyAIGC'  # 区分大小写
 SUBS = {
     'gpt':           ({'zh': 'OpenAI 全系 12 个型号，一个 API Key 调用', 'en': 'Every OpenAI GPT model, one API key'},
                       {'zh': ['12 个型号', '约官方 0.5 折起', '对公 · 专票'], 'en': ['12 models', 'Up to 95% off', 'Self-service invoices']}),
+    'gpt-6.3-astra': ({'zh': 'OpenAI 新旗舰模型，能听能看，约官方价 0.5 折', 'en': "OpenAI's new flagship that hears and sees, at 95% off"},
+                      {'zh': ['音频与视频', 'Codex', '并发不限'], 'en': ['Audio and video', 'Codex', 'Unlimited concurrency']}),
     'gpt-6.2-astra': ({'zh': 'OpenAI 新一代前沿模型，约官方价 0.5 折', 'en': "OpenAI's new frontier model at 95% off"},
                       {'zh': ['最棘手的项目', 'Codex', '并发不限'], 'en': ['Hardest projects', 'Codex', 'Unlimited concurrency']}),
     'gpt-6.2-sol':   ({'zh': '日常工作首选模型，约官方价 0.5 折', 'en': 'The everyday go-to model at 95% off'},
@@ -46,6 +48,8 @@ SUBS = {
 # ---- 新语言（ja / ko / es / de）：副标题按型号写，标签按英文原文查表。非中文图不写合同/对公，发票写"自助开具"。
 NEW = ('ja', 'ko', 'es', 'de')
 SUB_I18N = {
+    'gpt-6.3-astra': {'ja': 'OpenAI新フラッグシップ、音声・動画対応、95%オフ', 'ko': 'OpenAI 새 플래그십, 오디오·비디오 이해, 95% 저렴',
+                      'es': 'Modelo de OpenAI que oye y ve, 95 % menos', 'de': 'OpenAIs Flaggschiff hört und sieht, 95 % günstiger'},
     'gpt-6.2-astra': {'ja': 'OpenAIの新世代フロンティアモデルを95%オフで', 'ko': 'OpenAI 차세대 프런티어 모델, 95% 저렴',
                       'es': 'Nuevo modelo de frontera de OpenAI con un 95 % menos', 'de': 'OpenAIs neues Frontier-Modell, 95 % günstiger'},
     'gpt-6.2-sol': {'ja': '日常業務の定番モデルを95%オフで', 'ko': '일상 업무용 기본 모델, 95% 저렴',
@@ -83,6 +87,7 @@ TAG_I18N = {
     'Self-service invoices': _t('請求書を自分で発行', '인보이스 직접 발급', 'Facturas en consola', 'Rechnungen im Konto'),
     'Unlimited concurrency': _t('同時実行数の上限なし', '동시 실행 제한 없음', 'Sin límite de RPM', 'Kein RPM-Limit'),
     '12 models': _t('12モデル', '12개 모델', '12 modelos', '12 Modelle'),
+    'Audio and video': _t('音声と動画', '오디오·비디오', 'Audio y vídeo', 'Audio und Video'),
     'Hardest projects': _t('最難関のプロジェクト', '가장 까다로운 프로젝트', 'Los proyectos más difíciles', 'Die schwierigsten Projekte'),
     'Up to 95% off': _t('最大95%オフ', '최대 95% 저렴', 'Hasta 95 % menos', 'Bis zu 95 % günstiger'),
     'Top tier': _t('最上位', '최상위', 'Gama alta', 'Spitzenklasse'),
@@ -139,9 +144,12 @@ def main():
     logo = re.search(r' d="([^"]+)"', read('assets/icons/openai.svg')).group(1)
     names = []
     only = [a.split('=', 1)[1].split(',') for a in sys.argv[1:] if a.startswith('--langs=')]
+    slugs = [a.split('=', 1)[1].split(',') for a in sys.argv[1:] if a.startswith('--only=')]   # 可选：只处理这些型号，例如 --only=gpt-6.3-astra
     for lang in (only[0] if only else ('zh', 'en')):
         src_lang = 'en' if lang in NEW else lang
         for slug, (sub, tags) in SUBS.items():
+            if slugs and slug not in slugs[0]:
+                continue
             p = f'{src_lang}/models/{slug}.html'
             if not os.path.exists(os.path.join(ROOT, p)):
                 continue
