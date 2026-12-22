@@ -1,0 +1,54 @@
+/* Kling Image 4.0 page additions on top of kling.css and kling-image.css. */
+:root{--sb-track:#f8fafc;--sb-thumb:#5b5cf0;--sb-thumb-bg:linear-gradient(180deg,#7c3aed,#2563eb);--sb-thumb-hover:linear-gradient(180deg,#9333ea,#1d4ed8)}
+
+/* Hero: four official portrait samples, tilted like a contact sheet. */
+.k4-hero{margin:0;width:100%;max-width:520px;justify-self:center}
+.k4-hero-art{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.k4-hero-art img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px;background:#e0e7ff;box-shadow:0 18px 40px #312e8133}
+.k4-hero-art img:nth-child(even){transform:translateY(24px)}
+.k4-hero figcaption{margin-top:44px;color:var(--k-muted);font-size:12.5px;line-height:1.6}
+.k4-hero figcaption a{color:#4338ca}
+
+/* Official example cards: copy on the left, images on the right. */
+.k4-examples{padding-top:32px}
+.k4-example{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:start;margin-top:22px;padding:24px;border:1px solid #dfe6f0;border-radius:22px;background:#fff}
+.k4-example-copy{min-width:0}
+.k4-example-copy h3{margin:0 0 8px;font-size:21px}
+.k4-example-copy p{margin:0 0 10px;color:var(--k-muted);font-size:14.5px}
+.k4-note{font-size:13px!important;overflow-wrap:anywhere}
+.k4-prompt{margin-top:12px}
+.k4-prompt-label{margin:0 0 6px!important;font-size:12px!important;font-weight:800;letter-spacing:.08em;color:#4338ca!important}
+.k4-prompt pre{margin:0;max-height:220px;padding:14px 16px;border-radius:14px;font-size:12.5px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
+.k4-prompt pre code{white-space:pre-wrap}
+.k4-example-media{display:flex;flex-direction:column;gap:14px;min-width:0}
+.k4-row{display:grid;grid-template-columns:repeat(var(--n,1),minmax(0,1fr));gap:12px;align-items:start}
+.k4-row:only-child:has(figure:only-child){grid-template-columns:minmax(0,420px)}
+.k4-refs{grid-template-columns:repeat(var(--n,1),minmax(0,110px));padding:10px;border:1px dashed #c7d2fe;border-radius:14px;background:#f5f7ff}
+.k4-example-media figure{margin:0;min-width:0}
+.k4-example-media img{display:block;width:100%;height:auto;border-radius:10px;background:#e0e7ff}
+.k4-example-media figcaption{margin-top:6px;color:var(--k-muted);font-size:12px;overflow-wrap:anywhere}
+.k4-refs figcaption{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px}
+.k4-example-media .k4-scroll{max-height:520px;overflow:auto;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;scrollbar-width:thin}
+.k4-example-media .k4-scroll img{border-radius:0}
+.k4-example-media .k4-scroll figcaption{position:sticky;bottom:0;margin:0;padding:6px 10px;background:#f8fafcee}
+
+/* Pricing table: group header rows. */
+.k-table-wrap tbody td[colspan]{background:#eef2ff;color:#312e81;font-weight:700;font-size:14px}
+.k-table-wrap td:first-child{min-width:260px}
+.k-table-wrap td code{white-space:nowrap}
+
+#pricing .k-costs{margin-top:26px}
+#pricing .k-costs h3{margin:0;font-size:20px}
+#pricing .k-actions a{text-decoration:none}
+#quickstart .k-kicker{margin-top:22px}
+pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+pre ::selection,.k-final ::selection{background:#a5b4fc;color:#0f172a}
+.k-final-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;padding:0;margin:28px 0 0;list-style:none}
+.k-final-links a{color:#e0e7ff}
+.trust-list a{color:#4338ca}
+.k-api-note p,.k-answer p,.k-billing li,.k-steps li{overflow-wrap:anywhere}
+
+@media(max-width:1000px){.k4-example{grid-template-columns:1fr}}
+@media(max-width:760px){.k4-hero{max-width:340px;margin-top:40px}.k4-hero-art{gap:10px}.k4-hero figcaption{margin-top:36px}}
+@media(max-width:640px){.k-table-wrap table{min-width:0}.k-table-wrap th,.k-table-wrap td{padding:12px 10px;font-size:13.5px}.k-table-wrap td:first-child{min-width:0}.k-table-wrap th:nth-child(2),.k-table-wrap td:nth-child(2){display:none}.k-table-wrap tbody td[colspan]{display:table-cell}.k-nav nav a{white-space:nowrap}.k4-example{padding:18px}.k4-example-media .k4-scroll{max-height:420px}.k4-row:not(.k4-refs):not(:has(figure:only-child)){grid-template-columns:repeat(2,minmax(0,1fr))}.k4-row:has(figure:only-child){grid-template-columns:minmax(0,1fr)}.k4-refs{grid-template-columns:repeat(var(--n,1),minmax(0,88px))}}
+@media(prefers-reduced-motion:reduce){.k4-hero-art img{transform:none!important}}

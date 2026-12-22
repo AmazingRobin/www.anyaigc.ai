@@ -1,0 +1,238 @@
+[
+ {
+  "key": "realism",
+  "title": "Photo-real portrait from text only",
+  "lead": "One long text prompt and no reference images. It follows the manual's pattern for realistic images: subject and action, a specific scene, then how the shot is framed and lit.",
+  "prompt": "A young woman in her twenties sits alone on a lush green lawn on a sunny summer day, reading a book. She has naturally fair skin, delicate facial features, full lips, and long dark brown hair tied into a loose, voluminous high ponytail, with wispy, slightly messy bangs and a few strands framing her face. She wears narrow black oval sunglasses with dark gray lenses and large silver over-ear wireless headphones, creating a nostalgic early-2000s fashion aesthetic.\nShe is dressed in a fitted white spaghetti-strap tank top and loose, low-rise blue wide-leg jeans with natural fading and soft fabric creases. Sitting on the grass with her legs naturally bent, she raises one knee close to her chest and leans slightly forward. Her left hand holds an open English novel with a dark green vintage-style cover and retro typography, while her right hand gently touches the headphone ear cup, as if adjusting the volume. She looks down at the book with a calm, focused expression and a relaxed posture.\nSetting: A spacious summer park with a large, vibrant green lawn. No prominent buildings or other people are visible in the background. The ground is covered in dense, evenly distributed grass, with a few scattered dry blades. A light beige jacket lies beside her, serving as an improvised seat and adding to the authenticity of the outdoor reading scene.\nComposition and camera angle: Vertical medium-close portrait, shot from a slightly elevated angle just above the subject's eye level. The woman is centered in the frame, cropped around her thighs and knees. Her head, headphones, sunglasses, and green book form the main focal points. Her raised knee occupies the lower-left corner, while her arms and book create a natural triangular composition. The background consists of an expansive, evenly textured green lawn, keeping the composition simple and highlighting her outfit and reading activity.\nLighting and texture: Backlit by strong midday summer sunlight from behind, creating distinct warm highlights along her shoulders and arms. The metallic headphone exterior catches bright reflections, while the black sunglass lenses show realistic reflections of the surroundings. Natural shadows fall across parts of her face and book. The lawn appears richly saturated, with clearly visible grass textures under the sunlight. Slightly vintage warm color grading, natural skin texture, authentic ambient lighting, and high-contrast summer outdoor photography.\nClean Girl aesthetic, casual Western street style, summer reading photo dump, authentic iPhone photography, Instagram lifestyle photography. Relaxed, bright, independent, and youthful.",
+  "settings": "{\"result_type\":\"single\",\"n\":1,\"resolution\":\"2k\",\"aspect_ratio\":\"auto\"}",
+  "rows": [
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-realism.webp",
+      "alt": "A young woman in sunglasses and large silver headphones sits on a sunlit lawn reading a dark green hardcover book titled The Little Green Book.",
+      "caption": "Result"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "text-poster",
+  "title": "Poster with an English headline and caption text",
+  "lead": "A prompt-only request that spells out every piece of text to show: a speech bubble, a two-line headline, a corner logo, a page counter and two lines of caption along the bottom strip.",
+  "prompt": "A slender cartoon male character is suspended in midair, dramatically bending his body backward. He has pink skin, a round face, short black hair, closed eyes drawn as thin lines, and a wide-open mouth expressing pain. He wears a bright yellow short-sleeved T-shirt, black shorts, pink socks, and oversized white round-toe shoes. Both arms are stretched toward the upper right of the frame, while his legs are held together and kicked up toward the upper left. A white oval speech bubble is connected to the upper-left side of his mouth, containing the black artistic lettering “OUCH!” tilted toward the upper right. Six black, droplet-shaped objects float beneath his body.\nThe upper half of the image is dominated by a centrally aligned, oversized two-line English headline, “KLING IMAGE PRO!”, in bold black display lettering with a 3D liquid distortion effect and white highlights. A large shadow block with a gray halftone-dot texture sits behind the text. In the upper-left corner is an oval frame with a black border containing the black, rounded display-style logo “WONNU”. In the upper-right corner, a white “1/3” is centered inside a translucent gray circular background.\nThe wide-angle composition places the character's exaggerated pose at the center, visually echoing the oversized display typography in the background. The overall layout is balanced and impactful, with a polished composition. At the bottom of the image is a single bed with a dark gray wooden frame, covered with black-and-yellow plaid bedding. Two enormous triangular spikes with gray halftone-dot textures protrude upward from the center of the bedding.\nWarm yellow lighting creates a bright, high-key image viewed at eye level. Soft lighting produces strong contrast. Along the yellow strip at the bottom edge are two lines of bold black explanatory text: “You've got a mountain of things to do — and you're thinking about scrolling Si” and “I replaced your bed with one covered in spikes. Get up. Now.” A white mute icon appears in the lower-right corner.\nThis artwork combines trendy illustration, American retro illustration, and Pop Art styles, incorporating vector graphics, halftone patterns, and collage elements.",
+  "settings": "{\"result_type\":\"single\",\"n\":1,\"resolution\":\"2k\",\"aspect_ratio\":\"auto\"}",
+  "rows": [
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-poster.webp",
+      "alt": "A pop-art poster of a cartoon man arching backward above a bed of spikes, with a two-line headline, an OUCH! speech bubble and two lines of caption text on a yellow strip.",
+      "caption": "Result"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "In this sample the headline shows an extra \"!\" after IMAGE and the first caption line stops at \"scrolling Si\", the same place the prompt cuts off. Kling advises proofreading generated text."
+  ]
+ },
+ {
+  "key": "storyboard",
+  "title": "Storyboard series from one reference image (frames 1-4 of 9)",
+  "lead": "One reference image of the lead character and one prompt that lists nine numbered shots with shot size and camera position. The first four of the nine frames are shown here.",
+  "prompt": "Asset roles: @ref_1: action film protagonist.\nDusk industrial ruins, warm golden backlight, cool gray shadows, thick smoke and firelight, gritty film texture, strong depth and impact, fast-paced action with a slightly shaky camera feel; the whole environment carries the background rumble of explosions and gunfire. Convey the protagonist's pressure as he storms into the firefight.\n01 | Arrival · The protagonist arrives with his rifle; capture the instant his boots hit the ground and he settles into a crouch. His coat hem is whipped up by rotor wash, dust envelops his body, and the same broken wall remains in the background.\n02 | Sprint to the sandbags · Side medium shot: the protagonist charges with his rifle toward a sandbag position a few steps away. The wall ahead is hit, debris flies, his body leans forward with fierce strides, and the helicopter fades into the dust curtain behind left.\n03 | Into the fight · Side medium shot: behind the sandbags, one hand braced on the bag edge. Impacts burst sand and dust on the far side, gravel streaks past the foreground; capture the urgent instant as he pulls his body fully into cover.\n04 | Pop up and fire · Medium close-up: the protagonist leans out over the same sandbag edge and shoots; brief muzzle flash lights his profile. Distant factory windows flicker with return fire, dust sprays in the foreground, and his body and rifle form a strong diagonal.\n05 | Ducking lower · Tight close-up: following the shots, he quickly drops lower, shoulder pressed to the sandbags. Sand grains fly past his helmet, sweat mixed with dust on his face, eyes tense; a background blast lights half his face.\n06 | Nearby explosion · Ultra-wide low angle: a derelict vehicle beyond the sandbags explodes; flames, black smoke, and a wave of dirt erupt. The protagonist curls low in the foreground, arms shielding his head; debris scattering toward the camera forms the film's impact peak.\n07 | Rising through the smoke · Side medium shot: following the explosion, he braces on the sandbag and rises, turning toward a factory doorway a few steps behind. Smoke rolls over his shoulders, the vehicle still burning, firelight tracing the silhouette of a lone man.\n08 | Slip through the doorway · Seen from inside the doorway looking out: the protagonist steps in bent low, shoulder and back against the wall beside the door, rifle held in close. Sparks and sand drift past outside; the cold dark interior contrasts sharply with the blazing battlefield.\n09 | Return fire at the door · Medium close-up: continuing from the wall-hugging pose, he fires sideways from the door frame. Muzzle flash tears through the gloom, lighting his sweat- and dust-covered face; thick smoke and firelight churn outside, ending on the lone-man-against-the-odds action beat.",
+  "settings": "{\"result_type\":\"series\",\"series_amount\":9,\"resolution\":\"2k\",\"aspect_ratio\":\"16:9\"}",
+  "rows": [
+   {
+    "ref": true,
+    "imgs": [
+     {
+      "file": "en-storyboard-ref-1.webp",
+      "alt": "Reference sheet for the action film protagonist: three full-body views and a face close-up of a bearded man in camouflage gear on a white background.",
+      "caption": "@ref_1 · Action film protagonist"
+     }
+    ]
+   },
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-storyboard-1.webp",
+      "alt": "Frame 1: the protagonist lands in a crouch on rubble at dusk with dust around his boots and ruined buildings behind him.",
+      "caption": "Frame 1 of 9"
+     },
+     {
+      "file": "en-storyboard-2.webp",
+      "alt": "Frame 2: the protagonist sprints toward a sandbag position as a wall is hit and debris flies, with a helicopter fading into dust behind him.",
+      "caption": "Frame 2 of 9"
+     },
+     {
+      "file": "en-storyboard-3.webp",
+      "alt": "Frame 3: the protagonist kneels behind stacked sandbags with one hand on the edge while sand and dust burst around him.",
+      "caption": "Frame 3 of 9"
+     },
+     {
+      "file": "en-storyboard-4.webp",
+      "alt": "Frame 4: close view of the protagonist firing over the sandbags, a muzzle flash lighting his face and fires burning in the background.",
+      "caption": "Frame 4 of 9"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Frames 1 to 4 of the 9-frame set are shown."
+  ]
+ },
+ {
+  "key": "picture-book",
+  "title": "Four-page picture book with a named font",
+  "lead": "The prompt writes \"Font: Nova Grid\" and gives the exact English caption for each page. It asks for the same fox on every page and a caption area at the bottom of each one.",
+  "prompt": "Create a connected series of four pages for a children’s picture book about a little fox looking for spring. Each page is a separate complete image, not a collage or a four-panel grid. Use a warm, fresh watercolor storybook illustration style, soft colors and uncluttered compositions. Keep the same little fox on every page: orange-red fur, a white chest, a green scarf and a small shoulder bag. Reserve a clearly readable caption area at the bottom of each page, without covering the characters. Use consistent Nova Grid typography on all four pages. Font: Nova Grid. Render all visible captions in English only. Include the following English caption exactly on each corresponding page; do not add Chinese text, translations, extra headings or page numbers.\nPage 1: In the morning, the little fox stands at a forest crossroads with its shoulder bag, looking toward distant hills and fresh green buds. Caption: “The little fox set off to find spring.”\nPage 2: The fox kneels beside a stream and looks at new sprouts growing by a stone. Sunlight sparkles on the water. Caption: “The stream sang as new leaves appeared.”\nPage 3: The fox crosses a meadow full of small flowers. A butterfly dances near its nose, and the fox looks delighted. Caption: “Flowers bloomed, and a butterfly said hello.”\nPage 4: The fox sits beneath a blossoming tree and shares a picnic with a little rabbit. The forest is bright and warm. Caption: “Spring was all around them.”",
+  "settings": "{\"result_type\":\"series\",\"series_amount\":4,\"resolution\":\"2k\",\"aspect_ratio\":\"3:4\"}",
+  "rows": [
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-book-1.webp",
+      "alt": "Page 1: a small orange fox with a green scarf and shoulder bag stands on a forest path, with the caption \"The little fox set off to find spring.\"",
+      "caption": "Page 1"
+     },
+     {
+      "file": "en-book-2.webp",
+      "alt": "Page 2: the fox kneels by a sunlit stream and looks at a sprout beside a stone, with the caption \"The stream sang as new leaves appeared.\"",
+      "caption": "Page 2"
+     },
+     {
+      "file": "en-book-3.webp",
+      "alt": "Page 3: the fox walks through a flower meadow as a butterfly flies near its nose, with the caption \"Flowers bloomed, and a butterfly said hello.\"",
+      "caption": "Page 3"
+     },
+     {
+      "file": "en-book-4.webp",
+      "alt": "Page 4: the fox shares a picnic with a white rabbit under a blossoming tree, with the caption \"Spring was all around them.\"",
+      "caption": "Page 4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "character-sheet",
+  "title": "Three-view character sheet from one reference image",
+  "lead": "One photo-style reference of a person and a prompt that asks for a front, side and back full-body view on white, with a large face close-up on the left. The prompt asks for consistent face, hair and clothing across all views.",
+  "prompt": "Based on the appearance of the person in the reference image, generate a standard three-view character sheet of the same character against a pure white background, showing the full-body front, side, and back views. Place a high-resolution close-up of the character's face on the left, with the three full-body views neatly arranged on the right. Maintain complete consistency in facial features, hairstyle, clothing, overall appearance, and visual style across all views.",
+  "settings": "{\"result_type\":\"single\",\"n\":1,\"resolution\":\"2k\",\"aspect_ratio\":\"16:9\"}",
+  "rows": [
+   {
+    "ref": true,
+    "imgs": [
+     {
+      "file": "en-sheet-ref.webp",
+      "alt": "Reference photo of a young woman in a green school blazer with a crest, striped tie, grey pleated skirt and dark knee socks, standing against a light grey background.",
+      "caption": "Reference image"
+     }
+    ]
+   },
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-sheet.webp",
+      "alt": "Character sheet on a white background: a large face close-up on the left and front, side and back full-body views of the same young woman in the green blazer and grey skirt on the right.",
+      "caption": "Result"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "product-set",
+  "title": "E-commerce product image set from two references",
+  "lead": "A model photo and a surfboard product image are combined in one request for a full set of product images: hero shot, structure views, close-ups, an infographic, on-water action and outdoor scenes. The manual shows one image from the set.",
+  "prompt": "Using the vintage blue-white-red striped surfboard in @ref_2 as the main product and the man in @ref_1 as the model, plan a complete e-commerce product image set: front hero shot on a solid-color background, side and bottom structure views, close-ups of deck texture and fin details, a size and materials infographic, an on-water action shot with a surfer, outdoor scenes at the beach and mounted on a car, and an accessories and storage display. Overall palette: fresh coastal blue and warm sand tones, highlighting the retro design, light weight and durability, stable handling, and professional sports quality. No collages — each image is a standalone picture.",
+  "settings": "{\"result_type\":\"series\",\"series_amount\":\"auto\",\"resolution\":\"2k\",\"aspect_ratio\":\"auto\"}",
+  "rows": [
+   {
+    "ref": true,
+    "imgs": [
+     {
+      "file": "en-product-ref-1.webp",
+      "alt": "Reference photo of a young man with dark curly hair wearing green patterned swim shorts.",
+      "caption": "@ref_1 · Male model"
+     },
+     {
+      "file": "en-product-ref-2.webp",
+      "alt": "Reference product image of a cream surfboard with a blue centre stripe, shown from the deck side and the underside.",
+      "caption": "@ref_2 · Surfboard product"
+     }
+    ]
+   },
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-product-1.webp",
+      "alt": "The model stands on a beach beside a vintage off-road vehicle, holding the cream and blue surfboard upright.",
+      "caption": "Result (one image from the set)"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The manual shows one image from the set."
+  ]
+ },
+ {
+  "key": "ecommerce-long",
+  "title": "E-commerce detail long image from a product photo",
+  "lead": "A single product photo and a one-line prompt are enough to ask for a complete English product page as one tall image. The request uses the ecommerce long-image skill at medium length.",
+  "prompt": "Asset roles: @ref_1: red electric hot pot product.\nGenerate an English e-commerce product page for a pot",
+  "settings": "{\"skill\":\"ecommerce\",\"length\":\"medium\",\"resolution\":\"2k\"}",
+  "rows": [
+   {
+    "ref": true,
+    "imgs": [
+     {
+      "file": "en-ecom-ref.webp",
+      "alt": "Product photo of a red electric hot pot with a gold lid knob and a digital control panel on a white background.",
+      "caption": "@ref_1 · Red electric hot pot product"
+     }
+    ]
+   },
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-ecom-long.webp",
+      "alt": "A tall English product page for the red hot pot, with a hero banner, a feature icon grid, a capacity section, an exploded parts view, a heat and modes section and close-up detail cards.",
+      "caption": "Result"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "webpage-long",
+  "title": "Web design long image from a one-line prompt",
+  "lead": "A one-line prompt with no reference images asks for an English-language e-commerce site for a ceramics brand. The result is a single tall image of the page design, not working web code.",
+  "prompt": "Create an English-language e-commerce website for a ceramic manufacturer’s brand.",
+  "settings": "{\"skill\":\"webpage\",\"resolution\":\"2k\"}",
+  "rows": [
+   {
+    "ref": false,
+    "imgs": [
+     {
+      "file": "en-web-long.webp",
+      "alt": "A tall web page design for a ceramics brand named TERRA, with a hero photo of bowls, brand sections, a product carousel, a brand story block, news, contact details and a footer.",
+      "caption": "Result"
+     }
+    ]
+   }
+  ]
+ }
+]
