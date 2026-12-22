@@ -19,12 +19,12 @@ SUBTITLE = {
     'de': 'KI-Musik-API · ab $0.1191 pro Song',
 }
 TAGS = {
-    'zh': ['v3 – v6', '200 RPM', '分轨 + MIDI', '对公 · 专票'],
-    'en': ['v3 – v6', '200 RPM', 'Stems + MIDI', 'Self-service invoices'],
-    'ja': ['v3 – v6', '200 RPM', 'ステム + MIDI', '請求書を自分で発行'],
-    'ko': ['v3 – v6', '200 RPM', '스템 + MIDI', '인보이스 직접 발급'],
-    'es': ['v3 – v6', '200 RPM', 'Stems + MIDI', 'Facturas en consola'],
-    'de': ['v3 – v6', '200 RPM', 'Stems + MIDI', 'Rechnungen im Konto'],
+    'zh': ['v3 – v6.1', '200 RPM', '分轨 + MIDI', '对公 · 专票'],
+    'en': ['v3 – v6.1', '200 RPM', 'Stems + MIDI', 'Self-service invoices'],
+    'ja': ['v3 – v6.1', '200 RPM', 'ステム + MIDI', '請求書を自分で発行'],
+    'ko': ['v3 – v6.1', '200 RPM', '스템 + MIDI', '인보이스 직접 발급'],
+    'es': ['v3 – v6.1', '200 RPM', 'Stems + MIDI', 'Facturas en consola'],
+    'de': ['v3 – v6.1', '200 RPM', 'Stems + MIDI', 'Rechnungen im Konto'],
 }
 
 
