@@ -1,0 +1,22 @@
+{
+  "ja": {
+    "name": "Muse Video 2.0 API",
+    "desc": "Meta Superintelligence Labs の動画生成・編集モデルです。テキスト、参照画像、参照動画から音声付きの720p動画を生成でき、長さは4–30秒です。",
+    "tags": ["720P", "ネイティブ音声", "参照動画"]
+  },
+  "ko": {
+    "name": "Muse Video 2.0 API",
+    "desc": "Meta Superintelligence Labs의 비디오 생성 및 편집 모델입니다. 텍스트, 참조 이미지, 참조 비디오를 바탕으로 소리가 포함된 720p 비디오를 생성하며, 4–30초를 지원합니다.",
+    "tags": ["720P", "네이티브 오디오", "참조 비디오"]
+  },
+  "es": {
+    "name": "API de Muse Video 2.0",
+    "desc": "El modelo de generación y edición de vídeo de Meta Superintelligence Labs: de texto, imágenes de referencia y vídeo de referencia a vídeo 720p con sonido, de 4 a 30 segundos.",
+    "tags": ["720P", "Audio nativo", "Vídeo de referencia"]
+  },
+  "de": {
+    "name": "Muse Video 2.0 API",
+    "desc": "Das Modell der Meta Superintelligence Labs für Videogenerierung und -bearbeitung: Text, Referenzbilder und Referenzvideo zu 720p-Video mit Ton, 4–30 Sekunden.",
+    "tags": ["720P", "Nativer Ton", "Referenzvideo"]
+  }
+}

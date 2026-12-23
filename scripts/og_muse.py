@@ -8,7 +8,9 @@ assets/og/muse-{image,video}-{zh,en}.png 最初是随专题页一起提交的（
     python scripts/og_muse.py                              只写 zh/en 的临时 HTML，不截图
     python scripts/og_muse.py --langs=ja,ko,es,de [--only=muse-image]
     python scripts/og_muse.py --langs=en                   只重出英文图
-zh 图不在这里重出。截图前量 DOM 自检，越界/重叠自动缩小字号，仍违例不出图。
+    python scripts/og_muse.py --only=muse-video-2-0        Muse Video 2.0 的 zh + en 两张，直接截图（加 --html-only 只写临时 HTML）
+    python scripts/og_muse.py --langs=ja,ko,es,de --only=muse-video-2-0   Muse Video 2.0 的四种新语言，只出这 4 张（新页的 --langs 只接受 ja/ko/es/de，不会碰 zh/en）
+旧页的 zh 图不在这里重出；muse-video-2-0 登记在 NEW_PAGES，不进 PAGES，所以上面几条旧用法（含 --langs 批量）的行为不变。截图前量 DOM 自检，越界/重叠自动缩小字号，仍违例不出图。
 """
 import os
 import sys
@@ -28,6 +30,9 @@ TILES = {
                    ('muse-image/matcha-ad', 924, 40, 228, 262), ('muse-image/polaroid-big-sur', 924, 316, 228, 262)],
     'muse-video': [('muse-video/blush-fizz', 672, 134, 233, 131), ('muse-video/otter', 672, 279, 233, 131),
                    ('muse-video/panda', 919, 110, 233, 131), ('muse-video/juggler', 919, 255, 233, 131)],
+    # 2.0 只有 3 张官方示例封面（c21 / c30-clay / c30-plot，来自 Meta 官方页；t-badnews 是创作者作品，不用）：上一大下两小
+    'muse-video-2-0': [('muse-video-2-0/c30-plot', 672, 100, 480, 240), ('muse-video-2-0/c21', 672, 354, 233, 131),
+                       ('muse-video-2-0/c30-clay', 919, 354, 233, 131)],
 }
 
 # 每页：标题、英文副标题（价格取自页面 og:description）、英文标签（与现有英文图一致，没有企业标签，不新加）
@@ -40,15 +45,32 @@ PAGES = {
                        tags_zh=['原生音频', '720p · 4–30 秒', '并发不限']),
 }
 
+# 新页面单独登记（不进 PAGES，避免无参数运行和 --langs 批量出图把它带上）。zh / en 文案写在 sub / tags 里，
+# ja / ko / es / de 用 price + SUB_I18N['save_second'] + TXT 查词表（缺词直接 KeyError）。
+# 价格与折扣文案由用户给定（约官方 5.2 折 / Save 48%，$0.0412 = ¥0.28 / 秒）；改价要和专题页的标题、description 一起改。
+NEW_PAGES = {
+    'muse-video-2-0': dict(name='Muse Video 2.0 API', price='0.0412', save='48',
+                           sub={'zh': '约官方 5.2 折 · ¥0.28 / 秒', 'en': 'Save 48% · $0.0412 / second'},
+                           tags={'zh': ['参考视频', '视频续写', '带声音', '4–30 秒'],
+                                 'en': ['Reference video', 'Video extension', 'Native audio', '4–30 s']}),
+}
+
 # 新语言副标题模板：{p} 为已带 $ 的价格；缺词直接 KeyError，不回退英文
 SUB_I18N = {
     'image': L('Meta の画像モデル、1枚 {p}', 'Meta의 이미지 모델, 이미지당 {p}', 'El modelo de imágenes de Meta, {p} por imagen', 'Metas Bildmodell, {p} pro Bild'),
     'second': L('Meta の動画モデル、1秒 {p}', 'Meta의 비디오 모델, 초당 {p}', 'El modelo de vídeo de Meta, {p} por segundo', 'Metas Videomodell, {p} pro Sekunde'),
+    # 比官方标价低 {n}% · 每秒 {p}；「比官方低 N%」的措辞同 og_minimax.py 的 Save {p}% vs. official
+    'save_second': L('公式価格より{n}%オフ · 1秒 {p}', '공식가 대비 {n}% 할인 · 초당 {p}',
+                     '{n} % menos que el precio oficial · {p} por segundo', '{n} % günstiger als offiziell · {p} pro Sekunde'),
 }
 TXT = {
     'Precise edits': L('精密な編集', '정밀 편집', 'Edición precisa', 'Präzise Bearbeitung'),
     'Multi-image': L('複数画像', '멀티 이미지', 'Varias imágenes', 'Mehrere Bilder'),
     '720p · 4–30 s': L('720p · 4〜30秒', '720p · 4–30초', '720p · 4–30 s', '720p · 4–30 s'),
+    # Muse Video 2.0：参考视频 / 续写沿用 video_hub_copy 里 multi_reference / video_extend 的译法，Native audio 用 og_newlang.WORDS
+    'Reference video': L('参照動画', '참조 비디오', 'Vídeo de referencia', 'Referenzvideo'),
+    'Video extension': L('動画の続きを生成', '비디오 이어서 생성', 'Continuación de vídeo', 'Videofortsetzung'),
+    '4–30 s': L('4〜30秒', '4–30초', '4–30 s', '4–30 s'),
 }
 
 TPL = '''<!doctype html><html lang="@LANG"><head><meta charset="utf-8"><style>
@@ -75,8 +97,13 @@ p{position:absolute;left:72px;top:412px;width:560px;margin:0;font-size:32px;line
 
 def card(slug, lang):
     """返回一张图的 HTML。新语言逐项查词表，不回退英文。"""
-    pg = PAGES[slug]
-    if lang in nl.NEW:
+    pg = NEW_PAGES.get(slug) or PAGES[slug]
+    if slug in NEW_PAGES and lang in nl.NEW:
+        sub = SUB_I18N['save_second'][lang].format(n=pg['save'], p=nl.money(pg['price'], lang))
+        tags = [nl.word(t, lang, TXT) for t in pg['tags']['en']]
+    elif slug in NEW_PAGES:
+        sub, tags = pg['sub'][lang], pg['tags'][lang]
+    elif lang in nl.NEW:
         sub = SUB_I18N[pg['unit']][lang].format(p=nl.money(pg['price'], lang))
         tags = [nl.word(t, lang, TXT) for t in pg['tags']]
     elif lang == 'zh':
@@ -85,7 +112,7 @@ def card(slug, lang):
         sub, tags = pg['sub']['en'], pg['tags']
     tiles = ''.join(
         f'<div class="tile" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;background-image:url(/assets/models/{src}.webp)">'
-        + ('<i class="play"></i>' if slug == 'muse-video' else '') + '</div>\n'
+        + ('<i class="play"></i>' if slug.startswith('muse-video') else '') + '</div>\n'
         for src, x, y, w, h in TILES[slug])
     chips = ''.join(f'<span>{t}</span>' for t in tags)
     return (TPL.replace('@LANG', nl.LANGATTR[lang]).replace('@ICON', icon_svg('meta-color', size=54, evenodd=False))
@@ -97,6 +124,16 @@ CFG = {'scale': ['h1', 'p'], 'chips': ['.tags span'], 'check': ['h1', 'p', '.bra
 
 
 def main():
+    if any(a.startswith('--only=') and set(a.split('=', 1)[1].split(',')) & set(NEW_PAGES) for a in sys.argv[1:]):
+        # 新页：只出 --only 指定的页面，不碰旧图。不带 --langs 出 zh + en；带 --langs 只接受 ja/ko/es/de（zh/en 已做好，不重出）
+        langs, only, html_only = nl.parse_args(sys.argv, {**PAGES, **NEW_PAGES})
+        if any(s not in NEW_PAGES for s in only):
+            raise SystemExit('--only 里的新页（%s）不能和旧页混用' % ','.join(NEW_PAGES))
+        if langs and any(l not in nl.NEW for l in langs):
+            raise SystemExit('新页的 --langs 只接受 ja,ko,es,de；zh/en 不带 --langs 重出')
+        jobs = [(slug, lang, card(slug, lang)) for slug in only for lang in (langs or ('zh', 'en'))]
+        nl.shoot(jobs, ROOT, OUT, '.playwright-mcp/og-muse', CFG, html_only)
+        return
     langs, only, html_only = nl.parse_args(sys.argv, PAGES)
     if langs:
         jobs = [(slug, lang, card(slug, lang)) for lang in langs for slug in PAGES if only is None or slug in only]

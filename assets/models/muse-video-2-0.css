@@ -1,0 +1,16 @@
+/*
+ * Muse Video 2.0 专题页的补充样式（在 muse-image.css、muse-video.css 之后引入）。
+ * 只放 2.0 页独有的版式：两列功能卡、三列对比示例（上下叠放的竖版视频）、提示词摘录。
+ * 不改 muse-video.css，避免 1.0 页和其他语言页的缓存版本号跟着变。
+ */
+.mv-features-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mv-features-2 .mi-feature-img{aspect-ratio:16/9}
+.mv-gallery-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mv-stack video{aspect-ratio:1080/1214;object-fit:contain;border-radius:16px;background:#0f1a24}
+.mv-stack figcaption small{display:block;margin-top:6px;font-size:13px;line-height:1.55;color:var(--mi-muted)}
+.mv-prompt{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--mi-soft);font-size:13px;line-height:1.55;color:var(--mi-muted);overflow-wrap:anywhere}
+.mv-prompt b{display:block;margin-bottom:2px;font-size:12px;font-weight:600;color:var(--mi-ink-2)}
+.mv-credit{margin-top:6px;font-size:13px;color:var(--mi-muted)}
+@media (max-width:1100px){.mv-gallery-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.mv-features-2{grid-template-columns:1fr}}
+@media (max-width:640px){.mv-gallery-3{grid-template-columns:1fr}}

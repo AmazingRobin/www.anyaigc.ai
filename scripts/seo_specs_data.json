@@ -2310,5 +2310,22 @@
   "compare_slug": "gemini-4-carbon",
   "compare_zh": "官方称 Neon 比 Carbon 完成任务更快、输出 Token 更少；Carbon 留给长周期的异步任务和深度验证，Neon 在 high 或 xhigh 档卡住时再升级到 Carbon。",
   "compare_en": "Google says Neon finishes tasks faster with fewer output tokens than Carbon; Carbon is for long-horizon asynchronous work and deep verification, so escalate to it when Neon at high or xhigh gets stuck."
+ },
+ {
+  "slug": "muse-video-2-0",
+  "source": "https://dev.meta.ai/docs/muse-video",
+  "facts_zh": [
+   "Meta 官方开发者文档称，Muse Video 2 每次请求生成一个 4 到 30 秒的片段并带声音，可以用文字和参考图创作，也可以把上一段视频接着续写，或传入一段视频让模型修改风格、增删物体、调整镜头运动。",
+   "官方写明一次请求最多传入 20 张参考图、5 个参考视频和 5 段参考声音或音乐；输出分辨率只有 720p，画幅可选 16:9、9:16、4:3、3:4、1:1 和 21:9，格式是 24 fps 的 MP4，音轨为 AAC。",
+   "官方称它针对电影感场景训练：对白和音效同步生成，角色能根据参考图保持一致，片段之间可以接续。官方也提醒角色身份、声音和续写时的音乐不一定完全一致。"
+  ],
+  "facts_en": [
+   "Meta's official developer docs say each Muse Video 2 request makes one 4 to 30 second clip with sound. You can create from text and reference images, continue the previous clip, or pass in a video and have the model restyle it, add or remove objects, or change the camera move.",
+   "The docs state that one request can carry up to 20 reference images, 5 reference videos and 5 voice or music clips. Output is 720p only, with aspect ratios 16:9, 9:16, 4:3, 3:4, 1:1 and 21:9, as a 24 fps MP4 with an AAC audio track.",
+   "The vendor says it is trained for cinematic scenes, with synchronized dialogue and sound effects, characters that stay consistent from references, and continuations from one shot to the next. It also notes that character identity, voices and music across a continuation may not match exactly."
+  ],
+  "compare_slug": "muse-video",
+  "compare_zh": "Muse Video 只接受文字和首帧图；Muse Video 2.0 在此基础上增加了参考视频，可以直接修改已有视频，两个型号都可以在 AnyAIGC 调用。",
+  "compare_en": "Muse Video takes text and a first frame. Muse Video 2.0 adds reference video and can rewrite an existing clip. Both models are available on AnyAIGC."
  }
 ]
