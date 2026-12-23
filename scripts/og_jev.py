@@ -16,17 +16,33 @@ from og_newlang import L  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, '.playwright-mcp', 'og')
 BRAND = 'AnyAIGC'  # 区分大小写，不要转大写
-PRICE = {'zh': '$0.0227 / 1M 输入', 'en': '$0.0227 / 1M input'}
-PRICE_NUM = '0.0227'
+# 价格按页面取值（2026-12-23）：jev-1.16.0 是 TypeSafe 官方限时优惠价 $0.0176（至 2026-12-31 UTC），其余 $0.0353；
+# 总览页 jev 的图写 1.16 的「起」价，与专题页首屏一致。新语言的「起」句式见 PRICE_FROM
+PRICE_NUM = {'jev': '0.0176', 'jev-1.16.0': '0.0176', 'jev-1.14.0': '0.0353', 'jev-1.13.0': '0.0353'}
+FROM_SLUGS = ('jev',)  # 这些页面写「$X / 1M 输入起」「from $X / 1M input」
+PRICE_FROM = {'ja': '入力 100万トークン {p} から', 'ko': '입력 100만 토큰 {p}부터', 'es': 'Desde {p} / 1M de entrada', 'de': 'Ab {p} / 1 Mio. Eingabe'}
+
+
+def price_label(slug, lang):
+    n = PRICE_NUM[slug]
+    if lang == 'zh':
+        return f'${n} / 1M 输入起' if slug in FROM_SLUGS else f'${n} / 1M 输入'
+    if lang == 'en':
+        return f'from ${n} / 1M input' if slug in FROM_SLUGS else f'${n} / 1M input'
+    p = nl.money(n, lang)
+    return (PRICE_FROM if slug in FROM_SLUGS else nl.PRICE_IN)[lang].format(p=p)
 
 # 每个页面：显示名、一句卖点、3 个标签（价格标签另加在最前）
 PAGES = {
     'jev':        ('Jev API',
                    {'zh': '不生成文字，直接给出带概率的判断', 'en': 'No prose. Just decisions with probabilities.'},
                    {'zh': ['输出免费', '并发不限', '对公 · 专票'], 'en': ['Free output', 'Unlimited RPM', 'Self-service invoices']}),
+    'jev-1.16.0': ('jev-1.16.0',
+                   {'zh': '首个 LTSafe 长期支持的 Jev 模型', 'en': 'The first LTSafe Jev model'},
+                   {'zh': ['输出免费', 'LTSafe 24 个月', '对公 · 专票'], 'en': ['Free output', 'LTSafe 24 months', 'Self-service invoices']}),
     'jev-1.14.0': ('jev-1.14.0',
-                   {'zh': 'Jev 1.14：256k 上下文，还能看图定位', 'en': 'Jev 1.14: 256k context, image input'},
-                   {'zh': ['输出免费', '256k 上下文', '对公 · 专票'], 'en': ['Free output', '256k context', 'Self-service invoices']}),
+                   {'zh': 'Jev 1.14：图片输入与 Box 定位', 'en': 'Jev 1.14: image input and Box'},
+                   {'zh': ['输出免费', 'Box 定位', '对公 · 专票'], 'en': ['Free output', 'Box location', 'Self-service invoices']}),
     'jev-1.13.0': ('jev-1.13.0',
                    {'zh': '首个公开的 System One 决策模型', 'en': 'The first public System One model'},
                    {'zh': ['输出免费', '并发不限', '对公 · 专票'], 'en': ['Free output', 'Unlimited RPM', 'Self-service invoices']}),
@@ -36,10 +52,18 @@ PAGES = {
 SUB_I18N = {
     'jev': L('文章は生成せず、確率付きの判断だけを返す', '문장 없이, 확률이 붙은 판단만 반환합니다',
              'Sin prosa. Solo decisiones con probabilidades.', 'Keine Prosa. Nur Entscheidungen mit Wahrscheinlichkeiten.'),
-    'jev-1.14.0': L('Jev 1.14：256k コンテキスト、画像入力', 'Jev 1.14: 256k 컨텍스트, 이미지 입력',
-                    'Jev 1.14: 256k de contexto y entrada de imágenes', 'Jev 1.14: 256k Kontext, Bildeingabe'),
+    'jev-1.16.0': L('初の LTSafe 長期サポート対応 Jev モデル', '최초의 LTSafe 장기 지원 Jev 모델',
+                    'El primer modelo Jev LTSafe con soporte a largo plazo', 'Das erste Jev-Modell mit LTSafe-Langzeitsupport'),
+    'jev-1.14.0': L('Jev 1.14：画像入力と Box による位置特定', 'Jev 1.14: 이미지 입력과 Box 위치 지정',
+                    'Jev 1.14: entrada de imágenes y localización con Box', 'Jev 1.14: Bildeingabe und Box-Lokalisierung'),
     'jev-1.13.0': L('初の公開 System One モデル', '최초로 공개된 System One 모델',
                     'El primer modelo System One público', 'Das erste öffentliche System One-Modell'),
+}
+
+# 本脚本专用标签词表（键是英文图上的原文；缺词直接 KeyError）。「LTSafe」「Box」是产品名 / 字段名，原样保留
+TXT = {
+    'LTSafe 24 months': L('LTSafe 24か月', 'LTSafe 24개월', 'LTSafe 24 meses', 'LTSafe 24 Monate'),
+    'Box location': L('Box で位置特定', 'Box 위치 지정', 'Localización con Box', 'Box-Lokalisierung'),
 }
 
 TPL = '''<!doctype html><html lang="@LANG"><head><meta charset="utf-8"><style>
@@ -81,9 +105,8 @@ def fields(slug, lang):
     """返回 (副标题, 价格标签, 其余标签)。新语言逐项查词表，不回退英文。"""
     name, sub, tags = PAGES[slug]
     if lang in nl.NEW:
-        price = nl.PRICE_IN[lang].format(p=nl.money(PRICE_NUM, lang))
-        return SUB_I18N[slug][lang], price, [nl.word(t, lang) for t in tags['en']]
-    return sub[lang], PRICE[lang], tags[lang]
+        return SUB_I18N[slug][lang], price_label(slug, lang), [nl.word(t, lang, TXT) for t in tags['en']]
+    return sub[lang], price_label(slug, lang), tags[lang]
 
 
 def render(slug, lang, logo):

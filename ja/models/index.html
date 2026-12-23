@@ -84,7 +84,7 @@
       "@id": "https://www.anyaigc.ai/ja/models/#list",
       "name": "AnyAIGC モデルガイド",
       "itemListOrder": "https://schema.org/ItemListUnordered",
-      "numberOfItems": 222,
+      "numberOfItems": 223,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1417,6 +1417,12 @@
           "position": 222,
           "name": "Gemini 4 Neon API",
           "url": "https://www.anyaigc.ai/ja/models/gemini-4-neon"
+        },
+        {
+          "@type": "ListItem",
+          "position": 223,
+          "name": "jev-1.16.0 API",
+          "url": "https://www.anyaigc.ai/ja/models/jev-1.16.0"
         }
       ]
     }
@@ -3820,18 +3826,37 @@
           <div class="af-model-head">
             <span class="af-model-logo" style="background:#F386A1;border:1px solid #1E1E1E;border-radius:0" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="#1E1E1E" aria-hidden="true" focusable="false"><path d="M16.512 2.928L16.512 7.067 20.242 9.487 20.243 18.652 12 24 7.489 21.073 7.489 16.82 3.756 14.399 3.756 5.35 4.111 5.118 12 0ZM9.697 20.65L11.998 22.144 18.032 18.227 15.732 16.735ZM12.779 10.332L12.779 14.4 9.046 16.822 9.046 19.216 14.953 15.383 14.953 8.921ZM16.512 15.384L18.684 16.794 18.684 10.332 16.512 8.922ZM5.966 13.976L8.268 15.47 10.569 13.976 8.268 12.485ZM5.316 6.193L5.316 12.544 7.487 11.134 7.487 7.066 11.221 4.643 11.221 2.36 5.316 6.193ZM9.047 11.132L11.22 12.542 11.22 10.332 9.049 8.921 9.049 11.132ZM9.697 7.487L12 8.981 14.3 7.488 12 5.994ZM12.78 4.643L14.953 6.054 14.953 3.774 12.78 2.359Z"></path></svg></span>
             <div>
+              <h3><a href="/ja/models/jev-1.16.0">jev-1.16.0 API</a></h3>
+              <span class="af-model-cat">TypeSafe · jev-1.16.0</span>
+            </div>
+          </div>
+          <p>TypeSafe 初の LTSafe（長期サポート）対応 System One 判断モデルです。提供期間24か月、262k の長いコンテキスト（リクエストヘッダーが必要）、出力は無料です。</p>
+          <ul class="af-tags">
+            <li>判断モデル</li>
+            <li>LTSafe</li>
+            <li>出力無料</li>
+          </ul>
+          <div class="af-model-foot">
+            <span><strong>$0.0176</strong> / 100万入力</span>
+            <span class="af-model-go" aria-hidden="true">ガイドを見る →</span>
+          </div>
+        </li>
+        <li class="af-model">
+          <div class="af-model-head">
+            <span class="af-model-logo" style="background:#F386A1;border:1px solid #1E1E1E;border-radius:0" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="#1E1E1E" aria-hidden="true" focusable="false"><path d="M16.512 2.928L16.512 7.067 20.242 9.487 20.243 18.652 12 24 7.489 21.073 7.489 16.82 3.756 14.399 3.756 5.35 4.111 5.118 12 0ZM9.697 20.65L11.998 22.144 18.032 18.227 15.732 16.735ZM12.779 10.332L12.779 14.4 9.046 16.822 9.046 19.216 14.953 15.383 14.953 8.921ZM16.512 15.384L18.684 16.794 18.684 10.332 16.512 8.922ZM5.966 13.976L8.268 15.47 10.569 13.976 8.268 12.485ZM5.316 6.193L5.316 12.544 7.487 11.134 7.487 7.066 11.221 4.643 11.221 2.36 5.316 6.193ZM9.047 11.132L11.22 12.542 11.22 10.332 9.049 8.921 9.049 11.132ZM9.697 7.487L12 8.981 14.3 7.488 12 5.994ZM12.78 4.643L14.953 6.054 14.953 3.774 12.78 2.359Z"></path></svg></span>
+            <div>
               <h3><a href="/ja/models/jev-1.14.0">jev-1.14.0 API</a></h3>
               <span class="af-model-cat">TypeSafe · jev-1.14.0</span>
             </div>
           </div>
-          <p>TypeSafe の最新の System One 判断モデルです。コンテキスト長256k、多言語対応が向上し、box グラウンディング付きの画像入力（実験的）に対応、出力は無料です。</p>
+          <p>TypeSafe の System One 判断モデルです。多言語対応が向上し、実験的な画像入力と box による位置特定に対応、出力は無料です。</p>
           <ul class="af-tags">
             <li>判断モデル</li>
-            <li>コンテキスト長256k</li>
+            <li>box で位置特定</li>
             <li>出力無料</li>
           </ul>
           <div class="af-model-foot">
-            <span>入力100万トークンあたり<strong>$0.0227</strong></span>
+            <span><strong>$0.0353</strong> / 100万入力</span>
             <span class="af-model-go" aria-hidden="true">ガイドを見る →</span>
           </div>
         </li>
@@ -3843,14 +3868,14 @@
               <span class="af-model-cat">TypeSafe · jev-1.13.0</span>
             </div>
           </div>
-          <p>TypeSafe 初の一般公開 System One モデルです。型付きの分類、スコア、確率つきの判断結果を返します。コンテキスト長32k、同時実行数の上限なし。</p>
+          <p>TypeSafe 初の一般公開 System One モデルです。型付きの分類、スコア、確率つきの判断結果を返します。リクエストヘッダーで262kの長いコンテキストに対応し、同時実行数の上限なし。</p>
           <ul class="af-tags">
             <li>初回リリース</li>
-            <li>コンテキスト長32k</li>
+            <li>出力無料</li>
             <li>RPM上限なし</li>
           </ul>
           <div class="af-model-foot">
-            <span>入力100万トークンあたり<strong>$0.0227</strong></span>
+            <span><strong>$0.0353</strong> / 100万入力</span>
             <span class="af-model-go" aria-hidden="true">ガイドを見る →</span>
           </div>
         </li>

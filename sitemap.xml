@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -124,7 +124,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -1653,7 +1653,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1664,7 +1664,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1675,7 +1675,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1686,7 +1686,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1697,7 +1697,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1708,7 +1708,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/models/jev</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev"/>
@@ -1718,8 +1718,74 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev"/>
   </url>
   <url>
+    <loc>https://www.anyaigc.ai/zh/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/jev-1.16.0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/jev-1.16.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/jev-1.16.0"/>
+  </url>
+  <url>
     <loc>https://www.anyaigc.ai/zh/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1730,7 +1796,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1741,7 +1807,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1752,7 +1818,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1763,7 +1829,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1774,7 +1840,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/models/jev-1.14.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.14.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.14.0"/>
@@ -1785,7 +1851,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>
@@ -1796,7 +1862,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>
@@ -1807,7 +1873,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>
@@ -1818,7 +1884,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>
@@ -1829,7 +1895,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>
@@ -1840,7 +1906,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/models/jev-1.13.0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/jev-1.13.0"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/jev-1.13.0"/>

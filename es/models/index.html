@@ -84,7 +84,7 @@
       "@id": "https://www.anyaigc.ai/es/models/#list",
       "name": "Guías de modelos de AnyAIGC",
       "itemListOrder": "https://schema.org/ItemListUnordered",
-      "numberOfItems": 222,
+      "numberOfItems": 223,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1417,6 +1417,12 @@
           "position": 222,
           "name": "API de Gemini 4 Neon",
           "url": "https://www.anyaigc.ai/es/models/gemini-4-neon"
+        },
+        {
+          "@type": "ListItem",
+          "position": 223,
+          "name": "API de jev-1.16.0",
+          "url": "https://www.anyaigc.ai/es/models/jev-1.16.0"
         }
       ]
     }
@@ -3820,18 +3826,37 @@
           <div class="af-model-head">
             <span class="af-model-logo" style="background:#F386A1;border:1px solid #1E1E1E;border-radius:0" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="#1E1E1E" aria-hidden="true" focusable="false"><path d="M16.512 2.928L16.512 7.067 20.242 9.487 20.243 18.652 12 24 7.489 21.073 7.489 16.82 3.756 14.399 3.756 5.35 4.111 5.118 12 0ZM9.697 20.65L11.998 22.144 18.032 18.227 15.732 16.735ZM12.779 10.332L12.779 14.4 9.046 16.822 9.046 19.216 14.953 15.383 14.953 8.921ZM16.512 15.384L18.684 16.794 18.684 10.332 16.512 8.922ZM5.966 13.976L8.268 15.47 10.569 13.976 8.268 12.485ZM5.316 6.193L5.316 12.544 7.487 11.134 7.487 7.066 11.221 4.643 11.221 2.36 5.316 6.193ZM9.047 11.132L11.22 12.542 11.22 10.332 9.049 8.921 9.049 11.132ZM9.697 7.487L12 8.981 14.3 7.488 12 5.994ZM12.78 4.643L14.953 6.054 14.953 3.774 12.78 2.359Z"></path></svg></span>
             <div>
+              <h3><a href="/es/models/jev-1.16.0">API de jev-1.16.0</a></h3>
+              <span class="af-model-cat">TypeSafe · jev-1.16.0</span>
+            </div>
+          </div>
+          <p>El primer modelo de decisión System One con LTSafe (soporte a largo plazo) de TypeSafe: vida útil de 24 meses, contexto largo de 262k (requiere una cabecera en la petición) y salida gratuita.</p>
+          <ul class="af-tags">
+            <li>Modelo de decisión</li>
+            <li>LTSafe</li>
+            <li>Salida gratuita</li>
+          </ul>
+          <div class="af-model-foot">
+            <span><strong>$0.0176</strong> / 1M de entrada</span>
+            <span class="af-model-go" aria-hidden="true">Ver guía →</span>
+          </div>
+        </li>
+        <li class="af-model">
+          <div class="af-model-head">
+            <span class="af-model-logo" style="background:#F386A1;border:1px solid #1E1E1E;border-radius:0" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="#1E1E1E" aria-hidden="true" focusable="false"><path d="M16.512 2.928L16.512 7.067 20.242 9.487 20.243 18.652 12 24 7.489 21.073 7.489 16.82 3.756 14.399 3.756 5.35 4.111 5.118 12 0ZM9.697 20.65L11.998 22.144 18.032 18.227 15.732 16.735ZM12.779 10.332L12.779 14.4 9.046 16.822 9.046 19.216 14.953 15.383 14.953 8.921ZM16.512 15.384L18.684 16.794 18.684 10.332 16.512 8.922ZM5.966 13.976L8.268 15.47 10.569 13.976 8.268 12.485ZM5.316 6.193L5.316 12.544 7.487 11.134 7.487 7.066 11.221 4.643 11.221 2.36 5.316 6.193ZM9.047 11.132L11.22 12.542 11.22 10.332 9.049 8.921 9.049 11.132ZM9.697 7.487L12 8.981 14.3 7.488 12 5.994ZM12.78 4.643L14.953 6.054 14.953 3.774 12.78 2.359Z"></path></svg></span>
+            <div>
               <h3><a href="/es/models/jev-1.14.0">API de jev-1.14.0</a></h3>
               <span class="af-model-cat">TypeSafe · jev-1.14.0</span>
             </div>
           </div>
-          <p>El modelo de decisión System One más reciente de TypeSafe: contexto de 256k, mejor soporte multilingüe, entrada de imágenes experimental con localización de objetos (box) y salida gratuita.</p>
+          <p>El modelo de decisión System One de TypeSafe: mejor soporte multilingüe, entrada de imágenes experimental con localización de objetos (box) y salida gratuita.</p>
           <ul class="af-tags">
             <li>Modelo de decisión</li>
-            <li>Contexto de 256k</li>
+            <li>Localización con box</li>
             <li>Salida gratuita</li>
           </ul>
           <div class="af-model-foot">
-            <span><strong>$0.0227</strong> por 1 M de entrada</span>
+            <span><strong>$0.0353</strong> / 1M de entrada</span>
             <span class="af-model-go" aria-hidden="true">Ver guía →</span>
           </div>
         </li>
@@ -3843,14 +3868,14 @@
               <span class="af-model-cat">TypeSafe · jev-1.13.0</span>
             </div>
           </div>
-          <p>El primer modelo System One público de TypeSafe. Devuelve clasificaciones, puntuaciones y decisiones tipadas con probabilidades. Contexto de 32k y concurrencia sin límite.</p>
+          <p>El primer modelo System One público de TypeSafe. Devuelve clasificaciones, puntuaciones y decisiones tipadas con probabilidades. Contexto largo de 262k con una cabecera en la petición y concurrencia sin límite.</p>
           <ul class="af-tags">
             <li>Primera versión</li>
-            <li>Contexto de 32k</li>
+            <li>Salida gratuita</li>
             <li>RPM sin límite</li>
           </ul>
           <div class="af-model-foot">
-            <span><strong>$0.0227</strong> por 1 M de entrada</span>
+            <span><strong>$0.0353</strong> / 1M de entrada</span>
             <span class="af-model-go" aria-hidden="true">Ver guía →</span>
           </div>
         </li>
