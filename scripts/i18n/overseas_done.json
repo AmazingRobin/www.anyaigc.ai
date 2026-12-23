@@ -31,5 +31,7 @@
  "hy4",
  "muse",
  "",
- "gpt-image"
+ "gpt-image",
+ "gemini-helium",
+ "gemini-4-neon"
 ]

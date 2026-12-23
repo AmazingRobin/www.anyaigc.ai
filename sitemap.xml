@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -15028,5 +15028,137 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/kling-image-v4"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/kling-image-v4"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/kling-image-v4"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/gemini-helium</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-helium"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-helium"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/gemini-4-neon</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/gemini-4-neon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/gemini-4-neon"/>
   </url>
 </urlset>

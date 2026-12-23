@@ -14,9 +14,17 @@ BRAND = 'AnyAIGC'  # 区分大小写，不要转大写
 
 # 每个页面：标题前半、渐变关键词、一句卖点、价格标签、其余标签
 PAGES = {
+    'gemini-helium': ('Gemini', 'Helium',
+                      {'zh': 'Hydrogen 的后继，高吞吐 Agent<br>与日常编码，约官方 2.0 折', 'en': 'Successor to Hydrogen for high-volume agents and coding, 80% off'},
+                      {'zh': '$0.3016 / 1M 输入', 'en': '$0.3016 / 1M input'},
+                      {'zh': ['1M 上下文', '并发不限', '对公 · 专票'], 'en': ['1M context', 'Unlimited RPM', 'Self-service invoices']}),
+    'gemini-4-neon': ('Gemini 4', 'Neon',
+                      {'zh': '复杂软件工程与知识工作，<br>推理比 Helium 深，约官方 2.0 折', 'en': 'Complex engineering and knowledge work, deeper than Helium, 80% off'},
+                      {'zh': '$0.6032 / 1M 输入', 'en': '$0.6032 / 1M input'},
+                      {'zh': ['1M 上下文', '四档思考', '对公 · 专票'], 'en': ['1M context', '4 thinking levels', 'Self-service invoices']}),
     'gemini-4-hydrogen': ('Gemini 4', 'Hydrogen',
-                          {'zh': '日常编码与 Agent 的快速模型，约官方 3.6 折', 'en': 'Fast model for everyday coding and agents, 64% off'},
-                          {'zh': '$0.5360 / 1M 输入', 'en': '$0.5360 / 1M input'},
+                          {'zh': '日常编码与 Agent 的快速模型，约官方 2.0 折', 'en': 'Fast model for everyday coding and agents, 80% off'},
+                          {'zh': '$0.3016 / 1M 输入', 'en': '$0.3016 / 1M input'},
                           {'zh': ['1M 上下文', '并发不限', '对公 · 专票'], 'en': ['1M context', 'Unlimited RPM', 'Self-service invoices']}),
     'gemini-4-carbon': ('Gemini 4', 'Carbon',
                         {'zh': '长周期 Agent 前沿模型，约官方 3.6 折', 'en': 'Frontier model for long-horizon agents, 64% off'},
@@ -44,8 +52,12 @@ PAGES = {
 # 新语言（ja / ko / es / de）的卖点和标签。标题（型号名）和价格数字取自上面的英文条目；非中文图不写合同/对公，发票写"自助开具"。
 NEW = ('ja', 'ko', 'es', 'de')
 SUBS_I18N = {
-    'gemini-4-hydrogen': {'ja': '日常のコーディングとエージェント向けの高速モデル、64%オフ', 'ko': '일상 코딩과 에이전트용 고속 모델, 64% 저렴',
-                          'es': 'Modelo rápido para programar y agentes, 64 % menos', 'de': 'Schnelles Modell für Coding und Agenten, 64 % günstiger'},
+    'gemini-helium': {'ja': 'Hydrogenの後継、大量処理のエージェントと日常のコーディング向け、80%オフ', 'ko': 'Hydrogen 후속, 대량 처리 에이전트와 일상 코딩용, 80% 저렴',
+                      'es': 'Sucesor de Hydrogen para agentes de alto volumen y programación, 80 % menos', 'de': 'Nachfolger von Hydrogen für Agenten mit hohem Durchsatz und Coding, 80 % günstiger'},
+    'gemini-4-neon': {'ja': 'Heliumより深い推論、複雑なソフトウェア開発とナレッジワーク向け、80%オフ', 'ko': '복잡한 개발과 지식 업무용, Helium보다 깊은 추론, 80% 저렴',
+                      'es': 'Software complejo y trabajo del conocimiento, razona más que Helium, 80 % menos', 'de': 'Komplexes Software-Engineering und Wissensarbeit, tieferes Reasoning als Helium, 80 % günstiger'},
+    'gemini-4-hydrogen': {'ja': '日常のコーディングとエージェント向けの高速モデル、80%オフ', 'ko': '일상 코딩과 에이전트용 고속 모델, 80% 저렴',
+                          'es': 'Modelo rápido para programar y agentes, 80 % menos', 'de': 'Schnelles Modell für Coding und Agenten, 80 % günstiger'},
     'gemini-4-carbon': {'ja': '長時間エージェント向けのフロンティアモデル、64%オフ', 'ko': '장시간 에이전트용 프런티어 모델, 64% 저렴',
                         'es': 'Modelo de frontera para agentes de larga duración, 64 % menos', 'de': 'Frontier-Modell für langlaufende Agenten, 64 % günstiger'},
     'gemini-4-argon': {'ja': 'Googleのフラッグシップ推論モデル、約79%オフ', 'ko': 'Google 플래그십 추론 모델, 약 79% 저렴',
@@ -63,13 +75,18 @@ TAGS_I18N = {
     'tts': {'ja': ['130以上の言語', '同時実行数の上限なし', '請求書を自分で発行'], 'ko': ['130개 이상 언어', '동시 실행 제한 없음', '인보이스 직접 발급'],
             'es': ['130+ idiomas', 'Sin límite de RPM', 'Facturas en consola'], 'de': ['130+ Sprachen', 'Kein RPM-Limit', 'Rechnungen im Konto']},
 }
+# 按型号单独指定的标签（中间一项不是"并发不限"时用）：1M 上下文 / 四档思考 / 自助开票
+TAGS_SLUG = {
+    'gemini-4-neon': {'ja': ['1Mコンテキスト長', '4段階の思考レベル', '請求書を自分で発行'], 'ko': ['1M 컨텍스트', '4단계 사고 수준', '인보이스 직접 발급'],
+                      'es': ['Contexto de 1M', '4 niveles de razonamiento', 'Facturas en consola'], 'de': ['1M Kontext', '4 Denkstufen', 'Rechnungen im Konto']},
+}
 PRICE_FMT = {'ja': '{p} / 100万入力トークン', 'ko': '{p} / 100만 입력 토큰', 'es': '{p} / 1 M entrada', 'de': '{p} / 1 Mio. Eingabe'}
 TTS_PRICE = {'ja': 'Google定価の36%', 'ko': 'Google 정가의 36%', 'es': '36 % del precio de lista de Google', 'de': '36 % des Google-Listenpreises'}
 
 
 def i18n_texts(slug, lang, price_en):
     sub = SUBS_I18N[slug][lang]
-    tags = TAGS_I18N['tts' if slug.endswith('flash-tts') else 'ctx'][lang]
+    tags = TAGS_SLUG[slug][lang] if slug in TAGS_SLUG else TAGS_I18N['tts' if slug.endswith('flash-tts') else 'ctx'][lang]
     if price_en.startswith('$'):
         price = PRICE_FMT[lang].format(p=price_en.split(' / ')[0])
     else:

@@ -2280,5 +2280,35 @@
   "compare_slug": "kling-image-3.0",
   "compare_zh": "kling-image-3.0 是上一代可灵图片模型，走腾讯云 VOD 接口，2K 与 4K 同价；需要组图、8K 或长图时选 Kling Image 4.0。",
   "compare_en": ""
+ },
+ {
+  "slug": "gemini-helium",
+  "source": "https://aistudio.google.com/docs/models/gemini-helium",
+  "facts_zh": [
+   "Google 官方文档把 Gemini Helium 描述为兼顾速度与效率的模型，面向高并发工作负载、并行子智能体和各类复杂日常任务，2026 年 12 月 18 日正式发布，官方没有公布停用日期。",
+   "上下文窗口为 1,048,576 Token（输入和输出共用），默认同步输出上限 65,536 Token，开启长解码后最高可到 1,048,576 Token；输入支持文本、图片、视频、音频和文档，输出为文本；思考级别为 minimal、low、medium、high（默认）和 xhigh。"
+  ],
+  "facts_en": [
+   "Google's docs describe Gemini Helium as a model that balances speed and efficiency for high-volume workloads, parallel subagents and complex everyday tasks; it became generally available on December 18, 2026, with no shutdown date announced.",
+   "The context window is 1,048,576 tokens (input and output combined), max output is 65,536 tokens by default and up to 1,048,576 with long decode; input can be text, image, video, audio and documents, and output is text; thinking levels are minimal, low, medium, high (default) and xhigh."
+  ],
+  "compare_slug": "gemini-4-hydrogen",
+  "compare_zh": "官方把 Helium 作为 Hydrogen 的接任者：默认思考档下智能分数与 Hydrogen 持平，输出 Token 少 40% 以上，两者官方标准价相同。",
+  "compare_en": "Google positions Helium as the successor to Hydrogen: at the default thinking level it matches Hydrogen's intelligence score with over 40% fewer output tokens, at the same list price."
+ },
+ {
+  "slug": "gemini-4-neon",
+  "source": "https://aistudio.google.com/docs/models/gemini-4-neon",
+  "facts_zh": [
+   "Google 官方文档把 Gemini Neon（gemini-4-neon）描述为面向复杂、交互式软件工程、密集知识工作和科学工作流的模型，2026 年 11 月 18 日正式发布，官方没有公布停用日期。",
+   "上下文窗口为 1,048,576 Token（输入和输出共用），默认同步输出上限 65,536 Token，开启长解码后最高可到 1,048,576 Token；输入支持文本、图片、视频、音频和文档，输出为文本；思考级别为 low、medium、high（默认）和 xhigh，不支持 minimal。"
+  ],
+  "facts_en": [
+   "Google's docs describe Gemini Neon (gemini-4-neon) as a model for complex, interactive software engineering, dense knowledge work and science workflows; it became generally available on November 18, 2026, with no shutdown date announced.",
+   "The context window is 1,048,576 tokens (input and output combined), max output is 65,536 tokens by default and up to 1,048,576 with long decode; input can be text, image, video, audio and documents, and output is text; thinking levels are low, medium, high (default) and xhigh, and minimal is not supported."
+  ],
+  "compare_slug": "gemini-4-carbon",
+  "compare_zh": "官方称 Neon 比 Carbon 完成任务更快、输出 Token 更少；Carbon 留给长周期的异步任务和深度验证，Neon 在 high 或 xhigh 档卡住时再升级到 Carbon。",
+  "compare_en": "Google says Neon finishes tasks faster with fewer output tokens than Carbon; Carbon is for long-horizon asynchronous work and deep verification, so escalate to it when Neon at high or xhigh gets stuck."
  }
 ]
