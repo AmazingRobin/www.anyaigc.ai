@@ -1,7 +1,7 @@
 # Claude 系列翻译简报（ja / ko / es / de）
 
 ## 这个系列是什么
-Anthropic 的 Claude 模型 API（Fable、Opus、Sonnet、Haiku 四个家族，共 11 个模型加一个系列总览页）。
+Anthropic 的 Claude 模型 API（Fable、Opus、Sonnet、Haiku 四个家族，共 13 个模型加一个系列总览页）。
 页面讲的是通过 AnyAIGC 用一个 API Key 调用，走 Anthropic 原生 `/v1/messages` 接口，
 价格是 Anthropic 官方定价（list price）的一个折扣比例。读者是开发者，要看价格、缓存计费、上下文长度、怎么接入 Claude Code。
 

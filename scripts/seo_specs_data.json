@@ -1378,16 +1378,54 @@
   "compare_en": "Compared with Claude Opus 5.5, context and max output are the same; Opus 5.5 keeps thinking always on, defaults to medium effort, and has a June 2026 knowledge cutoff."
  },
  {
+  "slug": "claude-sonnet-5-6",
+  "source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+  "facts_zh": [
+   "Claude Sonnet 5.6 于 2026 年 12 月 21 日发布，官方描述为“速度与智能的最佳组合”。",
+   "官方称它面向范围明确的编程、智能体和企业工作负载，例如错误修复、针对性代码生成、数据分析、内容创作、视觉理解和智能体工具调用。",
+   "上下文窗口为 100 万 Token，单次最大输出为 12.8 万 Token，官方标注的相对延迟为“快”。",
+   "自适应思考始终开启，effort 默认值为 medium，可靠知识截止时间为 2026 年 10 月。"
+  ],
+  "facts_en": [
+   "Claude Sonnet 5.6 was released on December 21, 2026; Anthropic describes it as the best combination of speed and intelligence.",
+   "Anthropic says it is built for well-scoped coding, agent, and enterprise workloads such as bug fixes, targeted code generation, data analysis, content creation, visual understanding, and agentic tool use.",
+   "It has a 1M-token context window, up to 128K output tokens, and comparative latency rated Fast.",
+   "Adaptive thinking is always on, default effort is medium, and the reliable knowledge cutoff is October 2026."
+  ],
+  "compare_slug": "claude-opus-5-6",
+  "compare_zh": "与 Claude Opus 5.6 相比，两者上下文、最大输出、默认 effort 和知识截止时间相同；Sonnet 5.6 的相对延迟为“快”（Opus 5.6 为“中等”）。",
+  "compare_en": "Compared with Claude Opus 5.6, context, max output, default effort and knowledge cutoff are the same; Sonnet 5.6 is rated Fast (Opus 5.6 is Moderate)."
+ },
+ {
+  "slug": "claude-opus-5-6",
+  "source": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+  "facts_zh": [
+   "Anthropic 将 Claude Opus 5.6 定位为面向长时间运行的智能体编程和知识工作，于 2026 年 12 月 21 日发布，是官方建议大多数场景首选的型号。",
+   "官方列出的典型用途包括连续数小时的自主编程智能体、大规模重构、复杂系统工程、以视觉为主的工作流和计算机操作（computer use）。",
+   "上下文窗口为 100 万 Token，单次最大输出为 12.8 万 Token，官方标注的相对延迟为“中等”。",
+   "思考模式为自适应思考且始终开启，effort 默认值为 medium，可靠知识截止时间为 2026 年 10 月。"
+  ],
+  "facts_en": [
+   "Anthropic positions Claude Opus 5.6 for long-running agentic coding and knowledge work; it was released on December 21, 2026, and is the model Anthropic suggests starting with for most workloads.",
+   "Typical uses listed by Anthropic include multihour autonomous coding agents, large-scale refactoring, complex systems engineering, vision-heavy workflows, and computer use.",
+   "It has a 1M-token context window, up to 128K output tokens, and comparative latency rated Moderate.",
+   "Thinking is adaptive and always on, default effort is medium, and the reliable knowledge cutoff is October 2026."
+  ],
+  "compare_slug": "claude-sonnet-5-6",
+  "compare_zh": "与 Claude Sonnet 5.6 相比，两者上下文和最大输出相同，知识截止时间都是 2026 年 10 月，默认 effort 都是 medium；Sonnet 5.6 的相对延迟为“快”（Opus 5.6 为“中等”）。",
+  "compare_en": "Compared with Claude Sonnet 5.6, context, max output, knowledge cutoff (October 2026) and default effort (medium) are the same; Sonnet 5.6 is rated Fast (Opus 5.6 is Moderate)."
+ },
+ {
   "slug": "claude-opus-5-5",
   "source": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
   "facts_zh": [
-   "Anthropic 将 Claude Opus 5.5 定位为面向长时间运行的智能体编程和知识工作，于 2026 年 9 月 22 日发布，是官方建议大多数场景首选的型号。",
+   "Anthropic 将 Claude Opus 5.5 定位为面向长时间运行的智能体编程和知识工作，于 2026 年 9 月 22 日发布，现已被官方列为旧版（Legacy），仍可调用。",
    "官方列出的典型用途包括连续数小时的自主编程智能体、大规模重构、复杂系统工程、以视觉为主的工作流和计算机操作（computer use）。",
    "上下文窗口为 100 万 Token，单次最大输出为 12.8 万 Token，官方标注的相对延迟为“中等”。",
    "思考模式为自适应思考且始终开启，effort 默认值为 medium，可靠知识截止时间为 2026 年 6 月。"
   ],
   "facts_en": [
-   "Anthropic positions Claude Opus 5.5 for long-running agentic coding and knowledge work; it was released on September 22, 2026, and is the model Anthropic suggests starting with for most workloads.",
+   "Anthropic positions Claude Opus 5.5 for long-running agentic coding and knowledge work; it was released on September 22, 2026, and Anthropic now lists it as a legacy model that is still available.",
    "Typical uses listed by Anthropic include multihour autonomous coding agents, large-scale refactoring, complex systems engineering, vision-heavy workflows, and computer use.",
    "It has a 1M-token context window, up to 128K output tokens, and comparative latency rated Moderate.",
    "Thinking is adaptive and always on, default effort is medium, and the reliable knowledge cutoff is June 2026."

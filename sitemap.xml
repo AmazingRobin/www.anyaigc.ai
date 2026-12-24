@@ -861,7 +861,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude"/>
@@ -872,7 +872,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude"/>
@@ -926,8 +926,140 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude"/>
   </url>
   <url>
+    <loc>https://www.anyaigc.ai/zh/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/claude-opus-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-opus-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-opus-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/claude-sonnet-5-6</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/claude-sonnet-5-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-6"/>
+  </url>
+  <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-opus-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-5"/>
@@ -938,7 +1070,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-opus-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5-5"/>
@@ -993,7 +1125,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-sonnet-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-5"/>
@@ -1004,7 +1136,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-sonnet-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5-5"/>
@@ -1059,7 +1191,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-haiku-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-haiku-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-haiku-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-haiku-5-5"/>
@@ -1070,7 +1202,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-haiku-5-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-haiku-5-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-haiku-5-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-haiku-5-5"/>
@@ -1125,7 +1257,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-fable-5-2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5-2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5-2"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5-2"/>
@@ -1136,7 +1268,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-fable-5-2</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5-2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5-2"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5-2"/>
@@ -1191,7 +1323,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-fable-5-1</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5-1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5-1"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5-1"/>
@@ -1202,7 +1334,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-fable-5-1</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5-1"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5-1"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5-1"/>
@@ -1257,7 +1389,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-opus-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5"/>
@@ -1268,7 +1400,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-opus-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-5"/>
@@ -1323,7 +1455,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-fable-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5"/>
@@ -1334,7 +1466,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-fable-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-fable-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-fable-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-fable-5"/>
@@ -1389,7 +1521,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-sonnet-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5"/>
@@ -1400,7 +1532,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-sonnet-5</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-sonnet-5"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-sonnet-5"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-sonnet-5"/>
@@ -1455,7 +1587,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-opus-4-8</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-8"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-8"/>
@@ -1466,7 +1598,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-opus-4-8</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-8"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-8"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-8"/>
@@ -1521,7 +1653,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-opus-4-7</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-7"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-7"/>
@@ -1532,7 +1664,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-opus-4-7</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-7"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-7"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-7"/>
@@ -1587,7 +1719,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/claude-opus-4-6</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-6"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-6"/>
@@ -1598,7 +1730,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/claude-opus-4-6</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/claude-opus-4-6"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/claude-opus-4-6"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/claude-opus-4-6"/>

@@ -179,7 +179,7 @@
           "name": "Claude Opus 4.6 は提供終了になりましたか？いつまで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "提供終了にはなっていません。Anthropic は Claude Opus 4.6 を旧世代モデル（Active, Legacy）としており、提供終了は早くても2027年2月5日です。現在も問題なく呼び出せ、AnyAIGC でも claude-opus-4-6 として利用できます。新規プロジェクトには、Anthropic は Claude Opus 5.5（claude-opus-5-5）を推奨しています。"
+            "text": "提供終了していません。Anthropic は Claude Opus 4.6 を旧世代モデル（Active, Legacy）としており、2027年2月5日より前には提供を終了しないとしています。現在もまったく問題なく呼び出せ、AnyAIGC では claude-opus-4-6 としても利用できます。新規プロジェクトでは、Anthropic は Claude Opus 5.6（claude-opus-5-6）を推奨しています。"
           }
         },
         {
@@ -328,7 +328,7 @@
         <a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">APIキーを取得</a>
         <a class="o-btn o-btn-light" href="#quickstart">導入方法を見る</a>
       </div>
-      <p class="o-notice" role="note"><span><strong>新しいバージョンがあります：</strong> Anthropic は Claude Opus 4.6 を旧世代のモデル（Active, Legacy）と位置づけ、2027年2月5日より前には提供を終了しないとしています。現在も問題なく呼び出せます。新規プロジェクトには <a href="/ja/models/claude-opus-5-5">Claude Opus 5.5</a> をおすすめします。</span></p>
+      <p class="o-notice" role="note"><span><strong>新しいバージョンがあります：</strong>Anthropic は Claude Opus 4.6 を旧世代モデル（Active, Legacy）としており、2027年2月5日より前には提供を終了しないとしています。現在も問題なく呼び出せます。新規プロジェクトには <a href="/ja/models/claude-opus-5-6">Claude Opus 5.6</a> をおすすめします。</span></p>
       <ul class="o-facts" aria-label="主な特長">
         <li>モデルID <strong>claude-opus-4-6</strong></li>
         <li>エンドポイント <strong>/v1/messages</strong></li>
@@ -603,7 +603,7 @@ curl https://anyaigc.ai/v1/messages \
         <li class="o-card o-reveal"><strong>88%オフ</strong><h3>定価の12.4%</h3><p>入力・出力・キャッシュのすべてに同じ割引率が適用されます。旧世代モデルも対象なので、請求額を見積もりやすくなります。</p></li>
         <li class="o-card o-reveal"><strong>同時実行数の上限なし</strong><h3>すべてのアカウントで標準で利用可能</h3><p>バッチ処理や並列エージェントを、順番待ちや上限引き上げの申請なしで実行できます。</p></li>
         <li class="o-card o-reveal"><strong>ネイティブAPI</strong><h3>既存コードにそのまま使えます</h3><p>Messages 形式、cache_control、モデル名 claude-opus-4-6 はそのままです。ベース URL を変えるだけで切り替えられます。</p></li>
-        <li class="o-card o-reveal"><strong>300以上のモデル</strong><h3>新しいキーなしでアップグレード</h3><p>Opus 4.6、Opus 5.5、GPT、Gemini などで 1 つの APIキーと 1 つの残高を共有するので、アップグレードは 1 項目の変更だけで済みます。</p></li>
+        <li class="o-card o-reveal"><strong>300以上のモデル</strong><h3>新しいキーなしでアップグレード</h3><p>Opus 4.6、Opus 5.6、GPT、Gemini などを、1つのAPIキーと1つの残高で利用できます。アップグレードしても同じエンドポイントを使います。切り替える前に、リクエストパラメータについて Anthropic の移行ガイドを確認してください。</p></li>
       </ul>
     </div>
   </section>
@@ -615,10 +615,12 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="family-title">そのほかの Claude モデル</h2>
       <p class="o-lead o-reveal">下記のすべての Claude モデルで同じAPIキーを使えます。タスクの難度と予算に合わせて選ぶか、<a href="/ja/models/claude">Claude の概要と料金比較</a>をご覧ください。</p>
       <ul class="o-family o-reveal">
-        <li><a href="/ja/models/claude-opus-5-5"><span class="o-tag">最新</span><b>Claude Opus 5.5</b><span>コーディングとエージェント向けの現行 Opus · 入力 $0.4941 / 1M</span></a></li>
-        <li><a href="/ja/models/claude-sonnet-5-5"><span class="o-tag">最新</span><b>Claude Sonnet 5.5</b><span>日常的なコーディングやドキュメント向けの、より高速で低価格なモデル · 入力 $0.2471 / 1M</span></a></li>
+        <li><a href="/ja/models/claude-opus-5-6"><span class="o-tag">最新</span><b>Claude Opus 5.6</b><span>複雑なコーディングとナレッジワーク向けの現行 Opus · 入力 $0.9882 / 1M</span></a></li>
+        <li><a href="/ja/models/claude-sonnet-5-6"><span class="o-tag">最新</span><b>Claude Sonnet 5.6</b><span>日常的なコーディングと大量処理向けの現行 Sonnet · 入力 $0.4941 / 1M</span></a></li>
         <li><a href="/ja/models/claude-haiku-5-5"><span class="o-tag">最新</span><b>Claude Haiku 5.5</b><span>高速・低コスト。大量処理やサブエージェント向け · 入力 $0.0247 / 1M</span></a></li>
         <li><a href="/ja/models/claude-fable-5-2"><span class="o-tag">最新</span><b>Claude Fable 5.2</b><span>最も難しい長時間作業向けの次世代 Fable · 入力 $1.9760 / 1M</span></a></li>
+        <li><a href="/ja/models/claude-opus-5-5"><b>Claude Opus 5.5</b><span>ひとつ前の Opus（旧世代）、引き続き利用可能 · 入力 $0.4941 / 1M</span></a></li>
+        <li><a href="/ja/models/claude-sonnet-5-5"><b>Claude Sonnet 5.5</b><span>ひとつ前の Sonnet（旧世代）、引き続き利用可能 · 入力 $0.2471 / 1M</span></a></li>
         <li><a href="/ja/models/claude-fable-5-1"><b>Claude Fable 5.1</b><span>ひとつ前の Fable、引き続き利用可能 · 入力 $2.4710 / 1M</span></a></li>
         <li><a href="/ja/models/claude-opus-5"><b>Claude Opus 5</b><span>Fable 5 に近い知能を半額で（旧世代） · 入力 $0.6177 / 1M</span></a></li>
         <li><a href="/ja/models/claude-fable-5"><b>Claude Fable 5</b><span>長期のエージェント作業向けの Mythosクラスの旧世代モデル · 入力 $2.4710 / 1M</span></a></li>
@@ -637,7 +639,7 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="faq-title">Claude Opus 4.6 API のよくある質問</h2>
       <div class="o-faq">
         <details open><summary><h3>Claude Opus 4.6 API の料金はいくらですか？</h3></summary><div class="o-ans"><p>AnyAIGC では <code>claude-opus-4-6</code> はトークン単位の従量課金で、入力は100万トークンあたり $0.6177、出力は100万トークンあたり $3.088、5分キャッシュ書き込みは $0.7721、1時間キャッシュ書き込みは $1.2350、キャッシュヒットは $0.0618 です。Anthropic の公式の定価は入力 $5、出力 $25 なので、AnyAIGC は定価の約12.4% になります。</p></div></details>
-        <details><summary><h3>Claude Opus 4.6 は提供終了になりましたか？いつまで使えますか？</h3></summary><div class="o-ans"><p>提供終了にはなっていません。Anthropic は Claude Opus 4.6 を旧世代モデル（Active, Legacy）としており、提供終了は早くても2027年2月5日です。現在も問題なく呼び出せ、AnyAIGC でも <code>claude-opus-4-6</code> として利用できます。新規プロジェクトには、Anthropic は <a href="/ja/models/claude-opus-5-5">Claude Opus 5.5</a>（<code>claude-opus-5-5</code>）を推奨しています。</p></div></details>
+        <details><summary><h3>Claude Opus 4.6 は提供終了になりましたか？いつまで使えますか？</h3></summary><div class="o-ans"><p>提供終了していません。Anthropic は Claude Opus 4.6 を旧世代モデル（Active, Legacy）としており、2027年2月5日より前には提供を終了しないとしています。現在もまったく問題なく呼び出せ、AnyAIGC では <code>claude-opus-4-6</code> としても利用できます。新規プロジェクトでは、Anthropic は <a href="/ja/models/claude-opus-5-6">Claude Opus 5.6</a>（<code>claude-opus-5-6</code>）を推奨しています。</p></div></details>
         <details><summary><h3>Claude Opus 4.6 のモデルID は何ですか？API は Anthropic 互換ですか？</h3></summary><div class="o-ans"><p>モデルID は <code>claude-opus-4-6</code> で、リクエストボディの <code>model</code> フィールドに指定します。エンドポイントは <code>https://anyaigc.ai/v1/messages</code> で、リクエストボディは Anthropic の Messages 形式（model、max_tokens、system、messages、tools、cache_control など）に従います。認証は <code>Authorization: Bearer</code> に続けて APIキーを指定します。公式 SDK では、ベース URL を <code>https://anyaigc.ai</code> に設定するだけです。</p></div></details>
         <details><summary><h3>Claude Code で Claude Opus 4.6 を使えますか？</h3></summary><div class="o-ans"><p>はい。<code>~/.claude/settings.json</code> の env ブロックで、<code>ANTHROPIC_BASE_URL</code> を <code>https://anyaigc.ai</code>、<code>ANTHROPIC_AUTH_TOKEN</code> をご自身の APIキー、<code>ANTHROPIC_MODEL</code> を <code>claude-opus-4-6</code> に設定し、<code>claude</code> を実行してください。1つのコマンドでインストールと設定をまとめて行うこともできます：<code>curl -fsSL https://www.anyaigc.ai/install.sh | bash</code></p></div></details>
         <details><summary><h3>プロンプトキャッシュはどのように課金されますか？</h3></summary><div class="o-ans"><p>コンテンツブロックに <code>cache_control</code> を追加すると、キャッシュが有効になります。最初の書き込みはキャッシュ書き込みレートで課金されます（100万トークンあたり、5分は $0.7721、1時間は $1.2350）。その後、キャッシュされたトークンは100万トークンあたり $0.0618 だけで、通常の入力価格の約10% です。キャッシュは、長いシステムプロンプト、大きなコードベースのコンテキスト、マルチターンのエージェントタスクで特に効果があります。</p></div></details>

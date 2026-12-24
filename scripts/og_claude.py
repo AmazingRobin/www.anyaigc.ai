@@ -18,7 +18,9 @@ NEW = ('ja', 'ko', 'es', 'de')
 
 # 分享图副标题（每个模型一句卖点）。新增型号时在这里加一行；没写的从 og:title 自动截取
 SUBS = {
-    'claude':           {'zh': '全系 11 个型号，一个 API Key 调用', 'en': 'Every Claude model, one API key'},
+    'claude':           {'zh': '全系 13 个型号，一个 API Key 调用', 'en': 'Every Claude model, one API key'},
+    'claude-opus-5-6':  {'zh': '复杂编码与知识工作 · 官方价约 2.5 折', 'en': 'Complex coding and knowledge work · 75% off list price'},
+    'claude-sonnet-5-6': {'zh': '日常编码与高频任务 · 官方价约 2.5 折', 'en': 'Everyday coding and high-volume tasks · 75% off list'},
     'claude-opus-5-5':  {'zh': '原生 /v1/messages 接口 · 官方价约 1.2 折', 'en': 'Native /v1/messages API · 88% off list price'},
     'claude-sonnet-5-5': {'zh': '接近 Opus 5.5，官方价约 1.2 折', 'en': 'Near-Opus results at 88% off list price'},
     'claude-haiku-5-5': {'zh': '高并发、低成本任务和子 Agent 之选', 'en': 'High-volume, low-cost work and sub-agents'},
@@ -33,8 +35,12 @@ SUBS = {
 }
 
 SUBS_I18N = {
-    'claude': {'ja': 'Claude 全11モデルを1つのAPIキーで', 'ko': 'Claude 전 모델 11종을 API 키 하나로',
+    'claude': {'ja': 'Claude 全13モデルを1つのAPIキーで', 'ko': 'Claude 전 모델 13종을 API 키 하나로',
                'es': 'Todos los modelos Claude con una sola clave', 'de': 'Alle Claude-Modelle mit einem Schlüssel'},
+    'claude-opus-5-6': {'ja': '複雑なコーディングとナレッジワーク・定価より75%オフ', 'ko': '복잡한 코딩과 지식 업무 · 정가 대비 75% 저렴',
+                        'es': 'Programación compleja y trabajo del conocimiento · 75 % menos', 'de': 'Komplexes Coding und Wissensarbeit · 75 % unter Listenpreis'},
+    'claude-sonnet-5-6': {'ja': '日常のコーディングと大量タスク・定価より75%オフ', 'ko': '일상 코딩과 대량 작업 · 정가 대비 75% 저렴',
+                          'es': 'Programación diaria y tareas de alto volumen · 75 % menos', 'de': 'Alltägliches Coding und hohes Volumen · 75 % unter Listenpreis'},
     'claude-opus-5-5': {'ja': 'ネイティブ /v1/messages API・定価より88%オフ', 'ko': '네이티브 /v1/messages API · 정가 대비 88% 저렴',
                         'es': 'API nativa /v1/messages · 88 % menos que el precio de lista', 'de': 'Native /v1/messages-API · 88 % unter Listenpreis'},
     'claude-sonnet-5-5': {'ja': 'Opusに迫る性能を定価より88%オフで', 'ko': 'Opus에 근접한 성능, 정가 대비 88% 저렴',
@@ -60,8 +66,12 @@ SUBS_I18N = {
 }
 
 TAGS_I18N = {
-    'claude': {'ja': ['11モデル', '最大88%オフ', '請求書を自分で発行'], 'ko': ['11개 모델', '최대 88% 저렴', '인보이스 직접 발급'],
-               'es': ['11 modelos', 'Hasta 88 % menos', 'Facturas en consola'], 'de': ['11 Modelle', 'Bis zu 88 % günstiger', 'Rechnungen im Konto']},
+    'claude': {'ja': ['13モデル', '最大88%オフ', '請求書を自分で発行'], 'ko': ['13개 모델', '최대 88% 저렴', '인보이스 직접 발급'],
+               'es': ['13 modelos', 'Hasta 88 % menos', 'Facturas en consola'], 'de': ['13 Modelle', 'Bis zu 88 % günstiger', 'Rechnungen im Konto']},
+    'claude-opus-5-6': {'ja': ['75%オフ', 'コンテキスト長1M', 'アダプティブシンキング'], 'ko': ['75% 할인', '1M 컨텍스트 길이', '적응형 사고'],
+                        'es': ['75 % menos', 'Contexto de 1M', 'Razonamiento adaptativo'], 'de': ['75 % Rabatt', '1M Kontext', 'Adaptives Denken']},
+    'claude-sonnet-5-6': {'ja': ['75%オフ', 'コンテキスト長1M', '請求書を自分で発行'], 'ko': ['75% 할인', '1M 컨텍스트 길이', '인보이스 직접 발급'],
+                          'es': ['75 % menos', 'Contexto de 1M', 'Facturas en consola'], 'de': ['75 % Rabatt', '1M Kontext', 'Rechnungen im Konto']},
     'claude-opus-5-5': {'ja': ['コーディング', 'プロンプトキャッシュ', 'Claude Code'], 'ko': ['코딩 / 에이전트', '프롬프트 캐싱', 'Claude Code'],
                         'es': ['Código / agentes', 'Caché de prompts', 'Claude Code'], 'de': ['Coding / Agenten', 'Prompt-Caching', 'Claude Code']},
     'claude-sonnet-5-5': {'ja': ['88%オフ', 'Sonnet 5より30%以上高速', '請求書を自分で発行'], 'ko': ['88% 저렴', '30%+ 더 빠름', '인보이스 직접 발급'],
@@ -149,7 +159,7 @@ def main():
                     tags, first = TAGS_I18N['claude'][lang], OVERVIEW_PRICE[lang]
                     sub = SUBS_I18N['claude'][lang]
                 else:
-                    tags = ['11 个型号', '约官方 1.2 折起', '对公 · 专票'] if lang == 'zh' else ['11 models', 'Up to 88% off', 'Self-service invoices']
+                    tags = ['13 个型号', '约官方 1.2 折起', '对公 · 专票'] if lang == 'zh' else ['13 models', 'Up to 88% off', 'Self-service invoices']
                     first = '$0.0247 / 1M 起' if lang == 'zh' else 'From $0.0247 / 1M'
                     sub = SUBS['claude'][lang]
                 chips = f'<span class="d">{first}</span>' + ''.join(f'<span>{t}</span>' for t in tags)

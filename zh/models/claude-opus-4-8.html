@@ -186,7 +186,7 @@
           "name": "Claude Opus 4.8 停用了吗？还能用多久？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "没有停用。Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。已有项目可以继续使用 claude-opus-4-8，新项目建议使用 Claude Opus 5.5（claude-opus-5-5）。"
+            "text": "没有停用。Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。已有项目可以继续使用 claude-opus-4-8，新项目建议使用 Claude Opus 5.6（claude-opus-5-6）。"
           }
         },
         {
@@ -343,7 +343,7 @@
         <a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">获取 API Key</a>
         <a class="o-btn o-btn-light" href="#quickstart">查看接入方式</a>
       </div>
-      <p class="o-notice" role="note"><span><strong>已有更新版本：</strong>Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。新项目建议使用 <a href="/zh/models/claude-opus-5-5">Claude Opus 5.5</a>。</span></p>
+      <p class="o-notice" role="note"><span><strong>已有更新版本：</strong>Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。新项目建议使用 <a href="/zh/models/claude-opus-5-6">Claude Opus 5.6</a>。</span></p>
       <ul class="o-facts" aria-label="核心信息">
         <li>模型 ID <strong>claude-opus-4-8</strong></li>
         <li>接口 <strong>/v1/messages</strong></li>
@@ -619,7 +619,7 @@ curl https://anyaigc.ai/v1/messages \
       <ul class="o-cards">
         <li class="o-card o-reveal"><strong>约 1.2 折</strong><h3>官方价的 12.4%</h3><p>输入、输出、缓存每一项都按同一比例计价，Opus 4.8 的长任务和 Agent 会话成本更可控。</p></li>
         <li class="o-card o-reveal"><strong>并发不限</strong><h3>所有用户默认享有</h3><p>批量任务、多 Agent 并行都不用排队，也不用申请额度。</p></li>
-        <li class="o-card o-reveal"><strong>原生接口</strong><h3>兼容 Anthropic SDK</h3><p>沿用 Messages 格式和 cache_control，换个 base URL 就能迁移；之后切到 Opus 5.5 只改 model 字段。</p></li>
+        <li class="o-card o-reveal"><strong>原生接口</strong><h3>兼容 Anthropic SDK</h3><p>沿用 Messages 格式和 cache_control，换个 base URL 就能迁移；之后迁到 Opus 5.6 也走同一个接口，迁移前请对照 Anthropic 官方迁移指南确认请求参数。</p></li>
         <li class="o-card o-reveal"><strong>300+ 模型</strong><h3>一个 Key 通用</h3><p>Claude、GPT、Gemini 等模型共用一个 API Key 和余额，国内网络可直连，企业可统一开票。</p></li>
       </ul>
     </div>
@@ -632,10 +632,12 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="family-title">Claude 系列其他模型</h2>
       <p class="o-lead o-reveal">同一个 API Key 可以调用下面所有 Claude 模型，按任务难度和预算选择。也可以看 <a href="/zh/models/claude">Claude 全系总览与价格对比</a>。</p>
       <ul class="o-family o-reveal">
-        <li><a href="/zh/models/claude-opus-5-5"><span class="o-tag">最新</span><b>Claude Opus 5.5</b><span>当前 Opus，编码与 Agent 首选 · 输入 $0.4941 / 1M</span></a></li>
-        <li><a href="/zh/models/claude-sonnet-5-5"><span class="o-tag">最新</span><b>Claude Sonnet 5.5</b><span>更快更省，日常编码与文档 · 输入 $0.2471 / 1M</span></a></li>
+        <li><a href="/zh/models/claude-opus-5-6"><span class="o-tag">最新</span><b>Claude Opus 5.6</b><span>当前 Opus，复杂编码与知识工作 · 输入 $0.9882 / 1M</span></a></li>
+        <li><a href="/zh/models/claude-sonnet-5-6"><span class="o-tag">最新</span><b>Claude Sonnet 5.6</b><span>当前 Sonnet，日常编码与高频任务 · 输入 $0.4941 / 1M</span></a></li>
         <li><a href="/zh/models/claude-haiku-5-5"><span class="o-tag">最新</span><b>Claude Haiku 5.5</b><span>速度快、成本低，适合批量任务与子 Agent · 输入 $0.0247 / 1M</span></a></li>
         <li><a href="/zh/models/claude-fable-5-2"><span class="o-tag">最新</span><b>Claude Fable 5.2</b><span>新一代 Fable，最难的长任务 · 输入 $1.9760 / 1M</span></a></li>
+        <li><a href="/zh/models/claude-opus-5-5"><b>Claude Opus 5.5</b><span>上一代 Opus（旧版），仍可调用 · 输入 $0.4941 / 1M</span></a></li>
+        <li><a href="/zh/models/claude-sonnet-5-5"><b>Claude Sonnet 5.5</b><span>上一代 Sonnet（旧版），仍可调用 · 输入 $0.2471 / 1M</span></a></li>
         <li><a href="/zh/models/claude-fable-5-1"><b>Claude Fable 5.1</b><span>上一代 Fable，仍可调用 · 输入 $2.4710 / 1M</span></a></li>
         <li><a href="/zh/models/claude-opus-5"><b>Claude Opus 5</b><span>接近 Fable 5，价格减半（旧版） · 输入 $0.6177 / 1M</span></a></li>
         <li><a href="/zh/models/claude-fable-5"><b>Claude Fable 5</b><span>Mythos 级旧版，适合长周期 Agent · 输入 $2.4710 / 1M</span></a></li>
@@ -655,7 +657,7 @@ curl https://anyaigc.ai/v1/messages \
       <div class="o-faq">
         <details open><summary><h3>Claude Opus 4.8 API 多少钱？</h3></summary><div class="o-ans"><p>AnyAIGC 上 <code>claude-opus-4-8</code> 按 Token 计费：输入 $0.6177/百万 Token，输出 $3.088/百万 Token，5 分钟缓存写入 $0.7721，1 小时缓存写入 $1.2350，缓存命中 $0.0618。Anthropic 官方价为输入 $5、输出 $25，AnyAIGC 约为官方价的 12.4%。</p></div></details>
         <details><summary><h3>Claude Opus 4.8 的模型 ID 是什么？兼容 Anthropic 官方接口吗？</h3></summary><div class="o-ans"><p>模型 ID 是 <code>claude-opus-4-8</code>，填在请求体的 <code>model</code> 字段里。接口地址是 <code>https://anyaigc.ai/v1/messages</code>，请求体沿用 Anthropic Messages 格式（model、max_tokens、system、messages、tools、cache_control 等），鉴权使用 <code>Authorization: Bearer</code> 你的 API Key。用官方 SDK 时把 base URL 改为 <code>https://anyaigc.ai</code> 即可。</p></div></details>
-        <details><summary><h3>Claude Opus 4.8 停用了吗？还能用多久？</h3></summary><div class="o-ans"><p>没有停用。Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。已有项目可以继续使用 <code>claude-opus-4-8</code>，新项目建议使用 <a href="/zh/models/claude-opus-5-5">Claude Opus 5.5</a>（<code>claude-opus-5-5</code>）。</p></div></details>
+        <details><summary><h3>Claude Opus 4.8 停用了吗？还能用多久？</h3></summary><div class="o-ans"><p>没有停用。Anthropic 已将 Claude Opus 4.8 列为旧版（Active · Legacy），官方承诺最早于 2027 年 5 月 28 日退役，目前仍可正常调用。已有项目可以继续使用 <code>claude-opus-4-8</code>，新项目建议使用 <a href="/zh/models/claude-opus-5-6">Claude Opus 5.6</a>（<code>claude-opus-5-6</code>）。</p></div></details>
         <details><summary><h3>可以在 Claude Code 里使用 Claude Opus 4.8 吗？</h3></summary><div class="o-ans"><p>可以。在 <code>~/.claude/settings.json</code> 的 env 中设置 <code>ANTHROPIC_BASE_URL</code> 为 <code>https://anyaigc.ai</code>、<code>ANTHROPIC_AUTH_TOKEN</code> 为你的 API Key、<code>ANTHROPIC_MODEL</code> 和 <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> 为 <code>claude-opus-4-8</code>，然后运行 <code>claude</code>。也可以用一行命令 <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash</code> 自动安装和配置。</p></div></details>
         <details><summary><h3>提示词缓存怎么计费？</h3></summary><div class="o-ans"><p>在内容块上加 <code>cache_control</code> 即可开启缓存。首次写入缓存按缓存写入价计费（5 分钟 $0.7721、1 小时 $1.2350 每百万 Token），之后命中缓存的部分只按 $0.0618 每百万 Token 计费，约为普通输入价的 10%。长系统提示词、大段代码库上下文和多轮 Agent 任务最适合用缓存。</p></div></details>
         <details><summary><h3>并发和速率有限制吗？</h3></summary><div class="o-ans"><p>AnyAIGC 对 <code>claude-opus-4-8</code> 不设并发限制，所有用户默认享有，适合批量任务和多 Agent 并行。</p></div></details>

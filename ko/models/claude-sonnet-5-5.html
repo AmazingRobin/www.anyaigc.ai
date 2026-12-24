@@ -200,6 +200,14 @@
         },
         {
           "@type": "Question",
+          "name": "Claude Sonnet 5.5는 지원이 중단되었습니까? 얼마나 오래 사용할 수 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지원이 중단되지 않았습니다. Anthropic은 Claude Sonnet 5.5를 이전 세대 모델(Active · Legacy)로 표시하며, 2027년 9월 28일 이전에는 종료하지 않겠다고 약속했습니다. 지금도 AnyAIGC에서 claude-sonnet-5-5를 호출할 수 있습니다. 신규 프로젝트에는 Anthropic의 더 새로운 Claude Sonnet 5.6(claude-sonnet-5-6)을 권장합니다."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Claude Code에서 Claude Sonnet 5.5를 사용할 수 있습니까?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -328,6 +336,7 @@
         <a class="o-btn o-btn-dark" href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">API 키 받기</a>
         <a class="o-btn o-btn-light" href="#quickstart">연동 방법 보기</a>
       </div>
+      <p class="o-notice" role="note"><span><strong>새 버전이 있습니다:</strong> Anthropic은 Claude Sonnet 5.5를 이전 세대 모델(Active · Legacy)로 표시하며, 2027년 9월 28일 이전에는 종료하지 않겠다고 약속했습니다. 현재도 정상적으로 작동합니다. 신규 프로젝트에는 <a href="/ko/models/claude-sonnet-5-6">Claude Sonnet 5.6</a>을 고려해 보세요.</span></p>
       <ul class="o-facts" aria-label="핵심 정보">
         <li>모델 ID <strong>claude-sonnet-5-5</strong></li>
         <li>엔드포인트 <strong>/v1/messages</strong></li>
@@ -614,10 +623,12 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="family-title">다른 Claude 모델</h2>
       <p class="o-lead o-reveal">아래 모든 Claude 모델을 같은 API 키로 사용할 수 있습니다. 작업 난이도와 예산에 맞춰 선택하거나 <a href="/ko/models/claude">Claude 개요 및 가격 비교</a>를 확인하세요.</p>
       <ul class="o-family o-reveal">
-        <li><a href="/ko/models/claude-opus-5-5"><span class="o-tag">최신</span><b>Claude Opus 5.5</b><span>코딩과 에이전트를 위한 현재 Opus · 입력 $0.4941 / 1M</span></a></li>
-        <li><a href="/ko/models/claude-sonnet-5-5" aria-current="page"><span class="o-tag">최신</span><b>Claude Sonnet 5.5</b><span>더 빠르고 저렴한 일상 코딩 및 문서 작업 · 입력 $0.2471 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-opus-5-6"><span class="o-tag">최신</span><b>Claude Opus 5.6</b><span>복잡한 코딩과 지식 업무를 위한 현재 Opus · 입력 $0.9882 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-sonnet-5-6"><span class="o-tag">최신</span><b>Claude Sonnet 5.6</b><span>일상 코딩과 대량 작업을 위한 현재 Sonnet · 입력 $0.4941 / 1M</span></a></li>
         <li><a href="/ko/models/claude-haiku-5-5"><span class="o-tag">최신</span><b>Claude Haiku 5.5</b><span>빠르고 저렴하며 대량 작업과 서브 에이전트에 적합 · 입력 $0.0247 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5-2"><span class="o-tag">최신</span><b>Claude Fable 5.2</b><span>가장 어려운 장시간 작업을 위한 차세대 Fable · 입력 $1.9760 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-opus-5-5"><b>Claude Opus 5.5</b><span>이전 세대 Opus, 계속 사용 가능 · 입력 $0.4941 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-sonnet-5-5" aria-current="page"><b>Claude Sonnet 5.5</b><span>이전 세대 Sonnet, 계속 사용 가능 · 입력 $0.2471 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5-1"><b>Claude Fable 5.1</b><span>이전 Fable, 계속 사용 가능 · 입력 $2.4710 / 1M</span></a></li>
         <li><a href="/ko/models/claude-opus-5"><b>Claude Opus 5</b><span>Fable 5에 근접한 성능을 절반 가격에 (이전 세대) · 입력 $0.6177 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5"><b>Claude Fable 5</b><span>장기 에이전트 작업용 Mythos급 이전 세대 모델 · 입력 $2.4710 / 1M</span></a></li>
@@ -639,6 +650,7 @@ curl https://anyaigc.ai/v1/messages \
         <details><summary><h3>Claude Sonnet 5.5의 모델 ID는 무엇입니까?</h3></summary><div class="o-ans"><p>모델 ID는 <code>claude-sonnet-5-5</code>입니다. 요청 본문의 <code>model</code> 필드에 넣으세요.</p></div></details>
         <details><summary><h3>Claude Sonnet 5.5는 어떤 작업에 적합합니까? Sonnet 5.5와 Opus 5.5 중 무엇을 골라야 합니까?</h3></summary><div class="o-ans"><p>Anthropic은 Sonnet 5.5를 Opus 5.5를 보완하는 더 빠르고 저렴한 모델이라고 설명합니다. Opus 5.5는 신중한 판단이 필요한 복잡한 작업용이고, Sonnet 5.5는 범위가 명확한 일상 작업, 버그 수정, 완성도 높은 문서, 슬라이드, 스프레드시트 작성에 가장 강합니다. 공식 정가는 Sonnet 5.5가 입력 $2 / 출력 $10, Opus 5.5가 $4 / $20입니다. 일상적인 코딩과 대량 호출에는 Sonnet 5.5를 기본으로 쓰고, 가장 어려운 작업에는 <a href="/ko/models/claude-opus-5-5"><code>claude-opus-5-5</code></a>로 전환하는 방식이 실용적입니다.</p></div></details>
         <details><summary><h3>AnyAIGC Claude API는 Anthropic 공식 API와 호환됩니까?</h3></summary><div class="o-ans"><p>네. 엔드포인트는 <code>https://anyaigc.ai/v1/messages</code>이며 요청 본문은 Anthropic Messages 형식(model, max_tokens, system, messages, tools, cache_control 등)을 따릅니다. 인증은 <code>Authorization: Bearer</code> 뒤에 API 키를 붙여 사용합니다. 공식 SDK를 사용한다면 base URL만 <code>https://anyaigc.ai</code>로 설정하면 됩니다.</p></div></details>
+        <details><summary><h3>Claude Sonnet 5.5는 지원이 중단되었습니까? 얼마나 오래 사용할 수 있습니까?</h3></summary><div class="o-ans"><p>지원이 중단되지 않았습니다. Anthropic은 Claude Sonnet 5.5를 이전 세대 모델(Active · Legacy)로 표시하며, 2027년 9월 28일 이전에는 종료하지 않겠다고 약속했습니다. 지금도 AnyAIGC에서 <code>claude-sonnet-5-5</code>를 호출할 수 있습니다. 신규 프로젝트에는 Anthropic의 더 새로운 <a href="/ko/models/claude-sonnet-5-6">Claude Sonnet 5.6</a>(<code>claude-sonnet-5-6</code>)을 권장합니다.</p></div></details>
         <details><summary><h3>Claude Code에서 Claude Sonnet 5.5를 사용할 수 있습니까?</h3></summary><div class="o-ans"><p>네. <code>~/.claude/settings.json</code>의 env 블록에서 <code>ANTHROPIC_BASE_URL</code>을 <code>https://anyaigc.ai</code>로, <code>ANTHROPIC_AUTH_TOKEN</code>을 API 키로, <code>ANTHROPIC_MODEL</code>과 <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code>을 모두 <code>claude-sonnet-5-5</code>로 설정한 뒤 <code>claude</code>를 실행하면 됩니다. 명령어 하나로 설치와 설정을 한 번에 진행할 수도 있습니다: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash</code>.</p></div></details>
         <details><summary><h3>프롬프트 캐싱은 어떻게 과금됩니까?</h3></summary><div class="o-ans"><p>콘텐츠 블록에 <code>cache_control</code>을 추가하면 캐싱이 활성화됩니다. 첫 쓰기는 캐시 쓰기 요금(100만 토큰당 5분 $0.3088, 1시간 $0.4941)으로 과금됩니다. 이후 캐시된 토큰은 100만 토큰당 $0.0124만 청구되며, 이는 일반 입력 가격의 5%입니다. 캐싱은 긴 시스템 프롬프트, 코드베이스 컨텍스트, 멀티턴 에이전트 작업에 효과적입니다.</p></div></details>
         <details><summary><h3>동시 실행 수나 속도 제한이 있습니까?</h3></summary><div class="o-ans"><p>AnyAIGC는 <code>claude-sonnet-5-5</code>에 동시 실행 제한을 두지 않습니다. 모든 계정에 기본으로 적용되므로 배치 작업이나 여러 에이전트의 병렬 실행에 적합합니다.</p></div></details>

@@ -195,7 +195,7 @@
           "name": "Claude Code에서 Claude Haiku 5.5를 사용할 수 있습니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. ~/.claude/settings.json의 env 블록에서 ANTHROPIC_BASE_URL을 https://anyaigc.ai로, ANTHROPIC_AUTH_TOKEN을 API 키로, ANTHROPIC_DEFAULT_HAIKU_MODEL을 claude-haiku-5-5로 설정합니다. 그러면 백그라운드 작업과 서브 에이전트는 Haiku 5.5로 실행되고, ANTHROPIC_MODEL은 claude-opus-5-5로 유지할 수 있습니다. 모든 작업에 Haiku 5.5를 쓰려면 ANTHROPIC_MODEL도 claude-haiku-5-5로 설정합니다. 명령어 하나로 설치와 설정을 한 번에 진행할 수도 있습니다: curl -fsSL https://www.anyaigc.ai/install.sh | bash."
+            "text": "네. ~/.claude/settings.json의 env 블록에서 ANTHROPIC_BASE_URL을 https://anyaigc.ai로, ANTHROPIC_AUTH_TOKEN을 API 키로, ANTHROPIC_DEFAULT_HAIKU_MODEL을 claude-haiku-5-5로 설정하세요. 그러면 백그라운드 작업과 서브 에이전트는 Haiku 5.5로 실행되고, ANTHROPIC_MODEL은 claude-opus-5-6으로 유지할 수 있습니다. 모든 작업에 Haiku 5.5를 쓰려면 ANTHROPIC_MODEL도 claude-haiku-5-5로 설정하세요. 한 줄 명령으로 설치와 설정을 한 번에 할 수도 있습니다: curl -fsSL https://www.anyaigc.ai/install.sh | bash."
           }
         },
         {
@@ -539,7 +539,7 @@ curl https://anyaigc.ai/v1/messages \
   <section class="o-section" id="claude-code" aria-labelledby="cc-title">
     <div class="o-wrap o-col">
       <h2 class="o-h2 o-reveal" id="cc-title">Claude Code에서 Haiku 5.5 사용하기</h2>
-      <p class="o-lead o-reveal">Haiku 5.5를 Claude Code의 Haiku 등급 모델로 지정하면 백그라운드 작업과 서브 에이전트가 이 모델로 실행되고, 메인 모델은 Opus 5.5로 유지되어 전체 비용이 줄어듭니다.</p>
+      <p class="o-lead o-reveal">Haiku 5.5를 Claude Code의 Haiku 등급 모델로 지정하면 백그라운드 작업과 서브 에이전트가 이 모델로 실행되고, 메인 모델은 Opus 5.6으로 유지되어 전체 비용이 줄어듭니다.</p>
       <figure class="o-code o-reveal">
         <figcaption><b>한 줄 설치 (macOS / Linux)</b><button class="o-copy" type="button" aria-controls="code-install" data-done="복사됨">복사</button></figcaption>
 <pre id="code-install"><code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude
@@ -551,7 +551,7 @@ curl https://anyaigc.ai/v1/messages \
   <span class="s">"env"</span>: {
     <span class="s">"ANTHROPIC_BASE_URL"</span>: <span class="s">"https://anyaigc.ai"</span>,
     <span class="s">"ANTHROPIC_AUTH_TOKEN"</span>: <span class="s">"sk-your-api-key"</span>,
-    <span class="s">"ANTHROPIC_MODEL"</span>: <span class="s">"claude-opus-5-5"</span>,
+    <span class="s">"ANTHROPIC_MODEL"</span>: <span class="s">"claude-opus-5-6"</span>,
     <span class="s">"ANTHROPIC_DEFAULT_HAIKU_MODEL"</span>: <span class="s">"claude-haiku-5-5"</span>,
     <span class="s">"API_TIMEOUT_MS"</span>: <span class="s">"300000"</span>
   }
@@ -616,10 +616,12 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="family-title">다른 Claude 모델</h2>
       <p class="o-lead o-reveal">아래 모든 Claude 모델을 같은 API 키로 사용할 수 있습니다. 작업 난이도와 예산에 맞춰 선택하거나 <a href="/ko/models/claude">Claude 개요 및 가격 비교</a>를 확인하세요.</p>
       <ul class="o-family o-reveal">
-        <li><a href="/ko/models/claude-opus-5-5"><span class="o-tag">최신</span><b>Claude Opus 5.5</b><span>코딩과 에이전트를 위한 현재 Opus · 입력 $0.4941 / 1M</span></a></li>
-        <li><a href="/ko/models/claude-sonnet-5-5"><span class="o-tag">최신</span><b>Claude Sonnet 5.5</b><span>더 빠르고 저렴한 일상 코딩 및 문서 작업 · 입력 $0.2471 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-opus-5-6"><span class="o-tag">최신</span><b>Claude Opus 5.6</b><span>복잡한 코딩과 지식 업무를 위한 현재 Opus · 입력 $0.9882 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-sonnet-5-6"><span class="o-tag">최신</span><b>Claude Sonnet 5.6</b><span>일상 코딩과 대량 작업을 위한 현재 Sonnet · 입력 $0.4941 / 1M</span></a></li>
         <li><a href="/ko/models/claude-haiku-5-5" aria-current="page"><span class="o-tag">최신</span><b>Claude Haiku 5.5</b><span>빠르고 저렴하며 대량 작업과 서브 에이전트에 적합 · 입력 $0.0247 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5-2"><span class="o-tag">최신</span><b>Claude Fable 5.2</b><span>가장 어려운 장시간 작업을 위한 차세대 Fable · 입력 $1.9760 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-opus-5-5"><b>Claude Opus 5.5</b><span>이전 세대 Opus, 계속 사용 가능 · 입력 $0.4941 / 1M</span></a></li>
+        <li><a href="/ko/models/claude-sonnet-5-5"><b>Claude Sonnet 5.5</b><span>이전 세대 Sonnet, 계속 사용 가능 · 입력 $0.2471 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5-1"><b>Claude Fable 5.1</b><span>이전 Fable, 계속 사용 가능 · 입력 $2.4710 / 1M</span></a></li>
         <li><a href="/ko/models/claude-opus-5"><b>Claude Opus 5</b><span>Fable 5에 근접한 성능을 절반 가격에 (이전 세대) · 입력 $0.6177 / 1M</span></a></li>
         <li><a href="/ko/models/claude-fable-5"><b>Claude Fable 5</b><span>장기 에이전트 작업용 Mythos급 이전 세대 모델 · 입력 $2.4710 / 1M</span></a></li>
@@ -640,7 +642,7 @@ curl https://anyaigc.ai/v1/messages \
         <details open><summary><h3>Claude Haiku 5.5 API 가격은 얼마입니까?</h3></summary><div class="o-ans"><p>AnyAIGC에서 <code>claude-haiku-5-5</code>는 토큰 단위로 과금됩니다. 100K 토큰 이하 프롬프트 기준으로 입력은 100만 토큰당 $0.0247, 출력은 $0.1235, 5분 캐시 쓰기는 $0.0309, 1시간 캐시 쓰기는 $0.0494, 캐시 히트는 $0.0025입니다. Anthropic 공식 정가는 입력 $0.10, 출력 $0.50이므로 AnyAIGC는 공식 정가의 약 24.7% 수준입니다. Haiku 5.5는 구간별 가격을 적용합니다. 단일 프롬프트가 100K 토큰을 넘으면 모든 항목이 5배로 과금됩니다(Anthropic은 이 구간을 입력 $0.50, 출력 $2.50으로 표기합니다).</p></div></details>
         <details><summary><h3>Claude Haiku 5.5의 모델 ID는 무엇입니까?</h3></summary><div class="o-ans"><p>모델 ID는 <code>claude-haiku-5-5</code>입니다. 요청 본문의 <code>model</code> 필드에 넣으세요.</p></div></details>
         <details><summary><h3>AnyAIGC Claude API는 Anthropic 공식 API와 호환됩니까?</h3></summary><div class="o-ans"><p>네. 엔드포인트는 <code>https://anyaigc.ai/v1/messages</code>이며 요청 본문은 Anthropic Messages 형식(model, max_tokens, system, messages, tools, cache_control 등)을 따릅니다. 인증은 <code>Authorization: Bearer</code> 뒤에 API 키를 붙여 사용합니다. 공식 SDK를 사용한다면 base URL만 <code>https://anyaigc.ai</code>로 설정하면 됩니다.</p></div></details>
-        <details><summary><h3>Claude Code에서 Claude Haiku 5.5를 사용할 수 있습니까?</h3></summary><div class="o-ans"><p>네. <code>~/.claude/settings.json</code>의 env 블록에서 <code>ANTHROPIC_BASE_URL</code>을 <code>https://anyaigc.ai</code>로, <code>ANTHROPIC_AUTH_TOKEN</code>을 API 키로, <code>ANTHROPIC_DEFAULT_HAIKU_MODEL</code>을 <code>claude-haiku-5-5</code>로 설정합니다. 그러면 백그라운드 작업과 서브 에이전트는 Haiku 5.5로 실행되고, <code>ANTHROPIC_MODEL</code>은 <code>claude-opus-5-5</code>로 유지할 수 있습니다. 모든 작업에 Haiku 5.5를 쓰려면 <code>ANTHROPIC_MODEL</code>도 <code>claude-haiku-5-5</code>로 설정합니다. 명령어 하나로 설치와 설정을 한 번에 진행할 수도 있습니다: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash</code>.</p></div></details>
+        <details><summary><h3>Claude Code에서 Claude Haiku 5.5를 사용할 수 있습니까?</h3></summary><div class="o-ans"><p>네. <code>~/.claude/settings.json</code>의 env 블록에서 <code>ANTHROPIC_BASE_URL</code>을 <code>https://anyaigc.ai</code>로, <code>ANTHROPIC_AUTH_TOKEN</code>을 API 키로, <code>ANTHROPIC_DEFAULT_HAIKU_MODEL</code>을 <code>claude-haiku-5-5</code>로 설정하세요. 그러면 백그라운드 작업과 서브 에이전트는 Haiku 5.5로 실행되고, <code>ANTHROPIC_MODEL</code>은 <code>claude-opus-5-6</code>으로 유지할 수 있습니다. 모든 작업에 Haiku 5.5를 쓰려면 <code>ANTHROPIC_MODEL</code>도 <code>claude-haiku-5-5</code>로 설정하세요. 한 줄 명령으로 설치와 설정을 한 번에 할 수도 있습니다: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash</code>.</p></div></details>
         <details><summary><h3>프롬프트 캐싱은 어떻게 과금됩니까?</h3></summary><div class="o-ans"><p>콘텐츠 블록에 <code>cache_control</code>을 추가하면 캐싱이 활성화됩니다. 첫 쓰기는 캐시 쓰기 요금(100만 토큰당 5분 $0.0309, 1시간 $0.0494)으로 과금됩니다. 이후 캐시된 토큰은 100만 토큰당 $0.0025만 청구되며, 이는 일반 입력 가격의 약 10%입니다. 캐싱은 고정된 분류 규칙, 긴 시스템 프롬프트, 반복해서 보내는 서브 에이전트 지침에 가장 효과적입니다.</p></div></details>
         <details><summary><h3>동시 실행 수나 속도 제한이 있습니까?</h3></summary><div class="o-ans"><p>AnyAIGC는 <code>claude-haiku-5-5</code>에 동시 실행 제한을 두지 않습니다. 모든 계정에 기본으로 적용되므로 배치 분류, 실시간 지원 트래픽, 다수 서브 에이전트의 병렬 실행에 적합합니다.</p></div></details>
         <details><summary><h3>Claude Haiku 5.5는 어떤 작업에 적합합니까?</h3></summary><div class="o-ans"><p>Anthropic은 Haiku 5.5를 Claude 5.5 제품군에서 가장 빠르고 효율적인 모델이라고 설명하며, 대량 처리와 비용에 민감한 작업용으로 만들었다고 밝혔습니다. 배치 분류와 라우팅, 코딩 작업의 서브 에이전트, 실시간 고객 지원, 브라우저 사용에 적합합니다. Anthropic이 공개한 결과에 따르면 OSWorld 2.1(오프라인 하위 집합)에서 72.4%를 기록했습니다. 또한 Anthropic은 복잡한 에이전틱 코딩에는 Sonnet 5.5와 Opus 5.5가 여전히 더 나은 선택이라고 설명합니다.</p></div></details>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>API de Claude Fable 5.2: precio con 75% de descuento | AnyAIGC</title>
 <meta name="description" content="API de Claude Fable 5.2 (claude-fable-5-2) para agentes de larga duración: $1.976/1M de entrada, $9.882/1M de salida, 75% menos. Facturas en autoservicio.">
-<meta name="keywords" content="API de Claude Fable 5.2,claude-fable-5-2,precio API Claude Fable 5.2,API Claude Fable 5.2 para empresas,factura API Claude Fable 5.2,Fable 5.2 vs Fable 5.1,Fable 5.2 vs Opus 5.5,clave de API Fable 5.2,API de Claude Code,API de Claude para empresas,AnyAIGC">
+<meta name="keywords" content="API de Claude Fable 5.2,claude-fable-5-2,precio API Claude Fable 5.2,API Claude Fable 5.2 para empresas,factura API Claude Fable 5.2,Fable 5.2 vs Fable 5.1,Fable 5.2 vs Opus 5.5,Fable 5.2 vs Opus 5.6,clave de API Fable 5.2,API de Claude Code,API de Claude para empresas,AnyAIGC">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#faf9f5">
 <link rel="canonical" href="https://www.anyaigc.ai/es/models/claude-fable-5-2">
@@ -224,10 +224,10 @@
         },
         {
           "@type": "Question",
-          "name": "¿En qué destaca Claude Fable 5.2 y debería elegirlo en lugar de Opus 5.5?",
+          "name": "¿En qué destaca Claude Fable 5.2 y debería elegirlo en lugar de Opus 5.6?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Según Anthropic, Fable 5.2 es ideal para el trabajo técnico más ambicioso y abierto, como la programación con agentes durante horas, la investigación en varios pasos y el análisis con muchos datos. También puede actuar como Advisor al que consultan Haiku, Sonnet u Opus ante problemas difíciles, o como Orchestrator que delega las tareas más sencillas en modelos más pequeños. Anthropic recomienda empezar con Claude Opus 5.5 para la mayor parte del trabajo de programación y del conocimiento, y pasar a Fable 5.2 cuando haga falta. Ambos funcionan con la misma clave de AnyAIGC, así que puedes cambiar de uno a otro según la tarea modificando el campo model."
+            "text": "Anthropic indica que Fable 5.2 es el más adecuado para el trabajo técnico más ambicioso y abierto, como la programación con agentes durante horas, la investigación en varios pasos y el análisis con muchos datos. También puede actuar como asesor (Advisor) al que Haiku, Sonnet u Opus consultan ante problemas difíciles, o como orquestador (Orchestrator) que delega las tareas más sencillas en modelos más pequeños. Anthropic recomienda empezar con Claude Opus 5.6 para la mayoría de la programación y el trabajo del conocimiento, y pasar a Fable 5.2 cuando lo necesites. Ambos funcionan con la misma clave de AnyAIGC, así que puedes cambiar de modelo según la tarea modificando el campo model."
           }
         },
         {
@@ -446,7 +446,7 @@
   <section class="o-section" id="benchmarks" aria-labelledby="bench-title">
     <div class="o-wrap o-col">
       <h2 class="o-h2 o-reveal" id="bench-title">Benchmarks</h2>
-      <p class="o-lead o-reveal">Resultados publicados por Anthropic, comparados con el anterior Fable 5.1 y el actual Opus 5.5.</p>
+      <p class="o-lead o-reveal">Resultados publicados por Anthropic, comparados con el anterior Fable 5.1 y con Opus 5.5, el modelo Opus en el momento del lanzamiento.</p>
       <div class="o-table-wrap o-reveal">
         <table class="o-table">
           <caption class="o-sr">Benchmarks de Claude Fable 5.2 frente a Fable 5.1 y Opus 5.5 (publicados por Anthropic)</caption>
@@ -466,7 +466,7 @@
           </tbody>
         </table>
       </div>
-      <p class="o-note">Fuente: el <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">anuncio de Anthropic sobre Fable 5.2</a>. Las puntuaciones se obtuvieron con las salvaguardas activadas, al nivel de esfuerzo más alto disponible de cada modelo (Xhigh para ambos modelos Fable en FrontierCode 2.0, High para Fable 5.2 en Remote Labor Index). Anthropic indica que Fable 5.2 obtiene 45.3% en FrontierCode 2.0 con esfuerzo High, a la par del mejor resultado de Opus 5.5 con aproximadamente la mitad del coste por tarea.</p>
+      <p class="o-note">Datos de comparación del lanzamiento de Fable 5.2 de Anthropic. Fuente: el <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">anuncio de Anthropic sobre Fable 5.2</a>. Las puntuaciones se obtuvieron con las salvaguardas activadas, al nivel de esfuerzo más alto disponible de cada modelo (Xhigh para ambos modelos Fable en FrontierCode 2.0, High para Fable 5.2 en Remote Labor Index). Anthropic indica que Fable 5.2 obtiene 45.3% en FrontierCode 2.0 con esfuerzo High, a la par del mejor resultado de Opus 5.5 con aproximadamente la mitad del coste por tarea.</p>
     </div>
   </section>
 
@@ -627,10 +627,12 @@ curl https://anyaigc.ai/v1/messages \
       <h2 class="o-h2 o-reveal" id="family-title">Otros modelos de Claude</h2>
       <p class="o-lead o-reveal">La misma clave de API sirve para todos los modelos de Claude de abajo. Elige según la dificultad de la tarea y el presupuesto, o consulta la <a href="/es/models/claude">visión general de Claude y la comparación de precios</a>.</p>
       <ul class="o-family o-reveal">
-        <li><a href="/es/models/claude-opus-5-5"><span class="o-tag">Más reciente</span><b>Claude Opus 5.5</b><span>El Opus actual para programación y agentes · Entrada $0.4941 / 1M</span></a></li>
-        <li><a href="/es/models/claude-sonnet-5-5"><span class="o-tag">Más reciente</span><b>Claude Sonnet 5.5</b><span>Más rápido y económico, para programación y documentos del día a día · Entrada $0.2471 / 1M</span></a></li>
+        <li><a href="/es/models/claude-opus-5-6"><span class="o-tag">Más reciente</span><b>Claude Opus 5.6</b><span>El Opus actual para programación compleja y trabajo del conocimiento · Entrada $0.9882 / 1M</span></a></li>
+        <li><a href="/es/models/claude-sonnet-5-6"><span class="o-tag">Más reciente</span><b>Claude Sonnet 5.6</b><span>El Sonnet actual para programación del día a día y tareas de gran volumen · Entrada $0.4941 / 1M</span></a></li>
         <li><a href="/es/models/claude-haiku-5-5"><span class="o-tag">Más reciente</span><b>Claude Haiku 5.5</b><span>Rápido y de bajo coste, para trabajo de gran volumen y subagentes · Entrada $0.0247 / 1M</span></a></li>
-        <li><a href="/es/models/claude-fable-5-2" aria-current="page"><span class="o-tag">Más reciente</span><b>Claude Fable 5.2</b><span>La nueva generación de Fable para las tareas de larga duración más difíciles · Entrada $1.9760 / 1M</span></a></li>
+        <li><a href="/es/models/claude-fable-5-2" aria-current="page"><span class="o-tag">Más reciente</span><b>Claude Fable 5.2</b><span>La nueva generación de Fable para el trabajo de larga duración más difícil · Entrada $1.9760 / 1M</span></a></li>
+        <li><a href="/es/models/claude-opus-5-5"><b>Claude Opus 5.5</b><span>Opus de generación anterior, aún disponible · Entrada $0.4941 / 1M</span></a></li>
+        <li><a href="/es/models/claude-sonnet-5-5"><b>Claude Sonnet 5.5</b><span>Sonnet de generación anterior, aún disponible · Entrada $0.2471 / 1M</span></a></li>
         <li><a href="/es/models/claude-fable-5-1"><b>Claude Fable 5.1</b><span>El Fable anterior, aún disponible · Entrada $2.4710 / 1M</span></a></li>
         <li><a href="/es/models/claude-opus-5"><b>Claude Opus 5</b><span>Inteligencia cercana a Fable 5 por la mitad de precio (generación anterior) · Entrada $0.6177 / 1M</span></a></li>
         <li><a href="/es/models/claude-fable-5"><b>Claude Fable 5</b><span>Modelo de generación anterior de clase Mythos para trabajo de agentes de larga duración · Entrada $2.4710 / 1M</span></a></li>
@@ -655,7 +657,7 @@ curl https://anyaigc.ai/v1/messages \
         <details><summary><h3>¿Puedo usar Claude Fable 5.2 en Claude Code?</h3></summary><div class="o-ans"><p>Sí. En el bloque env de <code>~/.claude/settings.json</code>, establece <code>ANTHROPIC_BASE_URL</code> en <code>https://anyaigc.ai</code>, <code>ANTHROPIC_AUTH_TOKEN</code> con tu clave de API y tanto <code>ANTHROPIC_MODEL</code> como <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> en <code>claude-fable-5-2</code>; después ejecuta <code>claude</code>. También puedes instalarlo y configurarlo todo con un solo comando: <code>curl -fsSL https://www.anyaigc.ai/install.sh | bash -s claude</code>.</p></div></details>
         <details><summary><h3>¿Cómo se factura la caché de prompts?</h3></summary><div class="o-ans"><p>Añade <code>cache_control</code> a un bloque de contenido para activar la caché. La primera escritura se factura a la tarifa de escritura en caché ($2.4710 por 5 minutos o $3.9530 por 1 hora, por millón de tokens). Después, los tokens en caché cuestan solo $0.0494 por millón, aproximadamente el 2.5% del precio normal de entrada. Los agentes de larga duración que releen el mismo contexto son los que más se benefician.</p></div></details>
         <details><summary><h3>¿Hay límites de concurrencia o de peticiones?</h3></summary><div class="o-ans"><p>AnyAIGC no fija ningún límite de concurrencia en <code>claude-fable-5-2</code>. Todas las cuentas lo tienen por defecto, así que resulta muy adecuado para trabajos por lotes y para ejecutar varios agentes en paralelo.</p></div></details>
-        <details><summary><h3>¿En qué destaca Claude Fable 5.2 y debería elegirlo en lugar de Opus 5.5?</h3></summary><div class="o-ans"><p>Según Anthropic, Fable 5.2 es ideal para el trabajo técnico más ambicioso y abierto, como la programación con agentes durante horas, la investigación en varios pasos y el análisis con muchos datos. También puede actuar como Advisor al que consultan Haiku, Sonnet u Opus ante problemas difíciles, o como Orchestrator que delega las tareas más sencillas en modelos más pequeños. Anthropic recomienda empezar con <a href="/es/models/claude-opus-5-5">Claude Opus 5.5</a> para la mayor parte del trabajo de programación y del conocimiento, y pasar a Fable 5.2 cuando haga falta. Ambos funcionan con la misma clave de AnyAIGC, así que puedes cambiar de uno a otro según la tarea modificando el campo <code>model</code>.</p></div></details>
+        <details><summary><h3>¿En qué destaca Claude Fable 5.2 y debería elegirlo en lugar de Opus 5.6?</h3></summary><div class="o-ans"><p>Anthropic indica que Fable 5.2 es el más adecuado para el trabajo técnico más ambicioso y abierto, como la programación con agentes durante horas, la investigación en varios pasos y el análisis con muchos datos. También puede actuar como asesor (Advisor) al que Haiku, Sonnet u Opus consultan ante problemas difíciles, o como orquestador (Orchestrator) que delega las tareas más sencillas en modelos más pequeños. Anthropic recomienda empezar con <a href="/es/models/claude-opus-5-6">Claude Opus 5.6</a> para la mayoría de la programación y el trabajo del conocimiento, y pasar a Fable 5.2 cuando lo necesites. Ambos funcionan con la misma clave de AnyAIGC, así que puedes cambiar de modelo según la tarea modificando el campo <code>model</code>.</p></div></details>
         <details><summary><h3>¿Cómo consigo una clave de API de Claude Fable 5.2?</h3></summary><div class="o-ans"><p>Regístrate en <a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">anyaigc.ai</a>, añade saldo y crea un token en la consola. La misma clave sirve para Claude Fable 5.2 y para 300+ modelos más de la plataforma.</p></div></details>
         <details><summary><h3>¿Puedo obtener una factura de AnyAIGC?</h3></summary><div class="o-ans"><p>Sí. Puedes emitir tus propias facturas en la consola, por el importe que hayas recargado realmente.</p></div></details>
         <details><summary><h3>¿Qué métodos de pago se admiten?</h3></summary><div class="o-ans"><p>Puedes recargar saldo con WeChat Pay, Alipay, USDT o tarjeta de crédito. Tu saldo está en USD y sirve para todos los modelos de la plataforma. Las facturas se pueden emitir en la consola por el importe recargado.</p></div></details>
