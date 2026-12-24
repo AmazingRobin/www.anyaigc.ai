@@ -117,23 +117,44 @@
   "compare_en": "Choose doubao-seedance-2-0-fast for the same 720p ceiling with a balance of speed and cost instead of the lowest cost."
  },
  {
+  "slug": "doubao-seedance-2-6",
+  "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
+  "facts_zh": [
+   "火山方舟文档写明 Seedance 2.6 单段视频时长 4–30 秒，也可设为 -1 由模型自动选择时长。",
+   "输出分辨率为 720p（8bit）、1080p（10bit）和 4K（10bit），不支持 480p；4K 在 16:9 下为 3840×2160，可导出 MP4 或 MOV。",
+   "参考素材最多 30 张图片、10 段视频、10 段音频，支持视频编辑与延长，也可以只用音频作参考。",
+   "提示词和有声视频支持中文、英语、西班牙语、印尼语、马来语、泰语、阿拉伯语、葡萄牙语、越南语、日语和韩语共 11 种语言。",
+   "不支持样片模式（仅 Seedance 2.5 支持）；生成的视频链接保存 24 小时，请及时下载。"
+  ],
+  "facts_en": [
+   "Per Volcengine's docs, Seedance 2.6 clips run 4–30 seconds, or -1 to let the model pick the length.",
+   "Outputs 720p (8-bit), 1080p (10-bit) and 4K (10-bit), with no 480p. 4K is 3840×2160 at 16:9, exported as MP4 or MOV.",
+   "Accepts up to 30 reference images, 10 videos and 10 audio clips, with video editing and extension, or audio alone as the reference.",
+   "Prompts and generated sound support 11 languages: Chinese, English, Spanish, Indonesian, Malay, Thai, Arabic, Portuguese, Vietnamese, Japanese and Korean.",
+   "Draft mode is not supported (Seedance 2.5 only). Video URLs are kept for 24 hours, so download results promptly."
+  ],
+  "compare_slug": "doubao-seedance-2-5",
+  "compare_zh": "需要 480p 输出或样片模式时，选 doubao-seedance-2-5。",
+  "compare_en": "Choose doubao-seedance-2-5 if you need 480p output or draft mode."
+ },
+ {
   "slug": "doubao-seedance-2-5",
-  "source": "https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh",
+  "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
   "facts_zh": [
    "火山方舟文档写明 Seedance 2.5 单段视频时长 4–30 秒，也可设为 -1 由模型自动选择时长。",
    "参考素材最多 30 张图片、10 段视频、10 段音频，多于 2.0 系列。",
-   "输出分辨率为 480p、720p（8bit）和 1080p（10bit），不支持 4K，可导出 MP4 或 MOV。",
+   "输出分辨率为 480p、720p（8bit）、1080p（10bit）和 4K（10bit），可导出 MP4 或 MOV。",
    "Seed 官网介绍单段时长提升到 30 秒，并支持两次视频延长，另有白模控制、绿幕编辑等编辑能力。"
   ],
   "facts_en": [
    "Per Volcengine's docs, Seedance 2.5 supports clips run 4–30 seconds, or -1 to let the model pick the length.",
    "Accepts up to 30 reference images, 10 videos and 10 audio clips, more than the 2.0 series.",
-   "Outputs 480p, 720p (8-bit) and 1080p (10-bit), no 4K, exported as MP4 or MOV.",
+   "Outputs 480p, 720p (8-bit), 1080p (10-bit) and 4K (10-bit), exported as MP4 or MOV.",
    "ByteDance Seed says single clips now reach 30 seconds with up to two extensions, plus white-model control and green-screen editing."
   ],
-  "compare_slug": "doubao-seedance-2-0",
-  "compare_zh": "需要 4K 输出，或 15 秒以内的片段就够用时，选 doubao-seedance-2-0。",
-  "compare_en": "Choose doubao-seedance-2-0 if you need 4K output or clips of 15 seconds or less are enough."
+  "compare_slug": "doubao-seedance-2-6",
+  "compare_zh": "需要 480p 输出或样片模式时，选本页的 Seedance 2.5；720p、1080p 和 4K 输出可以看 doubao-seedance-2-6。",
+  "compare_en": "Choose Seedance 2.5 if you need 480p output or draft mode. For 720p, 1080p and 4K output, see doubao-seedance-2-6."
  },
  {
   "slug": "sparkdesk-v3.5",

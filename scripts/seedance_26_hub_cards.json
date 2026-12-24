@@ -1,0 +1,50 @@
+{
+  "en": {
+    "desc": "A new-generation flagship video model with text, image, audio and video references, editing and extension, clips up to 30 seconds, and 720p, 1080p and 4K output.",
+    "tags": [
+      "Video generation",
+      "Async tasks",
+      "Up to 30 seconds"
+    ]
+  },
+  "zh": {
+    "desc": "新一代旗舰视频生成模型，支持文字、图片、音频、视频参考与视频编辑、延长，单次最长 30 秒，可输出 720p、1080p 和 4K。",
+    "tags": [
+      "视频生成",
+      "异步任务",
+      "最长 30 秒"
+    ]
+  },
+  "ja": {
+    "desc": "テキスト、画像、音声、動画を参照でき、動画の編集と延長にも対応する次世代のフラッグシップ動画モデルです。最大30秒のクリップを720p、1080p、4Kで出力できます。",
+    "tags": [
+      "動画生成",
+      "非同期タスク",
+      "最大30秒"
+    ]
+  },
+  "ko": {
+    "desc": "텍스트, 이미지, 오디오, 비디오 참조와 편집, 확장, 최대 30초 클립, 720p, 1080p, 4K 출력을 지원하는 차세대 플래그십 비디오 모델입니다.",
+    "tags": [
+      "비디오 생성",
+      "비동기 작업",
+      "최대 30초"
+    ]
+  },
+  "es": {
+    "desc": "Un modelo de vídeo insignia de nueva generación con referencias de texto, imagen, audio y vídeo, edición y extensión, clips de hasta 30 segundos y salida en 720p, 1080p y 4K.",
+    "tags": [
+      "Generación de vídeo",
+      "Tareas asíncronas",
+      "Hasta 30 segundos"
+    ]
+  },
+  "de": {
+    "desc": "Ein Flaggschiff-Videomodell der neuen Generation mit Text-, Bild-, Audio- und Videoreferenzen, Bearbeitung und Verlängerung, Clips bis zu 30 Sekunden sowie Ausgabe in 720p, 1080p und 4K.",
+    "tags": [
+      "Videogenerierung",
+      "Asynchrone Aufgaben",
+      "Bis zu 30 Sekunden"
+    ]
+  }
+}

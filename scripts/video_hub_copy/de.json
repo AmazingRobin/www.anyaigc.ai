@@ -303,7 +303,6 @@
  "clip_cr": "Offizielles Beispiel · © Hersteller",
  "models": {
   "doubao-seedance-2-5": {
-   "diff": "Bis zu 30 Sekunden pro Aufruf (2.0: 15 Sekunden). Das Referenzmaterial wächst von 9 Bildern, 3 Videos und 3 Audiodateien auf 30 Bilder, 10 Videos und 10 Audiodateien. Audio kann allein als Referenz dienen (2.0 braucht dazu Bilder oder Video). Neu ist die mov-Ausgabe, außerdem werden 11 Sprachen nativ unterstützt.",
    "str": [
     "Bis zu 30 Sekunden pro Clip, zusätzlich verlängerbar",
     "Steuerung per White Model, Greenscreen-Bearbeitung und zeitstempelbasierte, präzise Bearbeitung",
@@ -501,6 +500,19 @@
     "Videoverlängerung: einen vorhandenen Clip weiterschreiben",
     "Mehrere Bearbeitungen desselben Ausgangsvideos parallel einreichen"
    ]
+  },
+  "doubao-seedance-2-6": {
+   "diff": "Der Anbieter beschreibt es als umfassenden Schritt über 2.5 hinaus, ohne Zahlen. Ausdrücklich genannt: 2.6 hat kein 480p (720p ist die niedrigste Stufe) und keinen Entwurfsmodus. Clips bis zu 30 Sekunden, Referenzlimits, Ton, Bearbeitung und Verlängerung entsprechen 2.5.",
+   "str": [
+    "Clips bis zu 30 Sekunden, Ausgabe in 720p, 1080p und 4K",
+    "Bis zu 50 Referenzmaterialien (30 Bilder, 10 Videos, 10 Audiodateien)",
+    "Videobearbeitung und -verlängerung; Prompts und Ton in 11 Sprachen"
+   ],
+   "scn": [
+    "Lange Erzählungen mit 4K-Ausgabe",
+    "Werbespots aus mehreren Referenzclips",
+    "Mehrsprachige Videos mit Ton"
+   ]
   }
  },
  "cap_h2_suffix": ": API-Modelle im Vergleich",
@@ -579,7 +591,11 @@
   "grok-imagine-video-1.5-lite|t2v": "Bis zu 1080p (von 720p hochskaliert)",
   "grok-imagine-video-1.5-lite|i2v": "Bis zu 1080p (von 720p hochskaliert)",
   "grok-imagine-video-1.5-lite|native_audio": "Nativer Ton, einschließlich lippensynchroner Sprache",
-  "grok-imagine-video-1.5-lite|lip_sync": "Text-zu-Video und Bild-zu-Video mit lippensynchroner Sprache"
+  "grok-imagine-video-1.5-lite|lip_sync": "Text-zu-Video und Bild-zu-Video mit lippensynchroner Sprache",
+  "doubao-seedance-2-6|i2v": "Erster Frame zu Video, das Seitenverhältnis der Ausgabe folgt dem Bild",
+  "doubao-seedance-2-6|multi_reference": "Bis zu 50 Materialien: 30 Bilder + 10 Videos + 10 Audiodateien",
+  "doubao-seedance-2-6|native_audio": "Deckt 11 Sprachen ab, darunter Chinesisch, Englisch, Japanisch und Koreanisch",
+  "doubao-seedance-2-6|video_edit": "Motive ersetzen, Objekte hinzufügen oder entfernen, lokal neu zeichnen"
  },
  "specs": {
   "doubao-seedance-2-5": {
@@ -651,6 +667,11 @@
    "dur": "1–15 Sekunden (Ausgangsclip bei der Videobearbeitung höchstens 8.7 Sekunden)",
    "res": "Bis 720p",
    "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2; bei der Bearbeitung wie der Ausgangsclip"
+  },
+  "doubao-seedance-2-6": {
+   "dur": "4–30 Sekunden (alternativ automatische Wahl durch das Modell)",
+   "res": "Bis 4K (720p / 1080p / 4K, kein 480p)",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16, adaptiv"
   }
  },
  "clips": {

@@ -360,6 +360,10 @@
   "vendor": "字节跳动（Seedance）",
   "models": [
    {
+    "name": "Seedance 2.6",
+    "slug": "doubao-seedance-2-6"
+   },
+   {
     "name": "Seedance 2.5",
     "slug": "doubao-seedance-2-5"
    },

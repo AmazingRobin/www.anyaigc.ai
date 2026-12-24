@@ -4,6 +4,8 @@
   python scripts/og_seedance.py                       只重绘 en（海外口径；zh 图不动）
   python scripts/og_seedance.py --langs=ja,ko,es,de   新语言
   python scripts/og_seedance.py --langs=zh,en         显式重绘中英
+  python scripts/og_seedance.py --only=seedance,doubao-seedance-2-6 --langs=zh,en,ja,ko,es,de
+                                                      只重绘指定 slug（不带 --only 重绘全部 slug）
 """
 import glob
 import os
@@ -17,7 +19,7 @@ NEW = ('ja', 'ko', 'es', 'de')
 LANGATTR = {'zh': 'zh-CN', 'en': 'en', 'ja': 'ja', 'ko': 'ko', 'es': 'es', 'de': 'de'}
 # 新语言文案表：缺词直接 KeyError，不回退到英文
 TXT = {
-    '5 models': {'ja': '5モデル', 'ko': '5개 모델', 'es': '5 modelos', 'de': '5 Modelle'},
+    '6 models': {'ja': '6モデル', 'ko': '6개 모델', 'es': '6 modelos', 'de': '6 Modelle'},
     'Efficient generation': {'ja': '高効率な生成', 'ko': '효율적인 생성', 'es': 'Generación eficiente', 'de': 'Effiziente Generierung'},
     'Up to 720p': {'ja': '最大720p出力', 'ko': '최대 720p 출력', 'es': 'Hasta 720p', 'de': 'Bis zu 720p'},
     'Native audio': {'ja': 'ネイティブ音声', 'ko': '네이티브 오디오', 'es': 'Audio nativo', 'de': 'Natives Audio'},
@@ -28,6 +30,9 @@ TXT = {
     'Faster generation': {'ja': '高速生成', 'ko': '더 빠른 생성', 'es': 'Generación más rápida', 'de': 'Schnellere Generierung'},
     'High-frequency workloads': {'ja': '高頻度の大量生成', 'ko': '고빈도 작업', 'es': 'Cargas de alta frecuencia', 'de': 'Hochfrequente Workloads'},
     'Token-based billing': {'ja': 'トークン課金', 'ko': '토큰 과금', 'es': 'Facturación por tokens', 'de': 'Abrechnung nach Tokens'},
+    '720p to 4K': {'ja': '720pから4K', 'ko': '720p~4K', 'es': 'De 720p a 4K', 'de': '720p bis 4K'},
+    'Video with sound': {'ja': '音声付き動画', 'ko': '소리가 있는 영상', 'es': 'Vídeo con sonido', 'de': 'Video mit Ton'},
+    'Up to 30 seconds': {'ja': '最長30秒', 'ko': '최대 30초', 'es': 'Hasta 30 segundos', 'de': 'Bis zu 30 Sekunden'},
 }
 SUB_FMT = {
     'multi': {'ja': 'マルチモーダル動画 · ${p} / 100万トークンから', 'ko': '멀티모달 영상 · ${p} / 100만 토큰부터',
@@ -49,23 +54,34 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     only = [a.split('=', 1)[1].split(',') for a in sys.argv[1:] if a.startswith('--langs=')]
     langs = only[0] if only else ['en']  # 不带参数只重绘 en，zh 图保持原样
+    slugs = [a.split('=', 1)[1].split(',') for a in sys.argv[1:] if a.startswith('--only=')]
+    slugs = slugs[0] if slugs else list(SLUGS)  # --only=slug1,slug2 只重绘指定 slug，其余图不动
+    unknown = [x for x in slugs if x not in SLUGS]
+    if unknown:
+        sys.exit(f'Unknown slug: {", ".join(unknown)}')
+    overview_price = min((m['min'] for m in MODELS.values()), key=float)  # 概览页写全系列最低价
     jobs = []
-    for slug in SLUGS:
+    for slug in slugs:
         overview = slug == 'seedance'
         model = MODELS.get(slug)
         name = 'Seedance' if overview else model['name']
-        price = '1.911' if overview else model['min']
+        price = overview_price if overview else model['min']
         for lang in langs:
             zh = lang == 'zh'
             subtitle = (f'多模态视频生成 · ${price} / 1M Token 起' if zh else f'Multimodal video · from ${price} / 1M tokens')
             # 英文键；zh 保持原中文文案，新语言按键查 TXT
-            tags = ['五个型号', '音画同步', '并发不限', '对公 · 专票'] if zh else ['5 models', 'Native audio', 'Unlimited concurrency', 'Self-service invoices']
+            tags = ['六个型号', '音画同步', '并发不限', '对公 · 专票'] if zh else ['6 models', 'Native audio', 'Unlimited concurrency', 'Self-service invoices']
             if not overview:
-                tags[0] = {'doubao-seedance-2-5': '30 秒长叙事' if zh else '30-second stories',
+                tags[0] = {'doubao-seedance-2-6': '720p 到 4K' if zh else '720p to 4K',
+                           'doubao-seedance-2-5': '30 秒长叙事' if zh else '30-second stories',
                            'doubao-seedance-2-5-flash': '高效生成' if zh else 'Efficient generation',
                            'doubao-seedance-2-0': '全模态参考' if zh else 'Multimodal references',
                            'doubao-seedance-2-0-fast': '更快生成' if zh else 'Faster generation',
                            'doubao-seedance-2-0-mini': '高频与规模化' if zh else 'High-frequency workloads'}[slug]
+                if slug == 'doubao-seedance-2-6':
+                    # 2.6 并发未确认，不写「并发不限」，第 3 个标签换成单次时长
+                    tags[1] = '有声视频' if zh else 'Video with sound'
+                    tags[2] = '单次最长 30 秒' if zh else 'Up to 30 seconds'
                 if slug == 'doubao-seedance-2-5-flash':
                     tags[1] = '最高 720p' if zh else 'Up to 720p'
                     subtitle = f'高效视频生成 · ${price} / 1M Token 起' if zh else f'Efficient video · from ${price} / 1M tokens'

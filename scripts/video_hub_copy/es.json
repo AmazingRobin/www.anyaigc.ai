@@ -303,7 +303,6 @@
  "clip_cr": "Ejemplo oficial · © proveedor",
  "models": {
   "doubao-seedance-2-5": {
-   "diff": "Hasta 30 segundos por generación (en 2.0, 15 s). Los materiales de referencia pasan de 9 imágenes, 3 vídeos y 3 audios a 30 imágenes, 10 vídeos y 10 audios. El audio puede usarse solo como referencia (en 2.0 hay que combinarlo con imágenes o vídeo). Añade salida en mov y admite de forma nativa 11 idiomas.",
    "str": [
     "Hasta 30 segundos por clip, y se puede seguir extendiendo",
     "Admite control con modelo blanco (white model), edición con croma verde y edición precisa por marcas de tiempo",
@@ -501,6 +500,19 @@
     "Extensión de vídeo: seguir un clip ya existente",
     "Enviar varias ediciones en paralelo sobre el mismo vídeo de origen"
    ]
+  },
+  "doubao-seedance-2-6": {
+   "diff": "El proveedor lo resume como un salto completo respecto a 2.5, sin cifras. Lo que indica con claridad: 2.6 no tiene 480p (720p es el mínimo) ni modo borrador. La duración de hasta 30 segundos, los límites de referencias, el sonido, la edición y la extensión coinciden con 2.5.",
+   "str": [
+    "Clips de hasta 30 segundos, salida en 720p, 1080p y 4K",
+    "Hasta 50 materiales de referencia (30 imágenes, 10 vídeos, 10 audios)",
+    "Edición y extensión de vídeo; prompts y sonido en 11 idiomas"
+   ],
+   "scn": [
+    "Narrativas largas que necesitan salida 4K",
+    "Anuncios compuestos a partir de varias referencias",
+    "Vídeos multilingües con sonido"
+   ]
   }
  },
  "cap_h2_suffix": ": comparativa de modelos de API",
@@ -579,7 +591,11 @@
   "grok-imagine-video-1.5-lite|t2v": "Hasta 1080p (reescalado desde 720p)",
   "grok-imagine-video-1.5-lite|i2v": "Hasta 1080p (reescalado desde 720p)",
   "grok-imagine-video-1.5-lite|native_audio": "Audio nativo, con voz sincronizada con los labios",
-  "grok-imagine-video-1.5-lite|lip_sync": "Tanto texto a vídeo como imagen a vídeo incluyen voz con sincronización labial"
+  "grok-imagine-video-1.5-lite|lip_sync": "Tanto texto a vídeo como imagen a vídeo incluyen voz con sincronización labial",
+  "doubao-seedance-2-6|i2v": "Vídeo a partir del primer fotograma; la proporción de salida sigue a la imagen del primer fotograma",
+  "doubao-seedance-2-6|multi_reference": "Hasta 50 materiales: 30 imágenes + 10 vídeos + 10 audios",
+  "doubao-seedance-2-6|native_audio": "Cubre 11 idiomas, entre ellos chino, inglés, japonés y coreano",
+  "doubao-seedance-2-6|video_edit": "Permite sustituir sujetos, añadir o eliminar objetos y repintar zonas"
  },
  "specs": {
   "doubao-seedance-2-5": {
@@ -651,6 +667,11 @@
    "dur": "1–15 s (en edición, el clip original dura hasta 8.7 s)",
    "res": "Hasta 720p",
    "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2; en edición se mantiene la del clip original"
+  },
+  "doubao-seedance-2-6": {
+   "dur": "4–30 s (también se puede dejar que el modelo elija)",
+   "res": "Hasta 4K (720p / 1080p / 4K, sin 480p)",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16, automática"
   }
  },
  "clips": {

@@ -303,7 +303,6 @@
  "clip_cr": "Official example · © vendor",
  "models": {
   "doubao-seedance-2-5": {
-   "diff": "Up to 30 seconds per generation (2.0: 15 seconds). Reference assets grow from 9 images, 3 videos and 3 audio clips to 30 images, 10 videos and 10 audio clips. Audio can serve as a reference on its own (2.0 needs it paired with an image or video). Adds mov output and supports 11 languages natively.",
    "str": [
     "Up to 30 seconds per clip, and it can be extended further",
     "Supports white-model control, green-screen editing and timestamp-based precise editing",
@@ -501,6 +500,19 @@
     "Video extension: keep writing from an existing clip",
     "Submit several edits against the same source video concurrently"
    ]
+  },
+  "doubao-seedance-2-6": {
+   "diff": "The vendor sums it up as a full step up from 2.5, with no figures. What it states plainly: 2.6 has no 480p tier (720p is the lowest) and no draft mode. Clip length of up to 30 seconds, reference limits, sound, editing and extension match 2.5.",
+   "str": [
+    "Clips up to 30 seconds, output in 720p, 1080p and 4K",
+    "Up to 50 reference assets (30 images, 10 videos, 10 audio clips)",
+    "Video editing and extension; prompts and sound cover 11 languages"
+   ],
+   "scn": [
+    "Long narratives that need 4K output",
+    "Ad spots composed from several reference clips",
+    "Multilingual videos with sound"
+   ]
   }
  },
  "cap_h2_suffix": " API models compared",
@@ -579,7 +591,11 @@
   "grok-imagine-video-1.5-lite|t2v": "Up to 1080p (upscaled from 720p)",
   "grok-imagine-video-1.5-lite|i2v": "Up to 1080p (upscaled from 720p)",
   "grok-imagine-video-1.5-lite|native_audio": "Native audio, including lip-synced speech",
-  "grok-imagine-video-1.5-lite|lip_sync": "Both text-to-video and image-to-video come with lip-synced speech"
+  "grok-imagine-video-1.5-lite|lip_sync": "Both text-to-video and image-to-video come with lip-synced speech",
+  "doubao-seedance-2-6|i2v": "First-frame image-to-video; the output aspect ratio follows the first-frame image",
+  "doubao-seedance-2-6|multi_reference": "Up to 50 assets: 30 images + 10 videos + 10 audio clips",
+  "doubao-seedance-2-6|native_audio": "Covers 11 languages, including Chinese, English, Japanese and Korean",
+  "doubao-seedance-2-6|video_edit": "Can replace subjects, add or remove objects and repaint locally"
  },
  "specs": {
   "doubao-seedance-2-5": {
@@ -651,6 +667,11 @@
    "dur": "1–15 seconds (source clip for video editing: up to 8.7 seconds)",
    "res": "Up to 720p",
    "ratio": "1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2; edits keep the source clip's ratio"
+  },
+  "doubao-seedance-2-6": {
+   "dur": "4–30 seconds (or let the model choose automatically)",
+   "res": "Up to 4K (720p / 1080p / 4K, no 480p)",
+   "ratio": "21:9, 16:9, 4:3, 1:1, 3:4, 9:16, adaptive"
   }
  },
  "clips": {

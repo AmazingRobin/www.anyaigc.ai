@@ -11,6 +11,13 @@ USD / 1M tokens: 480p/720p without video input $8.330, with video input $5.117;
 max 720p output). The official Seed pages do not mention flash, so its page only
 states what the catalog and the docs confirm. User confirmed unlimited
 concurrency and "reuse the closest documented endpoint, change only the model".
+2026-12-24: 2.6 (doubao-seedance-2-6-261215) added. Prices read from the catalog detail
+drawer (group Seedance-3, USD / 1M tokens): 720p 15.561 / 9.310, 1080p 17.024 / 10.241,
+4K 6.916 / 4.256 (without / with reference video). No 480p. Capabilities come from the
+Volcengine Ark doc https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6 (the Seed
+site has no 2.6 page; AnyAIGC docs do not list 2.6 yet). Concurrency for 2.6 is NOT
+confirmed, so its page leaves the concurrency claim out (flag: concurrency=False).
+2.5 gets its 4K rows (catalog 5.593 / 3.451), so its lowest rate is now 3.451.
 """
 import os
 
@@ -23,18 +30,27 @@ DOC_CREATE_20 = 'https://docs.anyaigc.ai/en/reference/seedance/post/api/v3/conte
 DOC_CREATE_25 = 'https://docs.anyaigc.ai/en/reference/seedance/post/api/v3/contents/generations/tasks?leaf=c%3A1792738852814'
 DOC_QUERY_20 = 'https://docs.anyaigc.ai/en/reference/volc/api/v3/contents/generations/tasks/%7Bid%7D?leaf=438503236'
 DOC_QUERY = 'https://docs.anyaigc.ai/en/reference/seedance/api/v3/contents/generations/tasks/%7Bid%7D?leaf=c%3A1792739265091'
-DATE = '2026-11-20'
+DATE = '2026-12-24'
 VER = '20261120'
 
-SLUGS = ['seedance', 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash', 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini']
+SLUGS = ['seedance', 'doubao-seedance-2-6', 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash', 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini']
 
 MODELS = {
+    'doubao-seedance-2-6': {
+        'name': 'Seedance 2.6', 'id': 'doubao-seedance-2-6-261215', 'min': '4.256',
+        'desc_zh': '新一代旗舰视频生成模型，支持文字、图片、音频、视频参考与视频编辑、延长，单次最长 30 秒，可输出 720p、1080p 和 4K。',
+        'desc_en': 'A new-generation flagship video model with text, image, audio and video references, editing and extension, clips up to 30 seconds, and 720p, 1080p and 4K output.',
+        'rows': [('720p', '不含参考视频', '15.561'), ('720p', '含参考视频', '9.310'), ('1080p', '不含参考视频', '17.024'), ('1080p', '含参考视频', '10.241'), ('4K', '不含参考视频', '6.916'), ('4K', '含参考视频', '4.256')],
+        'rows_en': [('720p', 'Without reference video', '15.561'), ('720p', 'With reference video', '9.310'), ('1080p', 'Without reference video', '17.024'), ('1080p', 'With reference video', '10.241'), ('4K', 'Without reference video', '6.916'), ('4K', 'With reference video', '4.256')],
+        'official': 'https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh', 'tag': '最新', 'feature': '30 秒 · 720p–4K · 全模态参考',
+        'concurrency': False,
+    },
     'doubao-seedance-2-5': {
-        'name': 'Seedance 2.5', 'id': 'doubao-seedance-2-5-260628', 'min': '7.616',
+        'name': 'Seedance 2.5', 'id': 'doubao-seedance-2-5-260628', 'min': '3.451',
         'desc_zh': '新一代多模态视频创作模型，面向长叙事、强参考、精准编辑与多语言内容。',
         'desc_en': 'A multimodal video model for long narratives, strong references, precise edits and multilingual content.',
-        'rows': [('480p / 720p', '不含参考视频', '12.733'), ('480p / 720p', '含参考视频', '7.616'), ('1080p', '不含参考视频', '13.923'), ('1080p', '含参考视频', '8.330')],
-        'rows_en': [('480p / 720p', 'Without reference video', '12.733'), ('480p / 720p', 'With reference video', '7.616'), ('1080p', 'Without reference video', '13.923'), ('1080p', 'With reference video', '8.330')],
+        'rows': [('480p / 720p', '不含参考视频', '12.733'), ('480p / 720p', '含参考视频', '7.616'), ('1080p', '不含参考视频', '13.923'), ('1080p', '含参考视频', '8.330'), ('4K', '不含参考视频', '5.593'), ('4K', '含参考视频', '3.451')],
+        'rows_en': [('480p / 720p', 'Without reference video', '12.733'), ('480p / 720p', 'With reference video', '7.616'), ('1080p', 'Without reference video', '13.923'), ('1080p', 'With reference video', '8.330'), ('4K', 'Without reference video', '5.593'), ('4K', 'With reference video', '3.451')],
         'official': 'https://seed.bytedance.com/zh/seedance2_5', 'tag': '最新', 'feature': '长叙事 · 强参考 · 精准编辑',
     },
     'doubao-seedance-2-5-flash': {

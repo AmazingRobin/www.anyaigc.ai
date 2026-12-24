@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/models/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/models/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/"/>
@@ -5236,6 +5236,72 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-5"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-5"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-5"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/zh/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/en/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ja/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/ko/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/es/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+  </url>
+  <url>
+    <loc>https://www.anyaigc.ai/de/models/doubao-seedance-2-6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.anyaigc.ai/ko/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anyaigc.ai/es/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anyaigc.ai/de/models/doubao-seedance-2-6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anyaigc.ai/en/models/doubao-seedance-2-6"/>
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/models/doubao-seedance-2-5</loc>
@@ -14899,7 +14965,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/zh/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
@@ -14910,7 +14976,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/en/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
@@ -14921,7 +14987,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ja/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
@@ -14932,7 +14998,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/ko/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
@@ -14943,7 +15009,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/es/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
@@ -14954,7 +15020,7 @@
   </url>
   <url>
     <loc>https://www.anyaigc.ai/de/video-api</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.anyaigc.ai/zh/video-api"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.anyaigc.ai/en/video-api"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.anyaigc.ai/ja/video-api"/>
