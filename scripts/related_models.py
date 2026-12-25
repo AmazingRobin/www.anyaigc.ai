@@ -39,6 +39,7 @@ TARGETS = {
         ("vidu", "vidu", "Vidu"), ("grok-video", "grok-video", "Grok Video"),
         ("wan", "wan3.0-video", "Wan 3.0"), ("happyhorse", "happyhorse-1.1-t2v", "HappyHorse"),
         ("hailuo", "hailuo-h3", "Hailuo H3"), ("muse", "muse-video", "Muse Video"),
+        ("pixverse", "pixverse-video", "PixVerse"),
     ],
     "audio": [
         ("eleven", "eleven-v4", "ElevenLabs"), ("minimax", "speech-2.8-hd", "MiniMax Speech"),
@@ -53,7 +54,7 @@ IMAGE = ("gpt-image", "nano-banana", "seedream", "qwen-image", "wan2.7-image", "
          "kling-image", "grok-image", "grok-imagine-image", "midjourney", "muse-image",
          "vidu-image")
 VIDEO = ("doubao-seedance", "seedance", "kling", "vidu", "grok-video", "grok-imagine-video",
-         "happyhorse", "wan2.5", "wan2.6", "wan3.0", "hailuo", "minimax-h3", "muse-video")
+         "happyhorse", "wan2.5", "wan2.6", "wan3.0", "hailuo", "minimax-h3", "muse-video", "pixverse")
 
 
 def category(slug):
@@ -74,7 +75,7 @@ def family(slug):
         ("doubao-seedance", "seedance"), ("seedance", "seedance"), ("doubao", "doubao"),
         ("seedream", "seedream"), ("nano-banana", "nano-banana"), ("llama", "llama"),
         ("mimo", "mimo"), ("hailuo", "hailuo"), ("minimax", "minimax"), ("speech-", "minimax"),
-        ("kling", "kling"), ("vidu", "vidu"), ("muse", "muse"), ("eleven", "eleven"),
+        ("kling", "kling"), ("vidu", "vidu"), ("muse", "muse"), ("pixverse", "pixverse"), ("eleven", "eleven"),
         ("suno", "suno"), ("midjourney", "midjourney"), ("hy4", "hy4"), ("jev", "jev"),
         ("sparkdesk", "sparkdesk"),
     ):

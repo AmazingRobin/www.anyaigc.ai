@@ -1,0 +1,54 @@
+{
+  "ja": {
+    "cat_name": "PixVerse 動画",
+    "items": [
+      {"slug": "pixverse-video", "name": "PixVerse API", "cat": "PixVerse · 動画 · pixverse-video",
+       "desc": "PixVerse V3.5〜V6 の動画モデルです。テキスト、画像、最初と最後のフレーム、複数被写体の参照、延長に対応し、V6 以降は秒単位の課金で、公式料金より約5%低くなっています。",
+       "tags": ["動画", "最初と最後のフレーム", "延長", "ネイティブ音声"],
+       "price": "<span><strong>$0.0211</strong> / 秒</span>", "go": "ガイドを見る →"},
+      {"slug": "pixverse-video-v7", "name": "PixVerse V7 API", "cat": "PixVerse · 動画 · pixverse-video-v7",
+       "desc": "PixVerse V7 は 3〜60 秒、最大 2K の動画を生成します。テキスト、画像、参照からの生成に対応し、音声も付けられます。課金は秒単位です。",
+       "tags": ["動画", "3–60秒", "2K", "参照から動画"],
+       "price": "<span><strong>$0.0479</strong> / 秒</span>", "go": "ガイドを見る →"}
+    ]
+  },
+  "ko": {
+    "cat_name": "PixVerse 비디오",
+    "items": [
+      {"slug": "pixverse-video", "name": "PixVerse API", "cat": "PixVerse · 비디오 · pixverse-video",
+       "desc": "PixVerse V3.5~V6 비디오 모델입니다. 텍스트, 이미지, 첫 프레임과 마지막 프레임, 다중 피사체 참조, 연장을 지원하며 V6부터 초 단위로 과금하고, 공식 요금보다 약 5% 낮습니다.",
+       "tags": ["비디오", "첫·마지막 프레임", "연장", "네이티브 오디오"],
+       "price": "<span><strong>$0.0211</strong> / 초</span>", "go": "가이드 보기 →"},
+      {"slug": "pixverse-video-v7", "name": "PixVerse V7 API", "cat": "PixVerse · 비디오 · pixverse-video-v7",
+       "desc": "PixVerse V7은 3~60초, 최대 2K 비디오를 생성합니다. 텍스트, 이미지, 참조 기반 생성을 지원하고 오디오도 넣을 수 있으며 초 단위로 과금합니다.",
+       "tags": ["비디오", "3–60초", "2K", "참조 기반 영상 생성"],
+       "price": "<span><strong>$0.0479</strong> / 초</span>", "go": "가이드 보기 →"}
+    ]
+  },
+  "es": {
+    "cat_name": "PixVerse vídeo",
+    "items": [
+      {"slug": "pixverse-video", "name": "PixVerse API", "cat": "PixVerse · Vídeo · pixverse-video",
+       "desc": "Modelos de vídeo PixVerse V3.5 a V6: de texto, de imagen, primer y último fotograma, referencia de varios sujetos y ampliación. Desde V6 se cobra por segundo, alrededor de un 5 % por debajo de las tarifas oficiales.",
+       "tags": ["Vídeo", "Primer y último fotograma", "Ampliación", "Audio nativo"],
+       "price": "<span><strong>$0.0211</strong> por segundo</span>", "go": "Ver guía →"},
+      {"slug": "pixverse-video-v7", "name": "PixVerse V7 API", "cat": "PixVerse · Vídeo · pixverse-video-v7",
+       "desc": "PixVerse V7 genera vídeo de 3 a 60 segundos y hasta 2K: de texto, de imagen y a partir de referencias, con audio opcional. Se cobra por segundo.",
+       "tags": ["Vídeo", "3–60 s", "2K", "Vídeo a partir de referencias"],
+       "price": "<span><strong>$0.0479</strong> por segundo</span>", "go": "Ver guía →"}
+    ]
+  },
+  "de": {
+    "cat_name": "PixVerse Video",
+    "items": [
+      {"slug": "pixverse-video", "name": "PixVerse API", "cat": "PixVerse · Video · pixverse-video",
+       "desc": "PixVerse-Videomodelle V3.5 bis V6: Text-zu-Video, Bild-zu-Video, erstes und letztes Bild, Mehrfach-Motivreferenz und Verlängerung. Ab V6 wird pro Sekunde abgerechnet, rund 5 % unter den offiziellen Preisen.",
+       "tags": ["Video", "Erstes und letztes Bild", "Verlängerung", "Nativer Ton"],
+       "price": "<span><strong>$0.0211</strong> / Sekunde</span>", "go": "Anleitung ansehen →"},
+      {"slug": "pixverse-video-v7", "name": "PixVerse V7 API", "cat": "PixVerse · Video · pixverse-video-v7",
+       "desc": "PixVerse V7 erzeugt Videos von 3 bis 60 Sekunden mit bis zu 2K: aus Text, aus Bildern und aus Referenzen, wahlweise mit Ton. Abgerechnet wird pro Sekunde.",
+       "tags": ["Video", "3–60 s", "2K", "Video aus Referenzen"],
+       "price": "<span><strong>$0.0479</strong> / Sekunde</span>", "go": "Anleitung ansehen →"}
+    ]
+  }
+}
