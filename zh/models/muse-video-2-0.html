@@ -436,7 +436,7 @@
 
   <section class="o-section mi-band" id="quickstart" aria-labelledby="quickstart-title">
     <div class="o-wrap">
-      <h2 class="o-h2 o-reveal" id="quickstart-title">快速接入 Muse Video 2.0 API</h2>
+      <h2 class="o-h2 o-reveal" id="quickstart-title">Muse Video 2.0 API 接入教程</h2>
       <ol class="o-steps o-reveal"><li><a href="https://anyaigc.ai/register?aff=oOK7&channel=c_wpduopc9">注册 AnyAIGC</a>，新用户送 500 万 Token 试用额度，最低 $1 起充。</li><li>在<a href="https://anyaigc.ai/console?aff=oOK7&channel=c_wpduopc9">控制台</a>创建 API Key，保存到环境变量 <code>ANYAIGC_API_KEY</code>。</li><li>向 <code>POST https://anyaigc.ai/v1/videos</code> 提交任务，<code>model</code> 填 <code>muse-video-2.0</code>，<code>seconds</code> 必填；拿到 <code>id</code> 后用 <code>GET /v1/videos/{id}</code> 轮询，<code>status</code> 变成 <code>completed</code> 就完成了。</li></ol>
       <ul class="o-tabs" role="tablist" aria-label="代码示例">
         <li role="presentation"><button type="button" role="tab" id="tab-py" aria-controls="panel-py" aria-selected="true">Python</button></li>

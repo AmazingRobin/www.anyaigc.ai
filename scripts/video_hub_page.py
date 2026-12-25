@@ -24,7 +24,7 @@ import switch_pages as sp  # noqa: E402
 
 ROOT, SITE, REG, PRICING, SUPPORT, CONSOLE, DOCS = sp.ROOT, sp.SITE, sp.REG, sp.PRICING, sp.SUPPORT, sp.CONSOLE, sp.DOCS
 H, plain = sp.H, sp.plain
-DATE = '2026-12-24'
+DATE = '2026-12-25'
 VER = '20261207c'
 LANGS, HL, OGL, NATIVE, SHORT = sp.LANGS, sp.HL, sp.OGL, sp.NATIVE, sp.SHORT
 NAME = 'video-api'
@@ -37,7 +37,7 @@ CAP_KEYS = ['t2v', 'i2v', 'first_last_frame', 'multi_reference', 'video_edit', '
 UNIT_KEY = {
     'doubao-seedance-2-6': 'mtok', 'doubao-seedance-2-5': 'mtok', 'doubao-seedance-2-5-flash': 'mtok', 'doubao-seedance-2-0': 'mtok', 'doubao-seedance-2-0-fast': 'mtok',
     'doubao-seedance-2-0-mini': 'mtok',
-    'kling-video-v4': 'sec', 'kling-omni-video': 'call', 'kling-video-v4-flash': 'sec', 'kling-3.0-turbo': 'sec', 'kling-motion-control': 'sec',
+    'kling-video-v4': 'sec', 'kling-video-v4.5': 'sec', 'kling-omni-video': 'call', 'kling-video-v4-flash': 'sec', 'kling-3.0-turbo': 'sec', 'kling-motion-control': 'sec',
     'kling-advanced-lip-sync': 'sec5',
     'viduq4-preview': 'sec', 'viduq3-pro': 'sec', 'viduq3-turbo': 'sec',
     'wan3.0-video': 'sec', 'wan2.6-i2v': 'clip', 'wan2.5-i2v-preview': 'clip',
@@ -99,7 +99,7 @@ def available():
 USE_KW = {
     'doubao-seedance-2-6': 'doubao-seedance-2-6', 'doubao-seedance-2-5': 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash': 'doubao-seedance-2-5-flash',
     'doubao-seedance-2-0': 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast': 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini': 'doubao-seedance-2-0-mini',
-    'kling-video-v4': 'kling-video-v4', 'kling-video-v4-flash': 'kling-video-v4-flash', 'kling-omni-video': 'kling-omni-video',
+    'kling-video-v4': 'kling-video-v4', 'kling-video-v4.5': 'kling-video-v4.5', 'kling-video-v4-flash': 'kling-video-v4-flash', 'kling-omni-video': 'kling-omni-video',
     'kling-3.0-turbo': 'kling-3.0-turbo', 'kling-motion-control': 'kling-motion-control', 'kling-advanced-lip-sync': 'kling-advanced-lip-sync',
     'viduq4-preview': 'viduq4-preview', 'viduq3-pro': 'viduq3-pro', 'viduq3-turbo': 'viduq3-turbo',
     'wan3.0-video': 'wan3.0-video', 'wan2.6-i2v': 'wan2.6-i2v', 'wan2.5-i2v-preview': 'wan2.5-i2v-preview',

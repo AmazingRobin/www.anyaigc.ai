@@ -680,6 +680,25 @@
   "compare_en": "Choose Seed 2.1 Pro (260915) when you need a 1024K context or the most complex coding and agent tasks."
  },
  {
+  "slug": "kling-video-v4.5",
+  "source": "https://klingai.com/document-api/guides/capability-map/video",
+  "facts_zh": [
+   "Kling 4.5 Preview（kling-4.5-preview）可生成 3 到 45 秒的视频，输入支持文本和图片。",
+   "分辨率为 480p 和 1080p，动态范围为 SDR；480p 样片可用于生成正片。",
+   "宽高比支持 21:9、16:9、1:1、9:16、4:3、3:4 和自适应。",
+   "官方能力表中，该型号支持单/多镜头视频生成、音画同出和首尾帧，不支持多关键帧、音色参考，也不支持全能参考里的图片、视频和主体参考。"
+  ],
+  "facts_en": [
+   "Kling 4.5 Preview (kling-4.5-preview) generates videos from 3 to 45 seconds and accepts text and image input.",
+   "Resolutions are 480p and 1080p with SDR dynamic range; 480p draft videos can be used to generate final videos.",
+   "Supported aspect ratios are 21:9, 16:9, 1:1, 9:16, 4:3, 3:4 and adaptive.",
+   "In Kling's capability map the model supports single/multi-shot video generation, native audio and first/last frames, and does not support multi-keyframes, voice reference, or omni-reference image, video and element inputs."
+  ],
+  "compare_slug": "kling-video-v4",
+  "compare_zh": "需要全能参考、参考视频、主体、4K 或 HDR 时，请看同系列的 Kling Video V4；Kling 4.5 Preview 的特点是单次最长 45 秒和 480p 样片转正片。",
+  "compare_en": "For omni reference, reference videos, subjects, 4K or HDR, see Kling Video V4 in the same family; Kling 4.5 Preview offers up to 45 seconds per generation and 480p draft-to-final."
+ },
+ {
   "slug": "kling-video-v4",
   "source": "https://klingai.com/document-api/guides/capability-map/video",
   "facts_zh": [

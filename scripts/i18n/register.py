@@ -15,7 +15,7 @@ import langs as L
 
 ROOT = B.ROOT
 NL = '\n'
-TODAY = '2026-11-17'
+TODAY = '2026-12-25'
 
 
 def read(p):

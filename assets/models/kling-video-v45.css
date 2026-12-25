@@ -1,0 +1,52 @@
+/* Kling Video 4.5 Preview page additions on top of kling.css and kling-image.css. */
+.k-hero-solo{grid-template-columns:minmax(0,1fr) minmax(320px,.86fr)}
+.k-crumbs{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 18px;list-style:none;font-size:13px;color:var(--k-muted)}
+.k-crumbs li+li::before{content:"/";margin-right:6px;color:#a5b4fc}
+.k-crumbs a{color:var(--k-muted);text-decoration:none}
+.k-crumbs a:hover{color:#4338ca}
+.k-badge{display:inline-block;margin-left:10px;padding:3px 10px;border-radius:999px;background:#eef2ff;color:#4338ca;font-size:13px;font-weight:600;letter-spacing:.04em;vertical-align:middle}
+.k-official-media{margin:0;min-width:0}
+.k-official-media video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px;background:#0f172a;box-shadow:0 20px 48px #16213a20}
+.k-official-media figcaption{margin-top:9px;color:var(--k-muted);font-size:13px}
+.k-official-media figcaption a{color:#4338ca}
+.k-detail-grid-6{grid-template-columns:repeat(3,1fr);margin-top:28px}
+.k-billing{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0;margin:22px 0;list-style:none}
+.k-billing li{padding:16px 18px;border:1px solid #dfe6f0;border-radius:14px;background:#fff;color:var(--k-muted);font-size:14px}
+.k-billing strong{display:block;color:var(--k-ink);font-size:16px}
+.k-table-wrap td:first-child{min-width:240px}
+#pricing .k-costs{margin-top:26px}
+#pricing .k-costs h3{margin:0;font-size:20px}
+#pricing .k-actions a{text-decoration:none}
+.k-costs code{font-size:13px}
+#quickstart .k-kicker{margin-top:22px}
+pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+pre ::selection,.k-final ::selection{background:#a5b4fc;color:#0f172a}
+.k-final-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;padding:0;margin:28px 0 0;list-style:none}
+.k-final-links a{color:#e0e7ff}
+.trust-list a{color:#4338ca}
+.k-api-note p,.k-answer p,.k-billing li,.k-steps li{overflow-wrap:anywhere}
+
+/* Draft-to-final flow: two steps, two prices. */
+.k45-flow{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:stretch;margin:26px 0 8px;padding:0;list-style:none}
+.k45-flow li{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:1px solid #dfe6f0;border-radius:16px;background:#fff}
+.k45-flow li b{color:#4338ca;font-size:12px;letter-spacing:.12em}
+.k45-flow li strong{font-size:18px;color:var(--k-ink)}
+.k45-flow li span{color:var(--k-muted);font-size:14px;line-height:1.6}
+.k45-flow li em{margin-top:auto;padding-top:8px;font-style:normal;font-weight:700;color:#312e81;font-size:15px}
+.k45-flow .k45-arrow{display:flex;align-items:center;justify-content:center;padding:0;border:0;background:none;color:#818cf8;font-size:26px}
+.k45-skip{margin:6px 0 0;color:var(--k-muted);font-size:14px}
+
+/* Languages. */
+.k45-h3{margin:34px 0 6px;font-size:20px}
+.k45-langs{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:18px 0 0;list-style:none}
+.k45-langs li{padding:6px 12px;border:1px solid #dfe6f0;border-radius:999px;background:#fff;color:var(--k-ink);font-size:14px}
+
+/* Not-in-4.5 notice. */
+.k45-limits{margin-top:26px;padding:20px 24px;border:1px dashed #c7d2fe;border-radius:16px;background:#f5f7ff}
+.k45-limits h3{margin:0 0 8px;font-size:17px}
+.k45-limits p{margin:0;color:var(--k-muted);font-size:14px;line-height:1.7}
+
+@media(max-width:1000px){.k-billing{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.k-detail-grid-6{grid-template-columns:1fr 1fr}.k45-flow{grid-template-columns:1fr}.k45-flow .k45-arrow{transform:rotate(90deg);padding:2px 0}}
+@media(max-width:640px){.k-detail-grid-6,.k-billing{grid-template-columns:1fr}pre{font-size:12.5px;padding:18px}.k-table-wrap td:first-child{min-width:200px}.k-badge{display:table;margin:8px 0 0}}
+@media(prefers-reduced-motion:reduce){.k-official-media video{scroll-behavior:auto}}

@@ -727,6 +727,92 @@
      "clips": []
     },
     {
+     "name": "Kling Video 4.5 Preview",
+     "site_slug": "kling-video-v4.5",
+     "role": "extra",
+     "official_release_note": "2026.12.14 官方发布说明「Kling 4.5 Preview 开放体验」：这是 Kling 4.5 的预览版本，正式版仍在迭代优化中；单次最长 45 秒，新增 480p 样片模式。官方接口路径：/text-to-video、/image-to-video、/draft-to-video 加 /kling-4.5-preview。",
+     "max_duration_s": "3–45 秒",
+     "max_resolution": "最高 1080p（另有 480p 样片，SDR）",
+     "aspect_ratios": "21:9、16:9、1:1、9:16、4:3、3:4、自适应",
+     "caps": {
+      "t2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/release-note/release-notes/Kling_4_5_Preview",
+       "quote": "4.5 Preview 模型当前提供文生视频和图生视频两种能力。",
+       "detail": "文生视频接口 /text-to-video/kling-4.5-preview，单次 3–45 秒，单镜头或多镜头都可以。"
+      },
+      "i2v": {
+       "state": "yes",
+       "source_url": "https://klingai.com/document-api/api/video/4-5-preview/image-to-video",
+       "quote": "素材类型，支持：提示词、首帧图、尾帧图",
+       "detail": "图生视频接口 /image-to-video/kling-4.5-preview，每张图片不超过 30 MB，宽高比 2:5 到 5:2。"
+      },
+      "first_last_frame": {
+       "state": "yes",
+       "source_url": "https://klingai.com/release-note/release-notes/Kling_4_5_Preview",
+       "quote": "支持①首帧、②首帧+首尾帧 两种模式",
+       "detail": "首帧必填，尾帧选填，不支持只传尾帧；中间的镜头和动作用提示词描述。"
+      },
+      "multi_reference": {
+       "state": "no",
+       "source_url": "https://kling.ai/feature/kling-4-5-preview",
+       "quote": "Omni Reference and intermediate keyframes are unavailable for this model.",
+       "detail": "官方能力地图列出的全能参考各项（图片参考、视频参考、主体、音色、组合参考），4.5 Preview 都不支持；输入只有文本和首尾帧图片。"
+      },
+      "video_edit": {
+       "state": "no",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "文本、图片",
+       "detail": "官方能力地图里 4.5 Preview 的输入类型只有文本和图片，不接受视频输入。"
+      },
+      "video_extend": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "官方没有说明 4.5 Preview 的视频延长。"
+      },
+      "native_audio": {
+       "state": "yes",
+       "source_url": "https://kling.ai/feature/kling-4-5-preview",
+       "quote": "Start with text or an image and generate up to 45 seconds of video in one pass, with dialogue, music, and sound effects.",
+       "detail": "同一次生成里带出对白、音乐和音效，音乐为双声道立体声；官方能力地图的文生视频、图生视频两处「音画同出」都标了支持。"
+      },
+      "lip_sync": {
+       "state": "yes",
+       "source_url": "https://klingai.com/release-note/release-notes/Kling_4_5_Preview",
+       "quote": "多语种对白口型贴合、语气自然、情绪鲜明",
+       "detail": "官方写明对白口型贴合台词，支持数十种语言，台词、语言和口音可以在提示词里指定。"
+      },
+      "motion_control": {
+       "state": "unknown",
+       "source_url": "https://klingai.com/document-api/guides/capability-map/video",
+       "quote": "",
+       "detail": "官方能力地图写独立的动作控制适用于 Kling 3.0 和 Kling 2.6，没有提到 4.5 Preview；4.5 Preview 也不接受参考视频。"
+      }
+     },
+     "strengths_official": [
+      "单次最长 45 秒，一镜到底或多镜头都可以",
+      "先出 480p 样片验证想法，确认后再出 1080p 正片",
+      "对白、音乐、音效一起生成，对白支持数十种语言和多种口音",
+      "提示词最长 16,000 token，镜头顺序、人物动作和叙事节奏可以写在同一条提示词里",
+      "官方称跟拍、环绕、穿行等复杂运镜保持稳定"
+     ],
+     "scenarios": [
+      "按分镜逐镜头执行的短片和长镜头叙事",
+      "多语种对白短片",
+      "插画和角色草图动起来",
+      "打斗、追逐、舞蹈和运动场景"
+     ],
+     "diff_vs_previous": "单次最长 45 秒（Kling 4.0 为 3~30 秒），文本输入 16,000 token（4.0 为 8,000）；分辨率 480p 样片 / 1080p，只有 SDR（4.0 为 720p / 1080p / 4K，1080p 和 4K 有 10-bit HDR）；新增样片模式；不支持参考图、参考视频、主体、音色、全能参考和多关键帧（4.0 都支持）。",
+     "sources": [
+      "https://klingai.com/release-note/release-notes/Kling_4_5_Preview",
+      "https://kling.ai/feature/kling-4-5-preview",
+      "https://klingai.com/document-api/guides/capability-map/video",
+      "https://klingai.com/document-api/api/video/4-5-preview/text-to-video"
+     ],
+     "clips": []
+    },
+    {
      "name": "Kling Video V4 Flash",
      "site_slug": "kling-video-v4-flash",
      "role": "extra",

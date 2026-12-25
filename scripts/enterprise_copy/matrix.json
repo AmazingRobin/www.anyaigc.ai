@@ -384,6 +384,10 @@
   "vendor": "快手（可灵 Kling）",
   "models": [
    {
+    "name": "Kling Video 4.5 Preview",
+    "slug": "kling-video-v4.5"
+   },
+   {
     "name": "Kling Video V4",
     "slug": "kling-video-v4"
    },
