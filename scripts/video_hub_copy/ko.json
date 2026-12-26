@@ -528,6 +528,7 @@
   "doubao-seedance-2-0|multi_reference": "이미지 0~9장, 동영상 0~3개, 오디오 0~3개",
   "doubao-seedance-2-0|motion_control": "참조 동영상으로 카메라 워크와 동작을 전이",
   "doubao-seedance-2-5-flash|multi_reference": "소재 최대 20개: 이미지 10장 + 동영상 5개 + 오디오 5개",
+  "doubao-seedance-2-6-flash|multi_reference": "소재 최대 20개: 이미지 10장 + 동영상 5개 + 오디오 5개",
   "doubao-seedance-2-0-fast|multi_reference": "이미지 9장 + 동영상 3개 + 오디오 3개, 오디오는 이미지나 동영상과 함께 써야 함",
   "doubao-seedance-2-0-mini|multi_reference": "이미지 9장 + 동영상 3개 + 오디오 3개, 오디오는 이미지나 동영상과 함께 써야 함",
   "kling-video-v4|first_last_frame": "첫 프레임, 마지막 프레임, 첫·끝 프레임, 중간 프레임을 지원하며 키프레임은 최대 10장",

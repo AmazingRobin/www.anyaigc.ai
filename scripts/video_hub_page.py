@@ -35,7 +35,7 @@ CAP_KEYS = ['t2v', 'i2v', 'first_last_frame', 'multi_reference', 'video_edit', '
 # 价格表的计价单位键（文字在各语言文案的 units 里）：mtok 百万 Token、sec 秒、call 次、clip 段、sec5 每 5 秒。
 # 按各型号专题页的写法；改了专题页的计价方式要同步改这里（生成时会打印每个型号取到的最低价条目，便于核对）。
 UNIT_KEY = {
-    'doubao-seedance-2-6': 'mtok', 'doubao-seedance-2-5': 'mtok', 'doubao-seedance-2-5-flash': 'mtok', 'doubao-seedance-2-0': 'mtok', 'doubao-seedance-2-0-fast': 'mtok',
+    'doubao-seedance-2-6': 'mtok', 'doubao-seedance-2-6-flash': 'mtok', 'doubao-seedance-2-5': 'mtok', 'doubao-seedance-2-5-flash': 'mtok', 'doubao-seedance-2-0': 'mtok', 'doubao-seedance-2-0-fast': 'mtok',
     'doubao-seedance-2-0-mini': 'mtok',
     'kling-video-v4': 'sec', 'kling-video-v4.5': 'sec', 'kling-omni-video': 'call', 'kling-video-v4-flash': 'sec', 'kling-3.0-turbo': 'sec', 'kling-motion-control': 'sec',
     'kling-advanced-lip-sync': 'sec5',
@@ -97,7 +97,7 @@ def available():
 # 值是 keyword；以 & 开头的整段追加到 PRICING 后面。Grok 视频型号在广场里目前只有 grok-1.5-video（厂商 Grok (xAI)），
 # 和 Grok 专题页写的 grok-imagine-video-* 型号名对不上，所以链到该厂商下的视频筛选，型号名待用户确认。
 USE_KW = {
-    'doubao-seedance-2-6': 'doubao-seedance-2-6', 'doubao-seedance-2-5': 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash': 'doubao-seedance-2-5-flash',
+    'doubao-seedance-2-6': 'doubao-seedance-2-6', 'doubao-seedance-2-6-flash': 'doubao-seedance-2-6-flash', 'doubao-seedance-2-5': 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash': 'doubao-seedance-2-5-flash',
     'doubao-seedance-2-0': 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast': 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini': 'doubao-seedance-2-0-mini',
     'kling-video-v4': 'kling-video-v4', 'kling-video-v4.5': 'kling-video-v4.5', 'kling-video-v4-flash': 'kling-video-v4-flash', 'kling-omni-video': 'kling-omni-video',
     'kling-3.0-turbo': 'kling-3.0-turbo', 'kling-motion-control': 'kling-motion-control', 'kling-advanced-lip-sync': 'kling-advanced-lip-sync',

@@ -138,6 +138,27 @@
   "compare_en": "Choose doubao-seedance-2-5 if you need 480p output or draft mode."
  },
  {
+  "slug": "doubao-seedance-2-6-flash",
+  "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
+  "facts_zh": [
+   "火山方舟文档写明 Seedance 2.6 flash 单段视频时长 4–30 秒，也可设为 -1 由模型自动选择时长。",
+   "输出分辨率为 480p（8bit）、720p（8bit）和 1080p（10bit，H.265 / HEVC），不支持 4K。",
+   "参考素材最多 10 张图片、5 段视频、5 段音频，支持视频编辑与延长，也可以只用音频作参考。",
+   "提示词和有声视频支持中文、英语、西班牙语、印尼语、马来语、泰语、阿拉伯语、葡萄牙语、越南语、日语和韩语共 11 种语言。",
+   "不支持样片模式（仅 Seedance 2.5 支持）；生成的视频链接保存 24 小时，请及时下载。"
+  ],
+  "facts_en": [
+   "Per Volcengine's docs, Seedance 2.6 flash clips run 4–30 seconds, or -1 to let the model pick the length.",
+   "Outputs 480p (8-bit), 720p (8-bit) and 1080p (10-bit, H.265 / HEVC), with no 4K.",
+   "Accepts up to 10 reference images, 5 videos and 5 audio clips, with video editing and extension, or audio alone as the reference.",
+   "Prompts and generated sound support 11 languages: Chinese, English, Spanish, Indonesian, Malay, Thai, Arabic, Portuguese, Vietnamese, Japanese and Korean.",
+   "Draft mode is not supported (Seedance 2.5 only). Video URLs are kept for 24 hours, so download results promptly."
+  ],
+  "compare_slug": "doubao-seedance-2-6",
+  "compare_zh": "需要 4K 输出，或更多参考素材（30 张图片、10 段视频、10 段音频）时，选 doubao-seedance-2-6。",
+  "compare_en": "Choose doubao-seedance-2-6 if you need 4K output or more reference material (30 images, 10 videos and 10 audio clips)."
+ },
+ {
   "slug": "doubao-seedance-2-5",
   "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
   "facts_zh": [

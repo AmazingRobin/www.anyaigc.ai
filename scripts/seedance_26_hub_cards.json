@@ -4,7 +4,7 @@
     "tags": [
       "Video generation",
       "Async tasks",
-      "Up to 30 seconds"
+      "Unlimited concurrency"
     ]
   },
   "zh": {
@@ -12,7 +12,7 @@
     "tags": [
       "视频生成",
       "异步任务",
-      "最长 30 秒"
+      "并发不限"
     ]
   },
   "ja": {
@@ -20,7 +20,7 @@
     "tags": [
       "動画生成",
       "非同期タスク",
-      "最大30秒"
+      "同時実行数の上限なし"
     ]
   },
   "ko": {
@@ -28,7 +28,7 @@
     "tags": [
       "비디오 생성",
       "비동기 작업",
-      "최대 30초"
+      "동시 실행 제한 없음"
     ]
   },
   "es": {
@@ -36,7 +36,7 @@
     "tags": [
       "Generación de vídeo",
       "Tareas asíncronas",
-      "Hasta 30 segundos"
+      "Concurrencia sin límite"
     ]
   },
   "de": {
@@ -44,7 +44,7 @@
     "tags": [
       "Videogenerierung",
       "Asynchrone Aufgaben",
-      "Bis zu 30 Sekunden"
+      "Unbegrenzte Parallelität"
     ]
   }
 }

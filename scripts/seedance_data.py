@@ -15,8 +15,12 @@ concurrency and "reuse the closest documented endpoint, change only the model".
 drawer (group Seedance-3, USD / 1M tokens): 720p 15.561 / 9.310, 1080p 17.024 / 10.241,
 4K 6.916 / 4.256 (without / with reference video). No 480p. Capabilities come from the
 Volcengine Ark doc https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6 (the Seed
-site has no 2.6 page; AnyAIGC docs do not list 2.6 yet). Concurrency for 2.6 is NOT
-confirmed, so its page leaves the concurrency claim out (flag: concurrency=False).
+site has no 2.6 page).
+2026-12-25: 2.6 flash (doubao-seedance-2-6-flash-261215) added: 480p/720p/1080p, no 4K.
+2026-12-26: re-read the catalog drawers. 2.6 and 2.6 flash now have a cheaper group (Seedance-2); the
+prices below are the lowest per tier. 2.6: 720p 13.923 / 8.330, 1080p 15.232 / 9.163, 4K 6.188 / 3.808.
+flash: 480p 6.188 / 3.808, 720p 5.593 / 3.332, 1080p 4.998 / 2.975. User confirmed unlimited
+concurrency for 2.6 and 2.6 flash on 2026-12-26 (the 'concurrency' flag is gone; the default is True).
 2.5 gets its 4K rows (catalog 5.593 / 3.451), so its lowest rate is now 3.451.
 """
 import os
@@ -30,20 +34,27 @@ DOC_CREATE_20 = 'https://docs.anyaigc.ai/en/reference/seedance/post/api/v3/conte
 DOC_CREATE_25 = 'https://docs.anyaigc.ai/en/reference/seedance/post/api/v3/contents/generations/tasks?leaf=c%3A1792738852814'
 DOC_QUERY_20 = 'https://docs.anyaigc.ai/en/reference/volc/api/v3/contents/generations/tasks/%7Bid%7D?leaf=438503236'
 DOC_QUERY = 'https://docs.anyaigc.ai/en/reference/seedance/api/v3/contents/generations/tasks/%7Bid%7D?leaf=c%3A1792739265091'
-DATE = '2026-12-24'
+DATE = '2026-12-26'
 VER = '20261120'
 
-SLUGS = ['seedance', 'doubao-seedance-2-6', 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash', 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini']
+SLUGS = ['seedance', 'doubao-seedance-2-6', 'doubao-seedance-2-6-flash', 'doubao-seedance-2-5', 'doubao-seedance-2-5-flash', 'doubao-seedance-2-0', 'doubao-seedance-2-0-fast', 'doubao-seedance-2-0-mini']
 
 MODELS = {
     'doubao-seedance-2-6': {
-        'name': 'Seedance 2.6', 'id': 'doubao-seedance-2-6-261215', 'min': '4.256',
+        'name': 'Seedance 2.6', 'id': 'doubao-seedance-2-6-261215', 'min': '3.808',
         'desc_zh': '新一代旗舰视频生成模型，支持文字、图片、音频、视频参考与视频编辑、延长，单次最长 30 秒，可输出 720p、1080p 和 4K。',
         'desc_en': 'A new-generation flagship video model with text, image, audio and video references, editing and extension, clips up to 30 seconds, and 720p, 1080p and 4K output.',
-        'rows': [('720p', '不含参考视频', '15.561'), ('720p', '含参考视频', '9.310'), ('1080p', '不含参考视频', '17.024'), ('1080p', '含参考视频', '10.241'), ('4K', '不含参考视频', '6.916'), ('4K', '含参考视频', '4.256')],
-        'rows_en': [('720p', 'Without reference video', '15.561'), ('720p', 'With reference video', '9.310'), ('1080p', 'Without reference video', '17.024'), ('1080p', 'With reference video', '10.241'), ('4K', 'Without reference video', '6.916'), ('4K', 'With reference video', '4.256')],
+        'rows': [('720p', '不含参考视频', '13.923'), ('720p', '含参考视频', '8.330'), ('1080p', '不含参考视频', '15.232'), ('1080p', '含参考视频', '9.163'), ('4K', '不含参考视频', '6.188'), ('4K', '含参考视频', '3.808')],
+        'rows_en': [('720p', 'Without reference video', '13.923'), ('720p', 'With reference video', '8.330'), ('1080p', 'Without reference video', '15.232'), ('1080p', 'With reference video', '9.163'), ('4K', 'Without reference video', '6.188'), ('4K', 'With reference video', '3.808')],
         'official': 'https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh', 'tag': '最新', 'feature': '30 秒 · 720p–4K · 全模态参考',
-        'concurrency': False,
+    },
+    'doubao-seedance-2-6-flash': {
+        'name': 'Seedance 2.6 flash', 'id': 'doubao-seedance-2-6-flash-261215', 'min': '2.975',
+        'desc_zh': 'Seedance 2.6 系列中速度更快、价格更低的型号，同样支持多模态参考、视频编辑与延长，单次 4–30 秒，可输出 480p、720p 和 1080p，不支持 4K。',
+        'desc_en': 'The faster, lower-priced model in the Seedance 2.6 family. It supports multimodal references, video editing and extension, with 4–30 second clips at 480p, 720p and 1080p, and no 4K.',
+        'rows': [('480p', '不含参考视频', '6.188'), ('480p', '含参考视频', '3.808'), ('720p', '不含参考视频', '5.593'), ('720p', '含参考视频', '3.332'), ('1080p', '不含参考视频', '4.998'), ('1080p', '含参考视频', '2.975')],
+        'rows_en': [('480p', 'Without reference video', '6.188'), ('480p', 'With reference video', '3.808'), ('720p', 'Without reference video', '5.593'), ('720p', 'With reference video', '3.332'), ('1080p', 'Without reference video', '4.998'), ('1080p', 'With reference video', '2.975')],
+        'official': 'https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh', 'tag': '高效', 'feature': '速度更快 · 480p–1080p · 全模态参考',
     },
     'doubao-seedance-2-5': {
         'name': 'Seedance 2.5', 'id': 'doubao-seedance-2-5-260628', 'min': '3.451',

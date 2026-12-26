@@ -528,6 +528,7 @@
   "doubao-seedance-2-0|multi_reference": "Imágenes 0–9, vídeos 0–3, audios 0–3",
   "doubao-seedance-2-0|motion_control": "Traslada movimientos de cámara y acciones a partir de un vídeo de referencia",
   "doubao-seedance-2-5-flash|multi_reference": "Hasta 20 materiales: 10 imágenes + 5 vídeos + 5 audios",
+  "doubao-seedance-2-6-flash|multi_reference": "Hasta 20 materiales: 10 imágenes + 5 vídeos + 5 audios",
   "doubao-seedance-2-0-fast|multi_reference": "9 imágenes + 3 vídeos + 3 audios; el audio debe ir con imágenes o vídeo",
   "doubao-seedance-2-0-mini|multi_reference": "9 imágenes + 3 vídeos + 3 audios; el audio debe ir con imágenes o vídeo",
   "kling-video-v4|first_last_frame": "Admite primer fotograma, último fotograma, ambos y fotogramas intermedios; hasta 10 fotogramas clave",

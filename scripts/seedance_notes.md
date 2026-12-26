@@ -49,8 +49,25 @@ slug `doubao-seedance-2-6`，模型 ID `doubao-seedance-2-6-261215`，六种语�
 - **并发和一次产出条数没有确认**：2.6 页（六种语言）都不写「并发不限」，生成器里 `MODELS[...]['concurrency'] = False` 控制，确认后改成 True（或删掉这个键）并重新生成。2.0 / 2.5 / flash / Fast / mini 仍写不限并发。
 - **接口**：AnyAIGC 文档（docs.anyaigc.ai）没有 2.6，`model` 枚举里也没有；示例按 2.5 的路径和 `content[]` 结构，只换 model，字段只用 2.5 和官方文档共有的。文档页链接仍指向 2.x 合并页。
 - 首屏视频沿用 2.5 官方视频，标「系列能力参考」，官方没有标明「由 2.6 生成」的视频。
-- Flash 版（`doubao-seedance-2-6-flash-261215`）官方有，模型广场没有，页面没做。
+- Flash 版（`doubao-seedance-2-6-flash-261215`）2026-12-25 模型广场上架，页面见下一节。
 - 2.5 补了 4K 两行（5.593 / 3.451），起步价由 7.616 改为 3.451；`seo_specs_data.json` 里 2.5 的「不支持 4K」同步改掉。
+
+## Seedance 2.6 flash（2026-12-25 新增）
+
+slug `doubao-seedance-2-6-flash`，模型 ID `doubao-seedance-2-6-flash-261215`，六种语言都有页面，zh/en 在 `SLUGS` 里排在 2.6 之后。
+
+- **价格**（模型广场详情弹窗，分组 Seedance-2，USD / 1M tokens，不含 / 含参考视频）：480p 6.188 / 3.808，720p 5.593 / 3.332，1080p 4.998 / 2.975，没有 4K。起步价 2.975。弹窗里还有 Seedance-3 分组（每档约高 10.5%），页面不写分组名，取各档最低价。**flash 的分辨率越高越便宜**（旗舰 2.6 的 4K 也比 720p 便宜），这是弹窗原样，没有向平台核实过标签是否配错；页面只写「三档单价各不相同，请按价格表选」。
+- **旗舰 2.6 的价格 2026-12-26 已更新**（用户确认）：弹窗里 2.6 多了 Seedance-2 分组，页面改取各档最低价：720p 13.923 / 8.330，1080p 15.232 / 9.163，4K 6.188 / 3.808，起步价 3.808（原 Seedance-3 价 15.561 / 9.310 / 17.024 / 10.241 / 6.916 / 4.256）。改动面：`seedance_data.py` 的 2.6 条目，zh/en/ja/ko/es/de 的 2.6 页、概览页价格表和 JSON-LD、所有 Seedance 页的「同系列」卡片、专题首页卡片、`video-api` 和企业页。
+- **能力事实**取自火山方舟文档 https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh 和价格页 https://docs.volcengine.com/docs/ark/model-pricing?lang=zh：480p / 720p（8bit）/ 1080p（10bit、H.265），**不支持 4K**，4–30 秒或 -1，参考素材 10 张图 / 5 段视频 / 5 段音频（旗舰 30 / 10 / 10），不支持样片模式。官方对 flash 的定位只有一句「速度更快，价格更低」（方舟模型详情页）。**「高频、批量、轻量」来自 AnyAIGC 弹窗描述，不是官方原文，页面不写**，也不写「速度翻倍」之类没有数据的话。
+- **官方限时 8 折**（只对 flash，企业到 2027-01-31，个人到 2027-01-14）：页面不写，也没有折算官方折扣。
+- **接口文档**：docs.anyaigc.ai 今天已有 2.6 和 2.6 flash，但**只在 `GET /api/docs/public/apifox/leaves?keys=438503106,438503236` 里**，规格接口 `/api/docs/public/specs/...` 是旧版，读它会误判成「没有 2.6」（12-24 的结论就是这么来的）。以 leaves 为准。flash 的请求体可以沿用 2.5 的只换 model；`output_format` 文档只列 2.5 系列，**flash 页的说明不写 output_format**；不写 `draft`、`width`、`height`。
+- **文档链接**：新页（含 2.6 flash）用 `DOC_CREATE_20`、`DOC_QUERY_20`（leaf 438503106 / 438503236，有效）。`DOC_CREATE_25`、`DOC_QUERY`（`c:` 开头的 leaf）已失效，`DOC25_SLUGS` 里的 2.5、2.5 flash、2.6 页仍指向它们，查询链接是空壳，**这次没有改旧页**，待用户决定。
+- **并发：用户 2026-12-26 确认 2.6 和 2.6 flash 都是所有用户默认不限并发**，和 2.5 一样；`MODELS` 里的 `concurrency` 标记已删除（默认 True）。一次任务产出条数仍没有确认，页面写「一次提交返回一个任务」。
+- 首屏视频沿用 2.5 官方视频，标「系列能力参考」；官方没有任何标注「由 2.6 flash 生成」的视频，Seed 官网也没有 flash 页（`/zh/seedance2_6_flash` 渲染后 404）。
+- 专题首页卡片：`python scripts/seedance26_flash_register.py --langs=...`（文案在 `seedance_26_flash_hub_cards.json`，已有卡片时重跑会按 JSON 刷新说明和标签；`--check` 校验）。
+- 能力页和企业页：`video_hub_copy/data.json` 加了 flash（`extra`，不进「最近两个版本」）、`video_hub_page.py` 的 `UNIT_KEY` / `USE_KW`、`video_hub_publish.py` 的 `SPECS`、六个语言 json 的 `details`、`enterprise_copy/matrix.json`；这些改动已落到 `{lang}/video-api.html` 和 `{lang}/enterprise.html`。
+- 翻译：系列名 `seedance26f`，简报 `scripts/i18n/briefs/seedance-2-6-flash.md`。流程里 `batch.py prepare` 的 slug 范围会改变 union 编号，改完先对全部 Seedance 页重新 `prepare`，把本批 `todo/`、`out_parts/` 里已复核的译文用 `tm-save` 或手工写进 `tm-<lang>.json`，再 `tm-fill`，否则 `consolidate` 会把旧编号的 `*-all.json` 套到新 union 上，译文整体错位（这次踩到过，校验报 99 个错误，已用「先把旧 all.json 挪开再重建」解决）。
+- `sitemap_lastmod.py` 会把 320 个页面的日期改成 12-24，这次没有运行；`video_hub_page.py` 和 `enterprise_page.py` 会把企业页 lastmod 从 12-07 写回 12-05，已手工改回今天。
 
 ### 新增型号时的流程（不要整体重跑 seedance_pages.py / seedance_register.py）
 

@@ -9,7 +9,7 @@
 #
 # 卡片复制该语言页面里已有的 Seedance 2.5 卡片（logo、类名、「最低/From」「查看专题」等单位文字原样沿用），
 # 只换链接、名称里的 2.5、模型 ID、说明、标签、价格。说明和标签读 scripts/seedance_26_hub_cards.json，
-# 值为 null（还没翻译）的语言跳过并提示。2.6 的并发没有确认，标签里不写并发。
+# 值为 null（还没翻译）的语言跳过并提示。并发 2026-12-26 已确认不限，第三个标签和 2.5 一样写并发。
 # ja/ko/es/de 的 2.6 页面 html 不存在时也不加卡片和 ItemList 条目（链接会 404）。
 # sitemap：只给 zh、en 新增 2.6 条目（3 条 xhtml:link），ja/ko/es/de 由 scripts/i18n/register.py 补成 6 语言。
 import html
@@ -24,9 +24,9 @@ SLUG = 'doubao-seedance-2-6'
 OLD_SLUG = 'doubao-seedance-2-5'   # 2.6 卡片插在它前面
 OLD_ID = 'doubao-seedance-2-5-260628'
 NEW_ID = 'doubao-seedance-2-6-261215'
-NEW_PRICE = '4.256'    # 2.6 起步价（seedance_data.MODELS['doubao-seedance-2-6']['min']）
+NEW_PRICE = '3.808'    # 2.6 起步价（seedance_data.MODELS['doubao-seedance-2-6']['min']）
 OLD_FIX = '3.451'      # 2.5 补 4K 行后的起步价（seedance_data.MODELS['doubao-seedance-2-5']['min']），旧值 7.616
-TODAY = '2026-12-24'
+TODAY = '2026-12-26'
 ALL_LANGS = ('zh', 'en', 'ja', 'ko', 'es', 'de')
 CARDS_JSON = os.path.join(ROOT, 'scripts', 'seedance_26_hub_cards.json')
 
@@ -84,9 +84,8 @@ def build_card(card25, lang, c):
     new = new.replace(old_tags, tags, 1)
     new, n = re.subn(PRICE_RE, f'<strong>${NEW_PRICE}</strong>', new, count=1)
     assert n == 1
-    # 2.5 卡片的并发标签（第三个）不能带进 2.6
     old_li = re.findall(r'<li>([^<]*)</li>', old_tags)
-    assert len(old_li) == 3 and f'<li>{old_li[2]}</li>' not in new, '2.6 卡片不能写并发标签'
+    assert len(old_li) == 3
     assert new.count('af-model-foot') == 1 and 'seedance-2-5' not in new and 'Seedance 2.5' not in new
     return new
 
@@ -145,7 +144,20 @@ def hub(lang, price_only):
         page = os.path.join(ROOT, lang, 'models', SLUG + '.html')
         lo, hi = seedance_block(s, lang)
         if card_span(s, SLUG, lang, lo, hi):
-            msgs.append('2.6 card already there')
+            a, b = card_span(s, SLUG, lang, lo, hi)
+            card = s[a:b]
+            if c is not None:
+                fresh = re.sub(r'(<p>)[^<]*(</p>)', lambda m: m.group(1) + html.escape(c['desc'], quote=False) + m.group(2), card, count=1)
+                old_tags2 = re.search(r'<ul class="af-tags">(.*?)</ul>', fresh, re.S).group(1)
+                fresh = fresh.replace(old_tags2, ''.join(f'<li>{html.escape(t, quote=False)}</li>' for t in c['tags']), 1)
+                fresh = PRICE_RE.sub(f'<strong>${NEW_PRICE}</strong>', fresh, count=1)
+                if fresh != card:
+                    s = s[:a] + fresh + s[b:]
+                    msgs.append('2.6 card refreshed')
+                else:
+                    msgs.append('2.6 card already there')
+            else:
+                msgs.append('2.6 card already there')
         elif c is None:
             msgs.append(f'SKIP 2.6 card: {lang} 的 desc/tags 还是 null，等翻译、复核后填进 scripts/seedance_26_hub_cards.json')
         elif not os.path.exists(page):
@@ -239,8 +251,6 @@ def check(lang):
             errs.append(f'{p}: 2.6 卡片价格或模型 ID 不对')
         if c26[0] > c25[0]:
             errs.append(f'{p}: 2.6 卡片不在 2.5 前面')
-        if re.search(r'并发|[Cc]oncurren|Unlimited|同時実行|동시|Parallelit|Concurrencia', t):
-            errs.append(f'{p}: 2.6 卡片出现并发字样')
     info = {'items': len(items), 'card26': bool(c26), 'item26': in26, 'dateModified': re.search(r'"dateModified": "([^"]*)"', s).group(1)}
     return errs, info
 

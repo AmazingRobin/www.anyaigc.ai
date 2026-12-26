@@ -19,7 +19,7 @@ NEW = ('ja', 'ko', 'es', 'de')
 LANGATTR = {'zh': 'zh-CN', 'en': 'en', 'ja': 'ja', 'ko': 'ko', 'es': 'es', 'de': 'de'}
 # 新语言文案表：缺词直接 KeyError，不回退到英文
 TXT = {
-    '6 models': {'ja': '6モデル', 'ko': '6개 모델', 'es': '6 modelos', 'de': '6 Modelle'},
+    '7 models': {'ja': '7モデル', 'ko': '7개 모델', 'es': '7 modelos', 'de': '7 Modelle'},
     'Efficient generation': {'ja': '高効率な生成', 'ko': '효율적인 생성', 'es': 'Generación eficiente', 'de': 'Effiziente Generierung'},
     'Up to 720p': {'ja': '最大720p出力', 'ko': '최대 720p 출력', 'es': 'Hasta 720p', 'de': 'Bis zu 720p'},
     'Native audio': {'ja': 'ネイティブ音声', 'ko': '네이티브 오디오', 'es': 'Audio nativo', 'de': 'Natives Audio'},
@@ -30,6 +30,7 @@ TXT = {
     'Faster generation': {'ja': '高速生成', 'ko': '더 빠른 생성', 'es': 'Generación más rápida', 'de': 'Schnellere Generierung'},
     'High-frequency workloads': {'ja': '高頻度の大量生成', 'ko': '고빈도 작업', 'es': 'Cargas de alta frecuencia', 'de': 'Hochfrequente Workloads'},
     'Token-based billing': {'ja': 'トークン課金', 'ko': '토큰 과금', 'es': 'Facturación por tokens', 'de': 'Abrechnung nach Tokens'},
+    '480p to 1080p': {'ja': '480pから1080p', 'ko': '480p~1080p', 'es': 'De 480p a 1080p', 'de': '480p bis 1080p'},
     '720p to 4K': {'ja': '720pから4K', 'ko': '720p~4K', 'es': 'De 720p a 4K', 'de': '720p bis 4K'},
     'Video with sound': {'ja': '音声付き動画', 'ko': '소리가 있는 영상', 'es': 'Vídeo con sonido', 'de': 'Video mit Ton'},
     'Up to 30 seconds': {'ja': '最長30秒', 'ko': '최대 30초', 'es': 'Hasta 30 segundos', 'de': 'Bis zu 30 Sekunden'},
@@ -39,6 +40,8 @@ SUB_FMT = {
               'es': 'Vídeo multimodal · desde ${p} / 1 M de tokens', 'de': 'Multimodales Video · ab ${p} / 1 Mio. Tokens'},
     'flash': {'ja': '高効率な動画生成 · ${p} / 100万トークンから', 'ko': '효율적인 영상 생성 · ${p} / 100만 토큰부터',
               'es': 'Vídeo eficiente · desde ${p} / 1 M de tokens', 'de': 'Effizientes Video · ab ${p} / 1 Mio. Tokens'},
+    'fast': {'ja': '高速な動画生成 · ${p} / 100万トークンから', 'ko': '더 빠른 영상 생성 · ${p} / 100만 토큰부터',
+             'es': 'Vídeo más rápido · desde ${p} / 1 M de tokens', 'de': 'Schnelleres Video · ab ${p} / 1 Mio. Tokens'},
     'mini': {'ja': '高頻度の動画生成 · ${p} / 100万トークンから', 'ko': '고빈도 영상 생성 · ${p} / 100만 토큰부터',
              'es': 'Vídeo de alta frecuencia · desde ${p} / 1 M de tokens', 'de': 'Hochfrequentes Video · ab ${p} / 1 Mio. Tokens'},
 }
@@ -70,27 +73,30 @@ def main():
             zh = lang == 'zh'
             subtitle = (f'多模态视频生成 · ${price} / 1M Token 起' if zh else f'Multimodal video · from ${price} / 1M tokens')
             # 英文键；zh 保持原中文文案，新语言按键查 TXT
-            tags = ['六个型号', '音画同步', '并发不限', '对公 · 专票'] if zh else ['6 models', 'Native audio', 'Unlimited concurrency', 'Self-service invoices']
+            tags = ['七个型号', '音画同步', '并发不限', '对公 · 专票'] if zh else ['7 models', 'Native audio', 'Unlimited concurrency', 'Self-service invoices']
             if not overview:
                 tags[0] = {'doubao-seedance-2-6': '720p 到 4K' if zh else '720p to 4K',
+                           'doubao-seedance-2-6-flash': '480p 到 1080p' if zh else '480p to 1080p',
                            'doubao-seedance-2-5': '30 秒长叙事' if zh else '30-second stories',
                            'doubao-seedance-2-5-flash': '高效生成' if zh else 'Efficient generation',
                            'doubao-seedance-2-0': '全模态参考' if zh else 'Multimodal references',
                            'doubao-seedance-2-0-fast': '更快生成' if zh else 'Faster generation',
                            'doubao-seedance-2-0-mini': '高频与规模化' if zh else 'High-frequency workloads'}[slug]
-                if slug == 'doubao-seedance-2-6':
-                    # 2.6 并发未确认，不写「并发不限」，第 3 个标签换成单次时长
+                if slug in ('doubao-seedance-2-6', 'doubao-seedance-2-6-flash'):
+                    # 2.6 / flash 的并发 2026-12-26 已确认不限，第 3 个标签和 2.5 系列一样写「并发不限」
                     tags[1] = '有声视频' if zh else 'Video with sound'
-                    tags[2] = '单次最长 30 秒' if zh else 'Up to 30 seconds'
+                    tags[2] = '并发不限' if zh else 'Unlimited concurrency'
                 if slug == 'doubao-seedance-2-5-flash':
                     tags[1] = '最高 720p' if zh else 'Up to 720p'
                     subtitle = f'高效视频生成 · ${price} / 1M Token 起' if zh else f'Efficient video · from ${price} / 1M tokens'
+                if slug == 'doubao-seedance-2-6-flash':
+                    subtitle = f'速度更快的视频生成 · ${price} / 1M Token 起' if zh else f'Faster video generation · from ${price} / 1M tokens'
                 if slug == 'doubao-seedance-2-0-mini':
                     tags[1] = '按 Token 计费' if zh else 'Token-based billing'
                     subtitle = f'高频视频生成 · ${price} / 1M Token 起' if zh else f'High-frequency video · from ${price} / 1M tokens'
             if lang in NEW:
                 tags = [TXT[x][lang] for x in tags]
-                subtitle = SUB_FMT['mini' if slug == 'doubao-seedance-2-0-mini' else 'flash' if slug == 'doubao-seedance-2-5-flash' else 'multi'][lang].replace('{p}', price)
+                subtitle = SUB_FMT['mini' if slug == 'doubao-seedance-2-0-mini' else 'fast' if slug == 'doubao-seedance-2-6-flash' else 'flash' if slug == 'doubao-seedance-2-5-flash' else 'multi'][lang].replace('{p}', price)
             elif lang == 'en':
                 pass  # 英文标签已是海外口径（Self-service invoices）
             h = f'''<!doctype html><html lang="{LANGATTR[lang]}"><head><meta charset="utf-8"><style>

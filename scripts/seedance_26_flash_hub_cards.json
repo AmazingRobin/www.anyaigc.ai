@@ -1,0 +1,50 @@
+{
+  "zh": {
+    "desc": "Seedance 2.6 系列中速度更快、价格更低的型号，同样支持多模态参考、视频编辑与延长，单次 4–30 秒，可输出 480p、720p 和 1080p，不支持 4K。",
+    "tags": [
+      "视频生成",
+      "异步任务",
+      "并发不限"
+    ]
+  },
+  "en": {
+    "desc": "The faster, lower-priced model in the Seedance 2.6 family. It supports multimodal references, video editing and extension, with 4–30 second clips at 480p, 720p and 1080p, and no 4K.",
+    "tags": [
+      "Video generation",
+      "Async tasks",
+      "Unlimited concurrency"
+    ]
+  },
+  "ja": {
+    "desc": "Seedance 2.6 ファミリーの中で、より高速で低価格なモデルです。マルチモーダル参照、動画の編集と延長に対応し、4–30秒のクリップを480p、720p、1080pで出力できます。4Kには対応していません。",
+    "tags": [
+      "動画生成",
+      "非同期タスク",
+      "同時実行数の上限なし"
+    ]
+  },
+  "ko": {
+    "desc": "Seedance 2.6 제품군에서 더 빠르고 가격이 낮은 모델입니다. 멀티모달 참조, 비디오 편집과 확장을 지원하며, 480p, 720p, 1080p에서 4–30초 클립을 만들 수 있고 4K는 지원하지 않습니다.",
+    "tags": [
+      "비디오 생성",
+      "비동기 작업",
+      "동시 실행 제한 없음"
+    ]
+  },
+  "es": {
+    "desc": "La variante de la familia Seedance 2.6 con mayor velocidad y menor precio. Admite referencias multimodales, edición y extensión de vídeo, con clips de 4–30 segundos en 480p, 720p y 1080p, y sin 4K.",
+    "tags": [
+      "Generación de vídeo",
+      "Tareas asíncronas",
+      "Concurrencia sin límite"
+    ]
+  },
+  "de": {
+    "desc": "Das schnellere, günstigere Modell der Seedance-2.6-Familie. Es unterstützt multimodale Referenzen sowie Videobearbeitung und -verlängerung, mit Clips von 4–30 Sekunden in 480p, 720p und 1080p, aber ohne 4K.",
+    "tags": [
+      "Videogenerierung",
+      "Asynchrone Aufgaben",
+      "Unbegrenzte Parallelität"
+    ]
+  }
+}

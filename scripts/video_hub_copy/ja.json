@@ -528,6 +528,7 @@
   "doubao-seedance-2-0|multi_reference": "画像0〜9枚、動画0〜3本、音声0〜3本",
   "doubao-seedance-2-0|motion_control": "参照動画からカメラワークと動きを転用",
   "doubao-seedance-2-5-flash|multi_reference": "最大20点の素材：画像10枚、動画5本、音声5本",
+  "doubao-seedance-2-6-flash|multi_reference": "最大20点の素材：画像10枚、動画5本、音声5本",
   "doubao-seedance-2-0-fast|multi_reference": "画像9枚、動画3本、音声3本。音声は画像か動画との併用が必要",
   "doubao-seedance-2-0-mini|multi_reference": "画像9枚、動画3本、音声3本。音声は画像か動画との併用が必要",
   "kling-video-v4|first_last_frame": "先頭、末尾、先頭・末尾、中間のフレームに対応。キーフレームは最大10枚",

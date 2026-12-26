@@ -528,6 +528,7 @@
   "doubao-seedance-2-0|multi_reference": "图片 0~9 张、视频 0~3 段、音频 0~3 段",
   "doubao-seedance-2-0|motion_control": "通过参考视频迁移运镜和动作",
   "doubao-seedance-2-5-flash|multi_reference": "最多 20 个素材：10 张图 + 5 段视频 + 5 段音频",
+  "doubao-seedance-2-6-flash|multi_reference": "最多 20 个素材：10 张图 + 5 段视频 + 5 段音频",
   "doubao-seedance-2-0-fast|multi_reference": "9 张图 + 3 段视频 + 3 段音频，音频需搭配图片或视频",
   "doubao-seedance-2-0-mini|multi_reference": "9 张图 + 3 段视频 + 3 段音频，音频需搭配图片或视频",
   "kling-video-v4|first_last_frame": "支持首帧、尾帧、首尾帧和中间帧，关键帧最多 10 张",

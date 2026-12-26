@@ -528,6 +528,7 @@
   "doubao-seedance-2-0|multi_reference": "0–9 Bilder, 0–3 Videos, 0–3 Audiodateien",
   "doubao-seedance-2-0|motion_control": "Kamerabewegung und Aktion über ein Referenzvideo übertragen",
   "doubao-seedance-2-5-flash|multi_reference": "Bis zu 20 Materialien: 10 Bilder + 5 Videos + 5 Audiodateien",
+  "doubao-seedance-2-6-flash|multi_reference": "Bis zu 20 Materialien: 10 Bilder + 5 Videos + 5 Audiodateien",
   "doubao-seedance-2-0-fast|multi_reference": "9 Bilder + 3 Videos + 3 Audiodateien, Audio nur zusammen mit Bildern oder Video",
   "doubao-seedance-2-0-mini|multi_reference": "9 Bilder + 3 Videos + 3 Audiodateien, Audio nur zusammen mit Bildern oder Video",
   "kling-video-v4|first_last_frame": "Unterstützt ersten Frame, letzten Frame, beide zusammen und Zwischenframes, bis zu 10 Keyframes",
